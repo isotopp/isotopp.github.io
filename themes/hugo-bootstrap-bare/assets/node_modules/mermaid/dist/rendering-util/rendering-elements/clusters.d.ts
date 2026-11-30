@@ -25,6 +25,7 @@ declare namespace shapes {
     export { flowGroup };
     export { usecaseSystemBoundary };
     export { swimlane };
+    export { pool };
 }
 declare function rect(parent: any, node: any): Promise<{
     cluster: any;
@@ -70,4 +71,8 @@ declare function flowGroup(parent: any, node: any): Promise<{
  */
 declare function usecaseSystemBoundary(parent: any, node: any): any;
 import { swimlane } from './clusters/swimlane.js';
+declare function pool(elem: any, node: any): Promise<{
+    cluster: any;
+    labelBBox: DOMRect;
+}>;
 export {};

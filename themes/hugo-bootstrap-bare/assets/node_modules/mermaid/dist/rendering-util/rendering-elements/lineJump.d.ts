@@ -25,6 +25,8 @@ export interface EdgeGeom {
      * corrupting smoothed geometry.
      */
     curve?: string;
+    /** Radius used by the original rounded path; rewrites must reproduce the same corner cuts. */
+    cornerRadius?: number;
     /** Arrow type at the start (first point) — used to apply marker offset so
      * the rewritten path's endpoint matches the original rendered geometry and
      * the arrow marker orients correctly. */
@@ -37,6 +39,7 @@ export interface LineJumpConfig {
     jumpRadius: number;
     jumpStyle: 'arc' | 'gap';
 }
+export declare function normalizeLineHops(value: unknown): false | 'arc' | 'gap';
 export interface Crossing {
     jumpEdgeId: string;
     otherEdgeId: string;

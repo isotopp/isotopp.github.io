@@ -74,6 +74,8 @@ export declare function overlapLength(a1: number, a2: number, b1: number, b2: nu
 export declare function sameAxisSegmentOverlapLength(a: OrthogonalSegment, b: OrthogonalSegment, epsilon?: number): number;
 export declare function orthogonalSegmentsForPoints(points: Point[], epsilon?: number): OrthogonalSegment[];
 export declare function countOrthogonalBends(points: Point[], epsilon?: number): number;
+/** True when a bend of one route lies within `tolerance` of the other route. */
+export declare function routesTouchAtBend(first: Point[], second: Point[], tolerance: number): boolean;
 export declare function dedupeConsecutivePoints(points: Point[], epsilon?: number): Point[];
 export declare function classifyThreeSegmentRoute(points: Point[] | undefined, epsilon?: number): ThreeSegmentRoute | undefined;
 export declare function segmentBoundsOverlapRect(a: Point, b: Point, rect: RectBounds, buffer?: number): boolean;

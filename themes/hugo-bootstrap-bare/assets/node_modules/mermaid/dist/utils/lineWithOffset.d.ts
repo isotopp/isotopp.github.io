@@ -13,6 +13,8 @@ export declare const markerOffsets2: {
     readonly arrow_point: 4;
     readonly arrow_cross: 12.5;
     readonly arrow_circle: 12.5;
+    readonly arrow_open_head: 4;
+    readonly arrow_hollow_circle: 8;
 };
 export declare const getLineFunctionsWithOffset: (edge: Pick<EdgeData, "arrowTypeStart" | "arrowTypeEnd">) => {
     x: (this: void, d: Point | [number, number], i: number, data: (Point | [number, number])[]) => number;

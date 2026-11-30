@@ -35,5 +35,10 @@ export interface WriteBackOptions {
     nodeGap?: number;
 }
 export declare function prepareLayoutForSwimlanes(layout: LayoutData): void;
+/**
+ * The graph the Sugiyama phases lay out. Edge-label nodes and their layout-only
+ * edges are left out, and a labelled edge takes part as itself, so a label never
+ * changes a node's rank. `assignCoordinates` places the labels.
+ */
 export declare function toGraphView(layout: LayoutData): Graph;
 export declare function writeBackToLayoutData(g: Graph, ordered: OrderedLayers, coords: Coordinates, opts?: WriteBackOptions): void;

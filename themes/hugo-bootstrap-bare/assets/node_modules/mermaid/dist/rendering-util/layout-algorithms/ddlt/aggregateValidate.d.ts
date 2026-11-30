@@ -40,3 +40,8 @@ export interface AggregateValidateReport {
  * compact.
  */
 export declare function combineValidateLayoutResults(items: NamedValidateResult[]): AggregateValidateReport;
+/**
+ * Number of hard-constraint issues of each type across a batch of `validateLayout` runs, keyed
+ * by issue type in sorted order. Every issue `validateLayout` reports is a Level 1 violation.
+ */
+export declare function countIssuesByType(items: NamedValidateResult[]): Record<string, number>;

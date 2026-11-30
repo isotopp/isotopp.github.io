@@ -1,3 +1,4 @@
+export function shouldMergeSelfLoopSegments(diagramType: any): boolean;
 export function getEdgesToRender(graph: any, yOffset?: number, { mergeSelfLoops }?: {
     mergeSelfLoops?: boolean | undefined;
 }): any[];

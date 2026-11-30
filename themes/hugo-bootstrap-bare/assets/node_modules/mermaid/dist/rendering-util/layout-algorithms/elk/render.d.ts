@@ -103,6 +103,13 @@ interface ElkLayoutResult {
     edges?: any[];
 }
 /**
+ * Margin reserved at the ends of each side of a node, so that a port cannot be
+ * placed on a corner. `alignDegenerateNodeToAnchor` treats a side shorter than
+ * twice this as having no usable anchor span, so the option string below is
+ * built from it — the two must not be able to disagree.
+ */
+export declare const PORTS_SURROUNDING_MARGIN = 12;
+/**
  * Undo the algorithm-scoped options on a container, restoring the values a
  * plain subgraph would have had.
  */
@@ -249,7 +256,9 @@ export declare function projectLabelOntoStraightenedRun(label: P, runs: Straight
  * runs onto the port's row, and that run can land in a lane something else
  * already occupies. Trading a barely-visible step for a new crossing is a bad
  * deal, so an edge that would cause one is left exactly as ELK routed it. So is
- * one that would leave ELK's reserved label lane for a label over an edge (#8368).
+ * one that would leave ELK's reserved label lane for a label over an edge (#8368)
+ * or over another edge's label, as the two labels of a bidirectional pair would
+ * when both runs close in on their port rows.
  *
  * Returns, for each edge whose points changed, the run(s) that moved, so the
  * caller can carry the edge's main label along with the specific run it sat

@@ -11,6 +11,7 @@ export interface SyncIconLoader {
 export type IconLoader = AsyncIconLoader | SyncIconLoader;
 export declare const unknownIcon: IconifyIcon;
 export declare const registerIconPacks: (iconLoaders: IconLoader[]) => void;
+export declare const isIconPackRegistered: (name: string) => boolean;
 export declare const isIconAvailable: (iconName: string) => Promise<boolean>;
 export declare const getIconSVG: (iconName: string, customisations?: IconifyIconCustomisations & {
     fallbackPrefix?: string;

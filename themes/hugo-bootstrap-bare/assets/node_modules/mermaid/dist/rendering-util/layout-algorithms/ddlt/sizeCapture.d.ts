@@ -9,7 +9,8 @@ type D3Selection<T extends SVGElement = SVGElement> = Selection<T, unknown, Elem
  */
 export declare function shouldCaptureSizes(): boolean;
 /**
- * Record the measured sizes of every leaf + edge-label node from an
+ * Record the measured sizes of every leaf + edge-label node, centre edge label and subgraph
+ * title from an
  * already-laid-out {@link LayoutData} into `window.mermaidCapturedSizes`.
  *
  * Reads `node.width`/`node.height` set by createGraphWithElements during

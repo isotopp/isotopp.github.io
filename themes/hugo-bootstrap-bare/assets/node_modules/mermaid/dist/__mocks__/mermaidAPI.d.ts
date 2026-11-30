@@ -1,12 +1,13 @@
+import type { Mock } from 'vitest';
 export declare const mermaidAPI: {
-    render: import("vitest").Mock<(...args: any[]) => any>;
+    render: Mock;
     parse: {
         (text: string, parseOptions: import("../types.js").ParseOptions & {
             suppressErrors: true;
         }): Promise<import("../types.js").ParseResult | false>;
         (text: string, parseOptions?: import("../types.js").ParseOptions): Promise<import("../types.js").ParseResult>;
     };
-    initialize: import("vitest").Mock<(...args: any[]) => any>;
+    initialize: Mock;
     getConfig: () => import("../config.type.js").MermaidConfig;
     setConfig: (conf: import("../config.type.js").MermaidConfig) => import("../config.type.js").MermaidConfig;
     getSiteConfig: () => import("../config.type.js").MermaidConfig;

@@ -280,6 +280,11 @@ export declare class AgentFlowDB implements DiagramDB {
         config: import("../../config.type.js").MermaidConfig;
         connectors: FlowVertex[];
     };
+    /**
+     * Rejects invalid inline grid coordinates on vertices and subgraphs when grid is selected.
+     * Other layouts leave grid placement metadata uninterpreted.
+     */
+    validate(): void;
     defaultConfig(): import("../../config.type.js").FlowchartDiagramConfig | undefined;
     /**
      * The v0.8.1 §4 vertex kind for a parsed vertex.
