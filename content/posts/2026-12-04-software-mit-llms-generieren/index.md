@@ -300,7 +300,3 @@ Bei Server Key Injection ging es um einen Dienst für kurzlebige SSH-Zertifikate
 Und mit `gonn` wollte ich sehen, ob der Ablauf auch für etwas Größeres taugt. Das ist mein Versuch, den Usenet-Server INN in Go als einzelnes Binary neu zu bauen.
 Schon der News-Transit hatte Tickets für Annahme, Speicherung, Weiterleitung und Wiederanlauf.
 Die erste Umsetzung dauerte ungefähr zwei Abende und verbrauchte etwa zwei Wochenkontingente.
-
-Morgen kann ich die ZooKeeper-Spezifikation einem anderen Modell geben. Es wird vermutlich anderen Code schreiben.
-Wenn der Cluster leer ist, will ich dieselbe leere Datei sehen.
-Dafür habe ich einen Test.
