@@ -1,10 +1,9 @@
 ---
 author: isotopp
-date: "2026-12-03T12:00:00Z"
+date: "2026-12-03T03:04:05Z"
 feature-img: assets/img/background/rijksmuseum.jpg
 title: "Software generieren"
 description: "Die Textfassung meines NetUSE-Vortrags über LLMs, Coding Agents und überprüfbare Software."
-draft: true
 toc: true
 tags:
   - lang_de
