@@ -15,6 +15,7 @@ tags:
 ---
 
 Das ist die Textfassung meines Freitagsvortrags bei NetUSE am 4. Dezember 2026.
+[Die Aufzeichnung des Vortrags gibt es auf YouTube.](https://youtu.be/8F_Tfmy7J3k)
 Es geht um die Frage, wie ich Software mit einem Sprachmodell entwickle und woran ich erkenne, dass ich hinterher die Software habe, die ich haben wollte.
 
 ![Titelfolie. Software generieren mit LLMs, Harnesses und automatisch generiertem Code.](llms-for-software.001.webp)
