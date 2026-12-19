@@ -23,9 +23,9 @@ draußen. Die versprochene
 [synchrone Replikation](http://www.postgresql.org/docs/9.1/static/warm-standby.html#SYNCHRONOUS-REPLICATION) 
 ist jetzt verfügbar, sie ist grob vergleichbar mit der 
 [Semisynchronen Replikation](http://dev.mysql.com/doc/refman/5.5/en/replication-semisync.html) 
-in MySQL 5.5. Ein wesentlicher Unterschied ist, daß man bei Postgres
+in MySQL 5.5. Ein wesentlicher Unterschied ist, dass man bei Postgres
 einzelne, bestimmte Server als synchrone Slaves benennen kann, während MySQL
-nur garantiert, daß es mindestens einen (wechselnden) Slave gibt, der
+nur garantiert, dass es mindestens einen (wechselnden) Slave gibt, der
 synchron repliziert hat. Die Postgres-Lösung ist einfacher als Teil eines
 Failover-Systems zu scripten, die MySQL-Lösung ist im Betrieb flexibler und
 potentiell schneller.
@@ -42,7 +42,7 @@ Mit
 [per-column collation support](http://www.postgresql.org/docs/9.1/static/collation.html) 
 wird Postgres jetzt endlich ein wenig flexibler als in vorherigen Versionen,
 in denen man Zeichensatz und Collation bei der Erstellung einer
-Datenbank-Instanz global festlegen mußte. Noch immer ist man bei der Wahl
+Datenbank-Instanz global festlegen musste. Noch immer ist man bei der Wahl
 des Zeichensatzes eingeschränkt: Bei der Erstellung der Instanz wird ein
 Systemzeichensatz festgelegt, der dann pro Datenbank überschrieben (und
 später nicht mehr leicht geändert) werden kann. Da Postgres hinsichtlich der
@@ -54,20 +54,20 @@ Collation nun endlich nach Bedarf per Column.
 Postgres 9.1 definiert nun ebenfalls einen 
 [Transaction Isolation Level Serializable](http://www.postgresql.org/docs/9.1/static/transaction-iso.html#XACT-SERIALIZABLE), 
 aber die genauen Definitionen von Transaction Isolation Levels variieren
-sowieso von Implementation zu Implementation ein wenig, sodaß diese nicht
-wirklich zwischen z.B. MySQL und Postgres vergleichbar sind (Dazu kommt, daß
+sowieso von Implementation zu Implementation ein wenig, sodass diese nicht
+wirklich zwischen z.B. MySQL und Postgres vergleichbar sind (Dazu kommt, dass
 man vermutlich etwas falsch macht, wenn man in MySQL SERIALIZABLE
 tatsächlich benötigt.
 
 Version 9.1 unterstützt nun 
 [die Option UNLOGGED](http://www.postgresql.org/docs/9.1/static/sql-createtable.html) 
-bei CREATE TABLE. Dies bewirkt, daß Änderungen an einer Tabelle nicht in das
+bei CREATE TABLE. Dies bewirkt, dass Änderungen an einer Tabelle nicht in das
 Postgres WA-Log geschrieben werden. Die genauen Auswirkungen sind aus der
 Sicht eines MySQL-Entwicklers schwer zu beschreiben, da sich die Datenbanken
-hier zu sehr unterscheiden, als daß die Terminologie sinnvoll transferierbar
+hier zu sehr unterscheiden, als dass die Terminologie sinnvoll transferierbar
 wären: Eine UNLOGGED Table kann immer noch ein Rollback durchführen, da
 Postgres alte Versionen einer Row nicht in einem Undo-Log vorhält, sondern
-als Bestandteil der Tabelle speichert. Es ist also nicht so, daß eine solche
+als Bestandteil der Tabelle speichert. Es ist also nicht so, dass eine solche
 Tabelle mit einer MyISAM-Tabelle vergleichbar wäre.
 
 Eine UNLOGGED Table wird jedoch automatisch geleert, wenn die Datenbank
