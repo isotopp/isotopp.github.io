@@ -22,7 +22,7 @@ Der Spaß kostete, wenn man ihn nicht geschlossen hätte, ca. 15 Millionen Euro 
 Geld, das Berlin nicht hat, weil es seinen Länderanteil am Banken Bailout des Bundes bezahlen muss.
 Ab morgen dann Ruhe, nur die Führungen durch das denkmalgeschützte Gebäude werden weiter gehen:
 Der letzte Linienflug ist Cirrus Air um 21:50 nach Mannheim. 
-Bestimmt ausgebucht, ebenso wie die beiden Rundflüge um 5 vor 12 danach - während die Schliessungsgegner vor der Tür schon mal für Tegel üben.
+Bestimmt ausgebucht, ebenso wie die beiden Rundflüge um 5 vor 12 danach - während die Schließungsgegner vor der Tür schon mal für Tegel üben.
 
 ![](tempelhof1.jpg)
 
