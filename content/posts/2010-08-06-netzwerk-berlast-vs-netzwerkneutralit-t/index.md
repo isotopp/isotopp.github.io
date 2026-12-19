@@ -17,13 +17,13 @@ aliases:
 Dies ist der Folgeartikel zu 
 [Teil 1]({{< relref "2010-08-05-vokabeln-f-r-netzneutralit-t.md" >}}).
 
-Medienkonvergenz Phase I heißt, daß ich einen Haufen Dienste, die früher auf
+Medienkonvergenz Phase I heißt, dass ich einen Haufen Dienste, die früher auf
 unterschiedlichen Medien, Übertragungswegen und in unterschiedlichen
 Formaten vorgelegen habe, nun alle auf das Internet migriere und alles über
 dieselbe Leitung abwickele. Typisch wird "Triple Play" genannt, also
 Telefonie, Internet-Zugriff und Zugriff auf klassische Rundfunkinhalte. 
 
-Wenn ich das mache, habe ich das Problem, daß ich das Netz lokal überlasten
+Wenn ich das mache, habe ich das Problem, dass ich das Netz lokal überlasten
 kann (das kann ich immer) und das doof finde.
 
 Lokal heißt "an einem Router". Der kann irgendwo im Netz stehen - beim
@@ -46,23 +46,23 @@ die PCs untereinander reden ist alles gut.
 Wenn alle drei sich aber nun entschließen, große Datenmengen hochzuladen,
 zum Beispiel jeweils ein DVD-Iso nach irgendwo ins Internet zu schießen,
 dann haben wir drei Datenquellen, die jeweils 100 MBit/s in den Router rein
-senden und einen Abfluß ins Internet von nur 100 MBit/s.
+senden und einen Abfluss ins Internet von nur 100 MBit/s.
 
 Zwei Sachen passieren.
 
-**Erstens:** Es entsteht eine Sendewarteschlange am Router. Der Router muß
+**Erstens:** Es entsteht eine Sendewarteschlange am Router. Der Router muss
 also lokalen Speicher aufwenden, um Daten kurzzeitig zu puffern und so die
 Lastspitze abzufangen.
 
 **Zweitens:** Der Router wird versuchen, die Senderate der drei PCs mit
 Hilfe von [Flow Control](http://en.wikipedia.org/wiki/Transmission_Control_Protocol#Flow_control)
 (hier eher: Congestion Control) Mechanismen herunter zu regeln, so lange bis
-die aggregierte Bandbreite der drei Sender seine Bandbreite im Abfluß nicht
+die aggregierte Bandbreite der drei Sender seine Bandbreite im Abfluss nicht
 mehr übersteigt - genau genommen versucht er schon im Ansatz die Sender so
-einzuregeln, daß die Überlastsituation möglichst nicht eintritt.
+einzuregeln, dass die Überlastsituation möglichst nicht eintritt.
 
 Gelingt es nicht, die Senderate der Rechner zu bremsen, läuft der Router
-voll und er muß, damit sein Arbeitsspeicher nicht überläuft, Pakete
+voll und er muss, damit sein Arbeitsspeicher nicht überläuft, Pakete
 verwerfen.
 
 Gibt man dem Router keine weiteren Hilfen an die Hand, dann wird er alle
@@ -87,7 +87,7 @@ Lage eines Gatekeepers zu bringen. Also die Kunden gegenüber dem
 Dienstanbieter als Geiseln zu benutzen und zu sagen: An meine Endkunden
 kommst Du überhaupt/mit vernünftiger Leistung/mit allen Diensten und
 Features nur heran, wenn Du nicht nur Deinen Provider bezahlst, sondern auch
-mich. Also etwa von Hulu Extrageld dafür zu verlangen, daß Telekom-Kunden
+mich. Also etwa von Hulu Extrageld dafür zu verlangen, dass Telekom-Kunden
 für Hulu erreichbar werden.
 
 Und gegenüber dem Kunden den Dienstanbieter als Geisel zu verwenden und zu
@@ -97,7 +97,7 @@ nur den Dienstbetreiber extra dafür bezahlst. Also etwa so wie in
 [der Grafik dargestelllt](http://dvice.com/assets_c/2009/10/net-neutrality-thumb-550xauto-27419.jpg).
 
 Oder gar den Dienst von Fremdanbietern ganz zu sperren oder so zu
-benachteiligen, daß dem Kunden nichts anderes übrig bleibt, als den Dienst
+benachteiligen, dass dem Kunden nichts anderes übrig bleibt, als den Dienst
 des Netzbetreibers zu verwenden. Also etwa Skype und VoIP zu blockieren,
 damit Calls über GSM gemacht werden müssen.
 
@@ -105,21 +105,21 @@ Und in diesem Licht ist die Sache zwischen Google und Verizon dann auch zu
 sehen:
 
 Es gibt insbesondere bei Mobilnetzen öfter mal technisch begründbare
-Situationen, in denen man Dienste unterscheiden muß, um dann entscheiden zu
+Situationen, in denen man Dienste unterscheiden muss, um dann entscheiden zu
 können, welche Pakete man bei Engpässen noch befördert und welche man
 verwirft. Bei Festnetzen eher nicht. Die Verizon Techniker müssen sich also
 die Option offen halten, auf dem Mobilnetz Verbindungen zu managen.
 
 Insofern ist sind die Gespräche zwischen Verizon und Google ein Erfolg, als
-daß die eine Policy festschreiben, bei der der Netzbetreiber zusagt, auf dem
+dass die eine Policy festschreiben, bei der der Netzbetreiber zusagt, auf dem
 Festnetz seine Finger aus den Daten heraus zu halten. Das ist gut. Die Frage
 bleibt: Wer wird die Richtlinien auf den Mobilnetzen definieren, und wie
 viel Kontrolle bleibt dem Benutzer dort - und dieser Punkt wird aus den
 Berichten auch nach den Dementis nicht klar.
 
-Ein anderer Punkt ist, daß wie oben gezeigt, technisch eine Regelung nur
+Ein anderer Punkt ist, dass wie oben gezeigt, technisch eine Regelung nur
 dann zwingend notwendig ist, wenn und so lange eine Überlastsituation
-besteht. Daraus folgt: Hat man Netzneutralität in dem Sinne, daß die
+besteht. Daraus folgt: Hat man Netzneutralität in dem Sinne, dass die
 Verantwortung für die Verwaltung der Knappheit beim Kunden liegt, dann hat
 der Diensterbringer ein Interesse daran, die Knappheit zu beenden, dem
 Kunden also eine angemessene Bandbreite zu verkaufen. Ohne
