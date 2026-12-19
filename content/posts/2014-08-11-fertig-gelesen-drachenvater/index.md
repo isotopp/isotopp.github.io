@@ -15,7 +15,7 @@ Eine Reise in die Geschichte und die Ursprünge des Rollenspiels und der Erzähl
 
 [![2014/08/drachenvaeter.jpg](drachenvaeter.jpg)](https://www.amazon.de/Drachenv%C3%A4ter-Geschichte-Rollenspiels-Geburt-virtuellen-ebook/dp/B01MA1GENV/)
 
-Vieles hier wußte ich schon, manches nicht, anderes ist bestimmt besser recherchiert als ich mir für mich selber die Mühe gemacht habe. Eine gute Zusammenstellung und vor allen Dingen ein gutes Buch, um es seinen Eltern zu geben, um ihnen zu erklären, was ihr Kind damals vor 25 Jahren so gemacht hat. Oder was es mit manchen Aspekten von   #awesomecosplay   auf sich hat.
+Vieles hier wusste ich schon, manches nicht, anderes ist bestimmt besser recherchiert als ich mir für mich selber die Mühe gemacht habe. Eine gute Zusammenstellung und vor allen Dingen ein gutes Buch, um es seinen Eltern zu geben, um ihnen zu erklären, was ihr Kind damals vor 25 Jahren so gemacht hat. Oder was es mit manchen Aspekten von   #awesomecosplay   auf sich hat.
 
 "[Drachenväter](https://www.amazon.de/Drachenv%C3%A4ter-Geschichte-Rollenspiels-Geburt-virtuellen-ebook/dp/B01MA1GENV/)", Tom Hillenbrand, Konrad Lischka, EUR 14.99
 
