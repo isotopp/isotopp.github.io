@@ -1,0 +1,1 @@
+function m(t){return t.titlePosition?.startsWith("bottom")===!0}function p(t){return t.titlePosition?.endsWith("left")?-1:t.titlePosition?.endsWith("right")?1:0}function a(t,[o,i,e,r],n,u){let s=p(t),l=(e-o)/2-u-(t.title?.width??0)/2;return{x:(o+e)/2+s*l,y:m(t)?r-n:i+n}}export{m as a,p as b,a as c};

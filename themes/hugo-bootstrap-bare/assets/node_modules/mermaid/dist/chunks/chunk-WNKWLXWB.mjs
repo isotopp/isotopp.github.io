@@ -1,0 +1,1 @@
+function y({x:t,y:a},{x:d,y:u},{x0:i,y0:l,x1:m,y1:f}){let e=0,n=1;for(let[r,o]of[[-d,t-i],[d,m-t],[-u,a-l],[u,f-a]])if(r===0){if(o<0)return}else r<0?e=Math.max(e,o/r):n=Math.min(n,o/r);return e<=n?[e,n]:void 0}export{y as a};

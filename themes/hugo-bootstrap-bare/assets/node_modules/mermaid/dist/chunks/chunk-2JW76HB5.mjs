@@ -1,0 +1,1 @@
+import{K as m,b as l}from"./chunk-XD3ALAYX.mjs";var p="\uFDD0";function g(e,o,t,n,i=u=>u){if(!b(e,o,t,35))return i(m(e,o,t,n));let u="",f=o;for(let r=o;r<t;r++)e.charCodeAt(r)===38&&(u+=m(e,f,r,n)+m(e,r,r+1,n).replace("&",p),f=r+1);return u+=m(e,f,t,n),l(i(u)).replaceAll(p,"&")}function b(e,o,t,n){for(let i=o;i<t;i++)if(e.charCodeAt(i)===n)return!0;return!1}export{g as a};

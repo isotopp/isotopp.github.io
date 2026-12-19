@@ -1,0 +1,1 @@
+var _="KANBAN_ITEM_WITHOUT_COLUMN",r="KANBAN_DECORATION_BEFORE_ITEM",e="KANBAN_DATA_EMPTY",I="KANBAN_SHAPE",s="KANBAN_CONFIG_IGNORED",R="KANBAN_PRIORITY";var o=["Very High","High","Low","Very Low"],A="Medium",N=new Set(o),n=new Set([...o,A]),B=t=>N.has(t),T=t=>n.has(t);export{_ as a,r as b,e as c,I as d,s as e,R as f,o as g,B as h,T as i};

@@ -1,0 +1,1 @@
+import{B as r,J as t}from"./chunk-VTEGC7ES.mjs";function d(e,s){if(!e.startsWith("@{")||!e.endsWith("}"))return;let{value:n,diagnostics:o}=t(e.slice(1));if(!(o.some(i=>i.severity==="error")||!r(n)||Object.keys(n).length!==1))return s.find(i=>i===n.view)}function f(e){return d(e,["collapsed"])!==void 0}export{d as a,f as b};
