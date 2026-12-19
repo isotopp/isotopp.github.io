@@ -11,7 +11,7 @@ aliases:
   - /2008/04/23/microsoft-schaltet-plays-for-sure-ab.html
 ---
 [Ars Technica](http://arstechnica.com/news.ars/post/20080422-drm-sucks-redux-microsoft-to-nuke-msn-music-drm-keys.html)
-berichtet, daß "Plays For Sure" mal gar nicht so sure playt. Denn:
+berichtet, dass "Plays For Sure" mal gar nicht so sure playt. Denn:
 
 > As of August 31, 2008, we will no longer be able to support the retrieval
 > of license keys for the songs you purchased from MSN Music or the
