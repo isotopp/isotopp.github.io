@@ -15,7 +15,7 @@ aliases:
 ---
 Der Beitrag 
 [Nicht das Urheberrecht ist das Kernthema]({{< relref "2011-11-08-nicht-urheberrecht-ist-das-kernthema.md" >}})
-ist von der taz verlinkt worden: Frédéric Valin faßt unter dem Titel
+ist von der taz verlinkt worden: Frédéric Valin fasst unter dem Titel
 [Fortschritt ins dunkle Mittelalter](http://www.taz.de/!81547/)
 den Stand der Debatte zusammen, kommt aber ebenfalls nicht zu einer Lösung -
 was ihn nicht hindert, schon in der Überschrift zu fordern "Die Piraten
@@ -63,19 +63,19 @@ fundamental.
 Noch einmal: Es ist nicht das Urheberrecht, es sind nicht Mängel am
 Urheberrecht, die das Einkommen von Werkschaffenden bedrohen. Es sind
 stattdessen die Werke anderer Werkschaffender, die kollaborativ statt als
-Einzelkämpfer arbeiten und deren einzelne Beiträge so gering sind, daß der
+Einzelkämpfer arbeiten und deren einzelne Beiträge so gering sind, dass der
 jeweilige Teilautor sie entgeltfrei abgibt.
 
-In dem Moment, in dem ein Prozeß geschaffen wird, der ein solches
-kollaboratives Werkschaffen zuläßt und in dem Moment, in dem jemand ein
-Werkzeug schafft, daß diesen Prozeß der Kollaboration für eine Werkklasse
+In dem Moment, in dem ein Prozess geschaffen wird, der ein solches
+kollaboratives Werkschaffen zulässt und in dem Moment, in dem jemand ein
+Werkzeug schafft, dass diesen Prozess der Kollaboration für eine Werkklasse
 automatisiert und mediatisiert, in dem Moment stirbt eine Branche. Nicht
 sofort, nicht komplett - aber sie wird mindestens marginalisiert. In den
 Kommentaren zu dem Ausgangsartikel findet sich ein schönes Beispiel:
 Johannes zählt auf, wie Werke in der Esperanto-sprechenden Community
-gemeinsam geschaffen werden, und daß das für alle Werk-Klassen funktoniert,
-ausgenommen Filme. Der Prozeß des Filmschaffens ist noch so arbeits- und
-kapitalintensiv, daß die Methoden dort noch nicht funktionieren. Der Rest -
+gemeinsam geschaffen werden, und dass das für alle Werk-Klassen funktoniert,
+ausgenommen Filme. Der Prozess des Filmschaffens ist noch so arbeits- und
+kapitalintensiv, dass die Methoden dort noch nicht funktionieren. Der Rest -
 geschenkt. Im Wortsinn.
 
 Diesen Mechanismus eines fundamentalen Strukturwandels hält ein Urheberrecht -
