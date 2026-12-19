@@ -162,7 +162,7 @@ Noch einmal, weil es wichtig ist:
 > wenig Sorgen. Es ist das Kleinste Deiner Probleme, wenn Du mit dem
 > Schreiben Geld verdienen willst.</em>
 
-Ich will damit sagen, daß wir es hier mit einem strukturellen Wandel in der
+Ich will damit sagen, dass wir es hier mit einem strukturellen Wandel in der
 Kommunikation und dem Verhältnis zwischen Werkschaffenden und Konsumenten zu
 tun haben, bei dem die Analyse "Urheberrecht - ansonsten bin ich mittellos"
 die realen Umstände vollständig verkennt oder gar verleugnet und in jedem
@@ -250,12 +250,12 @@ In einem weiteren Kommentar habe ich dazu Beispiele gebracht:
 > wert - da gebe ich das Zeugs eben so weg.
 
 "Mittellos" ist auch eine Lektorin und Redakteurin, weil sich die Publishing
-Pipeline für die meisten Publizierenden so stark verkürzt hat, daß für diese
+Pipeline für die meisten Publizierenden so stark verkürzt hat, dass für diese
 Rollen darin kein Platz und somit auch kein Einkommen mehr vorhanden ist.
 
-Man erkennt, daß das Urheberrecht hier thematisch keine Rolle spielt, außer
+Man erkennt, dass das Urheberrecht hier thematisch keine Rolle spielt, außer
 vielleicht als Instrument, die Transaktionskosten einer Veröffentlichung so
-weit zu erhöhen, daß 'kostenlos' keine Option mehr ist. Das ist aber aus
+weit zu erhöhen, dass 'kostenlos' keine Option mehr ist. Das ist aber aus
 einer Reihe von anderen Gründen keine volkswirtschaftlich oder politisch
 wünschenswerte Option.
 
@@ -296,17 +296,17 @@ anschließt.
 Womit wir dann spätestens bei Star Trek wieder bei Mela sind. :-)
 
 Lena Falkenhagen nimmt in der Diskussion selbst Stellung. Sie bezeichnet
-sich selbst 'kein Kopierschutz-Nazi' und sagt, daß sie kein Problem damit
+sich selbst 'kein Kopierschutz-Nazi' und sagt, dass sie kein Problem damit
 habe, wenn Bücher weitergereicht, Songs kopiert oder TV-Serien aus den USA
 in andere Teile der Welt weitergegeben werden, wo sie noch nicht verfügbar
 sind. Ihre Aussage ist: "Ich anerkenne, dass es da eine Grauzone gibt, deren
 Definition noch getroffen werden muss."
 
-Ich bin mir ihr auf einer Linie, wenn sie sagt, sie habe keine Angst, daß
+Ich bin mir ihr auf einer Linie, wenn sie sagt, sie habe keine Angst, dass
 die Menschen keine Geschichten mehr wollen, und ich habe genug Bücher von
 ihr gelesen (die einzigen DSA-Romane, die ich bei meiner
-Papierbücher-Ausmist-Aktion behalten habe, waren ihre!), um zu wissen, daß
-sie keine Angst vor der Konkurrenz haben muß.
+Papierbücher-Ausmist-Aktion behalten habe, waren ihre!), um zu wissen, dass
+sie keine Angst vor der Konkurrenz haben muss.
 
 Aber wenn sie schreibt: "Das Resultat eines Wegfalls des
 Vervielfältigungsrechts an der eigenen Geschichte [...] wäre aber, dass ich
@@ -314,22 +314,22 @@ mir einen Brötchenjob würde zulegen müssen, der 100% meiner Zeit frisst und
 nicht mehr (oder sehr eingeschränkt) schreiberisch tätig werden könnte."
 (Mela schreibt sinngemäß dasselbe in
 [Wie Kulturschaffende Geld verdienen](http://www.mela.de/archives/1292-Wie-Kulturschaffende-Geld-verdienen.html)),
-dann muß ich doch mal böse unfair draufhauen.
+dann muss ich doch mal böse unfair draufhauen.
 
 Ich bin ja in meinem Leben einige Jahre als fahrendes Volk durch die Gegend
 gezogen und habe Kunden für Geld glücklich gemacht, d.h. ich war das, was
 man gemeinhin einen Berater oder Consultant nennt. Diese Tätigkeit bringt es
-mit sich, daß man erstaunlich viel schreibt - in der Woche kommen da
+mit sich, dass man erstaunlich viel schreibt - in der Woche kommen da
 mitunter durchaus dreistellige Seitenzahlen an Prosa zusammen, und zwar
 genau die Sorte Prosa, die Lena Falkenhagen und Mela Eckenfels in ihre
 Stellungnahmen so verachten: Gebrauchs-Sachliteratur, die das Ziel hat, den
-Kunden arbeitsfähig zu machen und ihn so auszubilden, daß er das, was ich da
+Kunden arbeitsfähig zu machen und ihn so auszubilden, dass er das, was ich da
 getan habe, nachvollziehen und in Zukunft selber machen kann.
 
 Der Unterschied zwischen "Werkschaffenden" (Hey, meine Texte sind keine
 Werke???) oder gar "Kulturschaffenden" (Angesichts solcher Anmaßungen regt
 sich in mir schon einige Aggression) und dem gemeinen sich prostituierenden
-Consultant ist der, daß diese Schaffenden ihre Werke und Ideen schützen,
+Consultant ist der, dass diese Schaffenden ihre Werke und Ideen schützen,
 hegen und monopolisieren wollen, während der Consultant seine Werke in der
 Regel mit den Werken der anderen auf diesem Gebiet Schaffenden zusammenlegt,
 "Best Practice" definiert und das dann versucht, möglichst weit zu
@@ -400,13 +400,13 @@ Ende des unfair Draufhauens.
 Ab dieser Stelle bricht die ganze Diskussion in dem Googe Plus Text ein
 wenig zusammen, unter anderem weil angefangen wird, Kopieren von Texten oder
 Konzepten mit dem Diebstahl in der Dinglichen Welt gleichzusetzen. Die
-Tatsache, daß das genau nicht gleich ist, ist die Ursache für die
+Tatsache, dass das genau nicht gleich ist, ist die Ursache für die
 Alternative, die ich in Falscher Planet, falsches Jahrtausend stelle und die
-Christian Buggedei und Acid in ihren Texten zitieren. Die Tatsache, daß das
+Christian Buggedei und Acid in ihren Texten zitieren. Die Tatsache, dass das
 genau nicht gleich ist, ist die Ursache für den Strukturwandel, den ich
 versucht habe, in langen Beispielen und Linklisten zu illustrieren.
 
-Und dieser Strukturwandel ist so gewaltig, daß das Urheberrecht oder
+Und dieser Strukturwandel ist so gewaltig, dass das Urheberrecht oder
 veränderungen gleich welcher Art an ihm weder in der Lage sind, die
 Situation zu verändern noch den Wandel auch nur zu verzögern. Wie ich oben
 schon sagte: Das Urheberrecht ist nicht der Punkt, über den sich Lena
