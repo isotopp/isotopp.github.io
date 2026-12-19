@@ -42,14 +42,14 @@ Zu dieser Channelparty^W^Wdiesem Newsgrouptreffen von `de.talk.bizarre` am 31.12
 Das war eine wirklich gute Feier.
 
 Heute brät USENET meistenteils im eigenen Saft - die Diskussionen dort sind alt, ich habe sie in den vergangenen 16 Jahren meiner Anwesenheit dort viele Male gesehen.
-Erst neulich habe ich mein Zugangspaßwort für `news.individual.net` wiedergefunden und erstaunt gemerkt, daß ich es für zwei Monate verloren hatte - ich hatte nicht einmal bemerkt, daß es dem Reader aus der Konfiguration gerutscht war, weil ich ihn schlicht nie aufgerufen habe.
+Erst neulich habe ich mein Zugangspasswort für `news.individual.net` wiedergefunden und erstaunt gemerkt, dass ich es für zwei Monate verloren hatte - ich hatte nicht einmal bemerkt, dass es dem Reader aus der Konfiguration gerutscht war, weil ich ihn schlicht nie aufgerufen habe.
 
 Heute lese ich auf 
 [news.individual.net](http://news.individual.net/),
-daß mein Zugang dort in Zukunft Geld kosten wird und eine Neuanmeldung erforderlich ist. 
+dass mein Zugang dort in Zukunft Geld kosten wird und eine Neuanmeldung erforderlich ist. 
 Der Betrag ist angenehm niedrig - 10 Euro pro Jahr (!).
 
-Dennoch habe ich beschlossen, daß der 31. März 2005 der letzte Tag meiner Anwesenheit in den USENET News sein wird - es ist die Mühe nicht mehr wert. 
+Dennoch habe ich beschlossen, dass der 31. März 2005 der letzte Tag meiner Anwesenheit in den USENET News sein wird - es ist die Mühe nicht mehr wert. 
 
 Mein Reader ist inzwischen Akregator, und wer mit mir diskutieren will, der kann das in den Kommentaren meines Blogs tun oder mich trackbacken.
 Blogs kann man haufenweise schnell und einfach bekommen - supersized.org ist möglicherweise nicht die schlechteste Wahl.
