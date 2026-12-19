@@ -191,10 +191,10 @@ Großes Setup
 - 70 000+ Anwender
   - Mailstore im TB-Bereich
 - Virenscan
-  - muß skalierbar sein
+  - muss skalierbar sein
 - Quota
 - Webmail Zugang
-  - muß skalierbar sein
+  - muss skalierbar sein
 - zentrale Bulk-Administration
   - Integration in existierende Stammdatenverwaltung
 
