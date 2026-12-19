@@ -26,14 +26,14 @@ ein gutes Beispiel für diese Idee:
 Diese Lösung ist exemplarisch schön, weil sie beide Fehlannahmen enthält,
 die man bei der direkten Lösung des Problems machen kann. 
 
-1. Erstens setzt sie voraus, daß zusammengesetzte Primärschlüssel mit AUTO_INCREMENT
+1. Erstens setzt sie voraus, dass zusammengesetzte Primärschlüssel mit AUTO_INCREMENT
    portabel sind.
-2. Zweites setzt sie voraus, daß man mit Timestamps Änderungen replizieren
+2. Zweites setzt sie voraus, dass man mit Timestamps Änderungen replizieren
    kann.
 
 ### Zusammengesetzte Primärschlüssel
 
-Zunächst einmal ist es so, daß in InnoDB ein zusammengesetzter Primärschlüssel mit AUTO_INCREMENT nicht funktioniert. 
+Zunächst einmal ist es so, dass in InnoDB ein zusammengesetzter Primärschlüssel mit AUTO_INCREMENT nicht funktioniert. 
 
 ```sql
 root@localhost [kris]> create table t (
@@ -68,13 +68,13 @@ auto_increment_increment auf allen Servern auf die Anzahl der Server (oder
 besser, die maximale Anzahl der Server, die man jemals haben will) und
 auto_increment_offset auf den Wert, den man sonst in source eingespeichert
 hätte. Man teilt also jedem Server einen anderen Startwert zu, und setzt
-eine ausreichend große Schrittweite, sodaß man auch später noch Server
+eine ausreichend große Schrittweite, sodass man auch später noch Server
 einfügen kann.
 
 ### Multi-Master für mehr als INSERT: 2PC
 
 Damit löst man jedoch nur das Problem der INSERT-Statements, nicht das
-Problem von UPDATE- und DELETE-Statements. Zum Beispiel ist es so, daß man
+Problem von UPDATE- und DELETE-Statements. Zum Beispiel ist es so, dass man
 ein Paar von Servern mit `auto_increment_increment = 2` betreiben kann und ein
 Server ungerade und der andere gerade IDs erzeugt. Der ungerade Server
 bekommt die geraden IDs per Replikation und umgekehrt.
@@ -102,12 +102,12 @@ an einer Stelle zulassen.
 
 ### Timestamps reichen nicht aus für eine Replikations-Simulation
 
-Der zweite häufig gemachte Fehler ist die Annahme, daß Timestamp-Werte
+Der zweite häufig gemachte Fehler ist die Annahme, dass Timestamp-Werte
 ausreichend sind für eine Replikations-Simulation (also um Änderungen zu
 tracken). Das fällt zweimal auf die Nase: Timestamps sind extern getaktet,
 so werden also so schnell hochgezählt wie die Auflösung des Timers definiert
-ist. In MySQL also wird maximal eine Änderung pro Sekunde pro Row erfaßt.
-Treten Änderungen schneller als das auf, ist es möglich, daß sich der Wert
+ist. In MySQL also wird maximal eine Änderung pro Sekunde pro Row erfasst.
+Treten Änderungen schneller als das auf, ist es möglich, dass sich der Wert
 eines Records ändert, aber der Timestamp nicht.
 
 Die Abhilfe sind Versionszähler, die durch die Änderung selbst getaktet
@@ -118,9 +118,9 @@ Zählfrequenz eine obere Grenze setzt.
 
 Beide Verfahren scheitern jedoch an Löschungen, da ein DELETE die Row
 entfernt und damit auch der Zähler fehlt - man bekommt bei gelöschten Rows
-also gar nicht mit, daß etwas zu machen ist.
+also gar nicht mit, dass etwas zu machen ist.
 
 Üblicherweise behilft man sich mit Scheinlöschungen, die ein deleted-Flag in
 der Zeile setzen, die als gelöscht gelten soll. Das wiederum macht alle
 Abfragen komplizierter, da jeder Bedingung ein WHERE deleted = 0 AND ...
-zugefügt werden muß.
+zugefügt werden muss.
