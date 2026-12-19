@@ -17,17 +17,17 @@ Das Problem dahinter ist sehr weit verbreitet und in Firmen schwer zu bekämpfen
 
 > Die große Zahl der Daten kam offenbar zustande, weil PwC die Bewerberdaten aus vergangenen Jahren auch bei längst abgeschlossenen Verfahren aufbewahrt hatte.
 
-Ich weiß aus eigener Erfahrung, daß es unsagbar schwer ist in Firmen Prozesse zur Datenlöschung aufzusetzen.
+Ich weiß aus eigener Erfahrung, dass es unsagbar schwer ist in Firmen Prozesse zur Datenlöschung aufzusetzen.
 Dabei spielt es nur eine untergeordnete Rolle, ob eine solche Löschung gesetzlich gefordert ist, beschlossen wurde oder sinnvoll ist.
 
 Derjenige Mitarbeiter, der am Ende die Sache ausführen soll neigt sehr oft dazu, die Daten nicht zu löschen, sondern aus dem System zu nehmen und irgendwo hin zu kopieren. 
 "Irgendwo" ist dabei auch oft ein Ort, der schlechter verschlüsselt und geschützt ist als der vorhergehende Speicherort - ein Band, ein Stick oder eine Diskette, die danach in der Schublade des betreffenden Mitarbeiters liegt.
-Kann ja sein, daß die Daten doch noch mal gebraucht werden.
+Kann ja sein, dass die Daten doch noch mal gebraucht werden.
 Typischerweise werden die Daten dann mit dem Schreibtisch zusammen irgendwann einmal mit verkauft.
 Oder vorher herausgenommen werden und dem Sohnemann aus der Firma mitgebracht: "Hier, der Stick war über."
 
 Aus irgendeinem Grund sind Firmen Strukturen die das Vergessen sehr schwierig machen.
-Es braucht schon eine ganze Menge individueller Energie in einer solchen Institution, damit eine solche Löschaktion auch tatsächlich dazu führt, daß Daten gelöscht sind.
+Es braucht schon eine ganze Menge individueller Energie in einer solchen Institution, damit eine solche Löschaktion auch tatsächlich dazu führt, dass Daten gelöscht sind.
 
 Die Story auf dem Heise Newsticker hat noch einen weiteren Aspekt:
 
