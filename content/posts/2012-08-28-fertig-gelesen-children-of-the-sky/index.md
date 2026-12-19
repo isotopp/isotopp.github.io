@@ -53,7 +53,7 @@ Leider beschäftigt sich das Buch zu viel mit Tourism, also dem Erkunden der
 Tineworld, und zu wenig mit Characteren und Handlung.  Es leidet unter
 anderem an lachhaften Bösewichten, und vor allen Dingen an einem fehlenden
 Ende - Aufgabe dieses Buches ist es so offensichtlich, den Plot von vor 20
-Jahren wieder zu starten, daß man es am Besten erst dann lesen sollte, wenn
+Jahren wieder zu starten, dass man es am Besten erst dann lesen sollte, wenn
 es denn endlich die Fortsetzung gibt, die es dringend braucht, damit der
 ganze Aufwand überhaupt zu was nutze ist.  Nach Rainbows End ist dieser
 Roman hier der zweite, bei dem Vinge diesen Stunt abzieht.  Er sollte sich
