@@ -20,7 +20,7 @@ einen Ersatz für Busybox zu schreiben, der nicht unter der GPL steht.
 > not as diligent about their GPL commitments as they should be.
 
 Will sagen: Busybox ist ein Programm, das die Basisfunktionen vieler
-Linux-Kommandozeilenwerkzeuge in einem Binary zusammenfaßt und sehr wenig
+Linux-Kommandozeilenwerkzeuge in einem Binary zusammenfasst und sehr wenig
 Platz verbraucht.  Wegen dieser Eigenschaften wird es gerne in Embedded
 Systemen eingesetzt.
 
@@ -30,7 +30,7 @@ steht, viele Firmen sich aber einen Dreck um Copyright scheren, wenn es sie
 selber statt ihre Endkunden betrifft, wird es gerne in Router und andere
 Geräte eingebaut und ist dann Gegenstand einer 
 [Lizenzklage]({{< relref "2006-09-22-urteilsbegr-ndung-zu-gpl-in-deutschland-vor-gericht-durchgesetzt.md" >}}).
-Eine Klage, die am Ende dazu führt, daß die Firmen ihre Firmware offenlegen müssen, weil
+Eine Klage, die am Ende dazu führt, dass die Firmen ihre Firmware offenlegen müssen, weil
 sie zu faul sind, selber zu programmieren und zu blöd, sich genau das
 Urheberrecht zu halten, für dessen Verschärfung sie Unsummen an die diversen
 [Lobbyfeen]({{< relref "2011-11-24-von-einem-absturz-tutus-und-einem-neuen-urheberrecht.md" >}})
@@ -51,13 +51,13 @@ unterschiedlich: Einerseits steht es natürlich jedermann frei, selbst und
 eigenständig welche Software auch immer zu entwickeln.  Andererseits geht es
 hier darum, Software zu schreiben, mit der man etwas illegales (nämlich das
 lizenzwidrige Verwenden von Open Source in Closed Source Projekten)
-einfacher machen möchte.  Das Problem ist nämlich, daß typischerweise in
+einfacher machen möchte.  Das Problem ist nämlich, dass typischerweise in
 solchen Projekten nicht nur Busybox illegal verwendet wird, sondern meist
 auch viele andere Teilprojekte geplündet werden.
 
 Es reicht aber nicht, 
 [diese illegale Nutzung zu identifizieren](http://mjg59.dreamwidth.org/10437.html), 
-sondern man muß auch klageberechtigt sein.  Busybox war und ist für die SFC
+sondern man muss auch klageberechtigt sein.  Busybox war und ist für die SFC
 hier ein bequemer Hebel, da die SFC die Rechte des Urhebers in diesem Fall
 wahrnehmen darf.  Das Sony-Projekt dient nun in erster Linie nicht dem
 Fortschritt, sondern dazu, der SFC diesen Hebel aus der Hand zu nehmen -
