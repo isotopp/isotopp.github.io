@@ -58,23 +58,23 @@ Wikipedia hat meiner Auffassung nach eine Reihe von Problemen.
   degradendes Javascript und eine bessere Benutzerführung können da helfen).
 - Das zweite ist eine außer Kontrolle geratene Löschkultur, die meiner
   persönlichen Meinung ihre Ursache einmal in durch zu niedrig angesetzte
-  Eingangshürden erzeugten Streß hat, zum anderen durch - das ist schwer
+  Eingangshürden erzeugten Stress hat, zum anderen durch - das ist schwer
   korrekt zu formulieren - eine Art Holzmedien-Dünkel geprägt ist.
 - Der dritte ist eine Kultur, die grad sauer wird oder schon umgekippt ist,
   und das habe ich in dem Communitygift-Artikel ja versucht darzulegen.
 
 ### Strukturelle Defizite
 
-Die Wikipedia-Website ist strukturell angelegt, daß 
+Die Wikipedia-Website ist strukturell angelegt, dass 
 
 - sie vereinzelt,
-- sie kurz und unpersönlich kommuniziert und daß 
+- sie kurz und unpersönlich kommuniziert und dass 
 - sie Multiplikatoreffekte verhindert. 
 
 Das macht es Anfängern schwerer als nötig, einzusteigen und es macht es für
 die Ausbilder aufwendiger als nötig, ihren Job zu tun.
 
-Es mag sein, daß es noch mehr Probleme gibt, die sich herausarbeiten lassen,
+Es mag sein, dass es noch mehr Probleme gibt, die sich herausarbeiten lassen,
 aber das sind die drei Dinge, die sich mir derzeit am klarsten erkennbar
 darstellen.
 
@@ -84,50 +84,50 @@ einmal überlegte, wie man denn die Wikipedia-Website umgestalten könnte.
 
 ### Ansatzpunkte
 
-Ich wünsche mir, daß die Site auf der einen Seite eine bessere Bewertung der
-Artikelqualität auch für Gelegenheitsnutzer zuließe. Ich glaube nicht, daß
+Ich wünsche mir, dass die Site auf der einen Seite eine bessere Bewertung der
+Artikelqualität auch für Gelegenheitsnutzer zuließe. Ich glaube nicht, dass
 ein Gelegenheitsnutzer den Blick hat, mit dem er einen prämierten und
 ausgezeichneten Wikipedia-Artikel von einem durchaus langen, aber qualitativ
 unzureichenden Artikel unterscheiden kann.
 
 Die aktuelle Form der Artikel unterstützt das auch nicht gut - wie könnte
 man die in den Citations enthaltenen Fakten mit dem Artikeltext besser
-verknüpfen, sodaß besser erkennbar wird, was im Artikeltext belegt und was
+verknüpfen, sodass besser erkennbar wird, was im Artikeltext belegt und was
 nicht belegt ist? Wie kann man sichtbar machen, welche Teile eines Artikels
 strittig und welche unstrittig sind? Wie kann man den Vollständigkeitsgrad
-eines Artikels schnell erfaßbar machen? Und wie kann man das alles so
-gestalten, daß es cool aussieht, oder daß man zwischen diesen
+eines Artikels schnell erfassbar machen? Und wie kann man das alles so
+gestalten, dass es cool aussieht, oder dass man zwischen diesen
 Artikelansichten schnell wechseln kann?
 
 Wenn an einem Artikel etwas nicht in Ordnung ist, oder strittig ist, dann
-muß Kommunikation stattfinden.
+muss Kommunikation stattfinden.
 
 Wikipedia ist zur Zeit technisch ein mittelmäßiges Lexikon und ein wirklich
-schlechtes Forum. Wie kann man, nein, wie muß man die Wikipedia-Site ändern,
+schlechtes Forum. Wie kann man, nein, wie muss man die Wikipedia-Site ändern,
 damit eine bessere und durchaus persönlichere Form der Auseinandersetzung
 mit strittigen Fragen möglich wird? (Persönlich nicht im Sinne von
 'persönlich werden', sondern im Sinne von 'damit man sich des Menschen
-hinter den vier Tilden besser bewußt wird') 
+hinter den vier Tilden besser bewusst wird') 
 
 Am Ende ist die Frage, wie man die Probleme, die ich in 
 [Communitygift]({{< relref "2009-11-11-communitygift.md" >}}) 
 versucht habe zu skizzieren angeht, und wie man sie durch die äußere Form
 und die Mechanismen der Site selber unterstützt.
 
-### Ein besserer Prozeß
+### Ein besserer Prozess
 
-Damit ist es jedoch nicht getan, Wikipedia hat auch Prozeßprobleme.
+Damit ist es jedoch nicht getan, Wikipedia hat auch Prozessprobleme.
 
 Es gibt ein Mentorensystem, aber es erscheint mir optional und es scheint zu
-erfordern, daß ein Neuling davon weiß und aktiv nach einem Mentor fragt,
+erfordern, dass ein Neuling davon weiß und aktiv nach einem Mentor fragt,
 damit es greift. Jedenfalls ist nach meinem Informationsstand nicht
-sichergestellt, daß ein Neuling vom Mentorensystem erfährt und er einen
+sichergestellt, dass ein Neuling vom Mentorensystem erfährt und er einen
 Mentor angeboten bekommt. Offenbar ist das Mentoring auch mehr oder weniger
 1:1, das heißt jeder Neuling bindet einen vollen Mentor und Dritte
 profitieren nicht von der Arbeit, die ein Mentor sich mit einem Neuling
 macht.
 
-Besser wäre etwas, bei dem ein Mentor sich mit einem Neuling befaßt und bei
+Besser wäre etwas, bei dem ein Mentor sich mit einem Neuling befasst und bei
 dem eine kleine Gruppe von Dritten auf einem ähnlichen Level das verfolgen
 könnte, ähnlich wie eine Schulklasse der Unterhaltung zwischen einem Lehrer
 und dem Schüler der grade dran ist verfolgt und davon profitieren kann. Man
@@ -150,15 +150,15 @@ passiv-aggressiv dar, und ich empfinde auch eine gewissen
 Wagenburg-Mentalität. Ich habe meine Theorien, warum das so ist, aber ich
 habe keine Belege dafür, sondern nur Vermutungen.
 
-Da ist einmal die Tatsache, daß im Löschprotokoll jede Menge Artikel
+Da ist einmal die Tatsache, dass im Löschprotokoll jede Menge Artikel
 aufzufinden sind, die keine sind, sondern nur Schmierereien. Das bindet
 nicht nur Ressourcen, sondern es erzeugt auch ein 'Wir gegen die' im Gehirn
 der Leute, die da aufräumen, einen 'Muss sauberhalten'-Reflex, der auch dann
 nicht aufhört zu ticken, wenn diese Personen andere Dinge in der Wikipedia
 tun.
 
-Ich glaube tatsächlich, daß eine höhere Einstiegshürde hier helfen würde.
-Ich glaube fest daran, daß man mit offenem Visier arbeiten sollte und ich
+Ich glaube tatsächlich, dass eine höhere Einstiegshürde hier helfen würde.
+Ich glaube fest daran, dass man mit offenem Visier arbeiten sollte und ich
 sehe keinen Grund, warum jemand anonym, also 'als IP', neue Artikel anlegen
 können sollte - es wäre getrennt zu evaluieren, ob jemand 'als IP'
 bestehende Artikel überarbeiten können sollte oder wie das mit strittigen
@@ -173,10 +173,10 @@ anonymer Benutzer eine Chance haben sollte, einen sinnvollen neuen Artikel
 zu erzeugen - 99% Spam über diesen Kanal stellen den Wert des Kanals selbst
 in Frage.
 
-Soweit ich weiß ist die englische Wikipedia auch schon so weit und läßt
+Soweit ich weiß ist die englische Wikipedia auch schon so weit und lässt
 'eine IP' keinen Artikel mehr anlegen.
 
-Wenn man den Streß bei den Löschköpfen senkt, indem man den Müllstrom
+Wenn man den Stress bei den Löschköpfen senkt, indem man den Müllstrom
 einfach zudreht und an alle eingehenden neuen Artikel auch zwingend Namen
 dran baut, dann wird sich die Situation mit Sicherheit für alle Beteiligten
 massiv entspannen. Wikipedia ist dann nicht mehr anonyme Landschaft, sondern
@@ -196,7 +196,7 @@ von Neulingen verwendet werden. So etwas produziert man nicht, wenn man
 jemanden aufnehmen und zum Erfolg führen will, sondern so gestaltet man
 Material, das abschrecken soll.
 
-Sinnvolle Materialien sind klein, sodaß sie verwendet werden, um einen
+Sinnvolle Materialien sind klein, sodass sie verwendet werden, um einen
 Neuling gezielt zu _der_ Antwort zu senden, die ihm weiterhilft. Und die
 Antwort wird nicht als WP:XY gegeben, sondern als 
 
@@ -205,7 +205,7 @@ Antwort wird nicht als WP:XY gegeben, sondern als
 > Problem zu sehen. In Deinem Fall würde ich p lieber als p' formulieren,
 > dann vermeidest Du das.".
 
-Die Länge der Antwort in WP:XY ist so bemessen, daß sie den Neuling nicht
+Die Länge der Antwort in WP:XY ist so bemessen, dass sie den Neuling nicht
 erschlägt, und sie enthält Verweise auf andere ähnliche Antworten oder
 Folgefragen, die erwartungsgemäß auftreten werden und einen Verweis auf eine
 Landkarte bzw. ein Inhaltsverzeichnis, damit man sich orientieren kann.
@@ -224,7 +224,7 @@ keinen erkennbaren Versuch das zu tun. Mit einer besseren Visualisierung von
 Qualität, Fakten und Diskurs kann Wikipedia nicht nur Wissen darstellen,
 sondern auch den Streit um und die Suche nach Wissen darstellen, und damit
 klar machen, wie es gewonnen und belegt wird. Das ist meiner Meinung nach
-die Mission, die Wikipedia annehmen muß, um sich weiterzuentwickeln und ich
+die Mission, die Wikipedia annehmen muss, um sich weiterzuentwickeln und ich
 halte es durchaus für legitim, das einzufordern.
 
 Solche Strukturen erlauben es der Wikipedia dann auch, mit strittigen und
