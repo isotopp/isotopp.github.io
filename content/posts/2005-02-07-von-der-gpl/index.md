@@ -13,7 +13,7 @@ aliases:
 ---
 
 Trolltech hat seine [Qt Bibliothek ab der Version 4 komplett unter GPL]({{< relref "2005-02-07-qt4-wird-vollstaendig-gpl.md" >}})
-gestellt. Das bedeutet, daß nicht nur die Unix-Version der Bibliothek unter
+gestellt. Das bedeutet, dass nicht nur die Unix-Version der Bibliothek unter
 der GPL verfügbar ist, sondern auch die Windows-Version. Grund genug einmal
 nachzulesen, was denn in der GPL drinsteht, und wieso das so ist.
 
@@ -52,7 +52,7 @@ sind - was nur bei Programmgeneratoren der Fall ist.
 
 Der folgende Paragraf 1 erlaubt dem Anwender dann beliebig unveränderte und
 vollständige Kopien des Programmes anzufertigen und weiterzugeben.
-Besonderer Wert wird dabei darauf gelegt, daß dabei auch der rechtliche
+Besonderer Wert wird dabei darauf gelegt, dass dabei auch der rechtliche
 Rahmentext mitkopiert wird, also die Urheberrechtsnotiz, die Lizenz und die
 Hinweise auf die Lizenz und der Haftungs- und Garantieausschluss.
 Ausdrücklich erlaubt wird dabei, Geld für die Erstellung der Kopie zu nehmen
@@ -80,10 +80,10 @@ formuliert sind - "Identifizierbare Teile, die nicht vom Programm
 abgeleitet sind" und "Zusammenlegen mit anderen Programmen auf einem
 Speicher- oder Vertriebsmedium".
 
-Die Schrankenbestimmungen sollen bewirken, daß sich die GPL nur auf ein
+Die Schrankenbestimmungen sollen bewirken, dass sich die GPL nur auf ein
 Programm und die zu seiner Ausführung notwendigen Bibliotheken erstreckt,
 aber nicht auf andere Programme, mit denen unser Programm zusammenarbeitetet
-und sie sollen bewirken, daß Programme unter der GPL mit anderen Programmen
+und sie sollen bewirken, dass Programme unter der GPL mit anderen Programmen
 zusammen in einer Distribution verbreitet werden können.
 
 ![](relay.jpg)
@@ -105,9 +105,9 @@ CD befindliche Oracle.
 
 Paragraf 3 bezieht sich dann auf den Quelltext, aus dem das Programm
 erstellt wird. Die GPL versteht unter dem Quelltext die Dateien in einer
-Form "die für Bearbeitungen vorzugsweise verwendet wird" und verlangt, daß
+Form "die für Bearbeitungen vorzugsweise verwendet wird" und verlangt, dass
 man alle Dateien weitergibt, die für die Reproduktion des ausführbaren
-Programmes erforderlich sind. Die GPL verlangt nun, daß man
+Programmes erforderlich sind. Die GPL verlangt nun, dass man
 
 ENTWEDER den Quelltext mit dem Programm maschinenlesbar auf einem "üblichen"
 Medium mitliefert,
@@ -116,12 +116,12 @@ ODER statt des Quelltextes ein drei Jahre lang gültiges Angebot mitliefert,
 den Quelltext in einer solchen maschinenlesbaren Form zu den nominalen
 Kosten für die Erstellung von Kopien nachzuliefern,
 
-ODER das Angebot weitergibt, daß einem die Upstream-Quelle für den Quelltext
+ODER das Angebot weitergibt, dass einem die Upstream-Quelle für den Quelltext
 gemacht hat (diese Option kann man aber nur verwenden, wenn man das Programm
 nur als Binary erhalten hat, nicht verändert hat und man es
 nicht-kommerziell weitergibt)
 
-In § 6 weiter unten steht dann, daß man mit der Weitergabe des Programmes
+In § 6 weiter unten steht dann, dass man mit der Weitergabe des Programmes
 auch die Lizenzrechte am Programm weitergibt, ohne sie einzuschränken oder
 zu verändern.
 
@@ -129,7 +129,7 @@ zu verändern.
 
 3 und § 6 sind die Kernbestimmungen der GPL.
 
-Sie stellen sicher, daß die Personen, die das Programm von uns erhalten
+Sie stellen sicher, dass die Personen, die das Programm von uns erhalten
 haben, mit dem Programm genau dasselbe machen können (§ 3: sie haben alle
 notwendigen Informationen dazu) und machen dürfen (§ 6: sie haben alle
 notwendigen Rechte dazu), was wir auch können und dürfen.
@@ -184,7 +184,7 @@ vier Freiheiten zu erhalten:
 - Die Freiheit, das Programm nach Belieben zu verändern.
 
 Anders als etwa die BSD Lizenz will die GPL diese Freiheiten <u>jedem</u>
-Anwender des Codes erhalten und darum verlangt die GPL, daß auch Änderungen
+Anwender des Codes erhalten und darum verlangt die GPL, dass auch Änderungen
 am Code wieder unter der GPL stehen. Joe Barr verweist dann auf eine Reihe
 von Beispielen, in denen BSD Code von einem kommerziellen Projekt
 integriert, modifiziert und dann verschluckt wurde - die Änderungen waren
