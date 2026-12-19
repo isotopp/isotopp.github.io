@@ -17,9 +17,9 @@ aliases:
 
 Auf den vielfachen Wunsch einer einzelnen Dame hier der Erklärbar zum Thema Kekse für die Freunde besagter Dame.
 
-Eines der Hauptprobleme, das man lösen muß, wenn man Webanwendungen schreibt, ist die Tatsache, daß man im wesentlichen [Memento](http://www.imdb.com/title/tt0209144/) dreht.
+Eines der Hauptprobleme, das man lösen muss, wenn man Webanwendungen schreibt, ist die Tatsache, dass man im wesentlichen [Memento](http://www.imdb.com/title/tt0209144/) dreht.
 
-Jedesmal, wenn man im Browser eine Seite aufruft, sieht der Webserver einen Request, bearbeitet diesen und vergißt danach, was er getan hat.
+Jedesmal, wenn man im Browser eine Seite aufruft, sieht der Webserver einen Request, bearbeitet diesen und vergisst danach, was er getan hat.
 Es gibt nichts an einem Request, das man verwenden kann, um den zweiten Requests sicher mit dem ersten Request zu verketten und sich an die Dinge zu erinnern, die man im ersten Request getan hat.
 
 # Cookies und Sessions
@@ -30,9 +30,9 @@ Es gibt nichts an einem Request, das man verwenden kann, um den zweiten Requests
 Der erste und der zweite Request vom selben Browser sind nach Definition von HTTP für den Webserver nicht als zusammengehörig erkennbar.
 
 Man kann nicht den User-Agent des Browsers verwenden, weil es viele verschiedene Browser mit demselben User-Agent geben kann.
-Man kann auch nicht die IP-Adresse verwenden: zum einen kann es vorkommen, daß mehr als ein Benutzer dieselbe IP-Adresse verwendet, weil es Rechner gibt, die von mehreren Benutzern zeitgleich verwendet werden.
+Man kann auch nicht die IP-Adresse verwenden: zum einen kann es vorkommen, dass mehr als ein Benutzer dieselbe IP-Adresse verwendet, weil es Rechner gibt, die von mehreren Benutzern zeitgleich verwendet werden.
 
-Zum anderen kann es vorkommen, daß Request 1 und Request 2 mit unterschiedlichen IP-Adresse gesendet werden.
+Zum anderen kann es vorkommen, dass Request 1 und Request 2 mit unterschiedlichen IP-Adresse gesendet werden.
 
 Das ist oft der Fall, wenn ein Benutzer bei T-Online oder AOL ist oder wenn er [Tor](http://de.wikipedia.org/wiki/Tor_(Netzwerk)) verwendet.
 Dort geschieht dies regelmäßig wegen der Struktur der Proxyserver, die dort verwendet werden.
@@ -85,7 +85,7 @@ Der Browser erhält diese Definition mit der Webseite, die ihm übermittelt wird
 Während er die Webseite darstellt, speichert er die Variable und den dazu gehörenden Wert ab.
 
 Im Beispiel oben wird eine Variable mit dem Namen `sessid` definiert, die den Wert `17` bekommt.
-Es ist eine zusätzliche Einschränkung definiert, die festlegt, daß diese Variable bei allen Zugriffen auf Domains mit der Endung `.shop.com` übermittelt werden soll.
+Es ist eine zusätzliche Einschränkung definiert, die festlegt, dass diese Variable bei allen Zugriffen auf Domains mit der Endung `.shop.com` übermittelt werden soll.
 Da kein `expires`-Wert gesetzt ist, gilt die Variable so lange wie der Browser läuft - andernfalls gälte sie so lange bis das gesetzte Datum verstrichen ist.
 
 Mit jedem weiteren Zugriff (der die zusätzlichen Einschränkungen erfüllt)
@@ -129,11 +129,11 @@ seinen Zustand getrennt verwaltet.
 
 Genau so verhält es sich etwa bei einem Webshop.
 Auf dem Server liegt einmal der Code der Webanwendung, mit Funktionen wie "Artikel anzeigen", "Warenkorb verwalten" und "abkassieren".
-Aber natürlich muß man für jeden Benutzer des Webservers - womöglich viele hundert Personen gleichzeitig - einen eigenen Warenkorb verwalten.
+Aber natürlich muss man für jeden Benutzer des Webservers - womöglich viele hundert Personen gleichzeitig - einen eigenen Warenkorb verwalten.
 
 Man kann den Warenkorb selbst in den Cookie tun, aber das hat eine Reihe von Nachteilen.
 Zum Beispiel ist die Größe und Lebensdauer des Warenkorbes dann von den Limits des Browsers eingeschränkt.
-Zum anderen ist es dann so, daß die Daten des Warenkorbes bei jedem Request mit übermittelt werden müssen.
+Zum anderen ist es dann so, dass die Daten des Warenkorbes bei jedem Request mit übermittelt werden müssen.
 Das macht jeden Request größer.
 Außerdem es macht auch bei jedem Request einen Übergang von Daten aus der Gefahrenzone "nicht vertrauenswürdig" (irgendein Browser im Internet) in die Gefahrenzone "vertrauenswürdig" (unsere Webanwendung) notwendig, und führt so zu vielen unnötigen Prüfungen der Datenintegrität.
 
@@ -177,7 +177,7 @@ GET /shop.html
 Host: sessid17.shop.com
 ```
 
-Das Problem bei diesen anderen Verfahren ist, daß die Session-ID auf die eine oder andere Weise Bestandteil der URL wird.
+Das Problem bei diesen anderen Verfahren ist, dass die Session-ID auf die eine oder andere Weise Bestandteil der URL wird.
 
 Dadurch gibt man die Session weiter, wenn man die URL an jemand anders per Cut & Paste per Mail, Skype oder sonstwie übermittelt.
 Ja, die URL wird sogar unter Umständen mit der Session-ID von Suchmaschinen archiviert - eine ganz schlechte Idee, denn so bekommt jeder Benutzer der Suchmaschine dieselbe Session-ID, wenn er über die Suchmaschine in unseren Shop kommt.
@@ -187,7 +187,7 @@ Es ist aber viel besser, einen Mechanismus zu verwenden, der das Problem schon i
 
 # Cookies mit Datum und Auto-Login
 
-Eine weitere Anwendungsmöglichkeit von Cookies ist die Speicherung von Präferenzen im Webbrowser, sodaß eine Website bei folgenden Besuchen gleich so aussieht, wie vom Benutzer voreingestellt.
+Eine weitere Anwendungsmöglichkeit von Cookies ist die Speicherung von Präferenzen im Webbrowser, sodass eine Website bei folgenden Besuchen gleich so aussieht, wie vom Benutzer voreingestellt.
 
 Dazu wird ein Cookie mit einem Expires-Wert gesendet, der dann womöglich erst sehr weit in der Zukunft seinen Inhalt verliert.
 Dadurch wird der Cookie nicht mehr im Browser gespeichert, sondern auf der Festplatte in der Browserkonfiguration verewigt.
@@ -195,7 +195,7 @@ Er steht auch nach einem Neustart noch zur Verfügung.
 
 In dem Wert des Cookies werden die Benutzer-Voreinstellungen gespeichert.
 Oder gar ein Login-Token, das den Benutzer eindeutig identifiziert, und das auf diese Weisen den Benutzer bei allen weiteren Besuchen auf der Site einloggt.
-So ein Token muß natürlich schwer zu manipulieren sein, aber wie man so etwas bauen kann ist gut verstanden.
+So ein Token muss natürlich schwer zu manipulieren sein, aber wie man so etwas bauen kann ist gut verstanden.
 
 Ein Webserver kann so ein Cookie etwa wie folgt setzen:
 
@@ -208,7 +208,7 @@ Set-Cookie: Login=kris-23b9404f78d90b881175bcfc5f57b61c;
 ```
 
 Die Site hat nun Methoden, mit denen sie die behauptete Identität (`kris`) und den Authentizitätsbeweis (die Nummer da) zusammenführen kann.
-Sie kann dann ableiten, daß `kris` wirklich mal irgendwann in diesen Browser sein Paßwort getippt hat.
+Sie kann dann ableiten, dass `kris` wirklich mal irgendwann in diesen Browser sein Passwort getippt hat.
 Sie loggt `kris` nun automatisch ein - für die nächsten 20 Jahre.
 
 # Die dunkle Seite der Kekse - Präferenzen und Tracking
@@ -218,7 +218,7 @@ Hat man also eine Webseite, die Bilder enthält, wird der Cookie auch bei allen 
 
 Der Cookie-Mechanismus hat Einschränkungen, etwa bei der Domain-Bedingung.
 So kann man als `www.shop.com` zwar einen Cookie für `domain=.shop.com` setzen (also auch für `img.shop.com`, `static.shop.com` und so weiter), aber nicht für `.com` oder gar `.` (alle Sites im Internet).
-Dieser etwas unbeholfene Mechanismus soll verhindern, daß man Cookies als Tracking-Mechanismus mißbrauchen kann.
+Dieser etwas unbeholfene Mechanismus soll verhindern, dass man Cookies als Tracking-Mechanismus missbrauchen kann.
 
 Denn wäre es legal, einen Cookie wie diesen für die "Domain" `.` (das ganze
 Internet) zu senden:
@@ -229,7 +229,7 @@ Set-Cookie: ID=ee487f1423d28992ee285760875e2cb8;
 	domain=.;
 ```
 
-dann hätte man dem Browser des Benutzers für die nächsten beiden Dekaden internet-weit eine eindeutige Kennung verpaßt und könnte diesen Benutzer bequem tracken.
+dann hätte man dem Browser des Benutzers für die nächsten beiden Dekaden internet-weit eine eindeutige Kennung verpasst und könnte diesen Benutzer bequem tracken.
 
 Leider ist die Regel "zwei Punkte im Domainnamen" für viele Domains kaputt.
 Ein Beispiel: `www.shop.co.uk` - mit der Zwei-Punkte-Regel kann man Cookies für ganz `.co.uk` setzen.
@@ -310,11 +310,11 @@ Dabei wird meine Identität `01914d4d94fc5da00006` von `web.de` ebenfalls wieder
 Auf diese Weise wird dem Betreiber von `ivwbox.de` über `zeitonl.ivwbox.de bekannt, daß der Benutzer `01914d4d94fc5da00006` neben `web.de` auch `zeit.de` nutzt.
 Dieses Wissen kann man natürlich gut gebrauchen, wenn man Werbebanner verkaufen will.
 
-Über eine Verkettung von Daten könnte man das `01914d4d94fc5da00006`-Pseudonym sogar aufdecken - wenn ich mich bei `web.de` einlogge, könnte man das Login `kris@web.de` mit der Kennung `01914d4d94fc5da00006` zusammenführen und weiß so, daß `kris@web.de` die Zeit online liest.
+Über eine Verkettung von Daten könnte man das `01914d4d94fc5da00006`-Pseudonym sogar aufdecken - wenn ich mich bei `web.de` einlogge, könnte man das Login `kris@web.de` mit der Kennung `01914d4d94fc5da00006` zusammenführen und weiß so, dass `kris@web.de` die Zeit online liest.
 
 # Das Datenschutz-Nichtproblem - oder doch?
 
-web.de, zeit.de und ivwbox.de sind alles deutsche Rechner, die von deutschen Firmen betrieben werden und man sagt mir, daß das IVW-Tracking mit dem deutschen und europäischen Datenschutzrecht konform ist.
+web.de, zeit.de und ivwbox.de sind alles deutsche Rechner, die von deutschen Firmen betrieben werden und man sagt mir, dass das IVW-Tracking mit dem deutschen und europäischen Datenschutzrecht konform ist.
 
 Google Anaytics macht dasselbe, aber deren Server stehen nicht in Deutschland und es ist keine deutsche Firma, und daher [steht deutschen Datenschützern](http://www.golem.de/1101/80990.html) gerade Schaum vor dem Mund.
 Also wohlgemerkt, nicht wegen des Trackings, sondern weil es außerhalb ihres Hoheitsgebietes stattfindet.
@@ -335,7 +335,7 @@ Cookies können auch verwendet werden, um Benutzer zu tracken oder andere fragw�
 Es ist jedoch nicht der Mechanismus Cookie böse, sondern die jeweilige Anwendung ist zu untersuchen.
 
 Wenn man eine Sicherheitseinstellung im Browser treffen möchte, dann sollte man sogenannte Third Party Cookies unterdrücken.
-Session-Cookies (jene ohne Expires-Datum) muß man erlauben, dennn sonst funktionieren viele Websites nicht korrekt.
+Session-Cookies (jene ohne Expires-Datum) muss man erlauben, dennn sonst funktionieren viele Websites nicht korrekt.
 Cookies mit Verfallsdatum kann man erlauben, wenn man sich das Leben erleichtern möchte, oder auf "Nachfragen" stellen.
 
 In jedem Fall sollte ein Adblocker zum Einsatz kommen.
