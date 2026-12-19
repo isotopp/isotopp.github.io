@@ -18,14 +18,14 @@ Ich versuche zu erklären, wie man Vorträge plant und hält.
 
 ![](img0.jpg)
 
-Vorträge hält man für eine bestimmte Zielgruppe, die man kennen und beschreiben können muß.
-Das heisst, man muss wissen, wofür diese Leute sich interessieren, warum sie im Vortrag sitzen werden und was ihr Kontext und ihr Vorwissen ist.
+Vorträge hält man für eine bestimmte Zielgruppe, die man kennen und beschreiben können muss.
+Das heißt, man muss wissen, wofür diese Leute sich interessieren, warum sie im Vortrag sitzen werden und was ihr Kontext und ihr Vorwissen ist.
 
 Ein Vortrag hat ein Ziel, wir wollen den Rahmen im Kopf der Zielgruppe ändern, also etwas erreichen.
 
 Dazu müssen wir unsere Kommunikation kontrollieren und an diesem Ziel ausrichten. Dazu stehen uns die Folien, die Sprache und unser Auftreten als Referent/in zur Verfügung.
 
-Und die Form muß stimmen, damit wir ernst genommen werden.
+Und die Form muss stimmen, damit wir ernst genommen werden.
 
 ## Ziel und Zielgruppe
 
@@ -36,7 +36,7 @@ Du hast ein konkretes Ziel: Du willst in ihren Köpfen was verändern.
 
 Ohne genau zu formulieren, was das ist und wo diese Leute jetzt, vorher stehen, kann das nichts werden.
 
-Das bedeutet: Der Vortrag muß vorbereitet sein und hinterher auch so wirken.
+Das bedeutet: Der Vortrag muss vorbereitet sein und hinterher auch so wirken.
 Denn sonst fühlen sich Deine Zuhörerinnen veralbert und nicht ernst genommen und sind nicht bereit, Deiner Argumentation zu folgen.
 
 Was genau ist also das Ziel des Vortrages?
@@ -69,7 +69,7 @@ Man kann und soll dabei transparent sein, und diese Agenda vorher oder während 
 Dadurch wissen Deine Zuhörer, wo wir sind, wie wir da hin gekommen sind und was noch kommt.
 Sie können ihr eigenes Engagement besser planen.
 
-Für wen ist der Vortrag, und was muß der Zuhörer an Vorwissen oder Motivation mitbringen, um folgen zu können?
+Für wen ist der Vortrag, und was muss der Zuhörer an Vorwissen oder Motivation mitbringen, um folgen zu können?
 
 Wie ist der Vortrag aufgebaut? Es ist sinnvoll, die Grobgliederung in Stichworten zu visualisieren oder einen Prozessbalken oder x/y Anzeiger mitzuführen.
 Manche Themen lassen sich auch mehrdimensional ("als Landkarte") darstellen und sind dann interessanter dargestellt.
@@ -146,11 +146,11 @@ Sie gehen den Rahmen und die Erzählung vor, und setzen damit den Kontext, indem
 
 ![](img9.jpg)
 
-Halte den Rapport zum Publikum. Suche Dir einige Personen an verschiedenen Orten im Raum, und wenn Du den Blick durch den Raum schweifen läßt, schaue immer wieder zu diesen Personen.
+Halte den Rapport zum Publikum. Suche Dir einige Personen an verschiedenen Orten im Raum, und wenn Du den Blick durch den Raum schweifen lässt, schaue immer wieder zu diesen Personen.
 Dadurch fühlen sich alle in der Nähe angesprochen, und Du hast Messpunkte, an denen Du sehen kannst, ob Du die Aufmerksamkeit im Raum halten kannst.
 Das sollte auch Dein Tempo bestimmen.
 
-Sprich Hochdeutsch und plappere nicht! Du willst vortragen, und das heisst eine flüssige, eingeübte sprachlich und argumentativ zusammenhängende Rede.
+Sprich Hochdeutsch und plappere nicht! Du willst vortragen, und das heißt eine flüssige, eingeübte sprachlich und argumentativ zusammenhängende Rede.
 
 Wer sind die Extrempersonen im Raum?
 Fans, Skeptiker, Entscheider, Influencer?
@@ -180,7 +180,7 @@ Ein Workshop (Du stehst vor den anderen und beantwortest Zuhörerinnenfragen)?
 Ist es eine moderierte Dikussion (Du und eventuell andere Reden abwechselnd, in Rede und Gegenrede)?
 Eine Rede (Also nicht erklärend wie ein Vortrag, sondern appelativ und emotional)?
 
-Arbeite die Unterschiede dieser Formen heraus und wähle die für den Anlaß und das Ziel richtige.
+Arbeite die Unterschiede dieser Formen heraus und wähle die für den Anlass und das Ziel richtige.
 
 ## Zeit
 
@@ -195,7 +195,7 @@ In der Schule wäre nach so einem Abschnitt "Methodenwechsel" oder themenwechsel
 90 Minuten sind sehr lang, ein Universtätsvortrag, und brauchen die Stukturierungen und Methodenwechsel von oben, und Tempowechsel, die den Zuhörerinnen erlauben, die Konzentration auch mal ruhen zu lassen.
 
 Wann ist der Vortrag?
-Randzeiten haben direkten Einfluß auf die Form.
+Randzeiten haben direkten Einfluss auf die Form.
 Der erste Vortrag eines Tages darf freier und lockerer sein, überblick statt Tiefe geben und kann Stimmung und Thema setzen.
 Er darf auch kontrovers sein, und eine Gegenthese zum Rest des Tages aufstellen, wenn sich das anbietet.
 Der letzte Vortrag eines Tages ist oft lustiger, weil er als Rausschmeißer das Letzte zwischen der Veranstaltung und dem gemeinsamen Essen und Trinken ist.
@@ -207,7 +207,7 @@ Er fasst den Tag oder das Thema oft mit Humor zusammen.
 
 Rechne damit, dass alles zusammenbricht.
 Kannst Du Deinen Vortrag mit einer Wandtafel und einem Stück Kreide durchziehen? Mit einem Whiteboard und drei Filzstiften?
-Das ist Dein Notprogramm, wenn wirklich alle Stricke reissen.
+Das ist Dein Notprogramm, wenn wirklich alle Stricke reißen.
 
 Was für Technik erwartet Doch? Ist die getestet? Hast Du alle denkbaren Adapter, Notstrom?
 Was ist Dein Plan B, C und D? Hast Du den Vortrag nicht nur auf Deinem Computer und an den Veranstalter gemailed, sondern auch auf einem USB-Stick "selbstabspielend" dabei?
