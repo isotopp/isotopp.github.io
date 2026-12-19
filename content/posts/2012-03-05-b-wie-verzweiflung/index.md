@@ -33,7 +33,7 @@ des Staates zum Jugendschutz vs.  den Willen eine Pornoindustrie haben zu
 wollen.
 
 In Lang: Die Verpflichtung zum Jugendschutz ergibt sich in Deutschland aus
-dem Grundgesetz und ist nicht leicht "weg" zu bekommen.  Der Staat muß sie
+dem Grundgesetz und ist nicht leicht "weg" zu bekommen.  Der Staat muss sie
 also erfüllen, oder ihre Erfüllung glaubwürdig simulieren.  Er tut das mit
 dem Jugendschutzgesetz, dem Jugendmedienschutz-Staatsvertrag und einigen
 anderen Dingen.
@@ -42,8 +42,8 @@ Im Internet gibt es nun eine Reihe von Firmen, die auch Inhalte von
 Deutschland aus publizieren wollen, die nach dem Jugendschutzgesetz, dem
 Staatsvertrag etc jugendgefährdend sind.  Damit diese Anbieter auch von
 Deutschland aus operieren können (und damit auch in Deutschland
-steuerpflichtig sind!), muß der Staat eine Möglichkeit schaffen, daß sie das
-können, ohne daß er seine grundgesetzliche Verpflichtung zum Jugendschutz
+steuerpflichtig sind!), muss der Staat eine Möglichkeit schaffen, dass sie das
+können, ohne dass er seine grundgesetzliche Verpflichtung zum Jugendschutz
 verletzt.
 
 Das hat er mit dem neuen Jugendmedienschutzstaatsvertrag versucht, ist aber
