@@ -54,7 +54,7 @@ Trx read view will not see trx with id >= A90E14DE8, sees < A90E14DE8
 ```
 
 Ein Cronjob hängt also in einer offenen Transaktion seit geraumer Zeit fest?
-Mehr Informationen bekommen wir aus der Prozeßliste:
+Mehr Informationen bekommen wir aus der Prozessliste:
 
 ```console
 mysql> pager grep cron
