@@ -57,8 +57,8 @@ ohne die Schmerzen aus erster Hand zu erfahren.
 Das Problem existiert aber auch auf einer größeren, politischen Ebene.  Wir
 führen Infrastruktur ein - Toll Collect, die Gesundheitskarte, Wahlcomputer
 oder die Vorratsdatenspeicherung - und führen die gesellschaftliche
-Diskussion hier meistens auf der Ebene von Featureentwicklern.  Mißbrauch,
-interner Mißbrauch, Versagen von Teilkomponenten, Versagen von
+Diskussion hier meistens auf der Ebene von Featureentwicklern.  Missbrauch,
+interner Missbrauch, Versagen von Teilkomponenten, Versagen von
 Sicherheitsmechanismen, Rückbau, Schadensbegrenzung, Versicherbare
 Restrisiken sind bei der gesellschaftlichen Betrachung dieser
 Infrastrukturen keine Themen.
