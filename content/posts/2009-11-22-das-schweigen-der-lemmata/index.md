@@ -35,14 +35,14 @@ der FAZ, und den Artikel findet man mittlerweile online in der
 **Kristian Köhntopp:** Ich habe in meinem Browser Kürzel für Suchfunktionen -
 "wp suchwort" wird zu einer Suche auf der englischen Wikipedia und "wpd
 suchwort" zu einer Suche auf der deutschsprachigen Wikipedia. Das bedeutet,
-daß Wikipedia wie die anderen Suchkürzel in meinem Browser beim Arbeiten,
+dass Wikipedia wie die anderen Suchkürzel in meinem Browser beim Arbeiten,
 Fernsehen oder was ich sonst so am Rechner mache allgegenwärtig und niemals
 weiter als eine Kommandozeile entfernt ist.
 
-Ich habe noch einen Brockhaus in 30 Bänden im Regal, aber ich weiß, daß ich
+Ich habe noch einen Brockhaus in 30 Bänden im Regal, aber ich weiß, dass ich
 in den vergangenen 10 Jahren vielleicht zwei Dutzend mal dort etwas
 nachgeschlagen habe. Auf der anderen Seite sagt mir meine Browser-History,
-daß ich alleine heute schon mehr als 12 Wikipedia-Suchen mit wp oder wpd
+dass ich alleine heute schon mehr als 12 Wikipedia-Suchen mit wp oder wpd
 gefahren habe.
 
 **J:** Die Relevanzdiskussion in der Wikipedia hat weite Kreise gezogen. Hat
@@ -63,7 +63,7 @@ Artikeltext - die Quellennachweise und Belege am Ende sind aus dem Blickfeld
 gerückt, kleiner gesetzt und nicht sehr direkt an den Artikel gebunden.
 Personen treten gar nicht auf, die Diskussionseite ist versteckt und es ist
 nicht erkennbar, welche Passagen des Artikels umstritten sind oder waren
-oder daß es so etwas wie Streit um bestimmte Passagen im Artikel überhaupt
+oder dass es so etwas wie Streit um bestimmte Passagen im Artikel überhaupt
 gegeben hat.
 
 In Wikipedia treten Personen hinter Artikel zurück und Diskussionen in der
@@ -91,7 +91,7 @@ Menge Druck auf die Wikipedia-Autorengemeinschaft gewirkt, und die
 exklusionistische Kultur ist sicher auch auf das Wettrennen um Qualität aus
 dieser Zeit zurückzuführen.
 
-Diese Zeiten sind nun insofern vorbei, als daß die meisten dieser
+Diese Zeiten sind nun insofern vorbei, als dass die meisten dieser
 Holzenzyklopädien pleite sind, oder auf der Suche nach einem
 Internet-Geschäftsmodell. Für Wikipedia ist es meiner Meinung nach nun Zeit,
 diese hinter sich zu lassen und in etwas zu verwandeln, das eine
@@ -123,7 +123,7 @@ Benutzer-Icons an einem Artikel zu verlinken.
 
 Auf diese Weise wäre nicht nur für einen Gelegenheitsnutzer erkennbar, wie
 ausgereift oder stabil ein Artikel ist, sondern Wikipedia könnte auch ein
-Gesicht bekommen. Man könnte erkennen, daß jede einzelne Seite ein Produkt
+Gesicht bekommen. Man könnte erkennen, dass jede einzelne Seite ein Produkt
 von Mitgliedern einer Gemeinschaft ist.
 
 Ich halte das für wichtig - es macht es leichter für einen Anwender, einen
@@ -135,16 +135,16 @@ beteiligen.
 **J:** Haben Sie bisher Lösungsansätze von außen gehört, die einen Ausweg
 aus dem Dilemma zeigen könnten?
 
-**K:** Ich habe inzwischen gelernt, daß es in Wikipedia selbst eine ganze
+**K:** Ich habe inzwischen gelernt, dass es in Wikipedia selbst eine ganze
 Reihe von Diskussionen, experimentellen technischen Hilfsmitteln und
 Alternativvorschlägen gibt, wie auch die Diskussion zwischen Exklusionisten
 und Inklusionisten schon seit vielen Jahren läuft, jedoch ohne Ergebnisse zu
 haben oder Veränderungen zu bewirken. Auf eine Weise dümpelt Wikipedia vor
-sich hin: Was bisher gefehlt hat, war ein Anlaß sich zu verändern.
+sich hin: Was bisher gefehlt hat, war ein Anlass sich zu verändern.
 
 Die Diskussion um den MoGIS-Artikel, die 
 [Felix von Leitner](http://de.wikipedia.org/wiki/Fefes_Blog) losgetreten
-hat, und ihre Folgen sind vielleicht in der Lage, diesen Anlaß zu liefern.
+hat, und ihre Folgen sind vielleicht in der Lage, diesen Anlass zu liefern.
 Das würde den Initiativen zur Weiterentwicklung in der Wikipedia eine
 gemeinsame Richtung und die notwenige Motivation zu geben, und Wikipedia
 könnte über Holz-Enzyklopädien hinauswachsen. Damit meine ich weniger eine
@@ -160,7 +160,7 @@ Inklusionisten ist dagegen Umfang oder Abdeckung wichtiger als
 Unanfechtbarkeit oder Belegbarkeit.
 
 Meine Position ist eher die eines Inklusionisten, aber ich halte die
-exklusionistische Position für wichtig und wertvoll. Ich glaube nur, daß man
+exklusionistische Position für wichtig und wertvoll. Ich glaube nur, dass man
 das nicht so schwarzweiß sehen sollte, wie es in der derzeitigen Kultur der
 Wikipedia diskutiert wird. Artikel werden immer unterschiedliche Qualität
 haben, aber auch in qualitativ schlechten Artikeln steckt oft schon die
@@ -178,7 +178,7 @@ dieser Art zerbrechen kann?
 **K:** Ich grinse. Ausgehend von den Diskussionen in der Wikipedia, die mir
 bekannt sind, besteht diese Gefahr nicht einmal entfernt. Bei allem
 akademischen Eifer und Elan, der in diese Diskussion fließt, habe ich
-dennoch den Eindruck, daß alle Parteien an derselben Sache arbeiten - und
+dennoch den Eindruck, dass alle Parteien an derselben Sache arbeiten - und
 das ist Wikipedia zu einer noch besseren Wissensquelle zu machen und eben
 hoffentlich auch, diese Qualität nachvollziehbar darstellbar zu machen.
 
@@ -212,7 +212,7 @@ würden diese beiden Gangarten bergen?
 **K:** Die Frage ist meiner Meinung nach unsinnig, und dem Verbleiben in der
 Denkweise einer Holzenzyklopädie geschuldet. Die ganze Debatte läuft in der
 Wikipedia selbst schon seit Jahren, und wenn man eine Lösung wollte, dann
-muß man die ganze Frage endlich transzendieren und Wege finden, die Ziele
+muss man die ganze Frage endlich transzendieren und Wege finden, die Ziele
 der beiden Gruppieren klar und positiv zu formulieren und dann innerhalb
 desselben Systems zu befriedigen. Das geht. Unterschiedliche
 Visualisierungen derselben Daten, Anzeigefilter, die Artikel unterhalb einer
@@ -220,5 +220,5 @@ Qualitätsschwelle unterdrücken oder gar unterschiedliche Websites auf
 demselben Datenbestand sind ja technisch überhaupt kein Problem.
 
 Der ganze Konflikt besteht doch nur, wenn man meint, es gäbe eine Wahrheit,
-den Prozeß des Ringens um diese Wahrheit aber nicht darstellt oder nicht
+den Prozess des Ringens um diese Wahrheit aber nicht darstellt oder nicht
 darstellen will.
