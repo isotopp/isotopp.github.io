@@ -21,15 +21,15 @@ Der
 Die Idee der GPL ist die Schaffung eines geschützten Raums, in dem 
 [kooperiert]({{< relref "2005-01-05-ein-paar-ideologische-steine-ins-rollen-bringen.md" >}})
 werden kann.
-Das bedeutet, daß die GPL einem Nutzer dieser Lizenz 
-[bestimmte Rechte]({{< relref "2005-02-07-von-der-gpl.md" >}}) gibt und Zusatzbestimmungen einführt, deren Ziel es ist, dafür zu sorgen, daß diese Rechte immer für jeden gelten, der sich den Bestimmungen der GPL unterwirft.
+Das bedeutet, dass die GPL einem Nutzer dieser Lizenz 
+[bestimmte Rechte]({{< relref "2005-02-07-von-der-gpl.md" >}}) gibt und Zusatzbestimmungen einführt, deren Ziel es ist, dafür zu sorgen, dass diese Rechte immer für jeden gelten, der sich den Bestimmungen der GPL unterwirft.
 Die Idee ist es, Software aus dem GPL Pool nutzen zu können, im Gegenzug aber die Nutzer dieser Software dazu zu verpflichten, die Dinge, die sie mit dieser Software bauen allen anderen Nutzern dieses Pools unter denselben Bedingungen zur Verfügung zu stellen.
 
 Die GPL ist, 
 [wie]({{< relref "2006-09-10-gpl-in-deutschland-vor-gericht-durchgesetzt.md" >}}) 
 [anderswo]({{< relref "2006-09-19-gpl-marktdurchdringung-ist-kein-wert-an-sich.md" >}}) 
 [erklärt]({{< relref "2006-11-12-gpl-microsoft-novell-samba-org-und-die-freiheiten-der-gpl.md" >}}), eine Lizenz - man erwirbt also Rechte an etwas, das man sonst nicht nutzen könnte. 
-Die GPL ist nicht umsonst - man zahlt für diese Rechte damit, daß man im Gegenzug anderen dieselben Rechte an dem gewährt was man geschaffen hat, indem man die GPL-Rechte genutzt hat. 
+Die GPL ist nicht umsonst - man zahlt für diese Rechte damit, dass man im Gegenzug anderen dieselben Rechte an dem gewährt was man geschaffen hat, indem man die GPL-Rechte genutzt hat. 
 
 Das System hat in den vergangenen Jahrzehnten recht gut funktioniert, aber neuere Entwicklungen in der Anwendungsentwicklung und im Urheberrecht haben die FSF dazu gebracht, die GPL zu überarbeiten.
 
@@ -43,7 +43,7 @@ Ich schrieb in
 > Es entstand unter anderem, weil jemand Code aus der Allmende genommen und unter seine Käseglocke gestellt hat. 
 > Die Funktion der GPL ist es, eine Wiederholung eines solchen Szenarios zu verhindern.
 
-Die GPL ist eine wehrhafte Lizenz und die Version 3 paßt sie an die Erfordernisse einer neuen Zeit an, um die 
+Die GPL ist eine wehrhafte Lizenz und die Version 3 passt sie an die Erfordernisse einer neuen Zeit an, um die 
 [Freiheiten der GPL]({{< relref "2006-11-12-gpl-microsoft-novell-samba-org-und-die-freiheiten-der-gpl.md" >}}) unter diesen Bedingungen zu erhalten.
 
 Die Probleme, die die GPL V2 hat, bestehen in zwei Kernnbereichen: 
@@ -52,7 +52,7 @@ Die Probleme, die die GPL V2 hat, bestehen in zwei Kernnbereichen:
  Daher wird die Schrankenbestimmung für die letzte Freiheit der GPL niemals wirksam: 
  Die Verpflichtung, die eigenen Änderungen an einem Stück Software Dritten zur Verfügung zu stellen wird nur dann wirksam, wenn man diese Software auch an Dritte weitergibt.
  Bei Software als Service passiert das nicht - man gibt nur die Wirkungen dieser Software an Dritte weiter.
- Solche Dienstleister bedienen und bereichern sich also am Pool der GPL-Software ohne daß ihre eigenen Veränderungen auf der Grundlage dieses Fundus in den Pool zurückfließen müssen - der Kooperation wird die Grundlage entzogen und die 
+ Solche Dienstleister bedienen und bereichern sich also am Pool der GPL-Software ohne dass ihre eigenen Veränderungen auf der Grundlage dieses Fundus in den Pool zurückfließen müssen - der Kooperation wird die Grundlage entzogen und die 
 [Allmende stagniert](http://en.wikipedia.org/wiki/Tragedy_of_the_commons).
 - Andere Schutzrechte als das Urheberrecht werden zusätzlich wirksam: 
  Es ist für einen Nutzer von GPL-Software möglich, den Quelltext zu einer Software zu erhalten, aber er wird möglicherweise durch andere Schutzrechte gehindert, diese Software vollumfänglich zu nutzen. 
@@ -70,7 +70,7 @@ Die GPL V3 formuliert ihre Absichten hier so:
 > States should not allow patents to restrict development and use of software on general-purpose computers, but in places where they do, we wish to avoid the special danger that patents applied to a free program could make it effectively proprietary.
 > To prevent this, the GPL assures that patents cannot be used to render the program non-free.
 
-Neu in der GPL V3: Der Absatz 3 "No Denying Users' Rights through Technical Measures". sagt, daß ein GPL V3 Programm nicht Teil eines 
+Neu in der GPL V3: Der Absatz 3 "No Denying Users' Rights through Technical Measures". sagt, dass ein GPL V3 Programm nicht Teil eines 
 [DRM-Mechanismus](http://de.wikipedia.org/wiki/Digitale_Rechteverwaltung) 
 sein kann. Die GPL V3 bezieht sich dabei (zur Zeit) auf 
 [Artikel 11 des WIPO-Vertrages vom 20. Dezember 1996](http://www.wipo.int/treaties/en/ip/wct/trtdocs_wo033.html#P87_12240)
@@ -80,7 +80,7 @@ Ein Gerät wie der Tivo, bei dem man die Quellen erhält, modifizieren, die dara
 In dieselbe Richtung zielen nun Abschnitte von Absatz 6, die ebenfalls klarstellen, was denn nun genau zum Lieferumfang gehört: 
 >  The information must suffice to ensure that the continued functioning of the modified object code is in no case prevented or interfered with solely because modification has been made.
 
-Oder in anderen Worten: Die Schlüssel, die man braucht um sein selbstgemachtes Binary so zu signieren, daß es auf ein einem Tivo tut gehören auch dazu.
+Oder in anderen Worten: Die Schlüssel, die man braucht um sein selbstgemachtes Binary so zu signieren, dass es auf ein einem Tivo tut gehören auch dazu.
 
 Ebenfalls neu in der GPL V3:
 Die Klarstellung in Absatz 10 "Automatic Licensing of Downstream Recipients" und der gesamte Absatz 11 "Patents".
