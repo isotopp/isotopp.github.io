@@ -18,7 +18,7 @@ und so die Diskussion vereinfachen.
 
 Das Papier definiert "Anonymität" als "Ununterscheidbar in einer Grundmenge
 von Akteuren oder Adressaten einer Nachricht". Dadurch wird Anonymität
-meßbar, indem man den Verdünnungsfaktor, also die Größe dieser Grundmenge
+messbar, indem man den Verdünnungsfaktor, also die Größe dieser Grundmenge
 angibt.
 
 ![](jap_screen.jpg)
@@ -50,10 +50,10 @@ und sich so eine Reputation erarbeiten, mehrere Nachrichten werden also über
 dasselbe Absenderpseudonym verkettbar.
 
 Die Verkettung zwischen dem Pseudonym und der Inhaberperson kann öffentlich
-sein ("Telefonnummern als Pseudonyme für Anschlußinhaber"),
+sein ("Telefonnummern als Pseudonyme für Anschlussinhaber"),
 nichtöffentlich-aufdeckbar sein ("Maskenball") und
 nichtaufdeckbar-verkettbar ("DNS-Probe, die noch nicht in einer Datenbank
-erfaßt ist").
+erfasst ist").
 
 Pseudonyme können transferierbar sein ("Account in einem Onlinespiel"), oder
 nichttransferierbar ("Fingerabdruck"). Durch Transfer kann ein aufdeckbares
