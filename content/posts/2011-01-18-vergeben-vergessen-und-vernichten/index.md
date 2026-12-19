@@ -27,7 +27,7 @@ Daten irgendwann aus dem Cache gelöscht worden sind (oder weggeworfen worden
 sind), weil sie lange Zeit nicht wichtig für mich waren. Wichtige oder oft
 gebrauchte Sachen vergesse ich eher nicht.
 
-Wenn ich etwas vergesse, dann heißt das nicht, daß anderer Leute Kopien
+Wenn ich etwas vergesse, dann heißt das nicht, dass anderer Leute Kopien
 deswegen auch weg sind.
 
 **Vernichten** kann ich Informationen auch bei anderen: Ich dringe - legal
@@ -40,6 +40,6 @@ um.
 
 **Vergeben** tue ich, wenn ich Informationen irgendeiner Art habe, und mich
 entschließe sie zu ignorieren oder anderweitig nie mehr zu benutzen. Etwa
-weil sie veraltet sind, oder weil ich meine, daß sie zu alt sind (zwei
+weil sie veraltet sind, oder weil ich meine, dass sie zu alt sind (zwei
 verschiedene Dinge). Oder weil ich es einfach so will. Oder weil es im
 Kantschen Sinne opportun ist, das zu tun.
