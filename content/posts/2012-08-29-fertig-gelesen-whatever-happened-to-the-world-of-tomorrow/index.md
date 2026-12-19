@@ -92,7 +92,7 @@ unter seinem Kommando in Penemünde und Mittelwerk gestorben seien.  Er war
 gutaussehend, hatte Charme und es war leicht ihm zu glauben."
 
 Textbox: "Ich liebte von Brauns Geschichte voller Sehnsucht und Vergebung. 
-Papa haßte ihn."
+Papa hasste ihn."
 
 Textbox: "Als von Braun seine Autobiographie 'Ich ziele auf die Sterne'
 nannte, sagte Papa, der passende Untertitel sei 'aber normalerweise treffe
@@ -116,9 +116,9 @@ umkreiste.  Jeder mit Fernseher auf der Welt sah ihnen zu, staunte und
 feuerte sie an.  Bevor sie ins Bett gingen schauten Milliarden zum Mond und
 dachten "Wir sind da oben!  Jetzt gerade!"
 
-Textbox: "Man sagte, daß viele SciFi-Autoren die Mondlandung vorhergesagt
-hatten, und daß viele das Fernsehen vorhergesagt hatten, aber nicht einer
-hätte vorhersehen können, daß die erste Mondlandung live übertragen werden
+Textbox: "Man sagte, dass viele SciFi-Autoren die Mondlandung vorhergesagt
+hatten, und dass viele das Fernsehen vorhergesagt hatten, aber nicht einer
+hätte vorhersehen können, dass die erste Mondlandung live übertragen werden
 würde."
 
 Textbox: "Pete Conrad und Alan Bean landeten die Intrepid der Apollo 12 im
@@ -188,7 +188,7 @@ Textbox: "Von den Tagen der Elektronenröhren-Rechner und der Codebrecher des
 Krieges, über Transistoren und Integrierte Schaltkreise stieg die Leistung
 und Geschwindigkeit der Elektronik, während ihr Preis ständig sank."
 
-Textbox: "Intel-Gründer Gordon Moore fiel auf, daß sich die Anzahl der
+Textbox: "Intel-Gründer Gordon Moore fiel auf, dass sich die Anzahl der
 Transistoren in einem IC alle 2 Jahre verdoppelte, exponentiell von Tausend
 über 10.000 zu Millionen und mehr anwachsend."
 
