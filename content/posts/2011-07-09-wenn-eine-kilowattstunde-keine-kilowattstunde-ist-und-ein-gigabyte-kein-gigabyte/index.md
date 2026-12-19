@@ -14,7 +14,7 @@ aliases:
 Als [Utility](http://en.wikipedia.org/wiki/Public_utility) hat man es schon
 schwer. Man stellt ein Produkt oder eine Dienstleistung als Schüttgut zur
 Verfügung und kassiert dafür Kleckerbeträge. Die Rechnungsstellung und
-Zahlungskontrolle ist zum Teil so teuer, daß die Kosten dafür die Einnahmen
+Zahlungskontrolle ist zum Teil so teuer, dass die Kosten dafür die Einnahmen
 aus kleineren Rechnungen übersteigen. Das jedenfalls war einer der Gründe,
 warum Telefon- und Stromfirmen an der Automatisierung dieser Vorgänge
 interessiert waren und sich zum Beispiel mit der Entwicklung von
