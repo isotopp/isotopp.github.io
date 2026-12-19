@@ -91,15 +91,15 @@ Das deutsche Jugendschutz-Konstrukt ist überhaupt nicht darauf eingerichtet,
 mit mediatorfreier, massenhafter und weltweiter Generierung von Content klarzukommen.
 Das sind drei unabhängige Probleme, die alle auch einzeln zum Zusammenbruch führen.
 
-**Mediatorfrei** heißt, daß kein Verlag oder Aggregator zwingend involviert ist.
+**Mediatorfrei** heißt, dass kein Verlag oder Aggregator zwingend involviert ist.
 Ich habe einen Inhalt, ich stelle den irgendwo hin und Du kannst den finden, herunterladen und konsumieren.
 Die Idee von JusProg und anderen Filterprogrammen ist immer das Konzept eines installierbaren Zwangs-Mediators,
 dem Filter, der den direkten Zugriff auf bestimmte Inhalte verhindert. 
 Das setzt bestimmte Dinge voraus, wir werden da gleich noch drauf eingehen.
 
-Und **massenhaft** heißt, daß es keine Vorauswahl gibt.
+Und **massenhaft** heißt, dass es keine Vorauswahl gibt.
 Nicht durch einen Mediator, etwa einen Verlag mit einem Editor, der das gut finden muss, was Du publizieren willst.
-Aber auch nicht finanziell – die Grundkosten sind so niedrig, daß effektiv jede Person alles publizieren kann,
+Aber auch nicht finanziell – die Grundkosten sind so niedrig, dass effektiv jede Person alles publizieren kann,
 was diese Person publizieren möchte. 
 Und auch nicht durch eine Lizenz – man muss im Internet nicht wie beim deutschen BTX der späten 80er Jahre 
 als Anbieter statt Nutzer registrieren lassen, damit man Dinge schreiben darf und mehr tun kann als konsumieren.
@@ -109,7 +109,7 @@ Damit ist nicht nur keine Diskussion über individuelle Bewertungen mehr möglic
 sondern Bewertungen müssen schematisch nach Syntax, nicht Semantik erfolgen.
 Sie können nicht einmal mehr stichprobenhaft auf Korrektheit kontrolliert werden.
 
-Und **weltweit** heißt, daß sowohl Inhalte als auch ihre Klassifizierung die Grenzen eines homogenen Kulturraumes weit überschreiten.
+Und **weltweit** heißt, dass sowohl Inhalte als auch ihre Klassifizierung die Grenzen eines homogenen Kulturraumes weit überschreiten.
 Eine sinnvolle Einigung über Klassifikationen ist nicht mehr möglich.
 Teilweise ist nicht einmal eine Unterhaltung über Dimensionen und Skalen einer Klassifikation möglich.
 
@@ -148,10 +148,10 @@ also sehen wir seit wortwörtlich 30 Jahren denselben dysfunktionalen Kram ohne 
 
 # Der Default ist "ab 18"
 
-Wie dem auch sei – rein rechtlich ist es so, daß jeder Inhalt in jedem Medium, das für Deutsche erreichbar ist,
+Wie dem auch sei – rein rechtlich ist es so, dass jeder Inhalt in jedem Medium, das für Deutsche erreichbar ist,
 eine Bewertung haben muss oder eine Ausnahmeregelung greifen muss (etwa für Nachrichten).
 Das führt nicht nur zu Youtube-Kanälen, in denen Damen mit freiem Oberkörper Nachrichten verlesen,
-sondern auch dazu, daß mir eine DVD mit einer Aufnahme der Zauberflöte nur gegen Vorlage des Personalausweises ausgehändigt wurde,
+sondern auch dazu, dass mir eine DVD mit einer Aufnahme der Zauberflöte nur gegen Vorlage des Personalausweises ausgehändigt wurde,
 weil sie bei Amazon ohne Jugendschutz-Klassifikation hinterlegt war – der Default für alle Inhalte ist immer "ab 18".
 
 Inhalte brauchen also zwingend eine Klassifikation,
@@ -165,9 +165,9 @@ Da alle Inhalte kommerziell waren, waren Anbieter von Inhalten und ihre Mediator
 und dabei die Bewertung auch so niedrig wie möglich anzusetzen, damit die Inhalte so vielen Menschen als möglich zugänglich werden.
 
 Im Internet ist das nicht so:
-Ich habe gar kein Interesse daran, daß meine kostenlosen Inhalte so vielen Menschen wie möglich zugänglich werden,
+Ich habe gar kein Interesse daran, dass meine kostenlosen Inhalte so vielen Menschen wie möglich zugänglich werden,
 sondern sie sollen *den richtigen* Menschen zugänglich sein.
-Mein Markt und meine Reichweite sind so groß, daß alles andere sogar ein Problem wäre
+Mein Markt und meine Reichweite sind so groß, dass alles andere sogar ein Problem wäre
 und für mich selbst zu Skalierbarkeitsproblemen führen würde.
 Ich würde in für meine Mission nicht relevanten Interaktionen mit unwichtigen Menschen ertrinken.
 
@@ -183,7 +183,7 @@ Lilith Wittmann nennt Mitglieder und stellt die Motivation klar:
 > Die finanzieren das gerne.
 > Denn solange es ein anerkanntes Jugendschutzprogramm gibt, können sie eben auf viele andere Jugendschutzmaßnahmen verzichten.
 
-Die Mission ist also, die Inhalte der Mitglieder kostengünstig aus dem Schußfeld des Jugendschutzgesetzes herauszuholen,
+Die Mission ist also, die Inhalte der Mitglieder kostengünstig aus dem Schussfeld des Jugendschutzgesetzes herauszuholen,
 nicht effektiven Jugendschutz zu leisten.
 Das wäre auch, wie oben gezeigt, systematisch sehr schwierig, wenn nicht unmöglich.
 
@@ -194,7 +194,7 @@ Das erfolgt
 - **geheim**, die Liste der Bewertungen ist nicht öffentlich, und die Kriterien sind es auch nicht.
 - **ohne Benachrichtigung** der Bewerteten. 
   Deine Website ist durch JusProg bewertet, aber Du weißt es nicht. 
-  Für eine solche Benachrichtigung müßte man Ansprechpartner und Kommunikationswege identifizieren können,
+  Für eine solche Benachrichtigung müsste man Ansprechpartner und Kommunikationswege identifizieren können,
   das ist aber nicht einheitlich automatisierbar. 
   Und wäre es das, dann hat man die Benachrichtigten am Hacken, die mit einem über die Bewertung diskutieren wollen,
   was Zeit und Geld kostet und nicht skalierbar ist.
