@@ -38,7 +38,7 @@ Scope
   Sie funktionieren nicht bei relativistischen Geschwindigkeiten, weil dort Fehler dazu kommen, die die Gleichungen von Newton nicht berücksichtigen.
 
 Fehler
-: Wir wissen, daß Newtons Theorien eine Vereinfachung sind, und daß Einsteins Formeln den Sachverhalt genauer beschreiben.
+: Wir wissen, dass Newtons Theorien eine Vereinfachung sind, und dass Einsteins Formeln den Sachverhalt genauer beschreiben.
   Aber Einsteins Formeln degenerieren für v<<c zu denen von Newton, die relativistischen Terme von Einstein sind nahezu Null,
   wenn sich Objekte viel langsamer als das Licht bewegen.
 
