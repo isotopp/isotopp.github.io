@@ -1,0 +1,1 @@
+import{a as r,b as o}from"./chunk-42Z2Q7YZ.mjs";function l(i){let e=new Map;for(let{targets:g,properties:n}of i.styles){let t=r(g),s=e.get(t);s?Object.assign(s,n):e.set(t,Object.assign(o(),n))}return e}export{l as a};

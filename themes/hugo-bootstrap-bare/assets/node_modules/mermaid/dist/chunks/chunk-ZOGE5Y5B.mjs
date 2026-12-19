@@ -1,0 +1,1 @@
+var d=r=>r%2===0?"upper":"lower";function l(r,n){let o=[],s=(e,t)=>{for(let a=e.length-1;a>=0;a--)o.push([e[a],t,a===e.length-1])};s(r,1);for(let e=o.pop();e!==void 0;e=o.pop()){let[t,a,i]=e;n(t,a,i),s(t.causes,a+1)}}function u(r){let n=0;return l(r,()=>n++),n}export{d as a,l as b,u as c};
