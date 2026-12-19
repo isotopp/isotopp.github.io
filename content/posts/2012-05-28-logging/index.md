@@ -71,7 +71,7 @@ fehlgeschlagenen Tests usw) gleich bleiben.  Solche wachsenden Tabellen
 haben oft eine Primärschlüsselkomponente, die eine Zeitangabe oder ein
 Zähler ist.
 
-Für diese Tabellen braucht man einen Prozeß, der erledigte Fälle erkennt und
+Für diese Tabellen braucht man einen Prozess, der erledigte Fälle erkennt und
 aus dem primären System in regelmäßigen Intervallen entfernt.
 
 Die Daten müssen dabei außerdem denormalisiert werden.  Denn Anschriften von
@@ -87,17 +87,17 @@ tatsächliche Artikelbezeichnung, Farbe und so weiter.
 Dabei läuft man in eine Reihe von interessanten Problemen, weil die Daten,
 die man speichern und auswerten will, eventuell gar nicht die Daten sind,
 die nach der Denormalisierung vorliegen: In den Auswertungen interessiert
-gar nicht, daß der Kunde damals im Knooper Weg 46, 24103 Kiel gewohnt hat,
-sondern nur, daß er in 24xxx gewohnt hat, weil man am Ende eine Statistik
+gar nicht, dass der Kunde damals im Knooper Weg 46, 24103 Kiel gewohnt hat,
+sondern nur, dass er in 24xxx gewohnt hat, weil man am Ende eine Statistik
 von Umsätzen nach Postleitzahlen über Zeit haben will.  Und es interessiert
-auch nicht, daß eine 'viktorianische Damenbluse' in 'Aprikose' verkauft
+auch nicht, dass eine 'viktorianische Damenbluse' in 'Aprikose' verkauft
 worden ist, sondern die Auswertung will nach Blusen oder gar nur nach
 Damenoberbekleidung gruppieren.  Und in der Auswertung gibt es vielleicht
-nur 16 Farben und Aprikose ist eine Frucht, also muß man auch hier die
+nur 16 Farben und Aprikose ist eine Frucht, also muss man auch hier die
 Modenamen von Farben in jeder Saison auf irgendwelche RGB-Codes mappen und
 diese dann in Töpfen gruppieren.
 
-Diesen Prozeß der Denormalisierung, Attributextraktion und Neugruppierung
+Diesen Prozess der Denormalisierung, Attributextraktion und Neugruppierung
 nennt man man 
 [Extract, Transform, Load](http://de.wikipedia.org/wiki/ETL-Prozess), 
 und er ist etwas, mit dem man sich beim Schreiben einer
@@ -106,7 +106,7 @@ ganz andere Probleme hat und ja auch mal fertig werden will, damit man dem
 Kunden endlich seine Blusen und Monitoring SMS andrehen kann (Ein 
 [primitives Beispiel]({{< relref "2006-07-23-mein-privates-datawarehouse-sparen-mit-mysql.md" >}})).
 
-Es ist also nicht nur üblich, daß in jeder OLTP-Anwendung ein Data Warehouse
+Es ist also nicht nur üblich, dass in jeder OLTP-Anwendung ein Data Warehouse
 steckt, das raus will, sondern auch vollkommen normal und gut so.
 
 Dennoch geht so etwas auf die Performance, und außerdem will ein Betrieb mit
@@ -147,11 +147,11 @@ damit man überhaupt eine statistische Basis für eine Auswertung bekommt.
 Häufig wird man die Faktendaten nach dem Binning gar nicht mehr brauchen,
 außer man nimmt Veränderungen an der Definition der Bins vor oder will gar
 eine ganz neue Dimension erzeugen.  Dann ist es für eine solche
-Reklassifizierung unabdingbar, daß man die Fakten noch einmal durchlaufen
-läßt, um die Aggregate zu aktualisieren.  In den meisten Data Warehouses
+Reklassifizierung unabdingbar, dass man die Fakten noch einmal durchlaufen
+lässt, um die Aggregate zu aktualisieren.  In den meisten Data Warehouses
 geht man Speicherkompromisse ein, und hält die Aggregate 'unbegrenzt' (also
 länger als 10 Jahre :-) und die Fakten kürzer (je nach Storage-Kapazität -
-am Ende muß jemand das Geld für den Plattenplatz bewilligen und man muß
+am Ende muss jemand das Geld für den Plattenplatz bewilligen und man muss
 ökonomische Kompromisse eingehen).
 
 Mit den Fakten kann man dann manuelle Analysen fahren oder 
@@ -172,7 +172,7 @@ Man will so ein Logging in Faktentabellen unbedingt von dem operativen
 Betrieb des OLTP-Systems trennen.  Die Datenbanken mit Lognatur sind also
 von den Datenbanken mit wahlfreiem Zugriff trennen, denn zu unterschiedlich
 sind die physischen Zugriffsmuster, der Speicherbedarf, die Anforderungen an
-Verfügbarkeit und viele andere Dinge, die auf die Systemleistung Einfluß
+Verfügbarkeit und viele andere Dinge, die auf die Systemleistung Einfluss
 haben.  'Trennen' heißt hier idealerweise 'anderes Blech', weil es sonst
 auch hintenrum durch die Virtualisierung hindurch zu unangenehmen
 Übersprecheffekten kommen kann.  Um so etwas auseinander zu sortieren
@@ -213,12 +213,12 @@ Alles dies läuft ohne Probleme bis eine schreibende Query das exklusive Lock
 anfordert.  Diese Query kann das Lock nicht bekommen, weil mindestens eine
 lesende Query bereits ein Lock auf der Tabelle hat.  Die Schreibquery, zum
 Beispiel ein INSERT, stellt sich nun mit dem Status 'Locked' in die
-Prozeßliste und wartet.
+Prozessliste und wartet.
 
 In Folge werden alle weiteren SELECT-Statements, die ja niedrigere Priorität
 haben als das INSERT, von dem wartenden INSERT auch in den Wartezustand
-geschickt - sie hängen ebenfalls 'Locked' in der Prozeßliste und warten
-darauf, daß das INSERT fertig wird.
+geschickt - sie hängen ebenfalls 'Locked' in der Prozessliste und warten
+darauf, dass das INSERT fertig wird.
 
 Irgendwann enden alle bereits laufenden SELECT-Queries und geben ihre Locks
 auf der Tabelle auf.  Das INSERT-Statement wacht aus seinem 'Locked' auf und
@@ -240,7 +240,7 @@ Man braucht Multi Value Concurrency Control (MVCC) und InnoDB.
 
 ## Weitere Anmerkungen zu MyISAM
 
-Es sei an dieser Stelle noch einmal ausdrücklich darauf hingewiesen, daß
+Es sei an dieser Stelle noch einmal ausdrücklich darauf hingewiesen, dass
 solche Lockingeffekte ausgesprochen nichtlinear sind.  Solange sie nicht
 auftreten, treten sie nicht auf (sic!).  Sie sind vollkommen unspürbar und
 nicht leicht vorherzusagen - außer, man hat sie schon mal gesehen und weiß
@@ -265,7 +265,7 @@ unabhängig - vorausgesetzt man ist schlau genug ist, Indices zu disablen und
 nach dem Ende des Loads einmal gesammelt aufzubauen.  Leider ist das kein
 sehr typischer Anwendungsfall.
 
-Man kann den Anwendungsfall 'typischer' machen oder versuchen, daß heiße,
+Man kann den Anwendungsfall 'typischer' machen oder versuchen, dass heiße,
 schreibende Ende der Tabelle besser zu isolieren, indem man in kleine
 Tabellen mit temporalen Namen lädt und die Abfragen dann nur auf alten,
 inerten Daten macht.  Auf diese Weise kommen sich Schreib- und Lesezugriffe
@@ -278,7 +278,7 @@ MyISAM-Daten lassen sich auch offline packen: Indem man eine Tabelle mit
 Bereich verschiebt, in dem auf Grund der GRANTs kein Teil der Anwendung
 Zugriff hat, kann man dann mit "[FLUSH TABLES offline.logging...](http://dev.mysql.com/doc/refman/5.5/en/flush.html)"
 ein Schließen der Filehandles zu dieser Tabelle erzwingen und sicher sein,
-daß die Filehandles auch zu bleiben.
+dass die Filehandles auch zu bleiben.
 
 Nun kann man von außen "myisampack" anwenden, um die MYD-Datei zu packen und
 dann mit "myisamchk" die Indices neu aufbauen.  Das Resultat ist eine
@@ -297,10 +297,10 @@ Server, jeder Thread kann Logevents generieren).
 
 Mit Kenntnis von "a" (O_APPEND in open(2)) kann man sich das Verhalten von
 CSV-Dateien oder normalen Logdateien im Vergleich überlegen: Wie ist
-sichergestellt, daß auch bei konkurrenten Log-Events einem
-Multithreaded-Server ein CSV-Record geschrieben wird, ohne daß sich Daten
+sichergestellt, dass auch bei konkurrenten Log-Events einem
+Multithreaded-Server ein CSV-Record geschrieben wird, ohne dass sich Daten
 von einem anderen Log-Event da hinein überschneiden?  Wie ist
-sichergestellt, daß CSV adäquat performiert?
+sichergestellt, dass CSV adäquat performiert?
 
 ## InnoDB und konkurrente Zugriffe
 
@@ -308,20 +308,20 @@ Lädt man Daten multithreaded oder hat man auch auf der heißen, aktiven
 Tabelle am Ende des Logs Lesezugriffe, weil man sich die Auwerteverzögerung
 nicht leisten kann, dann ist MyISAM vollkommen unbrauchbar.  Und das wie
 bereits erwähnt relativ schlagartig, da Locks sich in der Regel stark
-nicht-linear zuziehen.  In diesem Fall muß man seine Logtabelle als
+nicht-linear zuziehen.  In diesem Fall muss man seine Logtabelle als
 InnoDB-Tabelle realisieren, und dabei die interne Struktur von InnoDB und
 ihre Rückwirkungen auf die Performance im Auge behalten.
 
 InnoDB-Tabellen sind nach Primärschlüssel geordnet.  Das bedeutet erst
-einmal, daß man einen solchen definieren muß, damit 
+einmal, dass man einen solchen definieren muss, damit 
 [keine schlimmen Dinge passieren](http://fromdual.com/disadvantages-of-explicitly-not-using-innodb-primary-keys).
-Wählt man den Primary Key so, daß die Daten
-physikalisch in der Reihenfolge des Schreibens angeordnet werden, muß man
+Wählt man den Primary Key so, dass die Daten
+physikalisch in der Reihenfolge des Schreibens angeordnet werden, muss man
 sich über den 
 [Change Buffer](http://blogs.innodb.com/wp/2010/09/mysql-5-5-innodb-change-buffering/)
 und seine Performanceimplikationen im Klaren sein.
 
-Generell muß man damit rechnen, daß dieselben Daten in InnoDB 2-3 mal mehr
+Generell muss man damit rechnen, dass dieselben Daten in InnoDB 2-3 mal mehr
 Platz auf der Platte und im Speicher belegen als in MyISAM.  Zwar kann man
 auch in 
 [InnoDB Compression](http://dev.mysql.com/doc/innodb-plugin/1.0/en/innodb-compression.html)
@@ -347,13 +347,13 @@ mannigfaltiger Weise, aber am Ende langen sie in einer Datenbank.
 
 Dies war vor geraumer Zeit ein MyISAM, und die MyISAM-Dateien sind nach
 einer Woche wie oben beschrieben gepackt worden.  Nachdem die Load auf dem
-Eventlog so groß geworden ist, daß das System durch Zuziehen der MyISAM
+Eventlog so groß geworden ist, dass das System durch Zuziehen der MyISAM
 Write-Locks auf den heißen Tabellen Performanceprobleme bekam, haben wir die
 heißen Tabellen auf InnoDB umgestellt und konvertieren jetzt nach einer
 Woche in compressed MyISAM.
 
 Problem sind nun eher die laufenden Aggregationen, die schon vor langer Zeit
-dadurch begrenzt wurden, daß jede einzelne Query in MySQL immer nur mit
+dadurch begrenzt wurden, dass jede einzelne Query in MySQL immer nur mit
 einem Core arbeiten kann.  Durch Auslagern der Aggregationen aus der
 Datenbank in Clients und durch geschickte Programmierung der Clients kann
 nun über mehrere Cores und sogar mehrere Maschinen parallel aggregiert
@@ -380,7 +380,7 @@ identische Query auf einem MySQL.  Mit HiveODBC können die Analysten dabei
 ihr bestehendes Tooling weiterverwenden - für sie wird nur das Backend sehr
 viel schneller.
 
-Flume ist ein Framework, daß Logdaten live transformieren, voraggregieren
+Flume ist ein Framework, dass Logdaten live transformieren, voraggregieren
 und in Hadoop/Hive laden kann.
 
 Die Kombination wird die Performance- und Skalierungsprobleme von
