@@ -18,7 +18,7 @@ aliases:
 ![](batwoman_elegy_deluxe.jpg)
 
 Ich glaub es liegt an mir. DC hat die Angewohnheit, sich alle paar
-Jahrzehnte in seiner Geschichtenerzählung zu verrennen und muß dann sein
+Jahrzehnte in seiner Geschichtenerzählung zu verrennen und muss dann sein
 Universum neu starten. Neulich war es mal wieder so weit, und wir bekommen
 nun offenbar einen Haufen Romane, in denen die Ursprungsgeschichte der
 verschiedenen Superhelden mal wieder umgebaut wird und neu erzählt wird.
