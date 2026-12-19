@@ -55,7 +55,7 @@ Spielt man dasselbe Spiel mit einem DB/2 auf Windows, sieht man
 ```
 
 DB/2 macht also auch nur `WriteFile()`-Aufrufe, und behauptet, das sei ACID! 
-Mehr noch, am Blinken der Platten-LED kann man sehen, daß das auch wahrscheinlich der Fall ist.
+Mehr noch, am Blinken der Platten-LED kann man sehen, dass das auch wahrscheinlich der Fall ist.
 
 Was ist also anders?
 Sieht man sich die Sache mit ProcMon an, kann man sehen wie die Dateien in Windows mit dem Aufruf 
@@ -85,7 +85,7 @@ AllocationSize: 0
 
 Das heißt, wie man in der Zeile `Options` sehen kann, `FILE_FLAG_NO_BUFFERING` ist angegeben.
 Das ist schon mal gut, aber wie man sehen kann, sind immer noch `FlushFileBuffer()`-Aufrufe notwendig.
-DB/2 und MS SQL Server dagegen machen das so, daß außerdem noch `FILE_FLAG_WRITE_THROUGH` angegeben wird (und ggf. auch noch `FILE_FLAG_RANDOM_ACCESS`), berichtet uns ProcMon hier.
+DB/2 und MS SQL Server dagegen machen das so, dass außerdem noch `FILE_FLAG_WRITE_THROUGH` angegeben wird (und ggf. auch noch `FILE_FLAG_RANDOM_ACCESS`), berichtet uns ProcMon hier.
 
 Das bedeutet:
 Brächte man InnoDB dazu seine Daten- und Logfiles mit diesen Flags zu öffnen, wären die `FushFileBuffers()`-Aufrufe nicht mehr notwendig (und mit `innodb_flush_log_on_trx_commit = 2` wären sie auch weg). 
@@ -157,4 +157,4 @@ linux:~ # hdparm -W0 /dev/sda
 
 ist Linux dann nicht nur genau so ACID wie Windows, sondern auch vergleichbar langsam. 
 Und man bekommt auch bei einem `innodb_flush_method = fdatasync / O_DIRECT` plötzlich plausible Benchmark-Ergebnisse zurück.
-Das nur mal an die Adresse derjenigen, die glauben, daß `O_DIRECT` nichts bringt (bis letzte Woche auch ich).
+Das nur mal an die Adresse derjenigen, die glauben, dass `O_DIRECT` nichts bringt (bis letzte Woche auch ich).
