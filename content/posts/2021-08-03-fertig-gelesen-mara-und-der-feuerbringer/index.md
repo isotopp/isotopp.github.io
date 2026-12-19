@@ -20,7 +20,7 @@ In der Trilogie um "Mara und der Feuerbringer" nimmt er uns mit in die Geschicht
 *"[Mara und der Feuerbringer](https://www.amazon.de/gp/product/B07RHCGD95), Band 1", Tommy Krappweis*
 
 Mara Lorbeer ist 14, Scheidungskind und lebt bei ihrer esoterisch angehauchten Mutter in München.
-Während der Rückreise von einem Baum-Umwarmungs-Seminar, auf das sie ihre Mutter mitgeschleppt hat, wird sie von einem sprechenden Zweig angesprochen, der ihr mitteilt, daß sie eine germanische Seherin ist, die den Weltuntergang, Ragnarök, verhindern muß.
+Während der Rückreise von einem Baum-Umwarmungs-Seminar, auf das sie ihre Mutter mitgeschleppt hat, wird sie von einem sprechenden Zweig angesprochen, der ihr mitteilt, dass sie eine germanische Seherin ist, die den Weltuntergang, Ragnarök, verhindern muss.
 Im Fortgang der Geschichte freundet sich Mara mit verschiedenen Personen an: dem Professor für germanische Mythologie Reinhold Weissinger, seiner Ex-Frau Stefanie Warnatzsch-Abra, SIegfried dem Drachentöter, dem nordischen Gott.
 Zusammen treten sie gegen Loge, den Feuerbringer, den mysteriösen Dr. Thurisaz, und den Drachen Nidhöggr.
 Über drei Bände entfaltet sich um Mara der Kampf der Guten gegen die Bösen im Reich der nordischen Mythologie, während sich im Weltlichen die Beziehung von Mara zu ihrer Mutter klärt und Mara zugleich lernt, sich selbst besser zu definieren.
