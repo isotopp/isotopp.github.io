@@ -28,7 +28,7 @@ Leider haben diese Netze aber auch alle eine unterschiedliche Schnittstelle der 
 Das fängt schon bei den Adressen an (Datex-P Adressen sehen anders aus als Adressen in einem Ethernet)
 und hört erst wieder bei den grundlegenden Konzepten des jeweiligen Netzwerks auf.
 Wie schön wäre es, würden alle diese Netzwerke zusammenarbeiten können,
-sodaß man Daten auf dieselbe Art und Weise vom Wohnzimmer in den Hobbykeller wie von einem Ende der Welt zum anderen verschicken könnte,
+sodass man Daten auf dieselbe Art und Weise vom Wohnzimmer in den Hobbykeller wie von einem Ende der Welt zum anderen verschicken könnte,
 wenn man die verschiedenen Netzwerke miteinander vernetzen könnte. 
 
 Genau diese Anforderung erfüllen die TCP/IP-Protokolle, die im Internet verwendet werden. 
@@ -96,16 +96,16 @@ IP ist ein verbindungsloses Protokoll, das bedeutet, IP kennt keinen Verbindungs
 Es ist also nicht notwendig, eine IP-Verbindung zu einem Rechner zu "öffnen", 
 bevor man Daten zu diesem Rechner senden kann, sondern es genügt, das IP-Paket einfach abzusenden.
 Bei einem verbindungsorientierten Protokoll wird beim Öffnen einer Verbindung getestet, ob der Zielrechner überhaupt erreichbar ist.
-Ein verbindungsloses Protokoll macht das nicht und kann demnach auch nicht garantieren, daß ein Datenpaket überhaupt beim Empfänger ankommt.
-IP garantiert auch nicht, daß ein von einem einmal abgeschickten Datenpaket nur eine Kopie beim Empfänger ankommt,
+Ein verbindungsloses Protokoll macht das nicht und kann demnach auch nicht garantieren, dass ein Datenpaket überhaupt beim Empfänger ankommt.
+IP garantiert auch nicht, dass ein von einem einmal abgeschickten Datenpaket nur eine Kopie beim Empfänger ankommt,
 oder dass in einer Reihenfolge abgeschickte Datenpakete auch wieder in dieser Reihenfolge empfangen werden.
-Dadurch ist es möglich, daß längere Transfers von einem Rechner zum anderen, die über mehrere Zwischenrechner laufen, 
+Dadurch ist es möglich, dass längere Transfers von einem Rechner zum anderen, die über mehrere Zwischenrechner laufen, 
 beim Ausfall eines dieser Rechner dynamisch neu konfiguriert werden.
 Irgendwann während der Übertragung bricht ein Übertragungsweg zusammen und es wird ein neuer Weg zum Ziel gesucht und benutzt.
 Da der neue Weg zeitlich länger oder kürzer sein kann als der alte, kann man keine allgemein gültigen Aussagen darüber machen,
 in welcher Reihenfolge IP-Pakete beim Empfänger eintreffen.
-Es kann auch sein, daß bei dieser Umschalterei IP-Pakete verloren gehen oder verdoppelt werden.
-Alle diese Unebenheiten auszubügeln überläßt IP anderen, höherliegenden Schichten im Protokollturm.
+Es kann auch sein, dass bei dieser Umschalterei IP-Pakete verloren gehen oder verdoppelt werden.
+Alle diese Unebenheiten auszubügeln überlässt IP anderen, höherliegenden Schichten im Protokollturm.
 
 ![](ippaket.gif)
 
@@ -126,7 +126,7 @@ Um die Zustellung von IP-Paketen zu vereinfachen, unterteilt man die Adresse in 
 Den Netzwerkteil und den Rechnerteil. 
 Ein Router muss, um ein Datenpaket zustellen zu können, nur den Netzwerkteil einer Adresse erkennen.
 Erst im Zielnetzwerk wird der Rechnerteil einer Adresse ausgewertet.
-Um den verschiedenen Anforderungen gerecht zu werden, was die Größe von Netzwerken angeht, unterscheidet man verschiedene Aufteilungen der 32 Adreßbits:
+Um den verschiedenen Anforderungen gerecht zu werden, was die Größe von Netzwerken angeht, unterscheidet man verschiedene Aufteilungen der 32 Adressbits:
 
 - bei Netzwerken der Klasse A ist das erste Bit der IP-Adresse 0. 
  Die folgenden 7 Bit bilden den Netzwerkteil der Adresse und die restlichen 24 Bits bilden den Rechnerteil.
@@ -141,7 +141,7 @@ Um den verschiedenen Anforderungen gerecht zu werden, was die Größe von Netzwe
  Die folgenden 21 Bit stellen den Netzwerkteil der Adresse dar, die restlichen 8 Bit den Rechnerteil.
  Es kann also Millionen von Netzwerken der Klasse C geben, 
  von denen jedes weniger als 256 Rechner beherbergt. 
- Standardmässig bekommt man ein Klasse C Netz, wenn man ein Netzwerk beim NIC anmeldet.
+ Standardmäßig bekommt man ein Klasse C Netz, wenn man ein Netzwerk beim NIC anmeldet.
 - fängt eine Adresse mit den Bits "111" an, so hat sie eine Spezialbedeutung.
  Manchmal werden solche Adressen als Klasse D Adressen bezeichnet. 
 
@@ -164,7 +164,7 @@ Eines der wichtigsten Protokolle der Transportschicht ist TCP.
 
 Die Aufgabe von TCP ist es, die oben geschilderten Defizite von IP zu verbergen.
 Für den TCP-Benutzer soll es nicht mehr sichtbar sein,
-daß die darunterliegenden Protokollschichten Datenpakete versenden, 
+dass die darunterliegenden Protokollschichten Datenpakete versenden, 
 sondern stattdessen soll der Benutzer mit einem Bytestrom wie bei einer normalen Datei arbeiten können.
 TCP garantiert das Ankommen, die Einmaligkeit und die Reihenfolge der Daten.
 Zusätzlich multiplext TCP die Verbindung zwischen zwei Rechnern:
@@ -185,14 +185,14 @@ Da die Länge des Segmentes aus dem IP-Header bekannt ist, können auch Lücken 
 und der Empfänger kann verloren gegangene Segmente neu anfordern.
 
 Beim Öffnen einer TCP-Verbindung werden zwischen beiden Kommunikationspartnern Kontrollinformationen ausgetauscht, 
-die sicherstellen, daß der Endpunkt der Verbindung existiert und Daten annehmen kann.
+die sicherstellen, dass der Endpunkt der Verbindung existiert und Daten annehmen kann.
 Dazu schickt der Sender ein Segment mit der Aufforderung, die Folgenummern zu synchronisieren.
-Der Empfänger weiß jetzt, daß der Sender eine Verbindung öffnen möchte und an welcher Position im Datenstrom der Sender anfangen wird zu zählen.
+Der Empfänger weiß jetzt, dass der Sender eine Verbindung öffnen möchte und an welcher Position im Datenstrom der Sender anfangen wird zu zählen.
 Der Empfänger bestätigt den Empfang der Nachricht und legt seinerseits eine Folgenummer für Übertragungen in Gegenrichtung fest.
 Der Sender bestätigt nun seinerseits den Empfang der Folgenummer von B und beginnt dann mit der Übertragung von Daten.
 Diese Art des Austausches von Kontrollinformation, bei der jede Seite die Aktionen der Gegenseite bestätigen muss,
-ehe sie wirksam werden können, heisst "Dreiweg-Handshake".
-Auch beim Abbau einer Verbindung wird auf diese Weise sichergestellt, daß beide Seiten alle Daten korrekt und vollständig empfangen haben.
+ehe sie wirksam werden können, heißt "Dreiweg-Handshake".
+Auch beim Abbau einer Verbindung wird auf diese Weise sichergestellt, dass beide Seiten alle Daten korrekt und vollständig empfangen haben.
 
 ![](tcppaket.gif)
 
@@ -201,7 +201,7 @@ Bild 4: Aufbau eines Transmission Control Protocol (TCP) Headers.*
 Während der Übertragung kann der Empfänger dem Sender im Feld "Fenstergröße" signalisieren, für wie viele Bytes er noch Pufferkapazität frei hat.
 Der Sender darf nicht mehr Daten senden, als der Empfänger auf diese Weise freigegeben hat, 
 bis er eine weitere Empfangsbestätigung mit einer neu festgelegten Fenstergröße vom Sender erhält. 
-Auf diese Weise kann der Empfänger den Datenfluß vom Sender nach Wunsch dosieren. 
+Auf diese Weise kann der Empfänger den Datenfluss vom Sender nach Wunsch dosieren. 
 Wenn der Empfänger dem Sender eine Fenstergröße von Null Byte signalisiert, muss der Sender den Transfer unterbrechen,
 bis er eine zweite Bestätigung mit einer Fenstergröße ungleich Null bekommt.
 
@@ -245,7 +245,7 @@ Ist eine Mail zu versenden, so baut der sendende Mailer eine TCP/IP-Verbindung d
 Der physikalische Weg zu diesem Rechner muss nicht direkt vorhanden sein, aber das braucht den Absender nicht zu kümmern.
 Die Internet-Schicht des Netzes wird einen Weg zum Zielrechner konstruieren, wenn es einen gibt.
 Für den Mailer sieht es so aus, als hätte er eine direkte, virtuelle Verbindung zum Zielrechner. 
-Kommt eine Verbindung zustande, so meldet sich auf dem Zielrechner ein Hintergrundprozeß, der auf eingehende Nachrichten wartet.
+Kommt eine Verbindung zustande, so meldet sich auf dem Zielrechner ein Hintergrundprozess, der auf eingehende Nachrichten wartet.
 Zwischen den beiden Mailern läuft dann ein SMTP-Dialog ab.
 Da der Dialog aber in reinem ASCII und sogar relativ lesbar ist, 
 kann man ihn bei Kenntnis des SMTP-Protokolls auch als Mensch simulieren.
