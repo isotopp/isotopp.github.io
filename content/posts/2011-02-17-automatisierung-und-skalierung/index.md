@@ -12,7 +12,7 @@ aliases:
   - /2011/02/17/automatisierung-und-skalierung.html
 ---
 Ich hatte im Vorfeld der OSDC 2011 eine interessante Unterhaltung mit Julian
-Hein zum Thema Automatisierung. Er wollte, daß ich einmal erkläre, warum man
+Hein zum Thema Automatisierung. Er wollte, dass ich einmal erkläre, warum man
 das eigentlich tut - und was man da eigentlich tut.
 
 Die Antwort ist ein wenig länger, und weil ich dieses Jahr nicht zur OSDC
@@ -47,7 +47,7 @@ Firmen so anfängt.
 
 Zum Beispiel: 
 
-Jemand muß einen Server zum wiederholten Male installieren, oder schlimmer
+Jemand muss einen Server zum wiederholten Male installieren, oder schlimmer
 noch, einer anderen Person erklären, wie man "bei uns" Server installiert,
 also was unter allen möglichen Wahlmöglichkeiten die Entscheidungen und
 Designideen sind, die "bei uns" getroffen wurden und wieso.
@@ -57,20 +57,20 @@ Installation eines Installservers einher, und so kann man Kisten dann aus
 dem Netz booten, und sie malen sich dann ein Betriebssystem und einen Haufen
 Zusatzsoftware und Konfiguration auf die Platte. Dabei werden dann noch mehr
 Entscheidungen und Überlegungen getroffen, die durch den automatisierten
-Installationsprozeß umgesetzt werden.
+Installationsprozess umgesetzt werden.
 
 Was also wie ein wenig Gescripte aussieht, ist in Wirklichkeit die
 Definition und Realisierung eines Prozesses - genau genommen die
 Formalisierung eines Prozesses "Server aufsetzen" in der Firma. Das Ziel des
 Prozesses ist die Produktion einer neuen Maschine, die einer gewissen
-Spezifikation möglichst gut entsprechen soll. Dabei sind die Prozeßziele die
+Spezifikation möglichst gut entsprechen soll. Dabei sind die Prozessziele die
 möglichst genaue Einhaltung der Spezifikation, und die möglichst schnelle
 Abwicklung des Auftrages. Dabei ist das Wissen eines Experten in
 Programmcode auskristallisiert worden - den Hilfs-Scripten und Anpassungen
 des Installationsservers.
 
-Die weitere Diskussion über den Prozeß findet in Form von Patches zu diesem
-Code ihren Niederschlag - zwar redet man über den Prozeß und wie man ihn
+Die weitere Diskussion über den Prozess findet in Form von Patches zu diesem
+Code ihren Niederschlag - zwar redet man über den Prozess und wie man ihn
 verändern, anpassen oder erweitern will, aber keine dieser Absprachen hat
 eine Auswirkung auf die Durchführungen des Prozesses, bevor der
 entsprechende Patch nicht geschrieben und im
@@ -86,7 +86,7 @@ noch ein Kontrollteil (die Einhaltung der Regeln messen) dazu.
 
 Straßenverkehr
 
-Ein bekannter und von jedem verstandener Prozeß ist zum Beispiel der
+Ein bekannter und von jedem verstandener Prozess ist zum Beispiel der
 öffentliche Straßenverkehr. Dieser hat eine organisatorische Seite -
 Verkehrsregeln, Definition von Verkehrszeichen und so weiter, eine
 personelle Seite - Ausbildung der Verkehrsteilnehmer in der Schule, der
@@ -97,14 +97,14 @@ organisatorischen Teils, die Fahrprüfung ist eine Kontrolle der Ausbildung,
 und der TÜV ist eine Kontrolle der Technik.
 
 Ebenso finden wir diese Teile in kleiner bei unserem
-Server-Installationsprozeß wieder. Wir finden einen organisatorischen Teil,
+Server-Installationsprozess wieder. Wir finden einen organisatorischen Teil,
 also eine Diskussion darüber, was wir mit dem Installserver für ein Problem
 lösen wollen und welche nicht (Abgrenzung und Scope: "Nach der Installation
 des Basissystem wird dieses durch Puppet personalisiert, der Installserver
 soll nur eine allgemeine Basisinstallation durchführen"). Wir finden einen
 Personalteil, meistens in Form von Wikipages mit Dokumentation realisiert,
 und dazu Fortbildungsveranstaltungen für neue Mitarbeiter ("Unser
-Installserver und wie man ihn benutzt und anpaßt"). Und wir finden den
+Installserver und wie man ihn benutzt und anpasst"). Und wir finden den
 technischen Teil, also den Server selber.
 
 Die Kontrollinstanzen sind bei vielen Prozessen weniger stark ausgeprägt als
@@ -122,18 +122,18 @@ gutes und nützliches Monitoring-Werkzeug und wir könnten eine Installation
 unserer Größe ohne die Hilfe von Merlin nicht fahren. Aber im Lichte der
 voranstehenden Diskussion kann man erkennen, wie Merlin zu kurz greift.
 
-Das beginnt schon damit, daß Merlin überhaupt genau gar nichts _managed_. Es
+Das beginnt schon damit, dass Merlin überhaupt genau gar nichts _managed_. Es
 ist ein reines Monitoringwerkzeug, das zwar Graphen liefert, Queries findet
 oder Alarme generiert, aber es _automatisiert_ nichts, genau genommen
 verändert es nichts an einem laufenden System. Es ist ein **Monitor**, aber
 kein **Manager**.
 
 Wollte man die Prozesse in einem großen MySQL Deployment automatisieren,
-dann müßte man sich erst einmal einen Katalog von Tätigkeiten machen, die in
+dann müsste man sich erst einmal einen Katalog von Tätigkeiten machen, die in
 Operations und in Development bei einer Datenbank so anfallen:
 
 Der Operations DBA plant ein Deployment, installiert Datenbanken, prüft und
-verändert Konfigurationen (Configuration Management), muß deswegen Server
+verändert Konfigurationen (Configuration Management), muss deswegen Server
 starten und stoppen, plant und führt Upgrades durch (Change Management),
 überwacht den Betrieb (Monitoring), managed lokale Betriebsstörungen
 (Incidents), findet gemeinsame Ursachen (Problem Management) und
@@ -168,7 +168,7 @@ braucht man 100 Arbeitstage, also etwas weniger als ein halbes Jahr, um das
 Upgrade auszurollen, falls es nicht zu Komplikationen kommt.
 
 Wünschenswert wäre es aber, das Thema binnen eines Monats (also 20
-Arbeitstagen) vom Tisch zu haben - dazu muß man aber Techniken entwickeln,
+Arbeitstagen) vom Tisch zu haben - dazu muss man aber Techniken entwickeln,
 mit denen man 50 Server oder mehr pro Tag geregelt bekommt. Das ist in
 einigen Bereichen der Installation schon von der Plattenleistung und der
 Netzwerkkapazität her problematisch, also redet hier der Operations DBA
@@ -211,11 +211,11 @@ ist alles wie gesagt eine andere Geschichte an einem anderen Lagerfeuer).
 Hätte man das umgesetzt, könnte ich jetzt vermutlich in Merlin die Liste der
 von Oracle releasten MySQL-Versionen auf deren Server sehen, mit grünen
 Haken hinter den Pakete, deren digitale Signatur validiert. Ich würde dann
-Versionen Servergruppen zuweisen und den Prozeß "Rollout" anstoßen. Merlin
+Versionen Servergruppen zuweisen und den Prozess "Rollout" anstoßen. Merlin
 würde das RPM dann in meine lokalen yum Repositories runterladen und das
-Puppet-Rezept dieser Gruppen so anpassen, daß die entsprechenden Server
-aktualisiert oder neu aufgesetzt werden - aber so gestaggered, daß der
-Betrieb davon nicht beeinflußt wird und natürlich auf eine Weise
+Puppet-Rezept dieser Gruppen so anpassen, dass die entsprechenden Server
+aktualisiert oder neu aufgesetzt werden - aber so gestaggered, dass der
+Betrieb davon nicht beeinflusst wird und natürlich auf eine Weise
 koordiniert, die Server vor dem Upgrade aus dem Loadbalancer nimmt, und die
 die Funktionalität und den Erfolg des Upgrades testet und die Caches
 vorglüht, bevor die Kiste in den LB zurück geht.
@@ -229,7 +229,7 @@ die Funktionalität anderer Automatisierungs-Techniken zu duplizieren.
 Stattdessen sollte Best Practice Empfehlungen aussprechen und
 Kompatibilitäten definieren ("Wir unterstützen Puppet und Chef für Systems
 Automation, liefern receipts dafür und integrieren deren Schnittstellen in
-unseren Tools"). Und sie sollte sich bewußt sein, daß Kisten nicht alleine
+unseren Tools"). Und sie sollte sich bewusst sein, dass Kisten nicht alleine
 Laufen, sondern Teil eines Systems sind (mit dem LB reden!) und Zustand
 haben (Caches müssen warm sein!). Und Paranoia ist ein Admintugend
 (Testen!).
@@ -241,7 +241,7 @@ in erster Linie tatsächlich ein organisatisches (Abgrenzung? Integration?
 Kommunikation mit anderen Projekten?) und ein personelles Problem (Akzeptanz
 der Best Practice? Werbung dafür? Schulung? Prüfung?).
 
-Und alles das muß man neben der Technik eben auch mit thematisieren, wenn
-man Wachstum in einer Firma skalieren und kanalisieren will - man muß nicht
+Und alles das muss man neben der Technik eben auch mit thematisieren, wenn
+man Wachstum in einer Firma skalieren und kanalisieren will - man muss nicht
 nur die Technik, sondern auch die Organisation und seine Leute mit
 skalieren.
