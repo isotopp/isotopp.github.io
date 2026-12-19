@@ -29,7 +29,7 @@ aliases:
 ![](img1.jpg)
 
 - Wachstum ist eine Folge von Erfolg
-  - Ich muß mit meinem Erfolg wachsen. Ich kann nicht planen.
+  - Ich muss mit meinem Erfolg wachsen. Ich kann nicht planen.
 - Beispiele:
   - Stark schwankende Dienstenutzung ("Grußkarten")
   - Strukturveränderung in Diensten ("POP3 vs. IMAP", "SSL")
@@ -64,7 +64,7 @@ aliases:
   - Loadbalancer Appliance
   - Linux Virtual Server
   - Applikation verteilt (login, hashes)
-- Schreibrate beeinflußt die Architektur
+- Schreibrate beeinflusst die Architektur
   - Livebetrieb auf Snapshots und Kopien
   - Zentrale Datenhaltung bildet Flaschenhälse
   - Anwendungen verteilbar realisieren 
@@ -98,7 +98,7 @@ aliases:
     - Zentrale Anwendungsinstallation, zentrale Datenhaltung
     - Webanwendungen können im RZ verteilt werden -> Cluster
     - Webanwendungen können dezentral ablaufen -> Applets, Thin Clients
-- Einflußfaktoren:
+- Einflussfaktoren:
   - Netzbandbreite und Latenz vs. zentrale Rechenleistung 
 
 ![](img8.jpg)
@@ -145,7 +145,7 @@ aliases:
         - Dokumentenserver in Corba-Dienst verpacken
         - Details wegabstrahieren
     - Folge:
-        - Performance... läßt Wünsche offen
+        - Performance... lässt Wünsche offen
     - Lösung:
         - NFS, Datenbank liefert Dateinamen
         - Laufender Dialog mit der F&E
@@ -209,13 +209,13 @@ aliases:
 
 ![](img17.jpg)
 
-- "XP": Architektur als Prozeß:
+- "XP": Architektur als Prozess:
 - Tu' nur was notwendig ist. Behalte die Vision im Hinterkopf.
 
   - Kritik: Was ist mit Projektkriterien?
   - Mache kurze, überschaubare Projekte (<3 Monate)
   - Sei bereit, Dinge wegzuwerfen. 
-- Projekt <-> Prozeß
+- Projekt <-> Prozess
 
 # Serviceprozesse
 
@@ -226,7 +226,7 @@ aliases:
 ![](img19.jpg)
 
 - Testballon -> virtueller SLA
-    - Auch wenn es kostenlos ist erwartet der Kunde, daß es funktioniert.
+    - Auch wenn es kostenlos ist erwartet der Kunde, dass es funktioniert.
     - Ausbildung von Supportstrukturen
     - Steigerung der Abhängigkeiten -> Steigerung der Erwartungen
 - "Der User ist produktiv."
@@ -262,6 +262,6 @@ aliases:
 
 - Spannungsfelder
   - Zentral <-> Dezentral
-  - Projekt <-> Prozeß
+  - Projekt <-> Prozess
   - "Jetzt" <-> "Richtig", "Ordentlich"
   - "F&E" <-> "IT" <-> "Support" 
