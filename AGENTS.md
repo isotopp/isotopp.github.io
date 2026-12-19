@@ -36,52 +36,29 @@
 - Global settings live in `config.yaml` (permalinks, menus, taxonomy, pagination, output formats). Home outputs include JSON specifically for search.
 - Authors are enumerated under `params.author`. `head-meta.html` expects `feature-img`, `description`, and `author` front matter values for social meta tags.
 - Goldmark configuration enables `unsafe: true`, so shortcodes/Markdown can emit raw HTML; be cautious when editing Markdown render hooks or adding user-generated content.
+- Goldmark passthrough (`config.yaml`) hands `\[...\]`, `\(...\)` and `$$...$$` to client-side KaTeX unchanged. Single-dollar math is a per-page opt-in (`katex: true`), so currency amounts stay text. After changing math configuration, run `python3 scripts/check-math-passthrough.py` and check the KaTeX test page in a browser.
 
-# JavaScript Dependency Status & Refresh Plan
+# JavaScript Dependencies: Status and Refresh
 
-Last checked on 2026-11-30.
+Last checked 2026-11-30 (`npm outdated` in `themes/hugo-bootstrap-bare/assets`): all direct dependencies current, Bootstrap 5.3.9, Lunr 2.3.9, Mermaid 12.4.0, KaTeX 0.19.1.
 
-Checked from `themes/hugo-bootstrap-bare/assets` with:
-- `npm outdated` to identify direct dependency updates;
-- `yarn install --check-files` to refresh `yarn.lock` and the committed `node_modules` tree after direct dependency spec bumps.
+## Refresh Steps
+For each outdated dependency, inside `themes/hugo-bootstrap-bare/assets`:
+1. Bump the version spec in `package.json`.
+2. Run `yarn install --check-files` and confirm `node_modules/<pkg>/package.json` shows the new version.
+3. Restart any running Hugo server: its watcher ignores `node_modules` and keeps serving the old bundle. Then run `hugo serve -D -E -F` and watch for Sass/JS warnings.
+4. Smoke test in the browser: Lunr search, navbar expansion, Mermaid diagrams (four posts, ten diagrams), KaTeX inline and display math. Run `hugo --minify` once.
+5. Commit `package.json`, `yarn.lock` and the vendored `node_modules` tree; CI runs no package install.
+6. Record breaking changes in the Upstream Notes below, replacing notes that no longer apply.
 
-| Package   | Current | Latest | Needs Update? |
-|-----------|---------|--------|---------------|
-| bootstrap | 5.3.9   | 5.3.9  | No            |
-| lunr      | 2.3.9   | 2.3.9  | No            |
-| mermaid   | 12.4.0  | 12.4.0 | No            |
-| katex     | 0.19.1  | 0.19.1 | No            |
-
-The November refresh upgraded Bootstrap from `5.3.8` to `5.3.9`, KaTeX from `0.19.0` to `0.19.1`, and Mermaid from `12.2.0` to `12.4.0`. Mermaid 12.4 restricts the flowchart subgraph metadata delivered to custom layout loaders to `row`, `column`, `horizontalAlign`, `verticalAlign`, and `algorithm`. The blog uses the bundled layouts and needs no integration change. The Mermaid browser bundle is 5,756,654 bytes (gzip: 1,663,112 bytes). See the [Mermaid 12.4 release notes](https://github.com/mermaid-js/mermaid/releases/tag/mermaid@12.4.0).
-
-The October refresh upgraded KaTeX from `0.18.7` to `0.19.0` and Mermaid from `11.17.2` to `12.2.0`. The maintainer approved Mermaid 12 after browser verification.
-
-KaTeX `0.19.0` changes strict handling: missing character metrics use the `symbolNotInFont` strict diagnostic, and strict callbacks returning `undefined` or `null` now warn. See the [upstream release notes](https://github.com/KaTeX/KaTeX/releases/tag/v0.19.0). The site explicitly uses `strict: "warn"` without a callback, so no integration changes were needed.
-
-Mermaid 12 changes the default layout to ELK and default appearance to `redux-color` / `neo`; the maintainer approved the new appearance. It requires ES2024-compatible browsers (Safari 17.4+) and Node 22.12+, which the CI Node 24 runtime satisfies. The existing `dist/mermaid.min.js` path, global `mermaid`, and `initialize`/`run` calls still work without integration changes. The bundled browser script grew from 3,572,661 to 5,494,801 bytes (gzip: 976,006 to 1,566,718 bytes). See the [Mermaid 12 release notes](https://github.com/mermaid-js/mermaid/releases/tag/mermaid@12.0.0). All ten diagrams across the four Mermaid posts rendered on a fresh preview server without console warnings or errors.
-
-Mermaid still declares KaTeX `^0.18.0`, which the lockfile resolves to `0.18.11`. Upstream marked that version as accidentally published with breaking strict-mode changes. Hugo loads the site's separate KaTeX renderer at `0.19.1`.
-
-The Hugo production build (`hugo --minify`) and browser smoke tests for math, Mermaid SVGs, Bootstrap navbar expansion, and Lunr search passed.
-
-Goldmark passthrough is enabled in `config.yaml` for `\[...\]`, `\(...\)`, and `$$...$$`. It preserves TeX delimiters and content, including matrix row separators, for client-side KaTeX. This fixed the pre-existing loss of backslashes during Markdown rendering; the KaTeX test page now renders three inline and three display formulas. Single-dollar math remains a per-page JavaScript opt-in (`katex: true`), outside the global passthrough delimiters to avoid treating currency text as math. After changing math rendering configuration, run `python3 scripts/check-math-passthrough.py` to verify TeX preservation and ordinary Markdown/currency/code handling, then check the KaTeX test page in a browser.
-
-Restart a running Hugo server after vendored dependency updates: its watcher does not watch `node_modules`, and the existing preview continued serving KaTeX `0.18.7` until a fresh server was used.
-
-Should a new release appear, follow the plan below for each dependency that becomes outdated:
-
-1. **Update version spec** in `themes/hugo-bootstrap-bare/assets/package.json` (e.g. bump `bootstrap` from 5.3.3 → 5.3.x or whatever the new tag is).
-2. **Install dependencies** within `themes/hugo-bootstrap-bare/assets` using `yarn install --check-files` (preferred to keep `yarn.lock` in sync) or `npm install`.
-3. **Verify vendored output**: ensure `themes/hugo-bootstrap-bare/assets/node_modules/...` reflects the new version (e.g. check `package.json` inside each module).
-4. **Rebuild the Hugo asset pipeline** locally via `hugo serve -D -E -F` and watch the console for SASS/JS warnings caused by upstream changes.
-5. **Smoke test search + bootstrap + mermaid + katex components** in the running site (Lunr index fetch, navbar, modals, Mermaid diagrams, KaTeX inline/display math, etc.).
-6. **Commit** the updated `package.json`, `yarn.lock`, and the vendored `node_modules` subtree so GitHub Pages (which does not run npm install) continues to have the bundles available.
-
-Document any breaking changes from upstream in `AGENTS.md` for the next maintainer.
+## Upstream Notes
+- Mermaid 12 (maintainer-approved): default layout ELK, default look `redux-color` / `neo`; needs ES2024 browsers (Safari 17.4+). The browser bundle is about 5.8 MB (1.7 MB gzip). The integration (`dist/mermaid.min.js`, global `mermaid`, `initialize`/`run`) is unchanged.
+- Mermaid declares KaTeX `^0.18.0`; the lockfile resolves it to `0.18.11`, which upstream marked as a broken release. This copy is Mermaid-internal; the site's math renderer loads its own KaTeX `0.19.1`.
+- KaTeX 0.19 tightened strict mode. The site sets `strict: "warn"` without a callback and needs no change.
 
 ## Known CI Warnings
-- GitHub Actions run `26892040576` for commit `c8b018e60bb81cacb530230f84566d23408ea84d` succeeded. The visible deprecation warning was emitted by `actions/deploy-pages@v5` under Node (`DEP0040`, deprecated `punycode` module), not by Hugo or site code. Recheck after future `actions/deploy-pages` releases.
-- Running Yarn v1 locally under Node 24 may print `DEP0169` about `url.parse()`. This is from Yarn v1 itself and does not affect the static Hugo build, which does not run Yarn in CI.
+- `DEP0040` (`punycode`) in GitHub Actions comes from `actions/deploy-pages@v5`, not from Hugo or site code (seen in run `26892040576`). Recheck after `deploy-pages` releases.
+- Local Yarn v1 under Node 24 prints `DEP0169` (`url.parse()`); harmless, CI does not run Yarn.
 
 ## Quick Start for Future Agents
 1. Run `hugo serve -D -E -F` at the repo root for live previews; rebuild with `hugo` before pushing if you want to sanity-check the static output locally.
