@@ -69,7 +69,7 @@ Nach einer Weile wird (2) wieder auf Prozess 1 zurück geschaltet.
 Die Ausführung von Prozess 1 erscheint lückenlos, erfolgt aber in zeitlich nicht zusammenhängenden Intervallen.
 
 Wenn ein Unix-Prozess eine Systemfunktion aufruft (und noch bei ein paar anderen Gelegenheiten),
-verläßt der betreffende Prozess seinen Userkontext und betritt den privilegierten Betriebsystemkern,
+verlässt der betreffende Prozess seinen Userkontext und betritt den privilegierten Betriebsystemkern,
 den Kernel.
 Dort wird die aufgerufene Systemfunktion ausgeführt, und danach landet jede dieser Funktionen im Scheduler.
 Der Scheduler entscheidet dann, welcher Prozess als Nächstes dran kommt, 
