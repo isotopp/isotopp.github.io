@@ -16,7 +16,7 @@ aliases:
 
 Dabei wecken sie aus Unwissenheit, Gier und Mordlust ein zwei Milliarden altes Überbleibsel einer inzwischen verstorbenen Karadashev III Zivilisation auf. Und es keimt noch, und baut… Dinge um, um seinen uralten, programmierten Zweck zu verfolgen.
 
-Leviathan Wakes ist inzwischen auch eine Fernsehserie. Buch und Serie zeichnen den Konflikt zwischen der Erde und ihren unterschiedlich weit entwickelten Kolonien auf dem Mars und im Asteroidengürtel nach - ein fragiles Gleichgewicht, daß durch die Ankunft von … etwas durcheinander geworfen wird. 
+Leviathan Wakes ist inzwischen auch eine Fernsehserie. Buch und Serie zeichnen den Konflikt zwischen der Erde und ihren unterschiedlich weit entwickelten Kolonien auf dem Mars und im Asteroidengürtel nach - ein fragiles Gleichgewicht, dass durch die Ankunft von … etwas durcheinander geworfen wird. 
 
 Das Buch zeichnet die Geschichte von Kapitän Jim "Mary Sue" Holden und seiner Restcrew und die Erlebnisse von Miller, einem plattfüßigen Cop, der bei weitem nicht so abgebrüht ist wie er sich selber sieht nach, die beide in das Erwachen von … Etwas und eine interplanetare Intrige verstrickt werden.
 
