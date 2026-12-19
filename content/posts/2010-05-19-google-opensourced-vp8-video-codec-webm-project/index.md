@@ -56,7 +56,7 @@ H.264 ist kritisch zu sehen, weil
 [MPEG LA](http://yro.slashdot.org/story/10/05/02/1114235/The-MPEG-LAs-Lock-On-Culture),
 die MPEG Licensing Authority, Anteile an Umsätzen haben will, die mit H.264
 codierten Videos gemacht werden - selbst sogenannte Profikameras kommen nur
-mit einer Consumer H.264 Encoder-Lizenz. MPEG LA behauptet auch, daß es
+mit einer Consumer H.264 Encoder-Lizenz. MPEG LA behauptet auch, dass es
 generell unmöglich ist, einen legalen Video-Codec zu produzieren ohne
 Patente von MPEG LA zu lizensieren. Mit Google und Googles Anwälten hinter
 VP8 wird das sicher eine interessante Auseinandersetzung.
