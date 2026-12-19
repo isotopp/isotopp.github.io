@@ -11,7 +11,7 @@ tags:
 title: Service Discovery mit Zookeeper
 ---
 
-Ein anpaßbares Pattern für Service Discovery, hier am Beispiel MySQL – aber es kann im Grunde für jede andere Flotte von Servern verwendet werden. Ein Dienst veröffentlicht seine Bereitschaft in Zookeeper. Ein lokaler Agent beobachtet diesen Zustand und materialisiert daraus eine Datei. Anwendungen lesen die Datei und müssen Zookeeper weder kennen noch erreichen können; sie arbeiten mit der Datei und müssen diese bei Änderungen neu lesen.
+Ein anpassbares Pattern für Service Discovery, hier am Beispiel MySQL – aber es kann im Grunde für jede andere Flotte von Servern verwendet werden. Ein Dienst veröffentlicht seine Bereitschaft in Zookeeper. Ein lokaler Agent beobachtet diesen Zustand und materialisiert daraus eine Datei. Anwendungen lesen die Datei und müssen Zookeeper weder kennen noch erreichen können; sie arbeiten mit der Datei und müssen diese bei Änderungen neu lesen.
 
 Das Pattern stammt aus dem Betrieb großer MySQL-Installationen bei Booking.com. Es funktioniert genauso für andere Datenbanken, Caches, Message-Broker oder beliebige Pools gleichartiger Dienste.
 
@@ -47,7 +47,7 @@ flowchart TD
 
 Auf diese Weise gingen die Writes nur einmal pro entferntem Rechenzentrum über eine Long-Distance-Verbindung. Der dortige Intermediate Primary verteilte sie lokal weiter. Die Zahl der Leaf Replicas vergrößerte daher nicht die Zahl der WAN-Verbindungen.
 
-Anwendungen schrieben auf den Primary und lasen von lokalen Leaf Replicas. Nicht jede Replica war dafür jederzeit geeignet. Eine Produktions-Replika mußte unter anderem erreichbar sein, laufende Replikation und akzeptablen Replikationsverzug haben und durfte sich nicht in Wartung befinden.
+Anwendungen schrieben auf den Primary und lasen von lokalen Leaf Replicas. Nicht jede Replica war dafür jederzeit geeignet. Eine Produktions-Replika musste unter anderem erreichbar sein, laufende Replikation und akzeptablen Replikationsverzug haben und durfte sich nicht in Wartung befinden.
 
 Die Menge geeigneter Server war dynamisch. Neue Maschinen kamen hinzu, alte wurden entfernt, Replikas fielen zurück oder wurden aus einem Pool genommen. Die Clients brauchten also nicht die Liste aller MySQL-Server, sondern die Liste der jetzt für ihren Zweck geeigneten lokalen Endpoints.
 
@@ -57,7 +57,7 @@ Eine ausführlichere Beschreibung der MySQL-Topologie steht in [That's a lot of 
 
 Die Discovery durchlief drei Generationen: einen Layer-2-Load-Balancer, DNS und schließlich Zookeeper. Diese Alternativen waren bereits Teil einer [System-Design-Frage zu MySQL bei Booking.com]({{< relref "2021-09-27-mysql-booking-2010-a-hiring-interview-question.md" >}}). Hier geht es um die dort nur angerissene Zookeeper-Variante.
 
-## Layer 2 paßte nicht mehr zum Netz
+## Layer 2 passte nicht mehr zum Netz
 
 Der erste Load-Balancer arbeitete auf Layer 2. Das war brauchbar, solange das Netz die dafür benötigten gemeinsamen Broadcast-Domains bereitstellte.
 
@@ -71,7 +71,7 @@ DNS beseitigte die Abhängigkeit von einer gemeinsamen L2-Domain, brachte aber e
 - Resolver und Anwendungen cachen mit unterschiedlichen Regeln.
 - Manche Clients lösen einen Namen nur beim Start oder beim Aufbau eines Connection Pools auf.
 - Positive und negative Caches reagieren unterschiedlich auf Änderungen.
-- Das schnelle und verläßliche Entfernen eines ungeeigneten Servers ist schwer.
+- Das schnelle und verlässliche Entfernen eines ungeeigneten Servers ist schwer.
 
 Auch DNS konvergiert schließlich. Zeitpunkt und Zwischenzustände lassen sich bei schnell veränderlichen Server-Pools jedoch schlecht kontrollieren.
 
@@ -88,9 +88,9 @@ Znodes können persistent oder ephemeral sein:
 
 Eine Session ist nicht dasselbe wie eine einzelne TCP-Verbindung. Ein Client kann die Verbindung zu einem Mitglied des Zookeeper-Ensembles verlieren und sich mit einem anderen verbinden, ohne seine Session zu verlieren. Während einer kurzen Unterbrechung bleiben seine ephemeren Znodes daher bestehen.
 
-Erst wenn der Client nicht innerhalb des ausgehandelten Session-Timeouts zurückkehrt, läuft die Session ab. Zookeeper entfernt dann deren ephemere Znodes. Kommt der Client später zurück, beginnt er eine neue Session und muß seine ephemeren Znodes neu anlegen.
+Erst wenn der Client nicht innerhalb des ausgehandelten Session-Timeouts zurückkehrt, läuft die Session ab. Zookeeper entfernt dann deren ephemere Znodes. Kommt der Client später zurück, beginnt er eine neue Session und muss seine ephemeren Znodes neu anlegen.
 
-Ein Client kann außerdem Watches auf Znodes setzen. Ein Watch ist eine einmalige Benachrichtigung darüber, daß sich der beobachtete Zustand geändert haben könnte. Danach muß der Client den Watch erneut installieren. Die Benachrichtigung ist kein vollständiger Diff und keine dauerhaft gespeicherte Event-History, sondern nur eine Mitteiling, daß sich die Dinge geändert haben und die Znodes unter dem Watch neu gelesen werden müssen. Mehrere Änderungen können zu einer einzigen relevanten Benachrichtigung zusammenfallen ("Debouncing").
+Ein Client kann außerdem Watches auf Znodes setzen. Ein Watch ist eine einmalige Benachrichtigung darüber, dass sich der beobachtete Zustand geändert haben könnte. Danach muss der Client den Watch erneut installieren. Die Benachrichtigung ist kein vollständiger Diff und keine dauerhaft gespeicherte Event-History, sondern nur eine Mitteiling, dass sich die Dinge geändert haben und die Znodes unter dem Watch neu gelesen werden müssen. Mehrere Änderungen können zu einer einzigen relevanten Benachrichtigung zusammenfallen ("Debouncing").
 
 Diese vier Eigenschaften ergeben zusammen das Discovery-Primitive:
 
@@ -130,7 +130,7 @@ Ein ephemerer Knoten ist dabei ein Healthcheck-Resultat, aber keine Garantie. Er
 
 Ein abgestürzter Server bleibt daher bis zum Ablauf der Session sichtbar. Ein
 hängender Healthchecker kann einen ungeeigneten Server weiterhin
-veröffentlichen. Der Client muß Verbindungsfehler trotz Service Discovery
+veröffentlichen. Der Client muss Verbindungsfehler trotz Service Discovery
 behandeln können.
 
 # Watches sind keine Events
@@ -161,7 +161,7 @@ Pool. Wird währenddessen wieder eine Änderung signalisiert, beginnt er den
 Vorgang noch einmal. Nach einem Verbindungsabbruch macht er ebenfalls einen
 vollständigen Rescan.
 
-Verpaßte Zwischenzustände sind bedeutungslos. Es muß nur irgendwann wieder
+Verpasste Zwischenzustände sind bedeutungslos. Es muss nur irgendwann wieder
 eine vollständige Reconciliation stattfinden. Das System garantiert Eventual
 Convergence, nicht die Beobachtung jedes Updates.
 
@@ -183,7 +183,7 @@ alle Clients zu verteilen.
 
 Der Agent wartet nach einer Invalidierung eine zufällige Zeit bis zu einem
 konfigurierten Maximum. Weitere Änderungen in dieser Zeit werden
-zusammengefaßt. Nach dem Ende des Änderungsbursts erzeugt der Agent eine neue
+zusammengefasst. Nach dem Ende des Änderungsbursts erzeugt der Agent eine neue
 vollständige Sicht.
 
 Das hat zwei erwünschte Effekte:
@@ -207,10 +207,10 @@ Der Agent schreibt für den Pool eine einfache Datei:
 ```
 
 Das Format ist nicht wesentlich. Es kann Text, JSON oder ein Format für eine
-bestimmte Clientbibliothek sein. Wesentlich ist, daß die Datei eine vollständige
+bestimmte Clientbibliothek sein. Wesentlich ist, dass die Datei eine vollständige
 materialisierte Sicht darstellt.
 
-Die Anwendung muß dadurch keine Zookeeper-Bibliothek enthalten. Sie braucht
+Die Anwendung muss dadurch keine Zookeeper-Bibliothek enthalten. Sie braucht
 keine Sessions zu verwalten, keine Watches neu zu installieren und keine
 Reconnects zu implementieren. Beim Aufbau einer Verbindung liest sie die
 lokale Datei, wählt einen passenden (zufälligen!) Endpoint und verbindet sich direkt.
@@ -274,7 +274,7 @@ der Aktualität:
 | Last          | Read bei Reconciliation            | beliebig viele lokale Reads              |
 | Aufgabe       | Control Plane                      | materialisierte Data-Plane-Konfiguration |
 
-Die Datei garantiert während eines Ausfalls nicht, daß jeder gelistete Server
+Die Datei garantiert während eines Ausfalls nicht, dass jeder gelistete Server
 noch erreichbar ist. Sie garantiert eine vollständige letzte Auswahl. Der
 Client probiert beim Verbindungsfehler einen anderen Endpoint. Aus einem
 Ausfall der Control Plane wird dadurch Staleness statt eines unmittelbaren
@@ -294,7 +294,7 @@ Das System gibt drei nützliche Garantien:
 - Nach der Rückkehr der Control Plane konvergiert der Agent gegen den aktuellen
   Pool.
 
-Es gibt bewußt keine Garantie für Folgendes:
+Es gibt bewusst keine Garantie für Folgendes:
 
 - Der Consumer sieht jeden Zwischenzustand.
 - Die lokale Datei ist während eines Ausfalls aktuell.
@@ -302,14 +302,14 @@ Es gibt bewußt keine Garantie für Folgendes:
 - Alle Consumers wechseln gleichzeitig auf denselben neuen Zustand.
 
 Diese Einschränkungen sind keine Fehler im Design. Sie sind die Folge einer
-bewußten Entscheidung: Service Discovery muß für diesen Anwendungsfall schnell
-und betriebssicher konvergieren, aber sie muß kein synchrones Protokoll im
+bewussten Entscheidung: Service Discovery muss für diesen Anwendungsfall schnell
+und betriebssicher konvergieren, aber sie muss kein synchrones Protokoll im
 Request-Pfad sein.
 
 # Das allgemeine Pattern
 
 MySQL war der konkrete Anwendungsfall, ist aber keine Voraussetzung. Das
-Pattern paßt, wenn folgende Bedingungen gelten:
+Pattern passt, wenn folgende Bedingungen gelten:
 
 - Es gibt dynamische Pools gleichartiger Endpoints.
 - Ein lokaler Agent kann den zentralen Zustand beobachten.
@@ -320,10 +320,10 @@ Pattern paßt, wenn folgende Bedingungen gelten:
 
 Eine ausführbare Python-Demonstration steht im Repository
 [zkdemo](https://github.com/isotopp/zkdemo). Sie registriert ephemere Server,
-beobachtet Pool-Änderungen, faßt Änderungsbursts zusammen und ersetzt die
+beobachtet Pool-Änderungen, fasst Änderungsbursts zusammen und ersetzt die
 lokale Endpoint-Datei atomar.
 
-Ich behaupte nicht, daß eine Datei moderner als DNS oder ein Load-Balancer
+Ich behaupte nicht, dass eine Datei moderner als DNS oder ein Load-Balancer
 wäre. Aber wir sehen hier eine saubere Trennung: Zookeeper entscheidet konsistent
 über Membership. Der Agent materialisiert diese Entscheidung lokal. Die
 Anwendung arbeitet mit dem letzten vollständigen Ergebnis weiter, auch wenn
