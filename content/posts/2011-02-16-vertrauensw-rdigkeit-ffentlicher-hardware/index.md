@@ -24,7 +24,7 @@ aliases:
 
 Vor vielen Jahren stand in der Hauptpost in Kiel wie in vielen anderen
 Postfilialen ein öffentliches BTX Terminal. Solche Geräte wurden zu dieser
-Zeit dadurch realisiert, daß man ein Standard CEPT-Terminal mit einem
+Zeit dadurch realisiert, dass man ein Standard CEPT-Terminal mit einem
 [DBT-03](http://de.wikipedia.org/wiki/Datei:Modem_DBT-03.jpg) in ein Gehäuse
 geschwartet hat und mit einer robusten Tastatur versehen hat.
 
@@ -36,15 +36,15 @@ bezahlen zu müssen (Und ihr fragt Euch noch, was Euch erwartet, wenn die
 Netzwerkneutralität kippt?).
 
 Wenn man sich also in das BTX System mit der Teilnehmerkennung und dem
-Paßwort eines öffentlichen Terminals einloggen könnte, dann war das schon
+Passwort eines öffentlichen Terminals einloggen könnte, dann war das schon
 sehr attraktiv, damals.
 
 Der Schwachpunkt an der Angelegenheit war damals das DBT-03.
 
 Für die Post war das DBT-03 sehr attraktiv, weil es als spezielles BTX-Modem
-die Teilnehmerkennung und das Paßwort in der Hardware eingebaut hatte und
+die Teilnehmerkennung und das Passwort in der Hardware eingebaut hatte und
 man so an einem öffentlichen Terminal beim Verbindungsaufbau keinen Login
-durchführen mußte. Für den Hacker war das DBT-03 attraktiv, weil das DBT-03
+durchführen musste. Für den Hacker war das DBT-03 attraktiv, weil das DBT-03
 ist ein Ultrabillig-Modem gewesen ist, das für alles zu dumm war.
 
 Normale Modems heben beim Verbindungsaufbau ab und lauschen nach einem
@@ -53,29 +53,29 @@ Freizeichen. Nicht so das DBT-03. Das gebt ab und wählt los.
 Wenn man sich also nach der Schule um Punkt 15:00 am Terminal einfindet und
 dann "Verbindungsaufbau" am Terminal drückt, dann legt das DBT-03 auf,
 wartet und hebt wieder ab, um dann loszuwählen. Es wählt dabei von einem
-Telefonanschluß los, dessen Rufndummer wie damals üblich mit seiner
+Telefonanschluss los, dessen Rufndummer wie damals üblich mit seiner
 BTX-Teilnehmerkennung identisch war. Ruft nun also ganz zufällig jemand
 genau um 15:00 auf dieser Rufnummer an, dann hebt das DBT-03 ab, hört nicht
 auf ein Freizeichen, und wählt los - dadurch wird die angenommene Verbindung
 aber nicht mehr getrennt.
 
 Dann pfeift das DBT-03 seinen Carrier und bekommt die Gegenseite ans Rohr,
-von der es glaubt, daß es die BTX Leitzentrale in Ulm sei. Die Gegenseite
+von der es glaubt, dass es die BTX Leitzentrale in Ulm sei. Die Gegenseite
 sendet also eine BTX Startseite mit einem Usernamen-Feld, und das DBT-03
 sendet brav seine Hardware-Teilnehmerkennung. Die Gegenseite pfeift ein
-Paßwortfeld, und das DBT-03 sendet brav sein Paßwort. Die Gegenseite legt
+Passwortfeld, und das DBT-03 sendet brav sein Passwort. Die Gegenseite legt
 auf.
 
 Wenige Stunden später sind circa zwei Dutzend öffentliche BTX-Terminals
 Hauptpost Kiel simultan in Ulm eingeloggt.
 
-Natürlich fällt so etwas auf, und man reagiert darauf, indem man das Paßwort
+Natürlich fällt so etwas auf, und man reagiert darauf, indem man das Passwort
 des Zugangs ändert, d.h. die Modemhardware austauscht. Das behebt natürlich
 nicht die Quelle des Angriffes - am nächsten Nachmittag steht also wieder
 ein pickeliger Schülertypie im Parka am Gerät und drückt die "Trennen"- und
 dann die "Verbindung aufbauen"-Taste und wenige Stunden später...
 
-Nunja. Irgendwann mußte man am ÖBTX halt mit einer Telefonkarte bezahlen
+Nunja. Irgendwann musste man am ÖBTX halt mit einer Telefonkarte bezahlen
 statt den Dienst kostenlos nutzen zu können. Wie schade. Aber da gab es dann
 auch schon USENET und Interessen verschoben sich.
 
