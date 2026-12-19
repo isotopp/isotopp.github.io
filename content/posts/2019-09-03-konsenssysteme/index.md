@@ -30,7 +30,7 @@ Konsenssystemen, die funktionieren: Zookeeper, etcd und consul.
 Es handelt sich um verteile Datenspeicher, die im CAP-Dreieck
 Consistency über Availability präferieren.
 
-Das heißt, daß sie lieber keine Antwort geben statt eine falsche
+Das heißt, dass sie lieber keine Antwort geben statt eine falsche
 Antwort zu geben.
 
 Sie sind also oft offline.
@@ -46,7 +46,7 @@ Ensembles man redet, jeder Read liefert dasselbe Ergebnis, jeder
 bestätigte Write ist überall sichtbar und jedes Lock ist global
 da.
 
-Das heißt aber auch, daß jeder State Change (Write, Locks)
+Das heißt aber auch, dass jeder State Change (Write, Locks)
 global verhandelt wird. Das ist nicht schnell. Minimale Latenz
 ist 2 RTT.
 
@@ -61,7 +61,7 @@ koordinierende Einheit hat
 
 Das SRE Buch von Google hat mindestens zwei Kapitel über
 Probleme beim Betrieb von Chubby (Zookeeper) oder vergleichbaren
-Systemen. In einem reden sie darüber, daß sie Mindest-Downtimes
+Systemen. In einem reden sie darüber, dass sie Mindest-Downtimes
 für ihren zentralen Chubby fahren: Der Dienst ist mindestens n
 Minuten pro Monat unangekündigt offline, damit Dependencies auf
 den Dienst sichtbar werden und Dienste Strategien entwickeln und
@@ -79,8 +79,8 @@ leider auch das Beste.
 Zookeeper arbeitet mit statischen Verbindungen in das Ensemble.
 
 Eine Session hat man, wenn man mindestens eine Verbindung in das
-Ensemble hat. Das impliziert, daß man mehr als eine haben kann,
-etwa eine zu jedem Ensemblemitglied und daß es egal ist, was man
+Ensemble hat. Das impliziert, dass man mehr als eine haben kann,
+etwa eine zu jedem Ensemblemitglied und dass es egal ist, was man
 auf welcher Verbindung macht - es ist alles gleichwertig und
 konsistent.
 
@@ -89,8 +89,8 @@ bei der jeder Knoten in einer Verzeichnishierarchie gleichzeitig
 File und Directory ist. Im File kann man Daten speichern, aber
 das ist beinahe unwichtig.
 
-Der Punkt ist mehr, daß man Knoten (Znodes) als persistent oder
-ephemeral kennzeichen kann, und daß ephemeral nodes automatisch
+Der Punkt ist mehr, dass man Knoten (Znodes) als persistent oder
+ephemeral kennzeichen kann, und dass ephemeral nodes automatisch
 verschwinden, wenn die  Session des Owners endet.
 
 Verlierst Du also Deine letzte Verbindung zum Ensemble,
@@ -111,7 +111,7 @@ Eine konkrete Anwendung dieses Prinzips mit Watches, Eventual Convergence und
 lokal materialisierten Endpoint-Dateien beschreibt
 [Service Discovery mit Zookeeper]({{< relref "2026-08-19-service-discovery-mit-zookeeper.md" >}}).
 
-Zookeeper hat atomare Operationen, sodaß man Znodes automatisch
+Zookeeper hat atomare Operationen, sodass man Znodes automatisch
 verschieben oder sonstwie übernehmen kann. Daraus kann man
 globale Locks, exactly-once Work Queues und andere Dinge bauen,
 die in einem Cluster notwendig sind.
@@ -150,11 +150,11 @@ consul) oder es ist nicht funktionierend, modern oder verteilt.
 
 Ja, Openstack, tut mir leid.
 
-Anway, als Dev, der mit einem Zk, etcd oder consul redet, muß
+Anway, als Dev, der mit einem Zk, etcd oder consul redet, muss
 man sich ein paar Gedanken machen.
 
 Erstens: Was mach ich, wenn das Ding mal offline ist. Denn es
-ist so designed, daß es offline sein muß, wann immer "was ist".
+ist so designed, dass es offline sein muss, wann immer "was ist".
 
 In verteilten Systemen haben wir in der Regel eine Data Plane
 (da wo die Arbeit gemacht wird, auf dem Mitglieds-Hosts) und
@@ -185,7 +185,7 @@ einmal den Tatbestand in der Neutron Datenbank hat, den der Rest
 von Openstack glaubt, und dann den Tatbestand im etcd des
 kommerziellen SDN Produktes, den das SDN glaubt.
 
-Und wenn Du glaubst, daß die beiden deckungsgleich sind, dann
+Und wenn Du glaubst, dass die beiden deckungsgleich sind, dann
 hab ich ein schönes Ufergrundstück in Florida für Dich - oder
 anders gesagt: Der Mann mit zwei Uhren weiß nie wie spät es ist.
 
@@ -215,7 +215,7 @@ Und damit ist hoffentlich auch klar, warum Konsenssysteme als
 
 Wir benutzen sie trotzdem, aber aus ganz anderen Gründen. Als
 Grundbaustein funktionierender verteilter Systeme
-("Wahrheitsfindung unter erschwerten Bedingungen"). Dazu muß man
+("Wahrheitsfindung unter erschwerten Bedingungen"). Dazu muss man
 mitunter Daten speichern und verändern.
 
 Aber das in den Fokus zu stellen verfehlt den Zweck, zu dem wir
