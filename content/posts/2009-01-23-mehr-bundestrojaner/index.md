@@ -24,7 +24,7 @@ weiß der Heise Newsticker. Was genau sollen wir darunter verstehen?
 
 Und diese Dinge rechnet das BKA gar nicht falsch der sogenannten OK zu.
 
-In der Praxis heißt das aber nur, daß das BKA einen Bot-Krieg gegen die 
+In der Praxis heißt das aber nur, dass das BKA einen Bot-Krieg gegen die 
 [Autoren von Schadsoftware](http://philosecurity.org/2009/01/12/interview-with-an-adware-author)
 vom Zaun brechen will und diesen am Liebsten auf den Rechnern der
 betroffenen Windows-Benutzer auskämpfen möchte. Das hilft diesen Leuten
