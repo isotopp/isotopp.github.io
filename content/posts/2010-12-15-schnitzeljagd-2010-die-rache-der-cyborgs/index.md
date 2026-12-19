@@ -40,13 +40,13 @@ Ergebnis: [Lösung und Quellenangabe](http://www.authorstream.com/Presentation/G
 Ist recht. Nächstes Mal denken wir gar nicht und suchen nur noch.
 
 4. Im Safe Fotos von Gebäuden, betriebsbedingt Hotels nahe Wahrzeichen.
-Frage: Welche Städte? Antwort: Google Goggles. Ich sagte ja schon, daß wir
+Frage: Welche Städte? Antwort: Google Goggles. Ich sagte ja schon, dass wir
 Smartphones haben.
 
 Ergebnis 1: Das Konzept Schnitzeljagd degeneriert in der Nähe von permanent
 verfügbarem Online zu 'Teste Dein Google-Fu'.
 
-Ergebnis 2: Serialisierung der Schnitzeljagd (Frage n-1 muß gelöst werden,
+Ergebnis 2: Serialisierung der Schnitzeljagd (Frage n-1 muss gelöst werden,
 damit man die Frage n erhält) war schon vor dem Internet ein doofes und
 langweiliges Konzept. Mit 15 Minuten Lockout da drin generiert es bloß
 sinnlosen Frust.
