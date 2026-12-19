@@ -13,7 +13,7 @@ aliases:
   - /2024/06/22/no-llm-for-you-come-back-one-year.html
 ---
 
-Es war Samstag, ich las die Nachrichten und ich mußte dazu was im Fedi sagen.
+Es war Samstag, ich las die Nachrichten und ich musste dazu was im Fedi sagen.
 Hier ist der Aufschrieb davon:
 
 [No Soup for you!](https://www.youtube.com/watch?v=RqlQYBcsq54) ist, was Apple der EU sagt:
@@ -114,7 +114,7 @@ Aber natürlich ist es billig, da noch einmal FOMO gegenüber Kunden in Europa z
 # Warum die Hardware und warum so viel Speicher?
 
 Die lineare Algebra in Computerspielen und die Mathematik in LLMs sind zum Großteil Matrix-Multiplikationen.
-Daher werden Grafikkarten, superschnelle Matrix-Multiplizierer, vielfach für LLMs "mißbraucht".
+Daher werden Grafikkarten, superschnelle Matrix-Multiplizierer, vielfach für LLMs "missbraucht".
 Sie implementieren die benötigte Operation sehr flink, in Hardware und parallel ausführbar.
 
 [![2024/06/apple-03.jpg](apple-03.jpg)](https://www.youtube.com/watch?v=-P28LKWTzrI)
@@ -128,7 +128,7 @@ Zur Geschichte und dem Aufbau von Grafikkarten habe ich vor sieben Jahren einen 
 [d = a*b+c at scale]({{< relref "2017-11-25-d-abc-at-scale.md" >}}),
 der die Entwicklung von Grafik-Hardware in den 20 Jahren vor 2017 beschreibt, 
 weil ich beruflich Anlass hatte, das herauszufinden. 
-Es ist ein Link-Artikel, ihr müßt die blauen Dinger auch anklicken.
+Es ist ein Link-Artikel, ihr müsst die blauen Dinger auch anklicken.
 
 Wikipedia erklärt 
 [Matrix-Multiplikation als superlange Summe von Produkten](https://de.wikipedia.org/wiki/Matrizenmultiplikation#Beispiel).
@@ -229,7 +229,7 @@ Hier werden
 verwendet. Je nach Anwendungsfall kann das vorteilhaft sein.
 
 Ist es schlimm, ein LLM mit weniger Auflösung zu trainieren oder zu benutzen?
-Artikel über "Quantisierung" von LLMs diskutieren das, und auch *wann* im Herstellungsprozeß das Modell eingekürzt wird.
+Artikel über "Quantisierung" von LLMs diskutieren das, und auch *wann* im Herstellungsprozess das Modell eingekürzt wird.
 
 - [What is Quantization in LLM](https://medium.com/@techresearchspace/what-is-quantization-in-llm-01ba61968a51) 
   diskutiert ganz allgemein was Quantisierung bei LLMs ist – also mit welchen Zahlen beim Training gerechnet wird 
@@ -303,17 +303,17 @@ Stellt sich raus, auch der Rest der Welt bekommt zunächst einmal keine Apple In
 
 # Nicht Nvidia, sondern Google
 
-Sierk Bornemann weist mich darauf hin, daß Apple in der Tat nicht sehr an Nvidia interessiert ist,
+Sierk Bornemann weist mich darauf hin, dass Apple in der Tat nicht sehr an Nvidia interessiert ist,
 aber augenscheinlich sehr eng mit Google verbandelt ist:
 
 - Business Insider: [Apple's new AI is made in Google data centers](https://www.businessinsider.com/apple-ai-google-data-centers-2024-6?international=true&r=US&IR=T).
-  Der Artikel behauptet, daß Apple Google's Rechenzentrum-Hardware und TPUs nutzt, um Modelle zu trainieren.
+  Der Artikel behauptet, dass Apple Google's Rechenzentrum-Hardware und TPUs nutzt, um Modelle zu trainieren.
   Dabei scheint der Konsum von TPU-Kapazität Google vor einige technische Probleme gestellt zu haben.
 - Ein [Tweet](https://x.com/WholeMarsBlog/status/1800317499222921235) benennt dabei das "axlearn" Framework,
   und zitiert dabei [Apple's eigene Dokumentation](https://machinelearning.apple.com/research/introducing-apple-foundation-models).
 - Und [axlearn](https://github.com/apple/axlearn/blob/main/docs/04-infrastructure.md) ist Open Source
   und scheint sehr auf Google TPUs hin optimiert zu sein.
 - Auch [Trail of Bits](https://blog.trailofbits.com/2024/06/14/understanding-apples-on-device-and-server-foundations-model-release/)
-  stellt heraus, daß Apple ohne "Nvidia/CUDA Tax" käme, weil das Training mit axlearn auf Google TPUs liefe.
+  stellt heraus, dass Apple ohne "Nvidia/CUDA Tax" käme, weil das Training mit axlearn auf Google TPUs liefe.
 
 Inferenz ist einfacher und verwendet Apple Silicon (also M1-M4).
