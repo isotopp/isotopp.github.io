@@ -7,7 +7,7 @@ tags:
   - privacy
   - politik
   - lang_de
-title: Ein verpaßtes Jubiläum
+title: Ein verpasstes Jubiläum
 aliases:
   - /2011/09/13/ein-verpasstes-jubilaeum.html
 ---
