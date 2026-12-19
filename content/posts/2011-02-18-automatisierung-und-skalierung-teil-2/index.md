@@ -25,7 +25,7 @@ In jenem Text habe ich mit dem Beispiel eines Installationsservers gearbeitet un
 > Programmcode auskristallisiert worden - den Hilfs-Scripten und Anpassungen
 > des Installationsservers.
 
-Ich muß die wichtigen Punkte hier noch einmal herausstellen: Wenn wir in
+Ich muss die wichtigen Punkte hier noch einmal herausstellen: Wenn wir in
 einem Umfeld solche Aufgaben automatisieren, dann wollen wir damit
 verschiedene Dinge erreichen.
 
@@ -36,32 +36,32 @@ Arbeitsschritte zur Nachbearbeitung also Null ist_.
 
 Denn wenn während einer solchen Änderung an einer Maschine auch nur ein
 Arbeitsschritt von Hand durch einen Sysadmin ausgeführt wird, dann besteht
-die Gefahr, daß diese Änderung nicht korrekt oder uneinheitlich gemacht
+die Gefahr, dass diese Änderung nicht korrekt oder uneinheitlich gemacht
 wird, und das gefährdet die nachfolgenden automatischen
 Bearbeitungssschritte.
 
 Außerdem geht die Parallelisierbarkeit der Operation verloren, wenn noch
 manuelle Arbeitsschritte notwendig sind: Egal wie viele Kisten wir
-zeitgleich durch den Prozeß ziehen können, am Ende müssen die manuellen
+zeitgleich durch den Prozess ziehen können, am Ende müssen die manuellen
 Schritte nacheinander Kiste für Kiste durch einen menschlichen Admin
 abgearbeitet werden, sind also wieder serialisiert. Das heißt, es gibt einen
 Punkt, der vermutlich gar nicht so weit draußen liegt, an dem der ganze
-Prozeß wieder bottlenecked.
+Prozess wieder bottlenecked.
 
-Und schließlich ist es so, daß wir durch die Automatisierung einer Operation - 
-hier der Installationsprozeß  - das notwendige Expertenwissen zur
+Und schließlich ist es so, dass wir durch die Automatisierung einer Operation - 
+hier der Installationsprozess  - das notwendige Expertenwissen zur
 Durchführung in ein Script verpacken. Das Wissen um das "Wie" wird
 externalisiert, damit reproduzierbar und einem Diskurs (durch Patches)
 zugänglich gemacht.
 
 Baut man da noch eine schöne Bedienoberfläche drüber, hat man die Operation
 sogar produktisiert: Sie kann nun durch Personal ausgelöst werden, das von
-den Details nichts mehr weiß und wissen muß und daher niedriger qualifiziert
-sein kann als das Personal, das den Prozeß entwickelt hat.
+den Details nichts mehr weiß und wissen muss und daher niedriger qualifiziert
+sein kann als das Personal, das den Prozess entwickelt hat.
 
 ![](automatisierter_prozess.png)
 
-Der automatisierte Prozeß und seine Ziele/Effekte.
+Der automatisierte Prozess und seine Ziele/Effekte.
 
 Zieht man das konsequent durch, bekommt man innerhalb des Systembetriebes
 eine Trennung zwischen Personen, die Systeme bedienen ("Operator") und
@@ -98,11 +98,11 @@ gibt es oft einen inkrementellen Payoff.
 
 Im Bereich der Infrastrukturentwicklung gibt es das eher nicht, eben genau
 wegen der Anforderung "genau Null manuelle Eingriffe". Für viele Aufgaben
-funktioniert timeboxing hier nicht, sondern man muß die Aufgabe ganz,
+funktioniert timeboxing hier nicht, sondern man muss die Aufgabe ganz,
 komplett und vollständig erledigen, erst dann kann man das erste Mal
 wirklich Gewinne durch die Erledigung der Aufgabe einstreichen - dann aber
 auch gleich in voller Höhe. Die Führung eines Teams von
-Infrastrukturentwicklern muß daher eher militärisch erfolgen: Klar
+Infrastrukturentwicklern muss daher eher militärisch erfolgen: Klar
 definierte und abgegrenzte Ziele, dann rein, die Mission erledigen und
 wieder raus, keine halben Sachen.
 
@@ -113,13 +113,13 @@ passend ist - schon gar nicht, wenn auf der Prioritätenliste Featureentwicklung
 Arbeit pro Iteration durch das  [Selected Backlog](http://de.wikipedia.org/wiki/Scrum#Selected_Backlog), 
 und da Featureentwicklung dem Betrieb direkt Einnahmen bringt, während
 Infrastrukturentwicklung in vielen eher als Geldsenke gesehen wird, führt
-das schnell dazu, daß jede Menge 
+das schnell dazu, dass jede Menge 
 [Technical Debt](http://en.wikipedia.org/wiki/Technical_debt) aufgebaut wird, 
 d.h. wichtige Infrastrukturarbeit liegen bleibt.
 
 Man kann versuchen, da mit 
 [Priority Inversion](http://en.wikipedia.org/wiki/Priority_inversion)
-drum herum zu arbeiten, d.h. daß Infrastrukturprojekte die Priorität der
+drum herum zu arbeiten, d.h. dass Infrastrukturprojekte die Priorität der
 Featureprojekte erben, für die sie Vorbedingung zur Realisierung sind, aber
 meiner persönlichen Erfahrung nach wird das nicht strikt genug gehandhabt.
 Außerdem verhindert es proaktive Infrastrukturarbeiten, und rein reaktive
@@ -131,14 +131,14 @@ Scrum oft nicht die geeignete Methode, da Timeboxing bei einer
 Aufgabenstellung nicht so gut funktioniert, die erst dann Gewinne bringt,
 wenn die Aufgabe 100% erledigt ist. Besser verwendet man eine
 [Kanban](http://de.wikipedia.org/wiki/Kanban_in_der_IT#Unterschiede_zwischen_Kanban_und_Scrum)-Variante 
-und paßt diese dann auf die lokalen Erfordernisse der Organisation und die
+und passt diese dann auf die lokalen Erfordernisse der Organisation und die
 Mentalität des Teams an.
 
 ![](greenhopper.png)
 
 Jira Greenhopper Extension mit der Darstellung eines Migrationsprojektes.
 
-Setzt man das um, stellt man binnen 6 bis 12 Monaten fest, daß sich die Art
+Setzt man das um, stellt man binnen 6 bis 12 Monaten fest, dass sich die Art
 der Aufgaben und der geforderten Qualifikationen innerhalb des ehemaligen
 Sysadmin-Teams sehr verschieben. Zwar sind immer noch Kenntnisse von
 bestimmten Subsystemen und ihrer Arbeitsweise notwendig, aber die neu
