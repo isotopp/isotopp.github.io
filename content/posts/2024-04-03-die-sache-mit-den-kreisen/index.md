@@ -33,7 +33,7 @@ Diese Linie ist im Einheitskreis immer genau 1 lang.
 Der Durchmesser **d** ist die Linie vom einen Rand des Kreises durch die Mitte **M** zum gegenüberliegenden Punkt auf dem Rand des Kreises.
 Bei einem Radius von 1 ist der Durchmesser natürlich 2, und generell ist `d = 2 * r`.
 
-Bei Winkeln ist es so, daß in der Mathematik und Geometrie Null Grad immer rechts, 
+Bei Winkeln ist es so, dass in der Mathematik und Geometrie Null Grad immer rechts, 
 bei der Position `(1, 0)` ist (auf der positiven X Achse) und dann links herum (gegen den Uhrzeigersinn) gedreht wird.
 Bei Computergrafiken kann alles Mögliche passieren, wie es der jeweiligen Hardware angenehm ist.
 Dann muss man die übliche Umrechnung von Weltkoordinaten in Anzeigekoordinaten vornehmen.
@@ -105,7 +105,7 @@ und der Winkel von der Startposition ist 𝛂 (alpha).
 Die Koordinaten des Punktes auf dem Rand des Kreises sind definiert als `x = cos(𝛂)` und `y = sin(𝛂)`. 
 Das heißt, die Mathematiker sagen: 
 "Wir wollen zwei Funktionen haben, die zusammen die Punkte des Randes eines Kreises mit dem Radius 1 beschreiben, 
-sodaß 
+sodass 
 
 ```python
 points: list = [ (math.cos(alpha), math.sin(alpha)) for alpha in range(0, 2*math.pi, math.pi/180)]
