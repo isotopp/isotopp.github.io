@@ -16,7 +16,7 @@ Mitte November ist auf The Testing Planet ein Artikel von Seth Eliot
 (Microsoft) erschienen mit dem Titel
 [Testing in Production](http://www.thetestingplanet.com/2011/11/the-future-of-software-testing-part-one-testing-in-production/).
 Eliot schreibt über Software Services, also Dienste, die auf einer Website
-laufen, sodaß die User keine Anwendungen installieren müssen (Wir erinnern
+laufen, sodass die User keine Anwendungen installieren müssen (Wir erinnern
 uns: Microsoft ist noch immer ganz groß darin, Software auf physikalischen
 read-only Medien an Benutzer zu verschicken, auch wenn diese Software seit
 einer Dekade kaum mehr als ein Loader für Updates über das Internet ist und
@@ -25,15 +25,15 @@ durch das heruntergeladene Update durch neuere Versionen ersetzt werden).
 
 In Software Services hat der Anbieter jedenfalls die Kontrolle darüber,
 welche Version der Software welchem Kunden präsentiert wird, und er hat in
-der Regel Zugriff und Meßmöglichkeiten im Data Center, auf dem die Software
+der Regel Zugriff und Messmöglichkeiten im Data Center, auf dem die Software
 läuft, kann also auf der Serverseite diagnostizieren, was wann wie und warum
 schief geht.
 
-Eliot behauptet nun, daß User seltsamer sind als Tester sich vorstellen
+Eliot behauptet nun, dass User seltsamer sind als Tester sich vorstellen
 können und man daher besser so früh als möglich mit echten Benutzern testet
 (Testing in Production = TIP).  Vorhergehende synthetische Tests (Up Front
 Testing = UFT) können gemacht werden, sollten aber nur so weit gemacht
-werden, daß man sicher in der Produktion testen kann.
+werden, dass man sicher in der Produktion testen kann.
 
 Eliot weiter: 
 
@@ -50,10 +50,10 @@ Was er damit meint, wird weiter unten klar, wenn er erläutert, welche Klassen v
     können unterschiedliche Aspekte des Codes untersucht werden - wie er
     sich auf die Geschäftsprozesse auswirkt, ob er technisch funktioniert
     oder wie er skaliert etwa.  Benutzer können automatisch oder
-    handselektiert sein, und wissen entweder, daß die mit experimentellem
+    handselektiert sein, und wissen entweder, dass die mit experimentellem
     Code arbeiten oder nicht.
 
-    Entscheidend ist, daß das Deployment von neuem Code und seine
+    Entscheidend ist, dass das Deployment von neuem Code und seine
     Aktivierung voneinander getrennt werden.  Dies erlaubt es, Features
     graduell einzuführen und schnell zu deaktivieren, wenn sich Probleme
     entwickeln.
@@ -66,10 +66,10 @@ Was er damit meint, wird weiter unten klar, wenn er erläutert, welche Klassen v
 - _Experimentation for Design_
   - eine weitere Verfeinerung von Controlled Test Flight ist, die neue und
     die alte User Experience parallel für unterschiedliche, repräsentative
-    Benutzergruppen zu aktivieren, um den Einfluß der neuen UX auf das
+    Benutzergruppen zu aktivieren, um den Einfluss der neuen UX auf das
     Geschäftsmodell zu prüfen.
 - _Dogfood/Beta_
-  - wissen die Benutzer um die Tatsache, daß sie neuen Code testen, handelt
+  - wissen die Benutzer um die Tatsache, dass sie neuen Code testen, handelt
     es sich nicht um Experimentation, sondern um eine Beta.  Sind die
     Benutzer Mitarbeiter oder Freunde der Firma, handelt es sich um
     Dogfooding.  Hier ist es oft zulässig, mit dem Wissen und Einverständnis
@@ -89,13 +89,13 @@ Was er damit meint, wird weiter unten klar, wenn er erläutert, welche Klassen v
     reale User auf weniger und weniger Backends zu konzentrieren.
     <br/><br/>
 
-    Synthetische Last wird dabei lediglich als Meßsonde verwendet, um die Latenz
+    Synthetische Last wird dabei lediglich als Messsonde verwendet, um die Latenz
     von Requests zu überwachen - kommt zur typischen Think Time des Benchmarks
     eine Wait Time hinzu, ist die den getesteten Frontends angebotene Load
     größer als ihre Kapazität und es baut sich eine Queue auf.  Lastsättigung
     ist erreicht und die Kapazität des Gesamtsystems kann durch einfache
     Dreisätze bestimmt werden.  Bricht man den Test hier ab, ist die UX für die
-    realen User nicht destruktiv beeinflußt: Das System mag einigen Benutzern
+    realen User nicht destruktiv beeinflusst: Das System mag einigen Benutzern
     für kurze Zeit langsam erscheinen, ist aber zu allen Zeiten normal
     Funktionsfähig.
     <br/><br/>
@@ -104,7 +104,7 @@ Was er damit meint, wird weiter unten klar, wenn er erläutert, welche Klassen v
     kann man den Failure Mode des Systems verifizieren: Art und Lage der
     begrenzenden Ressource im Gesamtsystem wird offensichtlich, Qualität des
     Monitorings und Prozesse im Operating werden mitgeprüft.  Diese Phase des
-    Tests erfordert schnelle Reaktion, um den Einfluß auf die UX der realen
+    Tests erfordert schnelle Reaktion, um den Einfluss auf die UX der realen
     Benutzer zu minimieren.
 - _Outside-in load /performance testing_
   - ein Lasttest mit synthetischer Load, die von einer externen Quelle in
@@ -153,8 +153,8 @@ entfernt gibt es nun Latency Monkey, der Dienste zufällig verzögert,
 Conformity Monkey, der Systeme aus dem Dienst kippt, die nicht auf dem
 erwarteten Stand sind und viele andere Dienstprüfer und Killer mehr.
 
-Eliot weist darauf hin, daß Tests in der Produktion gefährlich sein können
-und sie deswegen so aufgebaut werden müssen, daß sie keine Produktionsdaten
+Eliot weist darauf hin, dass Tests in der Produktion gefährlich sein können
+und sie deswegen so aufgebaut werden müssen, dass sie keine Produktionsdaten
 verändern können und nur mit funktionierendem und schnellem Monitoring
 durchgeführt werden können.
 
