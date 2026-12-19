@@ -29,15 +29,15 @@ abdecken. Sie beschreibt auch mein Arbeitsumfeld recht gut.
 Ries fragt sich, mit welchen Methoden Firmen in den 
 [Quadranten des Cynefin-Modells](http://en.wikipedia.org/wiki/Cynefin)
 agieren können, die von "Simple" (Es existiert eine Best Practice und ein
-quantitativer Prozeß zu ihrer Einhaltung und Verbesserung) verschieden sind.
+quantitativer Prozess zu ihrer Einhaltung und Verbesserung) verschieden sind.
 Es geht also darum, wie ein Startup in sich verändernden, unbekannten oder
 unentwickelten Märkten herausfinden kann, welche Dienste oder Produkte einem
 Kunden bezahlenswert erscheinen. Hat eine Firma diesen Markt gefunden, geht
 es weiter darum, wie man diesen Markt wachsen lassen kann bzw. in diesem
 Markt wachsen kann.
 
-Er kommt zu dem Schluß (und belegt diesen), daß Firmen in
-Startup-Situationen experimentieren müssen, ja, daß dies die wichtigste
+Er kommt zu dem Schluss (und belegt diesen), dass Firmen in
+Startup-Situationen experimentieren müssen, ja, dass dies die wichtigste
 Kommunikation mit dem Kunden ist. Firmen müssen aus diesen Experimenten
 Lehren für ihre Produkte oder Dienste ziehen, und diese dann in der nächsten
 Iteration umsetzen. Nach Ries ist es dabei sehr wichtig, früh, viel und
@@ -52,9 +52,9 @@ zu korrigieren, je früher die Phase der Produktentwicklung ist, in der sie
 erkannt werden. In unsicheren oder unreifen Märkten ist es daher wichtig,
 als _Erstes_ mit dem Kunden zusammen das Produkt zu testen und es
 dann erst mit traditionellen Methoden fertig zu stellen ([Testing in Production]({{< relref "2011-12-02-testing-in-production.md" >}})
-kann dabei helfen). So kann man sicherstellen, daß die
+kann dabei helfen). So kann man sicherstellen, dass die
 begrenzten Engineering-Kapazitäten des Startups nur auf
-Produktiveränderungen angewendet werden von denen schon bewiesen ist, daß
+Produktiveränderungen angewendet werden von denen schon bewiesen ist, dass
 sie sich positiv auf das Geschäft auswirken werden.
 
 Dabei legt Ries großen Wert darauf, nicht blind zu testen, sondern das
@@ -62,8 +62,8 @@ _corporate learning_ durch Experimente zu messen und zu validieren, die
 nicht-monetäre Wertschöpfung eines Startups also quantifizierbar zu machen,
 da diese Metriken Investoren oder Stakeholders Instrumente an die Hand
 geben, erfolgreiche von nicht erfolgreichen Startups zu unterscheiden, auch
-wenn diese noch keinen Gewinn machen. Ries mißt dazu Dinge wie verbesserte
-Conversion, Adoption Rates oder andere wichtige Metriken, die zeigen, daß
+wenn diese noch keinen Gewinn machen. Ries misst dazu Dinge wie verbesserte
+Conversion, Adoption Rates oder andere wichtige Metriken, die zeigen, dass
 sich das Unternehmen in seinem Zielmarkt besser bewegt, weil es jetzt mehr
 darüber weiß.
 
@@ -78,9 +78,9 @@ kommunizieren sind.
 
 Abschließend konzentriert sich Ries dann darauf, den dargestellten
 Forschungsmechanismus zu institutionalisieren und zu beschleunigen, und
-dabei die Lerngeschwindigkeit der Firma meßbar zu machen.
+dabei die Lerngeschwindigkeit der Firma messbar zu machen.
 
 Alles in allem ein faszinierendes Buch, bei dem man sich zwar durch den
-iterativen amerikanischen Lehr- und Erklärstil durchbeißen muß, das aber
+iterativen amerikanischen Lehr- und Erklärstil durchbeißen muss, das aber
 eine ganze Menge Dinge in Perspektive setzt, mit denen ich in den letzten
 Jahren täglich zu tun hatte.
