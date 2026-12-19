@@ -18,18 +18,18 @@ aliases:
 
 Bis heute - fast zwei Jahre lang - war ich Security-Fuzzi für web.de.
 Das bedeutet: Ich habe Security Policy definiert, Fachabteilungen bei der Umsetzung von Policies beraten und entweder selbst oder von Dritten die Umsetzung von Policies prüfen lassen, und außerdem den Security Incident Management Prozess betrieben.
-In der Praxis bedeutet das, daß ich am härtesten Arbeitstag meines Lebens mit der Hilfe von vielen Kollegen 
+In der Praxis bedeutet das, dass ich am härtesten Arbeitstag meines Lebens mit der Hilfe von vielen Kollegen 
 [einmal]({{< relref "2005-05-14-wenn-es-mal-wieder-laenger-dauert.md" >}}) 
-[das gesamte Rechenzentrum]({{< relref "2005-05-14-danach.md" >}}) von web.de runter- und danach wieder hochgefahren habe, daß ich jede Menge über das BSI Grundschutzhandbuch und die BS 7799/ISO 17799 vs. die Praxis gelernt habe, daß ich jetzt erklären kann, wieso 
-[Security Management](http://kris.koehntopp.de/artikel/security_management) bedeutet, daß jeder außer mir in der Firma Security macht, und daß ich 
-[geschätzten Kollegen](http://www.torsten-sievers.de/) erfolgreich vermitteln konnte, daß eine Krise nicht schneller vorbeigeht, wenn man sich mehr aufregt.
+[das gesamte Rechenzentrum]({{< relref "2005-05-14-danach.md" >}}) von web.de runter- und danach wieder hochgefahren habe, dass ich jede Menge über das BSI Grundschutzhandbuch und die BS 7799/ISO 17799 vs. die Praxis gelernt habe, dass ich jetzt erklären kann, wieso 
+[Security Management](http://kris.koehntopp.de/artikel/security_management) bedeutet, dass jeder außer mir in der Firma Security macht, und dass ich 
+[geschätzten Kollegen](http://www.torsten-sievers.de/) erfolgreich vermitteln konnte, dass eine Krise nicht schneller vorbeigeht, wenn man sich mehr aufregt.
 
-Es bedeutet auch, daß ich zwei Jahre lang mit 
+Es bedeutet auch, dass ich zwei Jahre lang mit 
 [Den Besten](http://blog.helaron.de/uploads/RIMG0163.jpg) zusammenarbeiten konnte. 
 web.de ist eine überlebende Dotcom-Firma.
-Das bedeutet, daß die Personalabteilung von web.de und die IT (
+Das bedeutet, dass die Personalabteilung von web.de und die IT (
 [der Unterschied ist kleiner als man denkt](http://felix.pfefferkorn.de/)) zusammen einen 
-Einarbeitungs- und Selektionsprozeß erarbeitet haben, der 
+Einarbeitungs- und Selektionsprozess erarbeitet haben, der 
 effektiv und wirksam ist.
 
 Für mich war es erstaunlich zu lernen, wie sehr 
