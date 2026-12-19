@@ -40,7 +40,7 @@
 
 # JavaScript Dependencies: Status and Refresh
 
-Last checked 2026-11-30 (`npm outdated` in `themes/hugo-bootstrap-bare/assets`): all direct dependencies current, Bootstrap 5.3.9, Lunr 2.3.9, Mermaid 12.4.0, KaTeX 0.19.1.
+Last checked 2026-12-19 (`npm outdated` in `themes/hugo-bootstrap-bare/assets`): Bootstrap 5.3.9, Lunr 2.3.9, Mermaid 13.0.0, KaTeX 0.19.1.
 
 ## Refresh Steps
 For each outdated dependency, inside `themes/hugo-bootstrap-bare/assets`:
@@ -52,8 +52,9 @@ For each outdated dependency, inside `themes/hugo-bootstrap-bare/assets`:
 6. Record breaking changes in the Upstream Notes below, replacing notes that no longer apply.
 
 ## Upstream Notes
-- Mermaid 12 (maintainer-approved): default layout ELK, default look `redux-color` / `neo`; needs ES2024 browsers (Safari 17.4+). The browser bundle is about 5.8 MB (1.7 MB gzip). The integration (`dist/mermaid.min.js`, global `mermaid`, `initialize`/`run`) is unchanged.
-- Mermaid declares KaTeX `^0.18.0`; the lockfile resolves it to `0.18.11`, which upstream marked as a broken release. This copy is Mermaid-internal; the site's math renderer loads its own KaTeX `0.19.1`.
+- Mermaid 13 (maintainer-approved 2026-12-19) is a ground-up rewrite: DOM-free `@mermaid-js/core`, per-diagram plugin packages, `mermaid` / `mermaid-base` / `mermaid-max` tiers. Major bumps need maintainer approval.
+- The integration still works unchanged: `dist/mermaid.min.js` is self-contained (no dynamic imports), sets global `mermaid`, and keeps `initialize`/`run`. Each rendered diagram gets an extra inner `div.mermaid`; layout is unaffected. The bundle is about 2.7 MB (0.94 MB gzip), down from 5.8 MB in Mermaid 12. Minimum browser versions for 13 were not rechecked.
+- Mermaid 13 depends on KaTeX `^0.19.1`, so the lockfile holds a single KaTeX copy shared with the site's math renderer.
 - KaTeX 0.19 tightened strict mode. The site sets `strict: "warn"` without a callback and needs no change.
 
 ## Known CI Warnings
