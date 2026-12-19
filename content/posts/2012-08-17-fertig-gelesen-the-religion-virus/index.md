@@ -19,7 +19,7 @@ Craig A.  James, USD 4.75
 ![James: The Religion Virus](religion_virus.png)
 
 Das Buch behandelt Religion, und insbesondere das Christentum als
-Mem-Komplex, also als ein ideologisches Gen, daß auf unserem Bewußtsein und
+Mem-Komplex, also als ein ideologisches Gen, dass auf unserem Bewusstsein und
 in unserer Kultur mitreitet.  Der Mem-Komplex entwickelt sich dabei nach
 evolutionären Regeln weiter, indem er mit anderen, verwandten Memen
 konkurriert, und generell mit allen Ideen um Aufmerksamkeit wettstreitet. 
@@ -37,7 +37,7 @@ Glaubensgemeinschaften diesen Druck abzuwehren versuchen und sich zu
 stabilisieren versuchen werden ebenfalls dargestellt und ihre geschichtliche
 Entwicklung wie auch ihre Wirkmechanismen offengelegt.
 
-Dadurch, daß das Buch die innere ideologische Wirkstruktur von Religionen im
+Dadurch, dass das Buch die innere ideologische Wirkstruktur von Religionen im
 Allgemeinen und des Christentums im Besonderen offenlegt, hilft es sehr
 dabei, Religion und die Argumentationen von religiösen Personen zu
 verstehen.  Ich fand das sehr erhellend.
