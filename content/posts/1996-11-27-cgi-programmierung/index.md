@@ -69,7 +69,7 @@ src
 support
 : Dieses Verzeichnis enthält weitere C-Quelltexte zu Hilfsprogrammen für den Serverbetrieb.
   Sie müssen compiliert werden, wenn man Eigenschaften des Servers für Fortgeschrittene nutzen möchte: 
-  Benutzeridentifikation mit Paßworten, 
+  Benutzeridentifikation mit Passworten, 
   DBM-Benutzerdatenbanken für sehr große Benutzerzahlen und verschiedene andere.
 
 ## Konfigurationsdatei anpassen
@@ -116,7 +116,7 @@ vorzunehmen:
   Diese Variablen stehen in Blöcken nach Betriebssystemen sortiert beisammen.
   Sie legen fest, für welche Betriebssystemversion der Server übersetzt werden soll. 
   Im Auslieferungszustand ist der Server für SunOS 4 konfiguriert. 
-  Diese Einstellung **muss** für das Zielbetriebssystem angepaßt werden.
+  Diese Einstellung **muss** für das Zielbetriebssystem angepasst werden.
   Dazu ist die Zeile für SunOS 4 zu deaktivieren und die Zeile für das gewünschte Betriebssystem zu aktivieren. 
   Um den Apache-Quelltext zum Beispiel für die Übersetzung auf Solaris 2 zu konfigurieren, 
   muss der Block 
@@ -154,7 +154,7 @@ Dies geschieht automatisch durch den Aufruf des Scriptes `Configure`:
 Using 'Configuration' as config file
 ```
 Danach kann der Server übersetzt werden. 
-Der Übersetzungsprozeß wird durch das UNIX-Werkzeug `make` automatisch gesteuert. 
+Der Übersetzungsprozess wird durch das UNIX-Werkzeug `make` automatisch gesteuert. 
 Es genügt, im `src`-Verzeichnis `make` aufzurufen:
 
 ```console
@@ -199,7 +199,7 @@ Verzeichnisse benötigt.
 Alle diese Dateien und Verzeichnisse sollen in einem gemeinsamen Sammelverzeichnis installiert werden,
 das in der Terminologie von Apache als `ServerRoot` bezeichnet wird.
 Viele Serverbetreiber wählen als `ServerRoot` das Verzeichnis `/var/httpd`. 
-Dieser Text geht ebenfalls davon aus, daß mit dieser `ServerRoot` installiert wird.
+Dieser Text geht ebenfalls davon aus, dass mit dieser `ServerRoot` installiert wird.
 
 ```console
 var
@@ -333,7 +333,7 @@ WWW-Server.
 
 `conf/srm.conf`
 : Diese Datei steuert das "Server Ressource Managment".
-  Das heisst, sie legt fest, welche URLs auf welche Pfade im Dateisystem abgebildet werden,
+  Das heißt, sie legt fest, welche URLs auf welche Pfade im Dateisystem abgebildet werden,
   und ob es sich bei den durch URLs referenzierten Dokumenten um statische Dateien oder um dynamisch erzeugte Dokumente handelt.
   Diese Variable kann mit dem Schlüsselwort `RessourceConfig` überschrieben werden.
 
@@ -354,8 +354,8 @@ damit er neue Logdateien aufsetzt. Die Dateien sind:
 ~# kill -HUP `cat /var/httpd/logs/httpd.pid`
 ```
   zu wecken. 
-  Der Hauptprozeß des Servers wird alle seine Kindprozesse von der Änderung informieren, 
-  so daß ein einziges Signal zur Steuerung des Servers ausreichend ist.
+  Der Hauptprozess des Servers wird alle seine Kindprozesse von der Änderung informieren, 
+  so dass ein einziges Signal zur Steuerung des Servers ausreichend ist.
 
   Mit dem Schlüsselwort `PidFile` ist es möglich, diesen Pfadnamen zu ändern.
 
@@ -375,7 +375,7 @@ damit er neue Logdateien aufsetzt. Die Dateien sind:
   Für virtuelle Hosts können unterschiedliche Logdateien bestimmt werden.
 
 Um den Server zu konfigurieren, kopiert man sich zweckmäßigerweise die mitgelieferten Beispiel-Konfigurationsdateien 
-und paßt sie für die eigene Konfiguration an:
+und passt sie für die eigene Konfiguration an:
 
 ```console
 /var/httpd/conf# cp access.conf-dist access.conf
@@ -474,7 +474,7 @@ ScriptAlias /cgi-bin/ /var/httpd/cgi-bin/
   gegeben werden. Ein Request für die URL `/cgi-bin/dummy.pl` startet dann das Programm 
   `/var/httpd/cgi-bin/dummy.pl`, das eine Seite erzeugen muss.
 
-  Es ist wichtig, daß das Verzeichnis mit den CGI-Programmen **nicht** unterhalb der `DocumentRoot` liegt.
+  Es ist wichtig, dass das Verzeichnis mit den CGI-Programmen **nicht** unterhalb der `DocumentRoot` liegt.
   Überlappen sich die Verzeichnisse, kann es zu seltsamen Effekten kommen, 
   weil der Server sich entscheiden muss, ob er das Script als Text ausliefert,
   oder ob er es startet und die Ausgabe des Scriptes ausliefert.
@@ -486,8 +486,8 @@ ScriptAlias /cgi-bin/ /var/httpd/cgi-bin/
 Die Konfigurationsdatei `conf/access.conf` regelt, wer
 auf welche Dateien des Servers zugreifen darf. Es ist möglich,
 einzelne Dateien oder ganze Teilbäume in der Verbreitung zu
-beschränken, so daß man nur von bestimmten Rechnern aus
-auf die Dateien zugreifen darf oder daß man sich als Benutzer
+beschränken, so dass man nur von bestimmten Rechnern aus
+auf die Dateien zugreifen darf oder dass man sich als Benutzer
 zunächst mit einem Passwort gegenüber dem Server
 identifizieren muss, bevor man auf Seiten zugreifen kann. Auch
 Kombinationen von Schutzmechanismen sind möglich.
@@ -499,7 +499,7 @@ Verzeichnisse beziehen, ist ihr Inhalt konsequent in
 ...
 </directory>
 ```
-gegliedert. Dabei ist zu beachten, daß die `<directory>`-Anweisungen vielleicht wie HTML-Tags
+gegliedert. Dabei ist zu beachten, dass die `<directory>`-Anweisungen vielleicht wie HTML-Tags
 aussehen, aber keine sind. Sie müssen auf jeden Fall einzeln
 in einer Zeile stehen und dürfen auch keine optionalen
 Parameter wie HTML-Attribute haben. Die Pfade, die in `<directory>`-Anweisungen genannt werden, sind immer
@@ -551,7 +551,7 @@ CGI-Pfade mit `ScriptAlias`
   beschrieben, mit der Anweisung `ScriptAlias`. 
 
   Zugriffe auf Seiten unterhalb der durch den `ScriptAlias`
-  spezifizierten URL bewirken, daß das angegebene Programm
+  spezifizierten URL bewirken, dass das angegebene Programm
   gestartet wird und die Seite berechnet.
 
 Programme mit der Endung `.cgi`
@@ -565,7 +565,7 @@ Programme mit der Endung `.cgi`
 
   Verantwortlich für den Start von Scripten mit der Endung
   `.cgi` ist das Apache-Modul `mod_cgi`. Es bewirkt,
-  daß alle Dateien, die über die Erkennung von
+  dass alle Dateien, die über die Erkennung von
   Dateiendungen mit dem MIME-Type `application/x-httpd-cgi`
   gekennzeichnet werden, nicht als statische Texte ausgeliefert 
   werden. Der Server versucht stattdessen die Datei als Programm zu
@@ -832,7 +832,7 @@ Bei jedem Datentausch zwischen einem WWW-Browser und Server
 werden fast immer auch optionale Informationen in Form von
 zusätzlichen Request-Headerzeilen ausgetauscht. Anstatt
 für alle Eventualitäten vorauszuplanen und Header zu
-definieren, hat man in der CGI-Spezifikation festgelegt, daß
+definieren, hat man in der CGI-Spezifikation festgelegt, dass
 solche zusätzlichen Headerzeilen in Uppercase mit dem Prefix
 `HTTP_` versehen werden sollen und an das CGI-Programm
 weitergegeben werden. Wenn der Browser also die optionale
@@ -973,7 +973,7 @@ Umgebung des CGI-Scriptes weiterzugeben. Die Anweisung
 ```console
 PassEnv HOSTNAME
 ```
-würde zum Beispiel bewirken, daß die
+würde zum Beispiel bewirken, dass die
 Umgebungsvariable `HOSTNAME` aus der Serverumgebung auch in
 CGI-Programmen sichtbar wäre, wenn sie überhaupt
 definiert ist.
@@ -1019,8 +1019,8 @@ User-Agent: Mozilla/2.02 (Windows; I; 32bit)
 
 Ein Request, den ein HTTP-Client, etwa ein WWW-Browser, an den
 Server sendet, sieht beispielweise so wie oben aus. Das Schlüsselwort
-`GET` signalisiert, daß eine Seite vom WWW-Server
-abgeholt werden soll, daß also in der Terminologie von HTTP
+`GET` signalisiert, dass eine Seite vom WWW-Server
+abgeholt werden soll, dass also in der Terminologie von HTTP
 die `GET`-Methode verwendet werden soll. Dahinter werden der
 URL-Pfad und die benutzte Protokollversion angegeben.
 
@@ -1186,19 +1186,19 @@ HTML-Code stehen. Außerdem ist eine Reihe von
 zusätzlichen Tags erlaubt, die die Bedienelemente des
 Formulars definieren. Der vielseitigste Tag zur Definition dieser
 Bedienelemente ist `<INPUT>`. Mit ihm lassen sich
-außer Feldern zur Eingabe von Texten und Paßworten auch
+außer Feldern zur Eingabe von Texten und Passworten auch
 Check- und Radiobuttons erzeugen. Außerdem kann er versteckte
 Eingabefelder definieren und Dateiauswahlboxen zum Upload von
 Dateien auf den Server starten.
 
-### Text- und Paßwortfelder
+### Text- und Passwortfelder
 
 Die Formen des `<INPUT>`-Tags zur Erzeugung von
-Text- und Paßwortfeldern sind identisch. Die Tags werden vom
+Text- und Passwortfeldern sind identisch. Die Tags werden vom
 Browser auch identisch dargestellt. Der einzige Unterschied ist,
-daß ein Textfeld die Benutzereingaben anzeigt, während
-ein Paßwortfeld sie zwar aufnimmt, aber die Eingabe verbirgt.
-**Warnung:** Ein Paßwortfeld verbirgt die Daten zwar bei
+dass ein Textfeld die Benutzereingaben anzeigt, während
+ein Passwortfeld sie zwar aufnimmt, aber die Eingabe verbirgt.
+**Warnung:** Ein Passwortfeld verbirgt die Daten zwar bei
 der Eingabe, aber der Transport über das Internet erfolgt
 offen und unverschlüsselt, wenn nicht besondere Vorkehrungen
 zur sicheren Kommunikation getroffen werden.
@@ -1483,7 +1483,7 @@ Mit dem Aufkommen des World Wide Web hat Perl eine
 Leistungsfähigkeit als Sprache zur schnellen Entwicklung von
 CGI-Programmen demonstriert. Ein sehr großer Teil aller
 CGI-Programme ist zunächst als Perl-Script entwickelt worden.
-Oft ist die Leistung diesr Scripte schon ausreichend, so daß
+Oft ist die Leistung diesr Scripte schon ausreichend, so dass
 eine Portierung in eine compilierte Sprache sich erübrigt.
 
 ## Einfache Perl-Programme
@@ -1502,10 +1502,10 @@ einem C-Programm. In der Tat ist Perl eine interpretierte Sprache,
 denn Perlprogramme müssen nicht compiliert werden, sondern
 können wie Shellscripte direkt aufgerufen werden. Genau wie
 bei UNIX-Shellscripten gibt die erste Zeile des Programms an,
-daß es sich um ein Script handelt und unter welchem Pfad der
+dass es sich um ein Script handelt und unter welchem Pfad der
 Interpreter für diese Scripte zu finden ist. Für das
 Script selbst ist eine Zeile, die mit einem `#` beginnt, ein
-Kommentar, so daß das Script selbst seinen eigenen Aufruf als
+Kommentar, so dass das Script selbst seinen eigenen Aufruf als
 Kommentar interpretiert.
 
 Perlprogramme sind jedoch schneller als Shell-Scripte, denn der
@@ -1536,7 +1536,7 @@ jedoch in Form von einfachen Werten (*Skalaren*), numerisch
 indizierten Feldern (*Arrays*) oder beliebig indizierten
 Tabellen (*assoziativen Feldern, Hashtables*) auftreten.
 Skalare werden durch das Zeichen Dollar (`$`)
-gekennzeichnet, so daß `$name` eine skalare Variable
+gekennzeichnet, so dass `$name` eine skalare Variable
 mit dem Namen `name` bezeichnet. Diese Variable wird ins
 Leben gerufen, indem ihr einfach ein Wert zugewiesen wird.
 
@@ -1555,7 +1555,7 @@ print "Wie ist Ihr Name? ";
 $name = <STDIN>;
 ```
 
-Das Ergebnis ist, daß der Skalar `$name` eine
+Das Ergebnis ist, dass der Skalar `$name` eine
 Eingabezeile inklusive des Zeilenendezeichens enthält. Wir
 können dieses letzte Zeichen abschneiden, indem wir die
 Funktion `chop()` verwenden, die das letzte Zeichen eines
@@ -1697,7 +1697,7 @@ bewerten, aber `7 lt 30` ist falsch.
 
 Skalare können einfach zugewiesen werden, Perl verhält
 sich dabei im Wesentlichen wie C. Der einzige Unterschied ist,
-daß Variablen nicht deklariert werden müssen, sondern
+dass Variablen nicht deklariert werden müssen, sondern
 nach Bedarf ins Leben gerufen werden. Wie in C existiert zu jedem
 arithmetischen Operator auch ein zugehöriger rechnender
 Zuweisungsoperator, d.h. man kann `+=, -=, *=, /=` und so
@@ -1727,7 +1727,7 @@ einem `%`-Zeichen. Demnach bezeichnet `$name` einen
 Skalar mit dem Namen `name` und `@name` ein Feld
 desselben Namens. Perl unterhält unterschiedliche
 Namensräume für alle drei Sorten von Objekten, so
-daß `$name`, `@name` und `%name`
+dass `$name`, `@name` und `%name`
 unterschiedliche Objekte bezeichnen.
 
 Ebenso wie skalare Konstanten in Perl notiert werden
@@ -1894,7 +1894,7 @@ als in C **müssen** die geschweiften Klammern immer
 vorhanden sein, auch dann, wenn nur eine Anweisung von der
 Bedingung abhängig ist. Der `else`-Block kann
 weggelassen werden. Mit Hilfe von `elsif` können
-Entscheidungen kaskadiert werden, ohne daß sich die
+Entscheidungen kaskadiert werden, ohne dass sich die
 Einrücktiefe bis ins Unendliche steigert.
 
 ```perl
@@ -1936,7 +1936,7 @@ Perl ist in der Lage, einen Block von Anweisungen zu
 wiederholen, solange eine Bedingung wahr (`while`) oder
 falsch (`until`) ist. Ebenso ist eine zu C analoge
 `for`-Anweisung zum Zählen vorhanden. Die Syntax ist in
-allen Fällen wie in C, nur daß die geschweiften Klammern
+allen Fällen wie in C, nur dass die geschweiften Klammern
 nicht entfallen dürfen.
 
 ```perl
@@ -2052,7 +2052,7 @@ zum Leerstring expandiert und dieser String als false-Wert gilt.
 Leere Eingabezeilen bestehen aber immerhin noch aus einem
 Newline-Zeichen, sind also keine Leerstrings.
 
-In Perl ist es so, daß für viele Operatoren die
+In Perl ist es so, dass für viele Operatoren die
 Variable `$_` als Defaultvariable angenommen wird, wenn
 keine Variable angegeben wird. Tatsächlich kann man das
 Beispiel auch so schreiben:
@@ -2117,8 +2117,8 @@ printf "%10s %05d %7.2f\n", $s, $i, $f;
 Viele Perl-Anweisungen und Funktionen machen von regulären
 Ausdrücken Gebrauch. Ein regulärer Ausdruck ist ein
 Suchmuster, das gegen eine Zeichenkette verglichen wird und
-entweder paßt oder nicht. Oft kommt es nur darauf an, ob der
-Ausdruck paßt oder nicht, manchmal möchte man auch noch
+entweder passt oder nicht. Oft kommt es nur darauf an, ob der
+Ausdruck passt oder nicht, manchmal möchte man auch noch
 wissen, welcher Teil der Zeichenkette genau gepasst hat, etwa
 um ihn zu ersetzen.
 
@@ -2167,18 +2167,18 @@ regulären Ausdrücken:
 
 - Alle Zeichen, denen im folgenden keine besondere Bedeutung
   zugewiesen wird, stehen in einem regulären Ausdruck für
-  sich selbst. Der reguläre Ausdruck `a` paßt also
+  sich selbst. Der reguläre Ausdruck `a` passt also
   auf einen String, der `a` enthält.
 
 - Das Zeichen Punkt steht für ein einzelnes, beliebiges
   Zeichen außer Newline. Der reguläre Ausdruck `.`
-  paßt also auf alle Strings, die mindestens ein beliebiges
+  passt also auf alle Strings, die mindestens ein beliebiges
   Zeichen außer Newline enthalten.
 
 - Eine in eckige Klammern eingeschlossene Zeichenmenge steht
   für ein einzelnes Zeichen aus dieser Menge. Beginnt die Menge
   mit einem Dach, steht die Menge für ein einzelnes Zeichen, das
-  nicht in der Menge ist. Der Ausdruck `[abc]` paßt also
+  nicht in der Menge ist. Der Ausdruck `[abc]` passt also
   entweder auf das Zeichen `a` oder das Zeichen `b`
   oder das Zeichen `c`.
 
@@ -2194,31 +2194,31 @@ regulären Ausdrücken:
 
 
 - Mehrere Teilausdrücke können einfach
-  aneinandergereiht werden. Der resultierende Ausdruck paßt
+  aneinandergereiht werden. Der resultierende Ausdruck passt
   dann auf eine Folge von Zeichen, auf die jeweils die 
   Teilausdrücke passen würden. Im Klartext bedeutet das,
-  daß etwa `abc` auf ein `a` gefolgt von einem
-  `b` gefolgt von einem `c` paßt, und daß
+  dass etwa `abc` auf ein `a` gefolgt von einem
+  `b` gefolgt von einem `c` passt, und dass
   etwa `a.c` auf ein `a` gefolgt von einem beliebigen
-  Zeichen außer Newline gefolgt von `c` paßt.
+  Zeichen außer Newline gefolgt von `c` passt.
 
-- Der Stern `*` paßt auf null oder mehr
+- Der Stern `*` passt auf null oder mehr
   Wiederholungen des folgenden Zeichens. Der Ausdruck `ab*c`
-  paßt also auf `ac`, `abc`, `abbc` und so
+  passt also auf `ac`, `abc`, `abbc` und so
   weiter.
 
-- Das Pluszeichen `+` paßt auf eine oder mehr
+- Das Pluszeichen `+` passt auf eine oder mehr
   Wiederholungen des folgenden Zeichens. Der Ausdruck `ab+c`
-  paßt also auf `abc`, `abbc` und so weiter.
+  passt also auf `abc`, `abbc` und so weiter.
 
-- Das Fragezeichen `?` paßt auf eine oder eine
+- Das Fragezeichen `?` passt auf eine oder eine
   Wiederholung des folgenden Zeichens. Der Ausdruck `ab?c`
-  paßt also auf `ac` oder `abc`.
+  passt also auf `ac` oder `abc`.
 
 - Hinter einem Zeichen kann in geschweiften Klammer ein
-  genereller Multiplikator `{n.m}` angegeben werden. Der Ausdruck paßt
+  genereller Multiplikator `{n.m}` angegeben werden. Der Ausdruck passt
   dann auf `n` bis `m` Wiederholungen dieses Zeichens.
-  Wird nur eine Zahl angegeben, paßt der Ausdruck auf genau
+  Wird nur eine Zahl angegeben, passt der Ausdruck auf genau
   `n` Wiederholungen des Zeichens. Wird die zweite Grenze 
   `m` weggelassen, wird für sie unendlich eingesetzt.
 
@@ -2227,7 +2227,7 @@ regulären Ausdrücken:
 
 - Mit runden Klammern `()` können Teile eines Ausdruckes markiert werden. Diese Markierungen stehen im selben
   Ausdruck unter den Namen `\1`, `\2` und so weiter zur
-  Verfügung. Der reguläre Ausdruck `a(.+)b\1c` paßt also auf einen String, der ein 
+  Verfügung. Der reguläre Ausdruck `a(.+)b\1c` passt also auf einen String, der ein 
   `a` gefolgt von einer Anzahl beliebiger Zeichen, gefolgt von
   einem `b` gefolgt von exakt demselben String wie zwischen
   `a` und `b` gefolgt von einem `c`
@@ -2241,19 +2241,19 @@ regulären Ausdrücken:
   zur Verfügung.
 
   Außerdem binden die Klammern Teilausdrücke zusammen:
-  `abc*` paßt auf `ab`, `abc`,
+  `abc*` passt auf `ab`, `abc`,
   `abcc` und so weiter, während `(abc)*` auf den
   leeren String, `abc`, `abcabc` und so weiter
-  paßt.
+  passt.
 
 - Und schließlich lassen sich mit dem Pipelinezeichen noch
   Alternativen deklarieren. Der Ausdruck `lall|laber`
-  paßt entweder auf den String `lall` oder auf den
+  passt entweder auf den String `lall` oder auf den
   String `laber`.
 
 - Ein Dach markiert den Anfang eines Strings und ein
   Dollarzeichen das Ende eines Strings. Der Ausdruck 
-  `^x$` paßt also auf einen String, der genau nur
+  `^x$` passt also auf einen String, der genau nur
   aus dem Zeichen `x` besteht.
 
 Außer dem m-Operator zum Matchen kennt Perl auch noch
@@ -2269,7 +2269,7 @@ Vorkommen des regulären Ausdrucks `alt` durch
 Klammermarkierungen enthalten. So würde `s/a(.+)b/x\1y/`
 in einem String ein Vorkommen von paarigen
 `a` und `b` durch passende `x` und `y`
-ersetzen, ohne daß der Text dazwischen irgendwie
+ersetzen, ohne dass der Text dazwischen irgendwie
 beeinflusst wäre.
 
 Außer der Option `i` (ignore case) kennt der
@@ -2287,7 +2287,7 @@ des Strings, die auf den regulären Ausdruck passen, werden zu
 Trennzeichen, und die Teile des Strings, die nicht auf den Ausdruck
 passen, werden zu Feldelementen.
 
-Eine Zeile der Paßwortdatei in UNIX sieht zum Beispiel so
+Eine Zeile der Passwortdatei in UNIX sieht zum Beispiel so
 aus:
 
 ```perl
@@ -2296,7 +2296,7 @@ $line = "kris:_:100:20:Kristian Köhntopp:/home/kris:/bin/bash";
 
 Mit dem Aufruf `split(/:/, $line);` wendet Perl den
 regulären Ausdruck `/:/` auf diese Zeile an. Der
-Ausdruck paßt auf alle Doppelpunkte, diese werden also
+Ausdruck passt auf alle Doppelpunkte, diese werden also
 Trennzeichen. Die Worte `kris`, `x`, `100`,
 `20`, `Kristian Köhntopp`, `/home/kris`
 und `/bin/bash` werden die Feldelemente 0 bis 6 des
@@ -2320,7 +2320,7 @@ beliebigen Trennzeichen zu einem Skalar zusammenfügen.
 $line = join(":", @feld);
 ```
 
-würde das zerlegte Paßwortfeld von oben wieder
+würde das zerlegte Passwortfeld von oben wieder
 zusammensetzen.
 
 ## Funktionen
@@ -2567,13 +2567,13 @@ Das Script funktioniert so:
 
 - Dasselbe Dateihandle wird noch einmal geöffnet, aber zum
   Schreiben. Der aktuelle Zählerstand wird in die Datei
-  hineingedruckt. Beachte, daß beim Drucken in Filehandles
+  hineingedruckt. Beachte, dass beim Drucken in Filehandles
   zwischen dem Filehandle und dem eigentlichen Drucktext **kein**
   Komma gesetzt wird!
 
 - Der Seitentext wird ausgegeben.
 
-**Aufgaben:** Erweitere das Script so, daß es mehrere
+**Aufgaben:** Erweitere das Script so, dass es mehrere
 verschiedene Seiten und Zähler zu diesen Seiten bearbeiten
 kann. Die Seitenbezeichnung wird dem Script in der Variablen `cn` übergeben.
 Beachte die sich ergebenden
