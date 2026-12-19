@@ -68,7 +68,7 @@ bestimmen. Dies ist schneller als GPS zu verwenden, das eine Startzeit von
 Google verwendet die WLANs also nicht, um darüber Daten zu übertragen - das
 geht auch nicht, wenn das WLAN verschlüsselt ist. Google verbreitet auch
 nicht die WLAN oder die Position des WLANs an Dritte. Es benutzt lediglich
-die Tatsache, daß jemand ein bestimmtes WLAN mit seinem Telefon sehen kann,
+die Tatsache, dass jemand ein bestimmtes WLAN mit seinem Telefon sehen kann,
 um dieser Person zu sagen, wo sie sich vermutlich befindet.
 
 ### Datenschutztheater?
@@ -78,32 +78,32 @@ um dieser Person zu sagen, wo sie sich vermutlich befindet.
 > Googles ortsbezogenen Diensten zu widersprechen. Das Unternehmen folgt
 > damit den Forderungen europäischer Datenschützer.
 
-Verschiedene europäische Datenschützer haben nun gefordert, daß für die
+Verschiedene europäische Datenschützer haben nun gefordert, dass für die
 Betreiber eines WLAN die Möglichkeit eines Opt-Out besteht.
 
 Äh. Ja.
 
 Was soll das genau bedeuten?
 
-Es kann *nicht* bedeuten, daß der Benutzer eines Telefons das WLAN nicht
+Es kann *nicht* bedeuten, dass der Benutzer eines Telefons das WLAN nicht
 mehr sieht - der Betreiber des WLAN betreibt einen Sender, und dieser Sender
 verbreitet alle paar Millisekunden die Kennung des WLANs sowie die
 Hardware-Adresse des Access Points unverschlüsselt so weit die Leistung
-dieses Senders reicht. Das muß der Sender tun, damit man auf seinem Laptop
+dieses Senders reicht. Das muss der Sender tun, damit man auf seinem Laptop
 oder Handy das Netzwerk sieht, und man es anklicken kann, um sich mit ihm zu
 verbinden.
 
-Wenn man nicht möchte, daß ein WLAN für Dritte sichtbar ist, kann man das
+Wenn man nicht möchte, dass ein WLAN für Dritte sichtbar ist, kann man das
 Netz auf 'verborgen' (hidden ESSID) konfigurieren. in diesem Fall werden
-immer noch Beacon-Frames gesendet (das muß so), aber in diesen ist der
+immer noch Beacon-Frames gesendet (das muss so), aber in diesen ist der
 Netzwerkname (die ESSID) nicht mehr enthalten. Man verliert so jedoch die
-Fähigkeit, sich durch Anklicken seinem eigenen Netz zu verbinden und muß die
+Fähigkeit, sich durch Anklicken seinem eigenen Netz zu verbinden und muss die
 Verbindung zum Netz auf jedem Rechner manuell einrichten.
 
 Was soll das also stattdessen genau bedeuten?
 
-Es kann *nicht* bedeuten, daß ein Android-, Apple- oder Windos7-Telefon die
-ESSID im Zusammenhang mit einer Position nicht mehr erfaßt und zu Google,
+Es kann *nicht* bedeuten, dass ein Android-, Apple- oder Windos7-Telefon die
+ESSID im Zusammenhang mit einer Position nicht mehr erfasst und zu Google,
 Apple oder Microsoft überträgt. Das Telefon kann nicht eine Liste mit allen
 relevanten Opt-Outs speichern und diese Erfassung und Übertragung
 unterdrücken. Die Daten werden also in jedem Fall zum Anbieter hochgeladen
@@ -111,7 +111,7 @@ und dann dort entsprechend der Opt-Out Einstellung weiter verarbeitet.
 
 Was soll das also stattdessen genau bedeuten?
 
-Es kann *nicht* bedeuten, daß ein Android-, Apple- oder
+Es kann *nicht* bedeuten, dass ein Android-, Apple- oder
 Windows7-Telefon die Verarbeitungsschritte 1-3 oben nicht mehr durchführt.
 Dafür existiert auf allen diesen Telefon bereits ein Knopf, und der befindet
 sich direkt unter der Kontrolle des Telefon-Besitzers, nicht unter der
@@ -125,7 +125,7 @@ Landschaft (außer, man schaltet das ab, und nimmt den damit verbundenen
 Komfortverlust in Kauf).
 
 Jemand anders geht da mit einem WLAN-Empfänger (dem Smartphone) vorbei, der
-auch GPS-Daten erfaßt. Diese zweite Person verknüpft Position mit sichtbaren
+auch GPS-Daten erfasst. Diese zweite Person verknüpft Position mit sichtbaren
 ESSIDs und lädt diese zum Hersteller des Telefons rauf (es sei denn, diese
 Person hat den Upload abgeschaltet).
 
@@ -136,7 +136,7 @@ seine Datenbank.
 _Das ist die Funktion des Opt-Out, und es ist seine einzige Funktion._
 
 Eine dritte Person wandert zu einem späteren Zeitpunkt da lang. Das
-Smartphone dieser Person erfaßt alle sichtbaren ESSIDs (auch die mit
+Smartphone dieser Person erfasst alle sichtbaren ESSIDs (auch die mit
 Opt-Out) und lädt diese Liste zum Hersteller des Smartphones hoch. Der
 Hersteller des Smartphones findet die ESSIDs ohne Opt-Out in seiner
 Datenbank und liest die GPS-Positionen dieser WLANs ab. Die ESSIDs mit
@@ -151,7 +151,7 @@ nicht:
 
 Einige Leute haben Sender am Laufen, die den Namen des Senders über alle
 Grundstücksgrenzen in die Pampa brüllen. Andere Leute haben die Positionen
-dieser Sender erfaßt so gut es geht. Noch wieder andere Leute haben sich
+dieser Sender erfasst so gut es geht. Noch wieder andere Leute haben sich
 verlaufen und bekommen auf der Grundlage dieser Daten schneller gesagt wo
 sie sind, als wenn sie GPS verwenden (ohne weiteres Einhelfen hat GPS eine
 Startzeit von 80 Sekunden).
