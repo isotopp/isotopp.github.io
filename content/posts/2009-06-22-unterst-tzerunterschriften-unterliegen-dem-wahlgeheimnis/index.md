@@ -26,7 +26,7 @@ Chris erklärt in
 > allem wird deutlich, dass die Unterstützungsunterschriften dem gleichen
 > Wahlgeheimnis unterliegen, wie die Stimmzettel bei der Wahl selbst.
 
-Wenn Du also der Meinung bist, daß man in Deinem Bundesland die
+Wenn Du also der Meinung bist, dass man in Deinem Bundesland die
 Piratenpartei wählen können sollte - unabhängig davon, wie Deine eigene
 politische Überzeugung ist - dann solltest Du Dir von
 [ich.waehlepiraten.de](http://ich.waehlepiraten.de/) das
