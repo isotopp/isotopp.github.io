@@ -31,14 +31,14 @@ die blauen Kunden wichtig sind.
 
 Um Deine Frage konkreter zu beantworten:
 
-MySQL ist eine Einprozeß-Architektur mit mehreren Threads und einem
+MySQL ist eine Einprozess-Architektur mit mehreren Threads und einem
 Threadpool.  Ein Connect an die Datenbank ist vergleichbar teuer einem
 Connect an einen OpenLDAP-Server und MySQL kommt so gut mit transienten
-Verbindungen etwa eines mod_perl oder mod_php zurecht, daß man in MySQL in
+Verbindungen etwa eines mod_perl oder mod_php zurecht, dass man in MySQL in
 der Regel nicht mit Connection Pools arbeitet und 2-Tier Architekturen
 (Apache mit mod_irgendwas an MySQL) gut funktionieren.
 
-Datenbanken, die on-connect einen Handlerprozeß forken haben sehr viel
+Datenbanken, die on-connect einen Handlerprozess forken haben sehr viel
 höhere Kosten in Speicher (MySQL 200 KB pro Connect vs.  zum Beispiel 5 MB
 für Oracle) und Zeit.  Mit solchen Datenbanken redet man in der Regel über
 einen Application-Server der persistente Verbindungen aus einem Connection
@@ -49,11 +49,11 @@ MySQL-Anwender skalieren Read-Leistung in der Regel horizontal.  Das heißt,
 sie kaufen keine größeren Server, sondern mehr Server, um zu wachsen.  In
 unserem Fall haben wir in einer Produktionshierarchie zum Beispiel 87 MySQL
 Slave-Server an einem Master hängen.  MySQL Replikation ist per Default
-asynchron und muß in der Anwendung durch ein passendes master_pos_wait()
+asynchron und muss in der Anwendung durch ein passendes master_pos_wait()
 synchronisiert werden - jedes asynchrone System kann durch Einfügen von
 Waits synchron gemacht werden.
 
-Das heißt, daß die Anwendung die Wahl hat, ob sie fortfahren oder warten
+Das heißt, dass die Anwendung die Wahl hat, ob sie fortfahren oder warten
 will - und die meisten Leute wollen in der Anwendung lieber annähernd
 richtige Daten sofort liefern (und dann ggf später per AJAX aktualisieren)
 als auf absolut korrekte Daten zu warten, solange etwa im Web gebrowsed
@@ -62,7 +62,7 @@ dann nimmt man Waypoints in Kauf - vorher aber nicht.
 
 Postgres zum Beispiel hat erst jetzt mit 9.0 eine Replikation und diese ist
 auch nicht asynchron.  Das heißt, wenn man eine Anwendung hatte, die größer
-war als eine einzelne Kiste leisten konnte, dann mußte man an irgendeinem
+war als eine einzelne Kiste leisten konnte, dann musste man an irgendeinem
 Punkt zu MySQL greifen - mein derzeitiger Arbeitgeber ist so vor etwa 10
 Jahren aus genau diesem Grunde von Postgres zu MySQL migriert.  Das war sehr
 mühsam und teuer, aber damals ein zwingender Grund (und ist es heute trotz
@@ -71,7 +71,7 @@ mühsam und teuer, aber damals ein zwingender Grund (und ist es heute trotz
 MySQL, speziell InnoDB, ist eine ausgezeichnete Engine mit MVCC (also
 lockless reads) und mit sehr sinnvollen Strategien beim Layout von Daten auf
 der Platte (Clustering der Daten nach Primary Key + auto_increment = instant
-win für alle Leute mit normalen Zugriffspatterns).  Dadurch, daß MySQL
+win für alle Leute mit normalen Zugriffspatterns).  Dadurch, dass MySQL
 außerdem Covering Indexes kann (Postgres auch in 9.0 leider noch nicht) sind
 bestimmte Optimierungen sehr leicht möglich und sehr effizient.  Domas
 (früher MySQL, jetzt Facebook, außerdem Wikipedia-DBA) beschreibt dies in 
@@ -94,14 +94,14 @@ schlecht Postgres da steht, sind die Connectors in MySQL.
 Connector/ODBC von MySQL ist - sagt man mir - sehr gut, ich habe in meiner
 beruflichen Praxis damit eine Reihe von Migrationen von Access- und MS
 SQL-Datenbanken auf ein MySQL Backend durchgeführt, und das war weitgehend
-problemlos (ODBC hat ein paar Konzepte, bei denen man wissen muß, wie sie
+problemlos (ODBC hat ein paar Konzepte, bei denen man wissen muss, wie sie
 auf MySQL abgebildet werden - wenn man das weiß, geht die ganze Umstellung
 vollkommen schmerzfrei).
 
 Connector/J ist angeblich auch sehr gut - ich versuche Java zu vermeiden und
-habe daher nicht viel unmittelbare Erfahrung, kann aber sagen, daß man
+habe daher nicht viel unmittelbare Erfahrung, kann aber sagen, dass man
 zumindest vielen Schmerz der Java-Leute durch Konfiguration obskurer
-JDBC-Parameter wegheilen kann ohne daß man ins Java rein muß.  :-)
+JDBC-Parameter wegheilen kann ohne dass man ins Java rein muss.  :-)
 
 Für PHP gibt es eine unabhängige Implementierung des Protokolls als mysqlnd. 
 Das ist einmal lizenztechnisch interessant (PHP License statt GPL) und
@@ -114,23 +114,23 @@ MySQL-interne Typen in der Bibliothek - bis dann endlich mysql_free_result()
 gemacht wird, und die interne Kopie gelöscht wird.
 
 mysqlnd verwendet jetzt gleich intern in der MySQL-Bibliothek PHP-interne
-ZVAL-Strukturen für die Ergebnisse, sodaß keine Daten mehr aus
+ZVAL-Strukturen für die Ergebnisse, sodass keine Daten mehr aus
 libmysqlclient.so in PHP umkopiert werden müssen, sondern die Daten quasi
 gleich als PHP-Hash in den Client runter geladen werden.
 
 Ah, und schließlich sind die Zeichensatz-Fähigkeiten von MySQL recht
 bemerkenswert.  MySQL kann Zeichensätze und  Sortierungen per Spalte
 getrennt festlegen und wandelt dann zwischen Serverzeichensatz und
-Clientzeichensatz um.  Das tut es sehr schnell, so schnell, daß es bei uns
+Clientzeichensatz um.  Das tut es sehr schnell, so schnell, dass es bei uns
 in einigen Anwendungen schneller ist, die Zeichensatzumwandlungen durch den
 Server machen zu lassen, als lokal im Client mit Perl (Nein, wir machen das
-nicht, es ist nur so, daß unsere Benchmarks meinten, das sei schneller :-)
+nicht, es ist nur so, dass unsere Benchmarks meinten, das sei schneller :-)
 ).
 
 MySQL ist auch extrem flexibel: Mit einem ALTER TABLE kann man Spalten
 bequem von einer Darstellung in eine andere umwandeln,  wenn sich die
-Anforderungen ändern, sodaß man sich dort nicht früh auf irgendwas festlegen
-muß.
+Anforderungen ändern, sodass man sich dort nicht früh auf irgendwas festlegen
+muss.
 
 Soweit ich weiß ist das sehr viel flexibler als die Mechanismen, die
 Postgres hier bietet.
@@ -141,7 +141,7 @@ unterrichtet wird.  Das ist in dem Umfeld von MySQL weitgehend okay - wir
 zum Beispiel setzen MySQL auf eine Weise ein, bei der wir alle Zugriffe auf
 die Datenbank kontrollieren und bei der wir den Code zu allen Anwendungen
 haben und ändern können, die auf die Datenbank zugreifen.  Das macht gewisse
-Dinge auf der Clientseite möglich, die man anderswo im Server abhandeln muß.
+Dinge auf der Clientseite möglich, die man anderswo im Server abhandeln muss.
 
 Foreign Key Constraints zum Beispiel realisieren wir im Client in
 Bibliotheken.  Wir werden auch in der Regel keinen Code in der Datenbank
@@ -160,7 +160,7 @@ Fehlern.  Das ist okay, denn die meisten dieser Sachen sind bekannt und man
 kann mit ein wenig Erfahrung da leicht drum herum arbeiten.
 
 MySQL hat jedoch auch eine riesengroße Community von Leuten mit zum Teil
-bemerkenswertem Niveau, sodaß man an die notwendigen Informationen
+bemerkenswertem Niveau, sodass man an die notwendigen Informationen
 herankommt - in seiner Landessprache, wahlweise für Geld oder gute Worte und
 auch auf Zeit.
 
@@ -169,7 +169,7 @@ versprochene Skalierbarkeit ist nicht hypothetisch, sondern die Konzepte
 sind bewiesen und verdienen bei anderen Leuten nachweisbar Millionen - pro
 Tag.
 
-MySQL ist nicht schön.  Das muß es nicht, es soll nur den Job erledigen und
+MySQL ist nicht schön.  Das muss es nicht, es soll nur den Job erledigen und
 die Kasse voll machen.  Und das tut es, zuverlässig, wiederholbar und vor
 allen Dingen auf eine Weise, die man normalbegabten Entwicklern in Kursen
 vermitteln kann.  Alles ist allem ist das in etwa das, was man von einem
