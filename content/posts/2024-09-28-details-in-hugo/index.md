@@ -26,7 +26,7 @@ Nach der Summary kann dann beliebig viel "flow-content" kommen, also ein oder me
 
 # Shortcodes
 
-Ich will das nun in Hugo nutzen können, ohne daß ich HTML tippen muss.
+Ich will das nun in Hugo nutzen können, ohne dass ich HTML tippen muss.
 Dazu kann ich in Hugo einen Shortcode `reveal` definieren, den ich dann als `{{</* reveal */>}}` aufrufen kann.
 Ein vordefinierter Shortcode, der hier im Blog laufend verwendet wird, ist zum Beispiel `{{</* relref */>}}`.
 
