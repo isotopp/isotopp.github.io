@@ -75,8 +75,8 @@ Mit Vertretern des kompetetiven Lagers wird weniger nett umgesprungen:
 
 [GNU GPL in Deutschland]({{< relref "2004-04-15-gnu-gpl-in-deutschland.md" >}})
 demonstriert hier die Vorgehensweise - letztendlich erkennt das kooperative
-Lager solche Vorfälle als Mißbrauch der Allmende und straft die betreffenden
-Parteien ab - und zwar durch Ausschluß aus der Welt der kooperativen
+Lager solche Vorfälle als Missbrauch der Allmende und straft die betreffenden
+Parteien ab - und zwar durch Ausschluss aus der Welt der kooperativen
 Wertschöpfung und strikte Anwendung der (Lizenz-) Mechanismen der
 kompetetiven Welt.
 
@@ -84,15 +84,15 @@ izynews.de wird nun von einer Reihe von Blogautoren als Partei des
 kompetetiven Lagers wahrgenommen, und die Reaktion dieser Blogautoren
 entspricht nun exakt der Reaktion der Netfilter-Leute auf z.B. Sitecom und
 andere Trittbrettfahrer. Der Schlüssel zum Frieden mit den Blogautoren liegt
-für izynews.de in der Erkenntnis, daß sie als Partei des kompetetiven Lagers
-wahrgenommen werden, und daß sie daher auch als solche behandelt werden. Bei
+für izynews.de in der Erkenntnis, dass sie als Partei des kompetetiven Lagers
+wahrgenommen werden, und dass sie daher auch als solche behandelt werden. Bei
 anderen Diensten ist das (Merkwürdigerweise? Man denke nur an
 [Google Groups](http://groups.google.com)!) nicht so, obwohl diese Dienste
 letztendlich genau dasselbe tun wie izynews.de (und wahrscheinlich auf
 dieselbe Weise illegal sind).
 
-Der einzige Unterschied zwischen izynews.de und Google Groups ist der, daß
-es bei Google Groups kein Bezahlangebot gibt, sondern daß man hier das Geld
+Der einzige Unterschied zwischen izynews.de und Google Groups ist der, dass
+es bei Google Groups kein Bezahlangebot gibt, sondern dass man hier das Geld
 durch Anzeigeneinblendung verdient. Und Google Groups hatte, als sie noch
 Dejanews waren, eine Zeit lang einen schweren Stand, als man dort versucht
 hat, wie in
@@ -100,13 +100,13 @@ hat, wie in
 dokumentiert die Werbung als Bestandteil des Artikels anzuzeigen.
 
 Wer die Gefilde der kooperativen Wertschöpfung in der Wahrnehmung seiner
-Peers verläßt und in den kompetitiven Bereich rüberwechselt, der muß sich
-darüber klar sein, daß er dann auch mit den Methoden der kompetetiven
+Peers verlässt und in den kompetitiven Bereich rüberwechselt, der muss sich
+darüber klar sein, dass er dann auch mit den Methoden der kompetetiven
 Wertschöpfung behandelt wird - und das heißt in diesem Fall die harte und
 spitze Seite des frisch nachgeschliffenen Urheberrechts. Es geht also nur
-vordergründig darum, daß izynews.de für irgendetwas Geld haben will, sondern
-es geht im Kern darum, daß izynews.de hier als Mitglied des kompetetiven
-Lagers wahrgenommen wird, daß sich an der Allmende bereichern will. Dafür
+vordergründig darum, dass izynews.de für irgendetwas Geld haben will, sondern
+es geht im Kern darum, dass izynews.de hier als Mitglied des kompetetiven
+Lagers wahrgenommen wird, dass sich an der Allmende bereichern will. Dafür
 gibt es auf's Maul.
 
 ![](creative-commons.jpg)
@@ -154,7 +154,7 @@ Markus führt weiter aus:
 > Dienst auszuschließen.
 
 Das ist letztendlich der Mechanismus von Google Groups, ein opt-out System.
-Bei Google ist es der "X-No-Archive: yes" Header, den man setzen muß, damit
+Bei Google ist es der "X-No-Archive: yes" Header, den man setzen muss, damit
 der eigene Content nicht von Google Groups vereinnahmt wird. Per Default
 eignet sich Google aber erst einmal das ganze USENET an.
 
@@ -162,13 +162,13 @@ eignet sich Google aber erst einmal das ganze USENET an.
 
 Das skaliert sich nicht, für keine der beteiligten Parteien. Nein, was wir
 brauchen ist ein Opt-In System, und eines, mit dem sich differenzierter
-ausdrücken läßt, was erlaubt ist und was nicht: Ein Rechtemarkupsystem muß
+ausdrücken lässt, was erlaubt ist und was nicht: Ein Rechtemarkupsystem muss
 her und als Bestandteil des Feeds mit verbreitet werden. Die Systeme, die in
 der kompetetiven Sphäre bereit entwickelt worden sind, leisten hier nicht
 das gewünschte. Sie sind wie
 [XrML](http://www.xrml.org/) grundsätzlich durch
 [Schutzmechanismen der kompetetiven Sphäre](http://www.xrml.org/faq.asp#5)
-unbrauchbar gemacht, was zu ihrer Herkunft paßt:
+unbrauchbar gemacht, was zu ihrer Herkunft passt:
 [Sony und Microsoft](http://www.giantstepsmts.com/DRM Watch/xrml20.htm)
 spielen mit. Außerdem definierten sie, wie man am Beispiel von XMCL sehen
 kann, die
@@ -209,19 +209,19 @@ Kooperation).
 Das neue, kompetetive Urheberrecht ist dazu blendend geeignet.Denn
 offensichtlich gilt es auch dann, wenn die Urheber keine Megakonzerne sind,
 sondern Tausende von verstreut agierenden Autoren. Wenn das neue Dienste
-behindert, dann ist das Recht entweder zu restriktiv, und muß gelockert
+behindert, dann ist das Recht entweder zu restriktiv, und muss gelockert
 werden (und zwar generell gelockert und nicht selektiv - so haben auch die
 kooperativen Wertschöpfer was davon), oder die Dienste müssen ihr
-technisches Konzept so überarbeiten, daß sie mit der juristischen Seite
+technisches Konzept so überarbeiten, dass sie mit der juristischen Seite
 ihrer Dienstleistung von vorneherein korrekt klarkommen (also kompetetiv
 wasserdicht agieren).
 
 Die gesellschaftliche und vor allen Dingen die politische Diskussion versagt
-insofern, und da hat Markus recht, als daß die Existenz, die
+insofern, und da hat Markus recht, als dass die Existenz, die
 Daseinsberechtigung und der Wert der kooperativen Wertschöpfungsmechanismen
 in der politischen Diskussion und in der aktuellen Gesetzgebung keinen
 Niederschlag gefunden haben. Weder im Urheberrecht, noch im Markenrecht,
 noch im Patentrecht. Und das ist der zentrale Punkt, der geändert werden
-muß, indem die Parteien benannt werden (das versuche ich durch die
+muss, indem die Parteien benannt werden (das versuche ich durch die
 Einführung dieser Begriffe), und indem ihre Interessen geeignet geschützt
 werden.
