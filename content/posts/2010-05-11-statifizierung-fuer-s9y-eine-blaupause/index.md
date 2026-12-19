@@ -23,7 +23,7 @@ Artikel ging es mir darum zu verdeutlichen, wie viel Mehrarbeit die
 Auslieferung einer Seite ist, wenn sie durch den Codepath des Webservers
 erfolgt statt durch den Fastpath - und das Beispiel bezieht sich noch auf
 die Auslieferung einer Bilddatei, also nur das Schaufeln von Daten statt die
-Seite zu berechnen. Sheeri war damals der Ansicht, daß das ein Problem mit
+Seite zu berechnen. Sheeri war damals der Ansicht, dass das ein Problem mit
 dem Dateisystem gäbe, aber das ist tatsächlich nur der Fall, wenn man ein
 veraltetes Dateisystem verwendet, das Verzeichnisse als lineare Listen
 ablegt.
@@ -37,20 +37,20 @@ Der [dritte](http://mysqldump.azundris.com/archives/59-Statification.html)
 Artikel erklärt dann Statifizierung von - im Beispiel - Bilddateien durch
 404-Handler. Diese Methode ist auch auf das Blog anwendbar.
 
-Das Blog 'leidet' dabei darunter, daß auf einer Seite als Speichereinheit
+Das Blog 'leidet' dabei darunter, dass auf einer Seite als Speichereinheit
 eine Menge von Elementen zu sehen sind, die alle eine unterschiedliche
-Lebensdauer haben. Daher müßten bei der Änderung eines Seitenelementes alle
+Lebensdauer haben. Daher müssten bei der Änderung eines Seitenelementes alle
 Seiten invalidiert werden, in denen das Seitenelement vorkommt. Das ist
 nicht effizient.
 
-Der erste Schritt muß daher darin bestehen, die Seite in ihre Elemente zu
+Der erste Schritt muss daher darin bestehen, die Seite in ihre Elemente zu
 zerschneiden und die Seitenelemente einzeln in separaten Dateien zu cachen.
 
 ### Zusammensetzen im Client
 
-Das bedeutet aber, daß die Seite bei der Auslieferung zusammengesetzt werden
-muß. Wenn man dabei das Zusammensetzen der Seite im Webserver vermeiden
-will, dann muß das im Client passieren. Der am wenigsten aufwendige Fall ist
+Das bedeutet aber, dass die Seite bei der Auslieferung zusammengesetzt werden
+muss. Wenn man dabei das Zusammensetzen der Seite im Webserver vermeiden
+will, dann muss das im Client passieren. Der am wenigsten aufwendige Fall ist
 dabei die Verwendung von IFrames, so wie schon jetzt auf der Startseite
 dieses Blogs ein Google-Calendar von anderswo mit Hilfe eines IFrames
 eingebunden wird.
@@ -77,7 +77,7 @@ hätte man gerne ein IFrame- oder "Div src="-Element ohne Größenangaben:
 ```
 
 
-Leider gibt es so etwas nicht, sodaß man auf andere, schlechtere Methoden
+Leider gibt es so etwas nicht, sodass man auf andere, schlechtere Methoden
 angewiesen ist, um die Seite zusammenzusetzen.
 
 Der Punkt am Ende ist jedoch: Die Datei /statify/latest_comments existiert
@@ -89,7 +89,7 @@ Dadurch kommt es zu einem 404-Error, der vom 404-Handler von Serendipity
 abgefangen wird. Dort erkennt S9Y den Namen des Plugins, instantiiert das
 gesamte S9Y Framework und ruft dann den Plugin-Handler innerhalb einer
 [ob_start()](http://php.net/manual/en/function.ob-start.php) Umgebung auf
-und läßt das Plugin normal ablaufen.
+und lässt das Plugin normal ablaufen.
 
 Wenn das Plugin sich selbst als Cacheable ansieht (und das zu entscheiden
 ist die Aufgabe jedes Plugins für sich alleine), dann holt es sich mit
@@ -104,12 +104,12 @@ Jedenfalls so lange, bis die Datei gelöscht wird - siehe unten.
 
 ### Atomares Schreiben
 
-Beim Schreiben der Datei muß man Vorsicht walten lassen. Es ist möglich, daß
+Beim Schreiben der Datei muss man Vorsicht walten lassen. Es ist möglich, dass
 zwei verschiedene Apache Worker Slaves zur selben Zeit dieselbe
-/statify/latest_comments.html erzeugen. Es ist auch möglich, daß
+/statify/latest_comments.html erzeugen. Es ist auch möglich, dass
 weitere Apache Worker die /statify/latest_comments.html
 ausliefern wollen, auch wenn sie noch gar nicht vollständig erzeugt ist.
-Daher muß das Schreiben so erfolgen:
+Daher muss das Schreiben so erfolgen:
 
 ```php
 <?php
@@ -127,7 +127,7 @@ Daher muß das Schreiben so erfolgen:
 ### Expire
 
 Das Plugin kann sich selbst in der S9Y-Callback-Architektur registrieren,
-zum Beispiel kann es dafür sorgen, daß sein Expire-Hook aufgerufen wird,
+zum Beispiel kann es dafür sorgen, dass sein Expire-Hook aufgerufen wird,
 wenn ein neuer Kommentar geposted wird. Der Expire-Hook würde dann
 "/statify/latest_comments.html" löschen, die Datei aber nicht
 neu erzeugen. Sie wird automatisch neu erzeugt, falls sie jemals neu
@@ -142,19 +142,19 @@ für das Cachen von Artikeln kann entweder alle Artikel cachen, die jemals
 aufgerufen worden sind, oder um Platz zu sparen die Caching-Entscheidung auf
 den o.a. genannten Set einschränken.
 
-Eine andere Serie von Dateien, die dringend gecached werden muß, sind die
+Eine andere Serie von Dateien, die dringend gecached werden muss, sind die
 Dateien für die RSS-Feeds. Derzeit erlaubt S9Y den Abruf von RSS-Feeds über
 Namen (index.rss2, atom.xml) und über Parameter (rss.php?...&...). Letzteres
-ist nie cachebar und der Support dafür muß entfernt werden. Stattdessen
+ist nie cachebar und der Support dafür muss entfernt werden. Stattdessen
 müssen die Parameter irgendwie in den Dateinamen der RSS-Datei integriert
-werden, und die Anzahl der möglichen RSS-Feeds muß eingeschränkt werden.
-Oder man ignoriert dieses Problem und es  reguliert sich darüber selbst, daß
-bestimmte Feeds nie aufgerufen werden - es kommt auch nicht darauf an, daß
-man alles cached, sondern daß man die Seiten statifiziert, die oft
+werden, und die Anzahl der möglichen RSS-Feeds muss eingeschränkt werden.
+Oder man ignoriert dieses Problem und es  reguliert sich darüber selbst, dass
+bestimmte Feeds nie aufgerufen werden - es kommt auch nicht darauf an, dass
+man alles cached, sondern dass man die Seiten statifiziert, die oft
 aufgerufen werden.
 
 Für den Moment habe ich mir das schon einmal hingehackt: Laut Abrufstatistik
-ist es so, daß 35% aller Zugriffe in mein Blog auf /feeds/index.rss2
+ist es so, dass 35% aller Zugriffe in mein Blog auf /feeds/index.rss2
 erfolgen, 3% auf atom.xml und ein weiteres Prozent auf comments.rss2. Ein
 Script wird jede Minute einmal ausgeführt:
 
@@ -187,12 +187,12 @@ curl -o comments.rss2 http://blog.koehntopp.de/feeds/comments.rss2 > /dev/null 2
 rm -f .lock
 ```
 
-Dieses Script sorgt dafür, daß diese drei Dateien als minütlich neu erzeugte
+Dieses Script sorgt dafür, dass diese drei Dateien als minütlich neu erzeugte
 statische Dateien vorliegen statt dynamisch n-fach parallel erzeugt zu
 werden. Es hat die Last auf dem Server dramatisch gesenkt, auch wenn die
 dahinter stehende Logik primitiv und leicht falsch ist. Mit dem
 404-Handler-Framework von oben wären diese Dateien aber immer aktuell und
-frisch, und ohne daß ein Cronjob notwendig wäre.
+frisch, und ohne dass ein Cronjob notwendig wäre.
 
 ### Was nicht cachen?
 
@@ -201,7 +201,7 @@ interaktiven Teil des Blogs. Zugleich sollte diese Seite selbst aber
 statisch sein.
 
 Daher ist es am günstigsten, wenn die Artikelseite /archives/2789-uuid.html
-(statisch) das Kommentarformular so baut, daß es den Kommentar an die URL
+(statisch) das Kommentarformular so baut, dass es den Kommentar an die URL
 /dynamic/2789-uuid.html übermittelt. Diese URL erzeugt dieselbe Seite, aber
 dynamisch und ohne Cache. Dort kann dann die normale 'Ihr Kommentar wurde
 wegen Captcha/Duplizierung/Was-auch-mmer abgelehnt'-Schleife dynamisch
@@ -210,10 +210,10 @@ dynamische Seite die statische Seite und redirected den Browser auf die
 (jetzt nicht mehr existierende) statische Seite zurück. Dadurch wird sie
 dann auch gleich neu und mit dem neuen Kommentar darin erzeugt.
 
-Auf diese Weise hat man nie Probleme damit, daß die wechselnden Begründungen
+Auf diese Weise hat man nie Probleme damit, dass die wechselnden Begründungen
 für die Ablehnung des Kommentares gecached werden.
 
-Das ist effizient unter der Annahme, daß weniger kommentiert als gelesen
+Das ist effizient unter der Annahme, dass weniger kommentiert als gelesen
 wird.
 
 Garvin merkt noch an: 
