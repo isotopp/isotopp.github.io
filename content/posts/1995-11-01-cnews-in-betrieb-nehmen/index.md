@@ -27,7 +27,7 @@ Eigentlich bin ich ja kein Dosen-Benutzer, aber durch eine Verkettung
 unglücklicher Umstände und fehlende Treiber war ich gezwungen,
 etwas über ein Jahr mit MS-DOS und Crosspoint zuzubringen. Irgendwann
 Mitte des Jahres hatte ich dann die Zusammenbrüche der Messagebase und
-das Warten beim Einsortieren der Artikel satt. Ich beschloß, mir
+das Warten beim Einsortieren der Artikel satt. Ich beschloss, mir
 wieder ein Linux und ein Cnews zu installieren, damit ich meine News endlich
 wieder mit Gottes eigenem Newsreader lesen kann.
 Eine Infomagic Developers Ressource ist günstig zu bekommen und die
@@ -42,7 +42,7 @@ man kann es in den Griff bekommen.
 Gleich der erste Fehler, der mir bei der Slackware in die Arme lief, waren
 die Zugriffsrechte auf den Temporärverzeichnissen: Mein
 `/var/tmp` hatte die Zugriffsrechte `755` und gehörte
-`root.root`. Mit diesen Rechten muß nicht nur Cnews
+`root.root`. Mit diesen Rechten muss nicht nur Cnews
 Fehlermeldungen ausspucken, sondern jedes andere Programm, das ebenfalls mit
 diesem Verzeichnis arbeitet, funktioniert nur für den Systemverwalter.
 
@@ -55,12 +55,12 @@ lrwxrwxrwx   1 root     root            8 Jul  8 14:55 /usr/tmp -> /var/tmp
 drwxrwxrwt   2 root     root         1024 Jul 20 08:37 /var/tmp
 ```
 
-Cnews setzt voraus, daß ein User `news` existiert. Man sollte
+Cnews setzt voraus, dass ein User `news` existiert. Man sollte
 später die Wartung des Newssystems, also das Anlegen und Löschen
 von Gruppen und Artikeln, keinesfalls als Systemverwalter machen. *Alle
-Wartung an Cnews muß immer als news erfolgen!* Ich habe dem
+Wartung an Cnews muss immer als news erfolgen!* Ich habe dem
 `news`-User der Slackware daher ein Homeverzeichnis und ein
-Paßwort gegeben:
+Passwort gegeben:
 
 ```console
 root@white:~# grep news /etc/passwd
@@ -70,7 +70,7 @@ root@white:~# ls -ld /usr/lib/news
 lrwxrwxrwx   1 root     root           13 Jul  9 22:27 /usr/lib/news ->; /var/lib/news
 ```
 
-Die Paßwortdatei sollte man vor der Änderung sichern, danach kann
+Die Passwortdatei sollte man vor der Änderung sichern, danach kann
 man die betreffende Zeile dann leicht mit einem Editor anpassen und die
 Änderungen mit einem `diff` zwischen der gesicherten und der
 geänderten Version prüfen. Das Homeverzeichnis von `news`
@@ -147,7 +147,7 @@ NEWSMASTER=${NEWSMASTER-news}
 NEWSCONFIG=${NEWSCONFIG-/var/lib/news/bin/config}
 ```
 
-Jetzt kann man daran gehen, den Rest des Newssystems zu konfigurieren. Als erstes muß die Identität des Systems korrekt eingestellt werden: In den Dateien `whoami` und `mailname` muß der komplette Name des eigenen Systems inklusive Domain eingetragen werden. Da mein System den Namen `white.schulung.netuse.de` trägt, habe ich also diese Namen eingesetzt:
+Jetzt kann man daran gehen, den Rest des Newssystems zu konfigurieren. Als erstes muss die Identität des Systems korrekt eingestellt werden: In den Dateien `whoami` und `mailname` muss der komplette Name des eigenen Systems inklusive Domain eingetragen werden. Da mein System den Namen `white.schulung.netuse.de` trägt, habe ich also diese Namen eingesetzt:
 
 ```console
 news@white:~$ cat whoami
@@ -156,7 +156,7 @@ news@white:~$ cat mailname
 white.schulung.netuse.de
 ```
 
-Leider steht hier im `NEWS-HOWTO` und in der Anleitung von Cnews, daß man in `whoami` den kurzen UUCP-Namen des Systems ohne Domain eintragen sollte. Das darf man nur dann, wenn dieser Name auch in der weltweiten USENET/UUCP Map für einen selbst reserviert ist und garantiert weltweit eindeutig ist. Das ist in der Regel nicht der Fall und daher sollte man *unbedingt* den Domainnamen einsetzen.
+Leider steht hier im `NEWS-HOWTO` und in der Anleitung von Cnews, dass man in `whoami` den kurzen UUCP-Namen des Systems ohne Domain eintragen sollte. Das darf man nur dann, wenn dieser Name auch in der weltweiten USENET/UUCP Map für einen selbst reserviert ist und garantiert weltweit eindeutig ist. Das ist in der Regel nicht der Fall und daher sollte man *unbedingt* den Domainnamen einsetzen.
 
 Der nächste Handgriff gilt der Datei `organization`, die den Inhalt der gleichnamigen Headerzeile darstellt. In dieser einzeiligen Datei soll die eigene Organisation möglichst kurz und prägnant beschrieben werden.
 
@@ -207,7 +207,7 @@ ME:all,all.all
 nuki/nuki.NetUSE.de:all,all.all,!white.all/all,!white,!local:f:
 ```
 
-Alle Zeilen mit "#" in dieser Datei sind selbstverständlich Kommentare. Sie können gerne weggelassen werden. Neu erzeugte Artikel müssen natürlich irgendwann einmal verpackt und an `nuki.netuse.de` weitergeleitet werden. Wie das geschieht, steuert die Datei `batchparms`. Sie muß für jedes System, an das wir senden wollen, einen Eintrag enthalten:
+Alle Zeilen mit "#" in dieser Datei sind selbstverständlich Kommentare. Sie können gerne weggelassen werden. Neu erzeugte Artikel müssen natürlich irgendwann einmal verpackt und an `nuki.netuse.de` weitergeleitet werden. Wie das geschieht, steuert die Datei `batchparms`. Sie muss für jedes System, an das wir senden wollen, einen Eintrag enthalten:
 
 ```console
 news@white:~$ cat batchparms
@@ -226,7 +226,7 @@ news@white:/usr/spool/news$ ls
 news@white:/usr/spool/news$
 ```
 
-Nichts da. Für jede Gruppe in der Datei `~news/active` muß hier ein passendes Unterverzeichnis angelegt werden. Außerdem brauchen wir noch einige Spezialverzeichnisse.
+Nichts da. Für jede Gruppe in der Datei `~news/active` muss hier ein passendes Unterverzeichnis angelegt werden. Außerdem brauchen wir noch einige Spezialverzeichnisse.
 
 ```console
 news@white:/usr/spool/news$ cat ~news/active
@@ -277,7 +277,7 @@ cau.inf
 news@white:~$ cat x | xargs -i addgroup {} y
 ```
 
-Das Kommando `xargs` sorgt dafür, daß sein Parameter `addgroup` für jede Zeile der Standardeingabe einmal ausgeführt wird. Es wird also für jede Zeile der Datei `x` ein `addgroup`-Kommando gestartet. Nachdem dies abgeschlossen ist (es dauert eine gewisse Zeit), könnten im Prinzip schon News eingespielt werden. Wir möchten jedoch auch, daß diese Artikel nach einer gewissen Zeit wieder verschwinden. Daher muß auch noch konfiguriert werden, in welcher Gruppe die Artikel wieviele Tage verbleiben sollen. Die Steuerdatei, die dies regelt, ist die Datei `explist`:
+Das Kommando `xargs` sorgt dafür, dass sein Parameter `addgroup` für jede Zeile der Standardeingabe einmal ausgeführt wird. Es wird also für jede Zeile der Datei `x` ein `addgroup`-Kommando gestartet. Nachdem dies abgeschlossen ist (es dauert eine gewisse Zeit), könnten im Prinzip schon News eingespielt werden. Wir möchten jedoch auch, dass diese Artikel nach einer gewissen Zeit wieder verschwinden. Daher muss auch noch konfiguriert werden, in welcher Gruppe die Artikel wieviele Tage verbleiben sollen. Die Steuerdatei, die dies regelt, ist die Datei `explist`:
 
 
 ```console
@@ -296,7 +296,7 @@ junk                            x       1       -
 all                             x       7       -
 ```
 
-Wenn man auch damit durch ist, kann das System endlich auf Autopiloten gestellt werden. Daztu muß eine Datei `crontab.news` im Homeverzeichnis von news erzeugt werden. Sie sollte so aussehen:
+Wenn man auch damit durch ist, kann das System endlich auf Autopiloten gestellt werden. Daztu muss eine Datei `crontab.news` im Homeverzeichnis von news erzeugt werden. Sie sollte so aussehen:
 
 
 ```console
@@ -340,7 +340,7 @@ geprüft werden. Die Crontab regelt, wann am Tag das Programm cron bestimmte Tä
 59 0  * * * /usr/lib/newsbin/expire/doexpire
 ```
 
-aus der Crontab oben zum Beispiel, daß jeden Tag um 0 Uhr 59 das Programm `doexpire` gestartet werden soll, um alte Artikel zu löschen. Das funktioniert natürlich nur dann, wenn der Rechner um diese Zeit auch sicher angeschaltet ist. UNIX-Rechner haben in der Regel viele solche Cronjobs, die des Nachts alle wichtigen, aber unangenehmen Aufgaben erledigen. Daher sollte man den Rechner ruhig rund um die Uhr durchlaufen lassen und ihn um diese Zeit News und Mail holen lassen. Wenn man dies nicht machen kann, etwa weil der Rechner zu laut ist, dann muß man die Zeiten in der Crontab auf passende Zeiten anpassen.
+aus der Crontab oben zum Beispiel, dass jeden Tag um 0 Uhr 59 das Programm `doexpire` gestartet werden soll, um alte Artikel zu löschen. Das funktioniert natürlich nur dann, wenn der Rechner um diese Zeit auch sicher angeschaltet ist. UNIX-Rechner haben in der Regel viele solche Cronjobs, die des Nachts alle wichtigen, aber unangenehmen Aufgaben erledigen. Daher sollte man den Rechner ruhig rund um die Uhr durchlaufen lassen und ihn um diese Zeit News und Mail holen lassen. Wenn man dies nicht machen kann, etwa weil der Rechner zu laut ist, dann muss man die Zeiten in der Crontab auf passende Zeiten anpassen.
 
 Jetzt können wir daran gehen, das System zu testen:
 
@@ -387,7 +387,7 @@ news@white:/usr/spool/news/in.coming$ bg
 [1]+ newsrun &
 ```
 
-Im Logbuch muß jetzt ein Eintrag zu finden sein:
+Im Logbuch muss jetzt ein Eintrag zu finden sein:
 
 
 ```console
@@ -397,7 +397,7 @@ Jul 20 16:39:50.000 nuki.NetUSE.de + <3uljtj$fb4@picard.toppoint.de>
 Jul 20 17:35:52.000 white.schulung.netuse.de + <DC0tuC.70H@white.schulung.netuse.de>
 ```
 
-Der letzte Eintrag zeigt an, daß der Artikel erfaßt und akzeptiert worden ist. Wir sehen ihn uns an:
+Der letzte Eintrag zeigt an, dass der Artikel erfasst und akzeptiert worden ist. Wir sehen ihn uns an:
 
 
 ```console
@@ -455,7 +455,7 @@ Damit sollte das Newssystem jetzt sicher laufen.
 
 Cnews kommt mit einer umfangreichen englischen Dokumentation. Bei der Slackware steht sie in `/usr/doc/cnews` bereit, ist allerdings nicht formatiert. Um die Dokumentation zubereiten zu können, benötigt man bei der Slackware das Paket `pmake` (GNU make tut es nicht) und das Paket `groff` inklusive der zugehörigen Zeichensätze.
 
-Wenn beide Pakete installiert sind, sollte es genügen, im entsprechenden Verzeichnis "`pmake`" aufzurufen. Dabei sollte `root` für die Dauer des `pmake`-Aufrufes (und nur für die Dauer des `pmake`-Aufrufes!) das Verzeichnis "`.`" im Suchpfad haben. Sollte es dabei zu Fehlermeldungen kommen, die besagen, daß das "`ms`" Makropaket nicht gefunden werden kann, kann man stattdessen `tmac.cn` verwenden. Dazu ist die Datei tmac.cn nach `/usr/lib/groff/tmac/tmac.s` zu kopieren. `tmac.cn` ist kein richtiger Ersatz für `tmac.s`, aber es ist kompatibel genug, um die Dokumentation zu übersetzen. Während der Übersetzung der Dokumentation hagelt es einige Warnmeldungen, aber diese sind unkritisch.
+Wenn beide Pakete installiert sind, sollte es genügen, im entsprechenden Verzeichnis "`pmake`" aufzurufen. Dabei sollte `root` für die Dauer des `pmake`-Aufrufes (und nur für die Dauer des `pmake`-Aufrufes!) das Verzeichnis "`.`" im Suchpfad haben. Sollte es dabei zu Fehlermeldungen kommen, die besagen, dass das "`ms`" Makropaket nicht gefunden werden kann, kann man stattdessen `tmac.cn` verwenden. Dazu ist die Datei tmac.cn nach `/usr/lib/groff/tmac/tmac.s` zu kopieren. `tmac.cn` ist kein richtiger Ersatz für `tmac.s`, aber es ist kompatibel genug, um die Dokumentation zu übersetzen. Während der Übersetzung der Dokumentation hagelt es einige Warnmeldungen, aber diese sind unkritisch.
 
 Die resultierenden Postscript-Dateien können ausgedruckt werden oder mit `ghostview` oder Ghostscript angesehen werden. Die wichtigen Informationen stehen in der Datei `guide.ps`.
 
