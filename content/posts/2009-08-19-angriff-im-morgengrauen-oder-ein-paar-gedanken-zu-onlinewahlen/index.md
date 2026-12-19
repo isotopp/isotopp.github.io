@@ -23,7 +23,7 @@ Da ist einmal das Urteil des Verfassungsgerichtes:
 
 Und da ist andererseits eine Anforderung an das Wahlgeheimnis, die von vielen unterschätzt wird. Dabei ist sie leicht zu erklären.
 
-Wie lange muß ein militärischer Code eine militärische Nachricht wie "Angriff im Morgengrauen!" geheim halten können?
+Wie lange muss ein militärischer Code eine militärische Nachricht wie "Angriff im Morgengrauen!" geheim halten können?
 
 Genau.
 
@@ -31,7 +31,7 @@ Bis die Sonne aufgegangen ist, d.h. so lange wie die Decodierung der militärisc
 
 Andererseits stelle man sich einmal folgendes Szenario vor: 1933 hätte es so etwas wie ein Steampunk-Internet gegeben und Leute hätten bei der Wahl dort von daheim über dieses Netz abstimmen können. Jemand hat die verschlüsselten Nachrichten mitgeschnitten und könnte nun, falls er sie decodieren kann, beweisen, wer dort wann wie abgestimmt hat.
 
-Wie lange muß der damals verwendete Schlüssel die Nachrichten geheimhalten können?
+Wie lange muss der damals verwendete Schlüssel die Nachrichten geheimhalten können?
 
 Genau.
 
