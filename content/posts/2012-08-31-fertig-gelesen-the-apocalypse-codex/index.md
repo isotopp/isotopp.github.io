@@ -34,7 +34,7 @@ Es liegt an Bob Howard und der Laundry, die Welt zu retten, und es bleibt
 offen, wie sehr das gelungen ist (Kein Spoiler: Es wird einen Teil 5 geben,
 und für den legt Stross hier schon mal ganz zwanglos die Grundlage).
 
-Stross beweist hier, daß der schwache zweite Teil der Laundry Reihe ein
+Stross beweist hier, dass der schwache zweite Teil der Laundry Reihe ein
 Unfall war, und liefert zuverlässig ab, um dann wie angekündigt im
 angekündigten Teil 5 (erscheint, wenn die Sterne richtig stehen) die Welt
 enden zu lassen.
