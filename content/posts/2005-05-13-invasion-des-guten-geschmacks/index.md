@@ -24,7 +24,7 @@ Damit Ihr Euch nicht zu sehr verfahrt, haben wir gleich für eine passende Ausst
 
 *Informatikerhaushalt, Erstausstattung*
 
-Besonderer Dank muß hier an 
+Besonderer Dank muss hier an 
 [Jochen](http://wersdoerfer.com/~jochen/s9y/index.php)
 gehen, der konspirativ den Bedarf ermittelt hat und uns so in die Lage versetzt hat, die schlimmsten Lücken zu schließen.
 
