@@ -7,11 +7,11 @@ tags:
   - internet
   - technik
   - lang_de
-title: Das Google-Mißverständnis
+title: Das Google-Missverständnis
 aliases:
   - /2009/11/07/das-google-missverstaendnis.html
 ---
-Ich glaube ja, daß Google eine der am meisten mißverstandenen Firmen auf
+Ich glaube ja, dass Google eine der am meisten missverstandenen Firmen auf
 diesem Planeten ist. Die meisten Leute halten Google für eine globale
 Suchmaschine. Das ist wohl richtig, aber es greift viel zu kurz, wenn man
 sich die Konsequenzen nicht klar macht.
@@ -33,7 +33,7 @@ Statistiken über die Zuverlässigkeit von
 (PDF). Sicher gibt es auch andere Leute, die große Mengen von Rechnern
 betreiben, aber diese Leute veröffentlichen anders als Google keine
 wissenschaftlichen Papers darüber. Vielleicht reden sie nicht wie Google
-darüber, wahrscheinlicher ist aber, daß sie nicht auf dieselbe Weise wie
+darüber, wahrscheinlicher ist aber, dass sie nicht auf dieselbe Weise wie
 Google über ihr Handeln reflektieren.
 
 Google reflektiert das eigene Handeln sehr intensiv - und zieht die
@@ -41,7 +41,7 @@ Konsequenzen daraus. Wer zum Beispiel
 [so viele Rechenzentren wie Google hat](http://royal.pingdom.com/2008/04/11/map-of-all-google-data-center-locations/),
 der braucht natürlich auch Mechanismen, um Daten zwischen diesen Data
 Centers zu transferieren. Das ist nicht etwas, das man bezahlen möchte. Also
-muß man sich eine günstige Methode überlegen, um Daten zwischen diesen
+muss man sich eine günstige Methode überlegen, um Daten zwischen diesen
 Rechenzentren zu transferieren -
 [gesagt, getan](http://www.voip-news.com/feature/google-dark-fiber-050707/).
 Die Konsequenzen sind durchschlagend -
@@ -49,12 +49,12 @@ Die Konsequenzen sind durchschlagend -
 hat einen signifikanten Anteil am gesamten Webtraffic der Welt, aber Google
 hat keine Traffickosten damit.
 
-In der Konsequenz bedeutet das auch, daß Google am Ende die Diskussion über
+In der Konsequenz bedeutet das auch, dass Google am Ende die Diskussion über
 Netzneutralität nur teilweise interessiert. Google belastet die Netze von
 anderen ISPs jedenfalls nicht, weil Google sein eigener ISP ist und den
 erzeugten Traffic bevorzugt durch eigene Netze leitet und nur für die
 'letzte Meile' durch das Netz des ISP des Endkunden leitet. Das Argument,
-daß Google einem ISP Kosten erzeugt ist jedenfalls haltlos, und wird nur als
+dass Google einem ISP Kosten erzeugt ist jedenfalls haltlos, und wird nur als
 Hebel gebraucht, um an die Einnahmen von Google zu kommen oder Google zu
 Zugeständnissen zu zwingen.
 
@@ -92,8 +92,8 @@ Beispiel dafür ist nicht nur die oben verlinkte Dark Fiber-Aktion, sondern
 auch die Entwicklung von
 [Googe Maps mit Turn-based Navigation](http://www.iphone-scoop.com/2009/10/turn-by-turn-based-navigation-apps-by-google/).
 Seit Anfang 2005 veröffentlicht Google in Google Maps auch Fotografien
-entlang der Strecke, die durch spezielle Kamerawagen erfaßt worden sind.
-Diese Erfassung muß also schon früher begonnen haben, die Konstruktion der
+entlang der Strecke, die durch spezielle Kamerawagen erfasst worden sind.
+Diese Erfassung muss also schon früher begonnen haben, die Konstruktion der
 Spezialfahrzeuge noch früher (der IPO von Google war jedoch im August 2004 -
 das zum Thema langfristige Planung).
 
@@ -116,9 +116,9 @@ Vorhersagen für etwa Busnetzbetreiber machen, die diese Daten zur
 Angebotsoptimierung verwenden könnten.
 
 Google macht aber nicht nur Geoinformation, sondern spielt auch auf anderen
-Märkten. Dabei ist Google so modern und flexibel, daß die jeweils
+Märkten. Dabei ist Google so modern und flexibel, dass die jeweils
 etablierten Player auf diesen Märkten als 'wehrlos' gelten müssen. Googles
-Buchdigitalisierungsprojekt zum Beispiel ist so groß und umfassend, daß sich
+Buchdigitalisierungsprojekt zum Beispiel ist so groß und umfassend, dass sich
 die Print-Industrie Existenzängsten ausgesetzt sieht und nach Regulierung
 schreit, anstatt mit Google über neue Geschäftsmodelle zu verhandeln. Aber
 statt Dinge wie Markterweiterung, Paradigmenwechsel und so zu thematisieren
@@ -135,13 +135,13 @@ Agenturen umbringen wird. Denn es werden am Ende Nachrichten von Googles
 Agentur sein, die durch dieses Recht geschützt werden, und so werden die
 überlebenden traditionellen Verbraucher von Nachrichten am Ende von dort
 lizensieren müssen. Oder glaubt jemand nach der Google
-Maps/Streetview-Aktion, daß Google sich in _dieser_ Sache von externen
+Maps/Streetview-Aktion, dass Google sich in _dieser_ Sache von externen
 Firmen abhängig machen lassen wird, wenn sie es schon bei Kartendaten nicht
 zugelassen haben?
 
 Es gibt noch etwas anderes, das mich sehr fasziniert, und das ist die
-geringe Zahl von beobachtbaren Fuck-Ups bei Google. Ich vermute, daß man bei
-Google nicht viel anders arbeitet als etwa bei uns, d.h. daß man als
+geringe Zahl von beobachtbaren Fuck-Ups bei Google. Ich vermute, dass man bei
+Google nicht viel anders arbeitet als etwa bei uns, d.h. dass man als
 web-basierendes Unternehmen so agil ist, wie es die eigene Größe irgend
 erlaubt. Bei solchen Rollouts kann es
 [zu Ausfällen kommen](http://www.zdnet.de/news/wirtschaft_telekommunikation_google_bestaetigt_ausfall_von_google_mail_story-39001023-39189745-1.htm),
@@ -155,25 +155,25 @@ Sache ist mindestens partiell ein PEBKAC. Alles in allem habe ich angesichts
 der Größe der Operation, der Anzahl der Mitarbeiter und der Frequenz der
 Codechanges einen Heidenrespekt vor der Qualität, die Google da produziert.
 
-Es ist klar, daß es Mechanismen und eine Kultur geben muß, die das erzeugt
+Es ist klar, dass es Mechanismen und eine Kultur geben muss, die das erzeugt
 und die solche Fuck-Ups erkennt und im Ansatz verhindert. Es gibt Theorien,
 die sich mit der
 [20% Time](http://www.scottberkun.com/blog/2008/thoughts-on-googles-20-time/) von
-Google beschäftigen. Es sieht wohl so aus, daß die meisten Googler diese
+Google beschäftigen. Es sieht wohl so aus, dass die meisten Googler diese
 Zeit verwenden, um intern Code Changes von Kollegen zu sichten und zu
 prüfen. Bei
 [Cringely](http://www.cringely.com/2009/09/the-peoples-republic-of-google/)
 wird das näher beschrieben.
 
-Dazu kommt noch, daß man Sachen, die sich messen lassen, auch mißt und sich
+Dazu kommt noch, dass man Sachen, die sich messen lassen, auch misst und sich
 nicht mit Meinungen aufhält, wenn man harte Daten haben kann -
 [Marissa Mayer](http://www.guardian.co.uk/technology/2009/jul/08/google-search-marissa-mayer)
-zum Beispiel ist bekannt dafür, daß sie einmal die
+zum Beispiel ist bekannt dafür, dass sie einmal die
 [Klickraten von 40 verschiedenen Blautönen](http://gigaom.com/2009/07/09/when-it-comes-to-links-color-matters/)
 hat Messen lassen.
 
 Wenn man nun einmal ein paar Schritte zurücktritt und das Gesamtbild auf
-sich wirken läßt, dann erkennt man Muster:
+sich wirken lässt, dann erkennt man Muster:
 
 Alles in allem wirkt der Ansatz von Google auf mich wie eine Firma von
 Physikern oder anderen Experimental-Forschern mit akademischem Background,
