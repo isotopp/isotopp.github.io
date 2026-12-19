@@ -14,7 +14,7 @@ aliases:
 
 Der Spiegel entdeckt: 
 [Verräterische Firewire-Verbindung: Kauf-Software knackt Mac-Passwörter](http://www.spiegel.de/netzwelt/gadgets/0,1518,776971,00.html).
-In dem Artikel geht es um die Entdeckung, daß Firewire ein Busprotokoll ist,
+In dem Artikel geht es um die Entdeckung, dass Firewire ein Busprotokoll ist,
 das DMA erlaubt.
 
 DMA ist ein Kürzel, das für 
@@ -31,8 +31,8 @@ Moderne CPUs haben eine Einbaukomponente, die
 [Memory Management Unit](http://en.wikipedia.org/wiki/Memory_Management_Unit). 
 Das war früher mal ein extra Baustein, ist aber vor 20 Jahren oder so mit in
 die CPU integriert worden. Die MMU hat die Aufgabe, die Speicher- und
-I/O-Zugriffe eines jeden Prozesses zu kontrollieren und zu verhindern, daß
-ein Benutzerprozeß auf privilegierten Speicher zugreift oder auf Speicher
+I/O-Zugriffe eines jeden Prozesses zu kontrollieren und zu verhindern, dass
+ein Benutzerprozess auf privilegierten Speicher zugreift oder auf Speicher
 anderer Prozesse. Die MMU implementiert also die Sicherheit in modernen
 Betriebssystemen.
 
@@ -42,7 +42,7 @@ Jeder Speicher- und I/O-Zugriff wird von der MMU überwacht.
 
 Wie man sich aus der Beschreibung von DMA leicht überlegen kann, umgeht DMA
 die MMU komplett: Das I/O-Gerät wird nicht von der CPU abgefragt, sondern es
-meldet sich auf denselben Adreßleitungen (dem "Bus"), auf dem auch die CPU
+meldet sich auf denselben Adressleitungen (dem "Bus"), auf dem auch die CPU
 liegt an und greift dann selber wie eine zweite CPU auf diesen Bus und alle
 darauf liegenden Geräte zu - also auch auf allen Speicher. Da es selber wie
 eine CPU agiert, umgeht es die eigentliche CPU des Systems und damit auch
@@ -50,7 +50,7 @@ die darin liegende MMU.
 
 Firewire ist ein Bus, der DMA-Geräte erlaubt. Darum ist er lange Zeit
 schneller als USB gewesen und Firewire-Geräte haben außerdem das System
-weniger ausgebremst als USB-Geräte: Die Firewire-Devices mußten sich halt
+weniger ausgebremst als USB-Geräte: Die Firewire-Devices mussten sich halt
 nicht von der CPU byteweise die Daten füttern lassen, sondern haben
 stattdessen parallel zur CPU ihre Daten ins System gebulldozert.
 
@@ -80,13 +80,13 @@ Ist die Empfehlung aus dem Spiegel-Artikel sinnvoll?
 
 Geht so. Zwar ist es sinnvoll, die automatische Anmeldung zu deaktivieren,
 um die Systemsicherheit zu erhöhen (alternativ den Bildschirmschoner mit
-einem Paßwort zu versehen) und auch den Rechner abzuschalten statt suspend
+einem Passwort zu versehen) und auch den Rechner abzuschalten statt suspend
 zu verwenden. 
 
-Aber solange der Rechner läuft ist nicht der Klau des Paßwortes die
-eigentliche Gefahr. Sondern die Tatsache, daß einem ein wildgewordenen
+Aber solange der Rechner läuft ist nicht der Klau des Passwortes die
+eigentliche Gefahr. Sondern die Tatsache, dass einem ein wildgewordenen
 Firewire Device, das man anschließt, jedes beliebige Byte auslesen oder
-übermalen kann. Mit Paßworten muß sich da keiner aufhalten, wenn man das
+übermalen kann. Mit Passworten muss sich da keiner aufhalten, wenn man das
 ganze System ersetzen oder verändern kann.
 
 Siehe auch [hier](http://blog.fefe.de/?ts=b32cb04e) für andere Zugriffe mit DMA.
