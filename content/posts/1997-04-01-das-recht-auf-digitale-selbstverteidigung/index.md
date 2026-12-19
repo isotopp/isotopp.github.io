@@ -41,7 +41,7 @@ Geldtransaktionen mit Computern verarbeitet und über die
 modernenKommunikationsnetze geleitet. Wo das ohne hinreichenden
 Schutz geschieht, ist das oftmals geradezu eine Einladung an
 Kriminelle. Das Erschleichen einer Kreditkartennummer durch
-Hacking und der anschließende Mißbrauch, der Scheckkartenbetrug
+Hacking und der anschließende Missbrauch, der Scheckkartenbetrug
 oder das Abzweigen von Geldbeträgen von einem Konto zum anderen
 lassen sich anonym unter Ausnutzung der elektronischen
 Kommunikationsmittel vollziehen. Die Täter verstecken sich in
@@ -49,7 +49,7 @@ der Anonymität der Netze, verwischen ihre elektronische Spur,
 einen Tator gibt es nicht mehr. Strafverfolgungsbehörden und
 Polizei sind vor völlig neue Herausforderungen gestellt.
 
-Kanther erwähnt dabei nicht, daß gerade kryptographisch starke
+Kanther erwähnt dabei nicht, dass gerade kryptographisch starke
 Verfahren zur Signatur und zur Verschlüsselung von Informationen
 derartige Verbrechen schon im Ansatz verhindern können. Digital
 signierte Dokumente können nicht gefälscht werden und sicher
@@ -85,10 +85,10 @@ vorstellt:
 > Dies kann dadurch geschehen, daß die verwendeten Schlüssel
 sicher hinterlegt werden. Durch eine Kombination von
 organisatorischen, personellen, technischen und juristischen
-Maßnahmen kann jedem Verdacht einer Mißbrauchsmöglichkeit
+Maßnahmen kann jedem Verdacht einer Missbrauchsmöglichkeit
 begegnet werden.
 
-Kanther sagt dies eine Woche, nachdem der Spiegel berichtet, daß
+Kanther sagt dies eine Woche, nachdem der Spiegel berichtet, dass
 auch eine Kombination von organisatorischen, personellen,
 technischen und juristischen Maßnahmen nicht ausgereicht hat,
 illegale Datenströme zwischen dem Pullacher Verfassungsschutz
@@ -103,7 +103,7 @@ zu begehen. Jemandem seine digitalen privaten Schlüssel zu
 persönlich und wirtschaftlich vollkommen auszuliefern. Die
 Hinterlegung der privaten Schlüssel bei einer Schlüsselzentrale
 entspricht der Erteilung einer unumschränkten Unterschriften-
-und Kontovollmacht auf das bloße Versprechen hin, daß die
+und Kontovollmacht auf das bloße Versprechen hin, dass die
 Schlüsselzentrale von dieser Vollmacht nur zum größeren Nutzen
 der Allgemeinheit Gebrauch machen wird.
 
@@ -125,11 +125,11 @@ existieren noch immer keine veröffentlichten Daten darüber, ob
 der Erfolg dieser Maßnahmen diese Einschnitte in wesentliche
 Grundrechte rechtfertigt.
 
-Auch in einem unbefangenen Beobachter muß dabei doch der
-Verdacht aufkommen, daß es mit der Wirksamkeit dieser Maßnahmen
+Auch in einem unbefangenen Beobachter muss dabei doch der
+Verdacht aufkommen, dass es mit der Wirksamkeit dieser Maßnahmen
 nicht so weit her sein kann. Wieviel wirkungsloser wird dann ein
 Verbot nicht genehmigter Kryptographie sein, wenn die
-Sachverständigen schon im Vorfeld bescheinigen, daß ein solches
+Sachverständigen schon im Vorfeld bescheinigen, dass ein solches
 Verbot für die Strafverfolgung praktisch wirkungs- und wertlos
 sein wird?
 
@@ -142,7 +142,7 @@ unseren amerikanischen "Freunden", für die eine nicht mehr
 abhörbare Kommunikation deutscher Wirtschaftsunternehmen ein
 schwerer Rückschlag auf dem Gebiet der Industriespionage wäre.
 
-Wie praktisch wäre es dagegen, müßte man sich die Schlüssel
+Wie praktisch wäre es dagegen, müsste man sich die Schlüssel
 deutscher Firmen nicht mehr einzeln in jedem Werk besorgen,
 sondern könnte gezielt das System der zentralen deutschen
 Schlüsselverwaltung anzapfen - die womöglich sogar mit von
@@ -158,20 +158,20 @@ In den letzten Jahren ist es im Innenministerium Mode geworden,
 unter dem Verweis auf die sogenannte organisierte Kriminalität
 ein Grundrecht nach dem anderen schrittweise durch den
 Gesetzgeber einschränken zu lassen. Vielleicht sollte jetzt erst
-einmal der Beweis angetreten werden, daß die bisher gemachten
+einmal der Beweis angetreten werden, dass die bisher gemachten
 Zugeständnisse der Bürger an ihren Staat Früchte tragen und die
 von uns allen ermöglichten Maßnahmen auch tatsächlich wirksam
 sind. Vielleicht sollten wir alle uns auch einmal fragen, ob wir
 uns nicht selbst auf eigene Verantwortung vor den schwarzen
 Schafen in unserer Gemeinschaft schützen können.
 
-Ganz sicher sollten wir uns jedoch klarmachen, daß eine
+Ganz sicher sollten wir uns jedoch klarmachen, dass eine
 Reglementierung kryptographischer Verfahren ein Irrweg ist. Ein
-Irrweg, der fordert, daß Bürger und Firmen ihre digitale Seele
+Irrweg, der fordert, dass Bürger und Firmen ihre digitale Seele
 bei einem Staat hinterlegen, der für ihre Sicherheit nicht
 garantieren kann.
 
-Und ganz dringend sollten wir alle uns klarmachen, daß dieses
+Und ganz dringend sollten wir alle uns klarmachen, dass dieses
 Thema uns alle und ohne Ausnahme angeht: Eine Renterin trägt ihr
 Geld zu Fuß zu einer Sparkasse tragen - die Sparkasse wird
 dieses Geld digital transferieren. Ein Arbeiter mag mit
@@ -183,7 +183,7 @@ immer mit Schreibmaschine und Stempel arbeiten - aber die
 Melderegister und Steuerbescheide liegen in Rechnern vor. Der
 Hausarzt mag mit dem Fahrrad in die Praxis kommen und seine
 Patienten alle mit dem Vornamen kennen - für die Kassenrechnung
-muß er Krankengeschichten und Leistungen in Computersystemen
+muss er Krankengeschichten und Leistungen in Computersystemen
 vorhalten. Und man mag mit seiner Bäckerin am Samstagmorgen über
 dem Brötchenkauf gerne ein nettes Schwätzchen halten - aber die
 Umsatzdaten des Supermarktes laufen über ein digitales
@@ -193,7 +193,7 @@ Wir alle sind, ob wir es wollen oder nicht und ob wir es wissen
 oder nicht, Anwender von Informationstechnologie und
 Datennetzen. Netze und Informationen, die nur dann sicher sein
 können, wenn ihre Betreiber nicht durch einen übereifrigen Staat
-daran gehindert werden. Es muß unser aller Interesse sein, dies
+daran gehindert werden. Es muss unser aller Interesse sein, dies
 unserem Staat klar zu machen.
 
 DENN:
