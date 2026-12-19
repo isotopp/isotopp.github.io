@@ -55,7 +55,7 @@ Filesystem features:      filetype sparse_super
 
 **SiMOON>** Da fehlt der `dir_index`, wenn ich das richtig sehe.
 
-**Isotopp>** `ext3` hat speziell bei Datenbanken noch einen anderen Nachteil. Unsere Benchmarking-Leute haben festgestellt, daß `ext3` sein Log sehr unregelmäßig flushed, und wenn der Log-Flush unregelmäßig ist, dann heißt das, daß die Laufzeiten bestimmter Queries sehr stark variieren.
+**Isotopp>** `ext3` hat speziell bei Datenbanken noch einen anderen Nachteil. Unsere Benchmarking-Leute haben festgestellt, dass `ext3` sein Log sehr unregelmäßig flushed, und wenn der Log-Flush unregelmäßig ist, dann heißt das, dass die Laufzeiten bestimmter Queries sehr stark variieren.
 
 **thegap>** Also ist `ext3` nicht unbedingt die beste Wahl für Datenbank-Server?
 
@@ -71,7 +71,7 @@ Filesystem features:      filetype sparse_super
 
 **hartmut>** Isotopp: Na ja, Stewart ist da aber auch schon vorbelastet ;)
 
-**Isotopp>** Aber er hat Benchmarks, die Sachen beweisen. Also genaugenommen hatten die Cluster und $KUNDE-Leute Benchmarks und Steward konnte demonstrieren, daß XFS die Probleme schlicht nicht hat.
+**Isotopp>** Aber er hat Benchmarks, die Sachen beweisen. Also genaugenommen hatten die Cluster und $KUNDE-Leute Benchmarks und Steward konnte demonstrieren, dass XFS die Probleme schlicht nicht hat.
 
 **Isotopp>** `ext3` baut Blockmarmelade, wenn man mehrere Files im selben Verzeichnis gleichzeitig verlängert, also etwa ein Haufen `.ibd` oder `.MYD`-Dateien parallel wächst. XFS vermeidet das recht zuverlässig.
 
@@ -89,7 +89,7 @@ Filesystem features:      filetype sparse_super
 
 **SiMOON>** Ja. Ich weiß.
 
-**SiMOON>** Isotopp: Alternativ kann ich die Daten so legen, daß es mehr Verzeichnisse sind, von denen jedes 5 Files enthält, wäre das besser?
+**SiMOON>** Isotopp: Alternativ kann ich die Daten so legen, dass es mehr Verzeichnisse sind, von denen jedes 5 Files enthält, wäre das besser?
 
 **Isotopp>** Nicht wirklich. Die individuellen Verzeichnis-Lookups gehen viel schneller, dafür muss `namei()` dann halt durch mehr Verzeichnisse. Es ist schneller, merkbar schneller sogar, aber es verlagert das Problem quasi nur und `dir_index` sollte kein Problem machen. Auch nachträglich.
 
@@ -99,7 +99,7 @@ Filesystem features:      filetype sparse_super
 
 **SiMOON>** Ja, ich schau gerade. Klingt nach Spätschicht :)
 
-**Isotopp>** Man muss sich mal vor Augen halten, daß `ext2` am Ende auf dem Stand der Technik von 1984 beruht, XFS immerhin auf Veröffentlichungen aus dem Jahre 1994. `ext3` sind etwa 8000 Zeilen Kernel-Code, XFS etwas mehr als 50.000, glaube ich. Bei gleicher Anzahl von Fehlern pro 1000 loc hat XFS weitaus mehr Fehler als `ext3`, aber an Stellen, an denen `ext3` nicht mal Features hat.
+**Isotopp>** Man muss sich mal vor Augen halten, dass `ext2` am Ende auf dem Stand der Technik von 1984 beruht, XFS immerhin auf Veröffentlichungen aus dem Jahre 1994. `ext3` sind etwa 8000 Zeilen Kernel-Code, XFS etwas mehr als 50.000, glaube ich. Bei gleicher Anzahl von Fehlern pro 1000 loc hat XFS weitaus mehr Fehler als `ext3`, aber an Stellen, an denen `ext3` nicht mal Features hat.
 
 S**iMOON>** Isotopp: Würde es Sinn machen, den Fileserver auf XFS umzustellen?
 
@@ -124,7 +124,7 @@ S**iMOON>** Isotopp: Würde es Sinn machen, den Fileserver auf XFS umzustellen?
 [http://oss.sgi.com/projects/xfs/publications.html](http://oss.sgi.com/projects/xfs/publications.html) und 
 [http://oss.sgi.com/projects/xfs/training/index.html](http://oss.sgi.com/projects/xfs/training/index.html).
 
-**SiMOON>** Komisch daß der Live-Server das nicht anhat. Alle anderen haben es.
+**SiMOON>** Komisch dass der Live-Server das nicht anhat. Alle anderen haben es.
 
 **Isotopp>** Debian?
 
