@@ -18,7 +18,7 @@ Wenn also ein User auf Xenix eingeloggt war, und er in einer Shell stand, konnte
 Das Terminal hat dann den Bildschirminhalt, also das Kommando, an die Shell zurück reported. 
 Die Shell hat das Kommando dann ausgeführt.
 
-Da SCO Xenix nicht Open Source war, mußte man sich mit "mesg n" vor dem angechattet werden schützen.
+Da SCO Xenix nicht Open Source war, musste man sich mit "mesg n" vor dem angechattet werden schützen.
 
 Dieser uralte Bug ist nun wiederbelebt worden:
 Offenbar kann X11s xterm verschiedene Escape-Sequenzen ausführen, die bestimmte Dinge reporten.
@@ -28,5 +28,5 @@ In
 [dem Heise Artikel](http://www.heise.de/security/Terminal-Emulator-xterm-fuehrt-untergeschobene-Befehle-aus--/news/meldung/121196)
 wird eine präparierte Datei erwähnt, aber solange "mesg y" aktiv ist, reicht wirklich ein "write" an diesen User zu senden ("cat escsequence | write username ttyname").
 
-Schön, daß es das noch gibt.
+Schön, dass es das noch gibt.
 Oder, um es mit Henry Spencer zu sagen, "Those who do not understand Unix are doomed to reinvent it. Poorly."
