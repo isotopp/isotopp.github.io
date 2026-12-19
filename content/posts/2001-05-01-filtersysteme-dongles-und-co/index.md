@@ -182,7 +182,7 @@ aliases:
 
 - Windows XP mit Office XP und Media Player
   - Content-Hersteller will Content in WMP-Formaten anbieten.
-  - Content muß digital signiert sein, damit er geschützt ist.
+  - Content muss digital signiert sein, damit er geschützt ist.
   - Schlüssel werden durch den OS Hersteller signiert. 
 
 →  Lock-In auch für Content-Anbieter
@@ -193,10 +193,10 @@ aliases:
 
 - Windows XP mit .NET
   - Internet-Dienstanbieter möchte Content über das Internet verteilen:
-    - Content muß sich in das Windows DRM einfügen.
-    - Dazu muß der Inhalt die richtigen Signaturen tragen.
+    - Content muss sich in das Windows DRM einfügen.
+    - Dazu muss der Inhalt die richtigen Signaturen tragen.
       - Wie zuvor.
-    - Dazu muß der Käufer identifiziert werden.
+    - Dazu muss der Käufer identifiziert werden.
       - MS Passport
 →  Lock-In für Shophersteller
 → Kein anonymer Netzzugriff mehr möglich
