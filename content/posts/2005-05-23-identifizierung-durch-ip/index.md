@@ -35,7 +35,7 @@ Dieses Beispiel zeigt deutlich einen Verhaltensaspekt von Behörden in der
 "Abuse-Szene": Dort ist man derzeit überwiegend auf die IP-Nummer als
 Identifizierungsmerkmal fixiert, egal ob dies sinnvoll ist oder nicht.
 
-Wir wollen dankbar sein, daß das so ist. Denn einen
+Wir wollen dankbar sein, dass das so ist. Denn einen
 Chipkarten-Personalausweis als "Zündschlüssel" und Login für den Rechner und
 die Anmeldung am Netz wollen wir wahrscheinlich alle nicht ("jeder nur einen
 Rechner, rechts raus"). Außer vielleicht den Jugendschützern, der
