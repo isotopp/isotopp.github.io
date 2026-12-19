@@ -25,11 +25,11 @@ Parallel dazu startet das Profi-Admin-Team der deutschen Wikipedia eine
 [Sympathie-Offensive](http://blog.fefe.de/?ts=b4071302), nachdem die
 Wikipedia-Diskussion am 5.11. eher unschön über die Bühne ging: Mit
 Hausverboten für wichtige Diskussionsteilnehmer, vorab angefertigten
-Abschluß-Statements und ohne irgendein Ergebnis.
+Abschluss-Statements und ohne irgendein Ergebnis.
 
 
 [Warum Wikipedia bitte sofort sterben muss](http://schmidtlepp.tumblr.com/post/235042801/warum-die-wikipedia-bitte-sofort-sterben-muss-bitte)
-faßt einige der Ergebnisse von letzter Woche zusammen. Unterdessen gibt es
+fasst einige der Ergebnisse von letzter Woche zusammen. Unterdessen gibt es
 heute
 [ein Löschwettrennen](http://de.wikipedia.org/wiki/Wikipedia:L%C3%B6schkandidaten/11._November_2009#Phone_Operation_Center)
 (runterscrollen!) in der Wikipedia.
