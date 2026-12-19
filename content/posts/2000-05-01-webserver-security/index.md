@@ -21,7 +21,7 @@ Offensichtlich existieren tausende von Webanwendungen, die mit heißer Nadel ges
 Was ist die Ursache der beobachteten Probleme und wie kann man sie für seinen eigenen Server vermeiden?
 Kann man als Verbraucher und Benutzer erkennen, ob der Server eines Anbieters elementaren Qualitätsanforderungen an die Sicherheit im Web genügt?
 
-Eine Analyse der gemeldeten Fehler zeigt, daß sich die weitaus meisten Probleme in nur drei Fehlerklassen einteilen lassen:
+Eine Analyse der gemeldeten Fehler zeigt, dass sich die weitaus meisten Probleme in nur drei Fehlerklassen einteilen lassen:
 
 - Der Server bietet zu viele Dienste an.
 - Der Server lagert vertrauliche Daten in zugänglichen Verzeichnissen.
@@ -29,22 +29,22 @@ Eine Analyse der gemeldeten Fehler zeigt, daß sich die weitaus meisten Probleme
 
 ## Ein Server bietet zu viele Dienste an
 
-Häufig hat sich ein Betreiber einer Maschine seinen Server noch niemals mit einem der gängigen Portscanner von außen angesehen und läßt auf seinem Server Dienste laufen, die für die Benutzung der Anwendung nicht benötigt werden oder nicht von allen IP-Adressen aus zugänglich sein müssen.
+Häufig hat sich ein Betreiber einer Maschine seinen Server noch niemals mit einem der gängigen Portscanner von außen angesehen und lässt auf seinem Server Dienste laufen, die für die Benutzung der Anwendung nicht benötigt werden oder nicht von allen IP-Adressen aus zugänglich sein müssen.
 Ein prominentes Beispiel der vergangenen Wochen, über das wir berichteten war ein Server, der vollständig ohne Firewall betrieben wurde und nach außen komplette Dateisysteme mit dem Sun Network Filesystem exportierte und dessen Oracle Server von jedermann kontaktiert werden konnte.
-Praktischerweise fanden sich die für Oracle benötigten Paßworte auf den exportierten Netzwerklaufwerken.
+Praktischerweise fanden sich die für Oracle benötigten Passworte auf den exportierten Netzwerklaufwerken.
 
 Oft wird dieser Fehler mit der Verwendung unsicherer und abhörbarer Übertragungsprotokolle für Wartungszugänge kombiniert:
 So findet man oft auf Webserver auch POP3-Zugänge zum Abruf von Bestellmails, FTP-Zugänge zum Upload von neuen Webseiten oder gar Datenbankzugänge zum Upload neuer Bestandsdaten.
-Diese Protokolle bieten vielfach nur unzulängliche Verschlüsselung von Benutzernamen und Paßworten an, von einer Verschlüsselung der eigentlichen Nutzdaten ganz zu schweigen - der msql-Datenbankserver zum Beispiel bietet nur rudimentäre bis gar keine Sicherung des Zugangs an, FTP und POP3 übertragen Paßworte oft unverschlüsselt.
+Diese Protokolle bieten vielfach nur unzulängliche Verschlüsselung von Benutzernamen und Passworten an, von einer Verschlüsselung der eigentlichen Nutzdaten ganz zu schweigen - der msql-Datenbankserver zum Beispiel bietet nur rudimentäre bis gar keine Sicherung des Zugangs an, FTP und POP3 übertragen Passworte oft unverschlüsselt.
 
 Ein Webmaster ist gut beraten, sich einen Zugang außerhalb seines eigentlichen Providers und Webmasters zu besorgen und sich seinen eigenen Server einmal mit den Augen und Tools eines Angreifers anzusehen.
-Oft ist es so, daß Dienste in der Default-Konfiguration der Servermaschine ab Werk enthalten sind, die vom Serverbetreiber nicht erkannt und nicht abgeschaltet worden sind.
+Oft ist es so, dass Dienste in der Default-Konfiguration der Servermaschine ab Werk enthalten sind, die vom Serverbetreiber nicht erkannt und nicht abgeschaltet worden sind.
 Beliebte Fehlerquellen sind zum Beispiel Webserver auf Nichtstandardports, die die Handbücher des Systems anbieten.
 Diese Server enthalten sehr oft fehlerhafte CGI-Scripte oder können auf andere Weise zum Sicherheitsrisiko werden.
 Eine andere beliebte Fehlerquelle ist der SNMP-Dienst (Simple Network Management Protocol), der einem potenziellen Angreifer viele Informationen über das Zielsystem liefert.
 Auch Dienste, die nur zur Erstinstallation benötigt wurden, werden oft vergessen und für den Wirkbetrieb nicht abgeschaltet.
 
-Natürlich muß nicht nur der Webserver geschützt werden: Auch alle anderen Maschinen, die außerhalb der Firewall im Produktions-LAN stehen, müssen denselben Sicherheitslevel erfüllen.
+Natürlich muss nicht nur der Webserver geschützt werden: Auch alle anderen Maschinen, die außerhalb der Firewall im Produktions-LAN stehen, müssen denselben Sicherheitslevel erfüllen.
 
 ## nmap-Scan (http://www.insecure.org/nmap/)
 
@@ -61,7 +61,7 @@ Port    State       Protocol  Service
 4333    open        tcp       msql
 ```
 
-*`beispiel1.de`, eigentlich ein Web- und FTP-Server, bietet außerdem die Dienste ftp, ssh, smtp, sunrpc, nntp, mysql und msql an. Davon ist ssh, ein mit starker Kryptographie verschlüsselndes und authentisierendes Protokoll, unbedenklich. Die Protokolle httpd, ftp, smtp und nntp sind die eigentlichen Dienste des Servers und müssen angeboten werden. Solange ftp nur als FTP-Server für Anon-FTP eingesetzt wird, werden keine abhörbaren Paßworte übertragen. Die sunrpc, mysql und msql-Ports von außen zugänglich zu machen ist nicht nötig. Die Ports gehören in einer Firewall oder mit einen Paketfilter gesperrt.*
+*`beispiel1.de`, eigentlich ein Web- und FTP-Server, bietet außerdem die Dienste ftp, ssh, smtp, sunrpc, nntp, mysql und msql an. Davon ist ssh, ein mit starker Kryptographie verschlüsselndes und authentisierendes Protokoll, unbedenklich. Die Protokolle httpd, ftp, smtp und nntp sind die eigentlichen Dienste des Servers und müssen angeboten werden. Solange ftp nur als FTP-Server für Anon-FTP eingesetzt wird, werden keine abhörbaren Passworte übertragen. Die sunrpc, mysql und msql-Ports von außen zugänglich zu machen ist nicht nötig. Die Ports gehören in einer Firewall oder mit einen Paketfilter gesperrt.*
 
 *Bei den Diensten, die man nach außen anbietet sollte man unbedingt auf aktuelle Versionen der Server achten: Buffer-Overflows und andere Probleme sind von ssh, von vielen FTP-Servern und auch von alten sendmail- und INN-Versionen bekannt.*
 
@@ -128,11 +128,11 @@ igate                   1D IN A         192.168.254.34
 daiquiri                1D IN A         192.168.254.61
 ```
 
-Durch `set type=ns` (Nameserver) sagen wir `nslookup`, daß wir ausschließlich Informationen über Nameserver einer Domain haben möchten.
+Durch `set type=ns` (Nameserver) sagen wir `nslookup`, dass wir ausschließlich Informationen über Nameserver einer Domain haben möchten.
 Wir fragen dann mit `www.beispiel1.de.` nach den Nameservern der Domain `beispiel1.de`.
 Dies ist nur ein einzelner Server, nämlich `ns.beispiel1.de`.
 
-Wir sagen nun mit Hilfe des Kommandos `server ns.beispiel1.de`, daß `nslookup` alle weiteren Fragen an diesen Server richten soll. 
+Wir sagen nun mit Hilfe des Kommandos `server ns.beispiel1.de`, dass `nslookup` alle weiteren Fragen an diesen Server richten soll. 
 Mit Hilfe des Kommandos `ls beispiel1.de` fordern wir ein Listing der gesamten Zone `beispiel1.de` an. 
 Wir erhalten eine Liste aller Hostnamen und IP-Nummern, die der Betreiber der Domain `beispiel1.de` veröffentlicht.
 
@@ -141,7 +141,7 @@ Besser konfigurierte Nameserver erlauben ab BIND8, Zonetransfers auf die Seconda
 Hat eine Domain mehrere Nameserver, ist es unter Umständen lohnend, diese nacheinander durchzuprobieren:
 Vielfach ist der Primary Nameserver restriktiv konfiguriert, aber die Secondaries geben einem dennoch ein Listing der Zone.
 
-Sicherheitsbewußte Netzbetreiber setzen Nameserver für das Internet und ihr Intranet getrennt auf.
+Sicherheitsbewusste Netzbetreiber setzen Nameserver für das Internet und ihr Intranet getrennt auf.
 Schließlich braucht es niemanden zu interessieren, welche Rechner in den Büros einer Firma laufen und wie diese heißen.
 Stattdessen ist vollkommen ausreichend, die Namen und Nummern der Rechner zu publizieren, die Dienste für die Öffentlichkeit bringen, also etwa der Web-, der Name- und der Mailserver einer Domain.
 
@@ -156,7 +156,7 @@ Das Programm kann auch eingesetzt werden, um Portscans von Rechnern durchzuführ
 
 ![2000/05/ethereal.gif](ethereal.gif)
 
-*Mit Hilfe des Netzwerkmonitors Ethereal ist die Analyse von Netzwerkpaketen möglich. Mit Hilfe der Stromverfolgung können dabei die Klartextpaßworte in Protokollen wie TELNET, FTP, POP3 und anderen sehr gut sichtbar gemacht werden.*
+*Mit Hilfe des Netzwerkmonitors Ethereal ist die Analyse von Netzwerkpaketen möglich. Mit Hilfe der Stromverfolgung können dabei die Klartextpassworte in Protokollen wie TELNET, FTP, POP3 und anderen sehr gut sichtbar gemacht werden.*
 
 ## rpcinfo-Anfrage an www.beispiel1.de</h3></a>
 
@@ -200,7 +200,7 @@ Export list for rzserv2.beispiel2.de:
 ```
 
 Die mit `everyone` gelisteten Verzeichnisse, darunter die Mail und die Homeverzeichnisse der Benutzer, sind weltweit les- und schreibbar.
-Durch Zugriffe auf die `/usr/local` und `/usr/lib/cobol`-Verzeichnisse lassen sich Systembibiotheken und Systemprogramme austauschen, sodaß das ganze System ohne nennenswerten Widerstand sofort einnehmbar ist.
+Durch Zugriffe auf die `/usr/local` und `/usr/lib/cobol`-Verzeichnisse lassen sich Systembibiotheken und Systemprogramme austauschen, sodass das ganze System ohne nennenswerten Widerstand sofort einnehmbar ist.
 Tauscht man Daten im `/install`-Verzeichnis aus, sind auch alle Clients subvertiert, die von dieser Maschine installiert werden. 
 Das System ist durch seine fahrlässig offene Konfiguration also die ideale Ausgangsbasis für weitere Angriffe gegen andere Netzwerke.
 
@@ -241,7 +241,7 @@ Eine weitere beliebte Fehlerklasse besteht in vertraulichen Daten, die in durch 
 Häufig bieten Webspace-Provider virtuelle Webserver an, bei denen die Wurzel des durch den Anwender beschreibbaren Bereiches (etwa: `/home/www/servers/www.kunde.de/`, für den Kunden sichtbar als `/`) auch die Wurzel des virtuellen Servers ist (etwa: `http://www.kunde.de/`).
 Legt der Kunde jetzt Daten unterhalb seines Wurzelverzeichnisses ab (etwa eine Datei `/passwd`) dann ist diese Datei auch durch den Webserver abrufbar, denn sie liegt ja unterhalb der Document Root und hat eine URL (etwa: `http://www.kunde.de/passwd`).
 
-Viele Webshops schreiben Bestellungen in ein oder mehrere Logverzeichnisse oder haben Konfigurationsdateien mit Paßworten und Artikeldaten.
+Viele Webshops schreiben Bestellungen in ein oder mehrere Logverzeichnisse oder haben Konfigurationsdateien mit Passworten und Artikeldaten.
 Liegen diese Daten unterhalb der Document Root, dann haben sie URLs und sind zunächst einmal prinzipiell über das Web abrufbar, sofern es einem Angreifer gelingt den Namen zu raten.
 Kennt man den Namen und die Version der verwendeten Websoftware, ist dies meist sehr einfach zu machen.
 
@@ -272,9 +272,9 @@ Die Firewall markiert eine Vertrauensgrenze, eine Trust Boundary.
 
 Daten von jenseits der Vertrauensgrenze kann eine Webanwendung nicht ohne Prüfung vertrauen.
 Dazu gehören alle Parameter, die dem CGI-Script übergeben werden, also alle GET-, POST- oder COOKIE-Parameter, der HTTP_REFERER, der HTTP_USER_AGENT und alle weiteren Werte von außen.
-Alle diese Werte müssen vor der Verwendung durch ein CGI-Script durch eine Gültigkeitsprüfung, in der sichergestellt wird, daß die Daten auch das erwartete Format haben und gültige Werte besitzen.
+Alle diese Werte müssen vor der Verwendung durch ein CGI-Script durch eine Gültigkeitsprüfung, in der sichergestellt wird, dass die Daten auch das erwartete Format haben und gültige Werte besitzen.
 
-Zum Beispiel ist es gängige Praxis, daß bestimmte Scripte Werte nur dann akzeptieren, wenn bei der Übergabe der HTTP_REFERER des Aufrufes korrekt ist.
+Zum Beispiel ist es gängige Praxis, dass bestimmte Scripte Werte nur dann akzeptieren, wenn bei der Übergabe der HTTP_REFERER des Aufrufes korrekt ist.
 Auf diese Weise versucht sich das Script gegen gefälschte Aufrufe zu schützen.
 Natürlich ist es für einen potentiellen Angreifer überhaupt gar kein Problem außer den Scriptparametern auch noch jeden gewünschten HTTP_REFERER mit zu übergeben - der Schutz ist also wirkungslos.
 Korrekt wäre, wenn das Script jeden übergebenen Parametern einzeln prüft.
@@ -293,7 +293,7 @@ Derartige Installationen sind fahrlässig unsicher und dem betroffenen Betreiber
 
 Für den Laien ist dies keine Alternative:
 Die Sicherheit eines Servers zu verifizieren setzt nicht nur umfassende technische Kenntnisse, sondern auch Zugang zum Server voraus.
-Letztendlich kann nur ein technisches Gütesiegel, das auf Grundlage einer technischen Überprüfung der Server und aller darauf laufenden Anwendungen erteilt wird dem Verbraucher mitteilen, daß er es mit einer seriösen Installation zu tun hat.
+Letztendlich kann nur ein technisches Gütesiegel, das auf Grundlage einer technischen Überprüfung der Server und aller darauf laufenden Anwendungen erteilt wird dem Verbraucher mitteilen, dass er es mit einer seriösen Installation zu tun hat.
 
 # Referenzen:
 
