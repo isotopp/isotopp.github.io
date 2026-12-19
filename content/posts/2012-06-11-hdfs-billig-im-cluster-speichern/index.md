@@ -11,7 +11,7 @@ title: HDFS - billig im Cluster speichern
 aliases:
   - /2012/06/11/hdfs-billig-im-cluster-speichern.html
 ---
-Wer Clustern will, der muß erst mal einen solchen haben.  Also, einen
+Wer Clustern will, der muss erst mal einen solchen haben.  Also, einen
 Cluster von möglichst vielen Rechnern.  Die Anforderungen sind dabei klar:
 Man möchte Hardware haben, die möglichst billig ist - für Serverplatten,
 Speicher mit Fehlerkorrektur (ECC), und dergleichen Luxus ist kein Geld da,
@@ -24,11 +24,11 @@ möglichst hohen Zuluft-Temperaturen noch funktionieren.  Die oben
 angedeutete Desktop-Kiste wird in dieser Form und mit diesem Formfaktor also
 niemandem Freude bereiten.
 
-"Klein" heißt in unserem Fall, daß wir mehr Schachteln in ein Standard-Rack
-hinein bekommen, wenig Strom aufnehmen heißt, daß wir wenig Strom bezahlen
+"Klein" heißt in unserem Fall, dass wir mehr Schachteln in ein Standard-Rack
+hinein bekommen, wenig Strom aufnehmen heißt, dass wir wenig Strom bezahlen
 müssen und wenig Strom dazu verbrauchen, um den in Wärme umgewandelten Strom
 nach dem Verbrauch per Klimaanlage wieder nach draußen zu schaffen.  Und
-hohe Zuluft-Temperaturen heißt, daß wir dicht packen können und daß wir die
+hohe Zuluft-Temperaturen heißt, dass wir dicht packen können und dass wir die
 Klimaanlage so klein als möglich dimensionieren können, also weniger Strom
 für Kühlung und mehr Strom für das Rechnen ausgeben können.
 
@@ -38,7 +38,7 @@ sowie Operations/Grundfläche bzw.  Kubikmeter aufzustellen und dann auf dem
 Problem ein wenig linear zu optimieren, damit man möglichst viel Bumms pro
 Euro kauft.
 
-Wenn man eher mittelständische Haushaltsgrößen ins Auge faßt, dann geht man
+Wenn man eher mittelständische Haushaltsgrößen ins Auge fasst, dann geht man
 zu seinem Standard-Hersteller für RZ-Hardware und schaut mal, was die an
 möglichst einfachen Pizzaschachteln im Angebot haben.
 
@@ -86,7 +86,7 @@ der Operationen von HDFS.
 Ein Hadoop-Datanode
 
 HDFS startet zu diesem Zweck auf jedem Rechner mit nutzbaren Platten einen
-Prozeß namens Datanode, und an zentraler Stelle einen Verwaltungsprozeß
+Prozess namens Datanode, und an zentraler Stelle einen Verwaltungsprozess
 namens NameNode.  Die Namenode kümmert sich um die Verwaltung von Dateinamen
 und um das Wiederfinden von Blöcken.  Sie zerteilt sehr große Dateien in
 vergleichsweise grobe Schnetzel von 128 MB Größe und speichert dann jeden
@@ -99,7 +99,7 @@ nicht um Blöcke fester Größe wie bei einem richtigen Dateissystem.
 HDFS speichert die Daten auch nicht selbst ab: Es verwendet ein lokales
 Dateisystem, zum Beispiel Linux ext4 oder xfs, um Dateien lokal zu verwalten
 und liefert nur eine einheitliche Clustersicht auf die Dinge.  HDFS kümmert
-sich also nur um die verteilten Aspekte des Dateisystems, und überläßt jedem
+sich also nur um die verteilten Aspekte des Dateisystems, und überlässt jedem
 lokalen Knoten die Arbeit, das tatsächlich irgendwo auf eine Platte zu
 malen.
 
@@ -120,12 +120,12 @@ Dateien zusammenzusetzen.
 
 Dabei geht das System durchaus pfiffig vor.
 
-Zum einen will man ja, daß die Daten redundant gespeichert sind.  Daher
+Zum einen will man ja, dass die Daten redundant gespeichert sind.  Daher
 werden per Default 3 Kopien von jedem Block angelegt, und natürlich liegt
 jede Kopie auf einer anderen Maschine.  Tatsächlich kann man in die Namenode
 einen Rackverteilungsplan einpflegen und dann sorgt die Namenode auch dafür,
-daß zwei der Kopien vergleichsweise dicht beeinander liegen und eine weiter
-entfernt, in einem anderen Rack.  So ist sichergestellt, daß immer
+dass zwei der Kopien vergleichsweise dicht beeinander liegen und eine weiter
+entfernt, in einem anderen Rack.  So ist sichergestellt, dass immer
 mindestens eine Kopie der Daten erhalten bleibt - auch dann, wenn mal ein
 ganzes Rack umfällt, der Switch oben im Rack verendet oder ein Sack
 fehlgeschlagener Kernelupdates einen Teil der Rechenzentrums-Population
@@ -135,7 +135,7 @@ auslöscht.
 
 Ein Schreibzugriff in ein HDFS hinein.
 
-Zum anderen will man auch, daß der ganze Kram parallel abläuft.  Daher führt
+Zum anderen will man auch, dass der ganze Kram parallel abläuft.  Daher führt
 die Namenode die Schreibvorgänge weder durch noch koordiniert sie diese. 
 Sie dient lediglich als Verzeichnisdienst: Sie sagt dem Client, wo ein Block
 hingeschrieben wird, und der Client sendet diesen Block an die entsprechende
@@ -146,11 +146,11 @@ Rackgrenze und die damit involvierten Switches hinweg an eine Node in einem
 anderen Rack weiter, die den Block ebenfalls noch ein drittes Mal schreibt. 
 Die Bestätigungen für diese Operationen laufen denselben Weg den sie
 gekommen sind wieder zurück (und gehen parallel dazu auch noch einmal an die
-Namenode) und so weiß der Client, wenn er eine Bestätigung gesehen hat, daß
+Namenode) und so weiß der Client, wenn er eine Bestätigung gesehen hat, dass
 alles geklappt hat und der Block jetzt redundant und persistent gespeichert
 ist.
 
-Da wir von jedem Block 3 Kopien anlegen, bedeutet das natürlich, daß wir für
+Da wir von jedem Block 3 Kopien anlegen, bedeutet das natürlich, dass wir für
 ein Terabyte Nutzdaten 3 Terabyte Plattenplatz (und ein wenig Metadaten)
 wegnaschen.
 
@@ -169,7 +169,7 @@ werden - so eine massiv parallele Datenverschiebung bringt jede
 Netzwerkinfrastruktur an die Sättigungsgrenze.  Und das, obwohl wir billige
 Einzelkomponenten eingekauft haben.
 
-Der Punkt ist, daß HDFS diesen Komponenten nicht traut: Datanodes müssen
+Der Punkt ist, dass HDFS diesen Komponenten nicht traut: Datanodes müssen
 sich alle paar Sekunden bei ihrer Namenode per TCP Heartbeat melden, und in
 regelmäßigen Abständen auch Blockreports machen - dadurch weiß die Namenode,
 welche Blocks zu welcher Platte in einer Datanode gehören, wieviel freier
