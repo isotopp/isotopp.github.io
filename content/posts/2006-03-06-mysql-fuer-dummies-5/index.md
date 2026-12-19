@@ -36,7 +36,7 @@ Man sieht deutlich die verschiedenen Herangehensweisen der beiden Disziplinen an
 # Locks und Locking
 
 Wie wir in den vergangenen Ausgaben dieser Serie auch gesehen haben, kann es Datenbankoperationen geben, die vergleichsweise lange dauern.
-Es kann sein, daß eine solche Operation während dieser Zeit ein `LOCK` auf einer Tabelle erzeugt. 
+Es kann sein, dass eine solche Operation während dieser Zeit ein `LOCK` auf einer Tabelle erzeugt. 
 MyISAM kennt zwei Arten von Locks und sie gelten immer für die gesamte Tabelle - MyISAM kann nicht Bereiche einer Tabelle oder gar einzelne Zeilen locken.
 
 Ein `SHARED LOCK` oder `READ LOCK` erlaubt dem Lockinhaber den Lesezugriff auf eine Tabelle, und erlaubt gleichzeitig weitere Lesezugriffe durch andere Threads.
@@ -92,7 +92,7 @@ Query OK, 1 row affected (8 min 9.49 sec)
 
 Ein Blick ins Slow-Query-Log bringt dann noch mehr Information. 
 Dort wird für jede lange dauernde Query nämlich neben der absoluten Query_time auch noch die `Lock_time` mit aufgeführt.
-Ist diese nicht 0, weiß man, daß der Server ein Problem mit seinen Locks hat.
+Ist diese nicht 0, weiß man, dass der Server ein Problem mit seinen Locks hat.
 
 Das ist eine sehr unangenehme Situation, die man unbedingt vermeiden möchte. 
 Denn wenn man sich mit der Performance von Servern auseinandersetzt, dann gibt es im Wesentlichen zwei Ziele, auf die man einen Server optimieren kann.
@@ -216,7 +216,7 @@ In MyISAM braucht man Tabellen in der Regel nicht selber zu locken:
 Jedes Kommando ist logisch atomar.
 Es lockt die benötigten Tabellen mit dem passenden Lock, führt seine Operation durch und unlockt die Tabellen am Ende des Kommandos wieder.
 
-Manchmal will man aber mehr als ein Kommando auf einer Tabelle durchführen und will dabei sicherstellen, daß sich der Inhalt der Tabelle nicht verändert, während man die Operation durchführt.
+Manchmal will man aber mehr als ein Kommando auf einer Tabelle durchführen und will dabei sicherstellen, dass sich der Inhalt der Tabelle nicht verändert, während man die Operation durchführt.
 Der häufigste Fall ist das Auslesen und Verändern eines Zählers. 
 Um einen Zähler einfach nur hochzuzählen kann man ja einfach
 
@@ -234,13 +234,13 @@ UNLOCK TABLES
 SELECT @v
 ```
 
-Nur so ist sichergestellt, daß das Hochzählen auch atomar und ohne Unterbrechung durch andere Zähloperationen erfolgt.
+Nur so ist sichergestellt, dass das Hochzählen auch atomar und ohne Unterbrechung durch andere Zähloperationen erfolgt.
 
 Wann immer man mehrere Tabellen mit einem Lock belegt, können Deadlocks entstehen. 
 Man stelle sich vor, zwei Threads würden gleichzeitig die Statements `LOCK TABLES a, b WRITE` und `LOCK TABLES b, a WRITE` ausführen. 
 Thread 1 würde die Tabelle `a` locken, während Thread 2 jetzt die Tabelle `b` lockt.
 1 will nun `b` locken, aber das geht nicht, weil 2 dieses Lock schon hält.
-Zugleich will 2 jetzt `a` locken, aber das geht auch nicht - beide Threads würden ewig darauf warten, daß der jeweils andere die Locks aufgibt.
+Zugleich will 2 jetzt `a` locken, aber das geht auch nicht - beide Threads würden ewig darauf warten, dass der jeweils andere die Locks aufgibt.
 
 Ein gängiger Weg zur Vermeidung von Deadlocks ist, Ressourcen grundsätzlich nur einmal und nur atomar zu vergeben - MySQL hat mit LOCK TABLES diesen Weg gewählt.
 Ein Thread kann also nur `LOCK TABLES a,b WRITE` ausführen, nicht etwa `LOCK TABLES a WRITE` und später `LOCK TABLES b WRITE` dazunehmen, um zusätzlich zu `a` noch `b` dazuzunehmen. 
@@ -259,7 +259,7 @@ Wer mit den Werten für die Telefonatsdauer und die Neukundenwahrscheinlichkeit 
 
 In MySQL hat ein WRITE-Lock eine höhere Priorität als ein READ-Lock und entsprechend ein INSERT/UPDATE/DELETE eine höhere Priorität als ein SELECT.
 Wenn also auf eine Tabelle viele schreibende Statements durchgeführt werden, dann werden die SELECT-Statements entsprechend zurückgedrängt.
-Daher ist es sehr wichtig, daß schreibende Statements schnell durchgeführt werden, damit sie ihre Locks nur für möglichst kurze Zeit halten.
+Daher ist es sehr wichtig, dass schreibende Statements schnell durchgeführt werden, damit sie ihre Locks nur für möglichst kurze Zeit halten.
 Ein schreibendes Statement kann dann schnell durchgeführt werden, wenn es eine möglichst einfache WHERE-Clause hat, die einen Index verwenden kann (z.B. ein UPDATE gegen eine Zeile, die über ihren PRIMARY KEY bestimmt wird).
 
 Oft kann es sinnvoll sein, schreibende Statements zu batchen. 
@@ -284,24 +284,24 @@ Hier wird der Key Buffer nur einmal, beim `UNLOCK TABLES`, aktualisiert und auf 
 Wer sehr mutig ist, und ein MySQL 5.x hat, startet seinen MySQL-Server mit der Konfigurationsvariable `delayed_key_writes = ON` oder gar `delayed_key_writes = ALL` in der `[mysqld]`-Sektion der `my.cnf`.
 Steht diese Variable auf 1, kann man eine Tabelle beim `CREATE TABLE` mit der Option `DELAYED_KEY_WRITE` spezifizieren. 
 Der Key-Buffer für solche Tabellen wird dann nicht mehr so oft auf die Platte geschrieben (bei `delayed_key_writes = 2` wird dies für alle Tabellen unabhängig von den CREATE-Optionen gemacht). 
-Dies kann dazu führen, daß bei einem Servercrash die Indices (aber nicht die Daten) beschädigt sind und neu erzeugt werden müssen - das macht hässlich lange Recovery-Zeiten.
+Dies kann dazu führen, dass bei einem Servercrash die Indices (aber nicht die Daten) beschädigt sind und neu erzeugt werden müssen - das macht hässlich lange Recovery-Zeiten.
 Dafür werden Index-Updates immer so schnell ausgeführt, als wären sie gebatched und in `LOCK TABLES` eingewickelt.
 
 Manchmal will man ein einzelnes `SELECT` haben, das nicht von `INSERT`-Statements verdrängt werden kann.
 Das kann man mit `SELECT HIGH_PRIORITY ...` erreichen:
-Es macht das Select nicht schneller, sorgt aber dafür, daß es nicht von immer wieder eintreffenden `INSERT`-Statements nach hinten gedrückt werden kann.
+Es macht das Select nicht schneller, sorgt aber dafür, dass es nicht von immer wieder eintreffenden `INSERT`-Statements nach hinten gedrückt werden kann.
 
 Anders herum hat man manchmal ein `INSERT`, das keine `SELECT`-Statements zur Seite drücken soll. Das kann man mit `INSERT LOW_PRIORITY` erreichen:
-Es macht das Insert nicht langsamer, sorgt aber dafür, daß das `INSERT` keine `SELECT`-Statements zur Seite drückt.
+Es macht das Insert nicht langsamer, sorgt aber dafür, dass das `INSERT` keine `SELECT`-Statements zur Seite drückt.
 
 # INSERT DELAYED
 
 Etwas ganz anderes ist `INSERT DELAYED`: `INSERT DELAYED` kommt in jedem Fall sofort zurück. 
-Die Daten, die dem Insert übergeben werden, sind dabei noch lange nicht geschrieben und tatsächlich kann es sein, daß sie niemals geschrieben werden, denn MySQL schiebt die Daten nur in einen internen Puffer, der irgendwann einmal abgearbeitet wird und in die Tabelle geschoben wird.
+Die Daten, die dem Insert übergeben werden, sind dabei noch lange nicht geschrieben und tatsächlich kann es sein, dass sie niemals geschrieben werden, denn MySQL schiebt die Daten nur in einen internen Puffer, der irgendwann einmal abgearbeitet wird und in die Tabelle geschoben wird.
 
 Dabei gelten eine ganze Reihe von Einschränkungen, die in [http://dev.mysql.com/doc/refman/5.0/en/insert-delayed.html](http://dev.mysql.com/doc/refman/5.0/en/insert-delayed.html) im Detail beschrieben sind.
 Wie auch immer: `INSERT DELAYED` drückt Daten in einen Insert-Puffer und kommt dann immer sofort mit Erfolg zurück, während der Puffer irgendwann mal von einem Delayed-Insert-Thread gelesen wird und von diesem mit niederer Priorität in die Tabellen geschoben wird.
-Genau genommen kann `SHOW STATUS` einem zeigen, daß es `delayed_insert_threads` viele solcher Threads gibt, die derzeit `not_flushed_delayed_rows` an Datenzeilen ausstehen haben (von insgesamt `delayed_writes` vielen Zeilen, die bisher geschrieben worden sind).
+Genau genommen kann `SHOW STATUS` einem zeigen, dass es `delayed_insert_threads` viele solcher Threads gibt, die derzeit `not_flushed_delayed_rows` an Datenzeilen ausstehen haben (von insgesamt `delayed_writes` vielen Zeilen, die bisher geschrieben worden sind).
 
 In den Konfigurationsvariablen lässt sich einstellen, wie `INSERT DELAYED` arbeitet:
 Alle `delayed_insert_limit` Zeilen lässt ein Delay-Insert-Thread eventuell anstehenden Select-Statements den Vortritt.
@@ -314,7 +314,7 @@ Wir erinnern uns an die Diskussion von `SHOW TABLE STATUS` und das Feld `Data_fr
 Wenn `Data_free = 0` ist, und für den Server `Concurrent_inserts` eingeschaltet sind, dann können auf der Tabelle Inserts und Selects gleichzeitig durchgeführt werden.
 Insert-Locks können dann nicht entstehen und so können auch keine Selects an die Wand gedrückt werden.
 
-MERGE-Tables oder MySQL 5.1 Partitions können sehr, sehr hilfreich sein, wenn man Tabellen so gestalten will, daß Data_free immer 0 ist und man sich `OPTIMIZE TABLE` nicht leisten kann.
+MERGE-Tables oder MySQL 5.1 Partitions können sehr, sehr hilfreich sein, wenn man Tabellen so gestalten will, dass Data_free immer 0 ist und man sich `OPTIMIZE TABLE` nicht leisten kann.
 
 # Wie steht es mit meinem Locking?
 
