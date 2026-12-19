@@ -1,6 +1,6 @@
 ---
 author: isotopp
-title: "Du weisst nichts von Homeoffice"
+title: "Du weißt nichts von Homeoffice"
 date: "2019-01-07T09:14:19Z"
 feature-img: assets/img/background/rijksmuseum.jpg
 tags:
@@ -36,16 +36,16 @@ Diese waren verschlüsselt und mit einem Single Sign On versehen, aber generell 
 
 Alle Diskussionen, internen Abstimmungen, Meetings, und Ergebnisse wurden über diese Webdienste, Skype, IRC und andere Online-Medien getroffen.
 Die Arbeitszeiten waren oft schräg, weil die Firma über alle Zeitzonen der Erde verteilt war.
-Und das heißt, man mußte schon mal um 3 Uhr morgens ran, um ein Meeting mit Leuten in Shanghai, Moskau und in Kalifornien gleichzeitig zu haben -- da gibt es einfach keine gute Zeitzone für alle.
+Und das heißt, man musste schon mal um 3 Uhr morgens ran, um ein Meeting mit Leuten in Shanghai, Moskau und in Kalifornien gleichzeitig zu haben -- da gibt es einfach keine gute Zeitzone für alle.
 
 Meetings über Videokonferenzen und Chatmedien sind schwierig, und Diskussionen über Mailinglisten sind oft hitzig und schwerfällig zugleich.
 Es war notwendig, bestimmte Formen zu entwickeln und mit Leuten einzuüben.
 Wenn man Leute aus einem Präsenzumfeld in eine Home Office Umgebung wirft, sind sie zunächst orientierungslos, unter Druck und einsam gleichzeitig.
-Sie müssen an die Hand genommen werden, und man muß Ihnen Methoden und Formen aktiv zeigen, die ihnen erlauben, in so einer Umgebung zu funktionieren und sinnvoll zu kommunizieren.
+Sie müssen an die Hand genommen werden, und man muss Ihnen Methoden und Formen aktiv zeigen, die ihnen erlauben, in so einer Umgebung zu funktionieren und sinnvoll zu kommunizieren.
 
-Am schwierigsten ist der Umgang mit der Tatsache, daß es keine Serendipität und keine aufwandslose Kommunikation gibt.
+Am schwierigsten ist der Umgang mit der Tatsache, dass es keine Serendipität und keine aufwandslose Kommunikation gibt.
 Diese Dinge, die man in Präsenzfirmen "nebenbei" mitbekommt, seitwärts, top-down und bottom-up, kommen in Home Office First Firmen nicht nebenbei.
-Jeder, Management, Teamleiter, aber auch jeder einzelne Mitarbeiter, müssen lernen, daß jede Kommunikation einen Aufwand und Energie kostet, und man sich das Messaging genau überlegen muß. 
+Jeder, Management, Teamleiter, aber auch jeder einzelne Mitarbeiter, müssen lernen, dass jede Kommunikation einen Aufwand und Energie kostet, und man sich das Messaging genau überlegen muss. 
 Tut man das nicht, wird Zusammenhalt und gerichtete Aktion einem Firmenverbandes schwierig.
 
 Zentral in MySQL waren übrigens die verschiedenen All Hands und Department Meeting Veranstaltungen.
