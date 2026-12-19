@@ -24,7 +24,7 @@ Versehen Cthulhu beweist.
 
 Im Laundryverse ist höhere Mathematik mit schwarzer Magie identisch und kann
 das Gewebe der Realität umdefinieren, und Verschwörungstheorien werden real,
-wenn nur genug Leute daran glauben.  Im Fuller Memorandum muß sich Bob mit
+wenn nur genug Leute daran glauben.  Im Fuller Memorandum muss sich Bob mit
 seinem merkwürdigen Chef, Angleton, auseinandersetzen.  Wir erfahren, woher
 er kommt, wieso er nicht wirklich älter wird, und wir lernen eine Menge über
 das viktorianische London.  Stross konsolidiert seine Laundry-Legende etwas,
