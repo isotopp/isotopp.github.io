@@ -26,7 +26,7 @@ haben.  Gute Unterhaltung.
 
 Aus einer Laune heraus habe ich das Buch auf Amazon gesucht, bestellt und
 einmal komplett durchgelesen.  Es ist seltsam veraltet und zugleich zeitlos,
-lächerlich und anrührend, kraß chauvinistisch und einfühlsam - eine ganz
+lächerlich und anrührend, krass chauvinistisch und einfühlsam - eine ganz
 eigene Erfahrung aus einer komplett anderen Zeit, die vor allen Dingen
 demonstriert, wie sehr sich unsere Gesellschaft und ihre Werte in den
 vergangenen 60 Jahren verändert haben.
