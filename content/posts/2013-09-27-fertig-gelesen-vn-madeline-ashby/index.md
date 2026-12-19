@@ -23,6 +23,6 @@ Die Entwicklung von vN folgt dem [Lamarckismus](http://de.wikipedia.org/wiki/Lam
 Amy und ihr menschlicher Lebenspartner sind nun also auf der Flucht, und die eskaliert dann schnell...
 
 Madline Ashby gelingt es, einen Nachfolger der Menschheit zu beschrieben, der vollständig im 
-[Uncanny Valley](http://en.wikipedia.org/wiki/Uncanny_valley) landet: vN sind menschlich genug, daß ihre Fremdartigkeit um so mehr hervorsticht. Diese Zielgenauigkeit läßt manche Schwächen in der Charactermotivation und einige Plotholes übersehen. Alles in allem gute SciFi der Mittelklasse, ihr Geld wert.
+[Uncanny Valley](http://en.wikipedia.org/wiki/Uncanny_valley) landet: vN sind menschlich genug, dass ihre Fremdartigkeit um so mehr hervorsticht. Diese Zielgenauigkeit lässt manche Schwächen in der Charactermotivation und einige Plotholes übersehen. Alles in allem gute SciFi der Mittelklasse, ihr Geld wert.
 
 [vN: The Machine Dynasty](https://www.amazon.de/vN-First-Machine-Dynasty-English-ebook/dp/B0076Q1J60), Madeline Ashby, EUR 5.22
