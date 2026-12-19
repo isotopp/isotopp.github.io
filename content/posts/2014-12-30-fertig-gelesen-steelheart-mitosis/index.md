@@ -16,7 +16,7 @@ Nach Rafael Chandler s "Astounding Antagonists" nun ein zweites Buch, das sich m
 
 [![2014/12/steelheart.jpg](steelheart.jpg)](https://www.amazon.de/Steelheart-Reckoners-Book-1-English-ebook/dp/B00ARHAAZ6)
 
-In Sandersons Welt bekommen gewöhnliche Menschen plötzlich Superhelden-Fähigkeiten, werden aber zu machthungrigen unmenschlichen Superschurken - "Epics", wenn sie diese benutzen. Und so kommt es, daß die Menschheit binnen kürzester Zeit in eine Reihe von von Epics dominierten Diktaturen zerfällt.
+In Sandersons Welt bekommen gewöhnliche Menschen plötzlich Superhelden-Fähigkeiten, werden aber zu machthungrigen unmenschlichen Superschurken - "Epics", wenn sie diese benutzen. Und so kommt es, dass die Menschheit binnen kürzester Zeit in eine Reihe von von Epics dominierten Diktaturen zerfällt.
 
 Eine Gruppe gewöhnlicher Menschen, die Reckoners, machen sich auf die individuellen Schwächen jedes einzelnen Epics herauszufinden und diese zu töten, um die Menschheit zu befreien.
 
