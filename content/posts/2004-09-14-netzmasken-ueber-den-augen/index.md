@@ -12,7 +12,7 @@ aliases:
 ---
 Heute habe ich einem jüngeren Kollegen Netmasks und Broadcast-Adressen beibringen wollen, und habe eine Runde über Stellenwertsysteme, Logarithmen, den Unterschied zwischen Ziffer und Zahl und dergleichen Dinge mehr drehen müssen. Mir sind diese Dinge damals mehr oder weniger zugeflogen - einmal weil so etwas an der Schule unterrichtet worden ist, und zum anderen, weil ich einige Jahre mit verschiedenen Assemblern rumhantiert habe, bevor ich meine erste Hochsprache (C64 Basic zählt wohl nicht als solche :) gelernt habe.
 
-Ich war zunächst ein wenig verblüfft, daß solche Dinge wie Binär-Hex-Umrechnung und Binär-Dezimal-Umrechnung Neulingen heute nicht mehr zwingend geläufig sind, und daß man entsprechend erst einmal 16^0 und 16^1-Tabellen und eine Tabelle Netzmasks nach Dezimal erarbeiten muß, damit man zügig Übungen machen kann. 
+Ich war zunächst ein wenig verblüfft, dass solche Dinge wie Binär-Hex-Umrechnung und Binär-Dezimal-Umrechnung Neulingen heute nicht mehr zwingend geläufig sind, und dass man entsprechend erst einmal 16^0 und 16^1-Tabellen und eine Tabelle Netzmasks nach Dezimal erarbeiten muss, damit man zügig Übungen machen kann. 
 
 Aber wenn man darüber nachdenkt, ist das im Grunde zwingend: Jemand, der mit Taschenrechnern aufgewachsen ist, ist sicher nicht gelenkig im Kopfrechnen. Und Leute, die im Zeitalter von Java, BitVector und BitSet aufgewachsen sind, machen sich vielleicht im Leben keine Gedanken darüber, wie die Bitmasken aussehen, die sie auf Adressen oder Routen anwenden.
 
