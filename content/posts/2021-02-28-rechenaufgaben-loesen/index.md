@@ -52,7 +52,7 @@ Wir setzen oberhalb des Buttons ein weiteres Element ein: Eine groupBox. Auch di
 
 *Wir haben oberhalb des ersten Buttons eine Groupbox positioniert, und sie passt sich automatisch an das Fenster an - das ist das VerticalLayout vom Centralwidget bei der Arbeit. Legen wir in die Groupbox einen weiteren QPushbutton, können wir der Groupbox ebenfalls ein Layout zuweisen. Hier wollen wir ein HorizontalLayout verwenden.*
 
-Nachdem wir diese Grundstruktur haben, können wir die anderen fehlenden Elemente schnell nachziehen. Dabei ist wichtig, daß wir für jedes Element den passenden Namen festlegen, unter dem es später im Programm aufgerufen werden soll.
+Nachdem wir diese Grundstruktur haben, können wir die anderen fehlenden Elemente schnell nachziehen. Dabei ist wichtig, dass wir für jedes Element den passenden Namen festlegen, unter dem es später im Programm aufgerufen werden soll.
 
 ![2021/02/aufgaben-06.png](aufgaben-06.png)
 
@@ -295,7 +295,7 @@ Wir aktualisieren also das `statusbar` Element in `set_statusbar()` und die Aufg
 
 In `set_statusbar()` erzeugen wir den gewünschten Text durch Auslesen des Score und rufen dann `showMessage()` für die Statusbar auf.
 
-In `set_aufgabe()` verändern wir die Labeltexte von `label_a`, `label_op` und `label_b` durch Aufruf ihrer `setText()`-Methoden. Wir aktualisieren den Titel der Groupbox durch den Aufruf von `setTitle()` in der Groupbox, und wir setzen die beiden Fortschrittsbalken so, daß sie die Werte aus dem Score korrekt übernehmen. Das macht die Methode `setValue` der ProgressBar.
+In `set_aufgabe()` verändern wir die Labeltexte von `label_a`, `label_op` und `label_b` durch Aufruf ihrer `setText()`-Methoden. Wir aktualisieren den Titel der Groupbox durch den Aufruf von `setTitle()` in der Groupbox, und wir setzen die beiden Fortschrittsbalken so, dass sie die Werte aus dem Score korrekt übernehmen. Das macht die Methode `setValue` der ProgressBar.
 
 Jetzt haben wir ein Programm, das nicht nur die UI lädt und anzeigt, sondern auch schon eine Aufgabe ausdenkt und korrekt anzeigt.
 
@@ -303,7 +303,7 @@ Jetzt haben wir ein Programm, das nicht nur die UI lädt und anzeigt, sondern au
 
 Wir müssen jetzt auf Benutzereingaben reagieren. Das passiert, sobald der Benutzer den Knopf "Antworten" betätigt. Wir brauchen also eine Methode `auswerten()` in `Ui` und müssen diese mit dem Knopf verbinden.
 
-Wir wollen ausdrücklich nicht, daß beim Verlassen der Editbox etwas passiert - nur der Knopf soll Funktionen auslösen. Darum verkabeln wir `feld_antwort` nicht direkt (wir könnten [editingFinished()](https://doc.qt.io/qt-5/qlineedit.html) verkabeln, wenn wir das wollten).
+Wir wollen ausdrücklich nicht, dass beim Verlassen der Editbox etwas passiert - nur der Knopf soll Funktionen auslösen. Darum verkabeln wir `feld_antwort` nicht direkt (wir könnten [editingFinished()](https://doc.qt.io/qt-5/qlineedit.html) verkabeln, wenn wir das wollten).
 
 Die Methode:
 
@@ -350,7 +350,7 @@ In jedem Fall setzen wir den Ausgabestring in das Label `label_richtig` und lös
 
 Falls der Benutzer ausreichend viele Aufgaben gelöst hat, beenden wir das Programm als wäre Quit gedrückt worden. Andernfalls denken wir uns eine neue Aufgabe aus und zeigen sie an.
 
-Der Knopf "Antworten" muß nun ebenfalls verkabelt werden: In `load_ui()` passen wir die Zeile
+Der Knopf "Antworten" muss nun ebenfalls verkabelt werden: In `load_ui()` passen wir die Zeile
 
 ```python
         self.button_loesen = self.findChild(QtWidgets.QPushButton, "button_loesen")
