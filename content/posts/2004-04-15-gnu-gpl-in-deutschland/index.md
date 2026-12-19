@@ -24,12 +24,12 @@ der Lizenz nachkommt.
 
 Im Fall gewöhnlicher Lizenzen bedeutet dies meist eine Zahlung von
 Lizenzgebühren. Im Fall der GPL ist die Nutzung kostenfrei gestattet, aber
-die GPL verlangt, daß man den Quelltext des Gesamtproduktes, in dem die
+die GPL verlangt, dass man den Quelltext des Gesamtproduktes, in dem die
 GPL-Software enthalten ist, ebenfalls unter der GPL freigibt.
 
 Das bedeutet, um GPL-Software nutzen zu können, muss man nach denselben
-Regeln spielen wie die GPL selber. Dies stellt sicher, daß das
-Ausgangprojekt frei verfügbar ist und daß alle Modifikationen und
+Regeln spielen wie die GPL selber. Dies stellt sicher, dass das
+Ausgangprojekt frei verfügbar ist und dass alle Modifikationen und
 Ableitungen aus dem Ausgangsprojekt ebenfalls frei verfügbar bleiben. Es ist
 also nicht möglich, GPL-Software aufzusaugen und für sich zu nutzen und der
 GPL-Entwicklergemeinde die eigene Arbeit vorzubehalten.
@@ -44,14 +44,14 @@ Die einstweilige Verfügung gegen Sitecom ist übrigens noch nett. Sie ist
 quasi der letzte Versuch der Netfilter-Leute, Sitecom noch entgegenzukommen:
 Dem Netfilter-Projekt stünde es frei, Sitecom die Lizenz zur Nutzung
 des Netfilter-Codes dauerhaft und unwiderruflich zu entziehen. Die
-einstweilige Verfügung dagegen stellt ganz klar, daß es Sitecom offen steht,
+einstweilige Verfügung dagegen stellt ganz klar, dass es Sitecom offen steht,
 den Netfilter-Source weiterzuverwenden, sobald Sitecom allen Bedingungen
 der GPL nachkommt.
 
 Es ist unklar, warum Sitecom diese Gelegenheit und vorangehende
 Einigungsversuche mit Netfilter nicht nutzt. Die
 [Historie der Einigungen mit anderen Netfilter-Nutzern](http://www.netfilter.org/news.html) 
-zeigt deutlich, daß
+zeigt deutlich, dass
 Netfilter Nutzer ihres Codes erst einmal ganz zivil und abmahnungsfrei auf
 die GPL und die sich daraus ergebenden Bedingungen hinweist. Nur weil
 Sitecom diesem Versuch einer gütlichen Einigung nicht nachgekommen war, sah
@@ -63,7 +63,7 @@ Konflikte, in denen es um die GPL und ihre Gültigkeit geht, sind bisher
 außergerichtlich zur Zufriedenheit aller Parteien gelöst worden. Daher ist
 nach all den Jahren immer noch ungeklärt, ob die GPL vor Gericht Bestand
 haben kann, auch wenn die meisten Juristen inzwischen der Auffassung sind,
-daß es besser so wäre - wäre die GPL nicht gültig, gäbe es überhaupt keine
+dass es besser so wäre - wäre die GPL nicht gültig, gäbe es überhaupt keine
 Lizenz, nach der die Nutzung einer nur unter der GPL lizenzierten Software
 erlaubt wäre und damit würde automatisch das normale Urheberrecht gelten,
 das die Nutzung fremder Werke (ohne Lizenz) automatisch verbietet.
