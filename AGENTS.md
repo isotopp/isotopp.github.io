@@ -15,6 +15,7 @@
 
 ## Styling (Sass/CSS)
 - Hugo’s asset pipeline compiles `assets/sass/main.scss` via `layouts/partials/css.html`. It injects Bootstrap’s SCSS include path (`themes/hugo-bootstrap-bare/assets/node_modules/bootstrap/scss`) and fingerprints the result; dev builds keep source maps, production minifies. The same partial also publishes KaTeX CSS and vendored KaTeX fonts from `node_modules/katex/dist`.
+- `assets/sass/main.scss` loads Bootstrap through `_bootstrap-sass2.scss`, a Dart Sass 2 polyfill (see Upstream Notes).
 - `assets/sass/main.scss` overrides Bootstrap tokens (primary color, font stack) and imports `syntax.scss` (custom Chroma theme) plus `fonts.scss` (self-hosted Source Sans Pro pointing to `static/assets/fonts/...`).
 - Keep Sass ASCII-only unless fonts require otherwise; additional partials belong in `assets/sass/` so Hugo picks them up automatically.
 
@@ -56,6 +57,7 @@ For each outdated dependency, inside `themes/hugo-bootstrap-bare/assets`:
 - The integration still works unchanged: `dist/mermaid.min.js` is self-contained (no dynamic imports), sets global `mermaid`, and keeps `initialize`/`run`. Each rendered diagram gets an extra inner `div.mermaid`; layout is unaffected. The bundle is about 2.7 MB (0.94 MB gzip), down from 5.8 MB in Mermaid 12. Minimum browser versions for 13 were not rechecked.
 - Mermaid 13 depends on KaTeX `^0.19.1`, so the lockfile holds a single KaTeX copy shared with the site's math renderer.
 - KaTeX 0.19 tightened strict mode. The site sets `strict: "warn"` without a callback and needs no change.
+- Dart Sass 2.0 removed the global `red()`/`green()`/`blue()` functions, which Bootstrap 5.3.9 still calls; the build then fails with `Undefined operation "red(#337ab7) > 0"`. `assets/sass/_bootstrap-sass2.scss` polyfills them on top of `color.channel()` and `@import`s Bootstrap; `main.scss` loads it instead of `bootstrap`. Added 2026-12-19, when local Homebrew had Sass 2.2.0 and CI pinned 1.98.0. Output matches the Sass 1 build apart from colour formatting and ±1 rounding. It does not cover Bootstrap's `@import`/`if()` deprecations, which Sass 3 will remove. **Recheck by 2027-06:** if a Bootstrap release compiles under Sass 2 on its own, delete the polyfill, load `bootstrap` directly again, and drop this note.
 
 ## Known CI Warnings
 - `DEP0040` (`punycode`) in GitHub Actions comes from `actions/deploy-pages@v5`, not from Hugo or site code (seen in run `26892040576`). Recheck after `deploy-pages` releases.

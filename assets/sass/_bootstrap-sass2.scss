@@ -1,0 +1,21 @@
+// Polyfill: load Bootstrap 5.3 under Dart Sass 2.x.
+//
+// Sass 2.0 removed the global red(), green() and blue() functions.
+// Bootstrap 5.3.9 still calls them in _functions.scss (to-rgb, luminance).
+// Without a definition, Sass emits red(...) as plain CSS text and the build
+// fails later in divide() with: Undefined operation "red(#337ab7) > 0".
+//
+// @import shares one global scope, so Bootstrap's calls resolve to these
+// definitions and the vendored node_modules tree stays untouched.
+// math.round keeps the result an integer: luminance() uses it as a list index.
+//
+// Remove this file (and load "bootstrap" directly in main.scss) once
+// Bootstrap compiles under Sass 2 on its own. See AGENTS.md, Upstream Notes.
+@use "sass:color";
+@use "sass:math";
+
+@function red($c)   { @return math.round(color.channel($c, "red",   $space: rgb)); }
+@function green($c) { @return math.round(color.channel($c, "green", $space: rgb)); }
+@function blue($c)  { @return math.round(color.channel($c, "blue",  $space: rgb)); }
+
+@import "bootstrap";
