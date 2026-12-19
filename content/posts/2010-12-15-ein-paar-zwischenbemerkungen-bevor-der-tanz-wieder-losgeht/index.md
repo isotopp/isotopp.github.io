@@ -15,28 +15,28 @@ weil sie inhaltlich gegen den JMStV gewesen wäre - keine der Parteien
 irgendwo in Deutschland hat aus inhaltlichen Gründen für oder gegen den
 JMStV gestimmt, sondern das ganze war eine einzige Macht-Taktiererei -
 [eine Farce](http://oeffingerfreidenker.blogspot.com/2010/12/was-fur-eine-farce.html).
-In NRW war es so, daß die minderheitsregierenden Parteien sich mit
+In NRW war es so, dass die minderheitsregierenden Parteien sich mit
 Enthaltungen aus der Verantwortung stehlen wollten, und die CDU deswegen
 angekündigt hat, gegen das Ding zu stimmen, weil sie Rotgrün so zwingen
 konnte, Stellung zu beziehen und so im vorübergehen billig jemanden eins
 reinwürgen.
 
-Es ist auch ein Fehler anzunehmen, daß eine Ablehnung des JMStV ein Sieg
+Es ist auch ein Fehler anzunehmen, dass eine Ablehnung des JMStV ein Sieg
 wäre. Damit meine ich nicht Kurt Beck, der mit seiner Ankündigung
 [der nuklearen Sperrverfügungsoption](http://www.rlp.de/einzelansicht/archive/2010/december/article/politische-machtdemonstration-der-cdu/)
 seine Offlinigkeit dokumentiert und sich damit final in die Riege der
 Politikergeneration einreiht, die wegen mangelnder Zukunftstauglichkeit
-dringend abgetreten werden muß.
+dringend abgetreten werden muss.
 
-Sondern ich meine damit, daß es immer noch notwendig ist, die
+Sondern ich meine damit, dass es immer noch notwendig ist, die
 gesellschaftliche Diskussion über Jugendmedienschutz ins 21. Jahrhundert zu
-holen und klar zu machen, daß das Schutzmodell in einer vernetzten
+holen und klar zu machen, dass das Schutzmodell in einer vernetzten
 Gesellschaft auf keiner Ebene funktioniert. Weder sind noch Mittler da, die
 soziale Kontrolle ausüben können, noch sind die Anreize da, die das System
 bei Film und Spielen am Leben halten, noch ist das Bewertungssystem
 großflächig erfolgreich vermittelbar. Erziehung ist nicht mit
 Filterprogrammen automatisierbar, und die Welt ist größer als Deutschland -
-diese Erkenntnis muß halt rein in die Köpfe.
+diese Erkenntnis muss halt rein in die Köpfe.
 
 Ich bekam eine Anfrage per Mail:
 
@@ -46,7 +46,7 @@ Ich bekam eine Anfrage per Mail:
 Das habe ich nun drei Mal angefangen und den Text wieder weg geworfen -
 daher auch die langsame Reaktion. Das Thema macht mich müde, oder ich werde,
 wenn ich nicht müde werde, zu spitzzüngig für eine sinnvolle Diskussion. Es
-ist nicht so, daß es kompliziert zu verstehen wäre, wenn man sich denn
+ist nicht so, dass es kompliziert zu verstehen wäre, wenn man sich denn
 einmal von der Beschützen-Ideologie des existierenden Jugendschutzes frei
 macht und sich ansieht, was denn die zu lösenden Probleme bedeuten. Das
 passiert nur niemals, jedenfalls nicht auf einer gesellschaftlichen Ebene,
@@ -57,7 +57,7 @@ Die Kinder-müssen-beschützt-werden Fraktion hat versucht, Inhalte mit
 Schlüsselworten und dem Zählen von hautfarbenen Pixeln automatisch zu
 bewerten, schon 1996.
 
-Das ist ein Unterfangen, das zwangsläufig scheitern muß, denn es versucht
+Das ist ein Unterfangen, das zwangsläufig scheitern muss, denn es versucht
 Syntax, Kriterien der äußeren Form, zu definieren, um davon ein moralisches
 oder ethisches Urteil abzuleiten ("Diese Inhalte sind schlecht oder für
 Kinder nicht geeignet.").
@@ -66,7 +66,7 @@ Wäre dies so einfach, könnten wir Juristen durch Roboter ersetzen, ja sogar
 als menschliche Rasse zur Gänze beruhigt abtreten, da wir Maschinen
 geschaffen haben, die Moral und Ethik haben - das ist nichts weniger als die
 Singularität, das Nirvana der KI, die Vereinigung von Mensch und Maschine.
-Aber die Tatsache, daß dieser Ansatz aus technischer Sicht so offensichtlich
+Aber die Tatsache, dass dieser Ansatz aus technischer Sicht so offensichtlich
 lächerlich ist, hält niemanden davon ab, ihn auch 2010 noch zu propagieren -
 natürlich nicht mehr als ausschließliches Kriterium, sondern lediglich
 'ergänzend, wenn keine weitere Kriterien zur Verfügung stehen'.
@@ -76,7 +76,7 @@ In der zweiten Welle haben die Kinderbeschützer dann versucht, mit PICS ein
 System zu schaffen, mit dem man beliebige Labels an Content kleben kann -
 sogar das heutige "ab x Jahren"-System kann man in PICS darstellen, es
 besteht kein Grund, dafür de-xml dilettantisch neu zu definieren. PICS,
-heute POWDER, hätte im Gegensatz zu de-xml außerdem den Vorteil, daß dafür
+heute POWDER, hätte im Gegensatz zu de-xml außerdem den Vorteil, dass dafür
 bereits haufenweise Software existiert, die solches Zeugs verstehen kann.
 
 Damals, wir sind inzwischen so um 1999 herum, hat man Ratingsysteme mit
@@ -99,7 +99,7 @@ Was es braucht, so die Beschützerfraktion, ist also ein Bewertungssystem,
 das subjektiv ist, also eines bei dem der Sender (derjenige, der das Label
 an einen Inhalt klebt) ein Urteil im kulturellen Kontext eines Rezipienten
 (genauer: aller möglichen Rezipienten des betroffenen Kulturkreises) treffen
-muß. Das ist natürlich unmöglich - wer es nicht glaubt, mag sich gerne eine
+muss. Das ist natürlich unmöglich - wer es nicht glaubt, mag sich gerne eine
 Diskussion zwischen "Gamern" und beliebigen Politikern zum Thema First
 Person Shooter anhören ("Killerspiele vs. Spielekiller"). Oder sich die
 Beispiele ansehen, die der AK Zensur und Alvar Freude herausgesucht haben,
@@ -140,7 +140,7 @@ Das ist ein viel schwierigeres Problem als das Blockieren von
 jugendgefährdenden Inhalten. Daher geht mit der Propagierung des Konzeptes
 'Filterprogramm mit Label' zwingend auch die Konstruktion einer Pflicht zur
 Labelung von Inhalten einher, wenn das Konzept 'Filterprogramm mit Label'
-ein Erfolg werden soll. Streng genommen müßte man idealerweise sogar dazu
+ein Erfolg werden soll. Streng genommen müsste man idealerweise sogar dazu
 verpflichten, das minimale gerade noch akzeptable Label zu wählen.
 
 In den vergangenen 11 Jahren seit der o.a. Secorvo/BMWi-Studie sind
@@ -158,8 +158,8 @@ Overblocking/Underblocking-Problematik lauten:
   Senders, die Erziehungs-Wünsche und Moralvorstellungen aller Empfänger zu
   antizipieren, da quasi-objektive Systeme nicht funktionieren
 
-Es ist natürlich Absicht, daß das nicht thematisiert wird. Würde man es tun,
-wäre sofort erkennbar, daß jeder Ansatz, der auf Jugendschutzlabels und
+Es ist natürlich Absicht, dass das nicht thematisiert wird. Würde man es tun,
+wäre sofort erkennbar, dass jeder Ansatz, der auf Jugendschutzlabels und
 Filtern basiert zwingend zum Scheitern verurteilt wird - die Liste da oben
 sind offensichtlich unmögliche Forderungen.
 
@@ -171,7 +171,7 @@ P2P-Netzwerkstrukturen auf dem Substrat des Internet oder Darknets wie tor
 und Freenet. Oh, und normalen Internet-Zugriffen, einige davon mit
 unverschlüsseltem http.
 
-Das bedeutet, daß jede beliebige Person Inhalte beliebig publizieren kann.
+Das bedeutet, dass jede beliebige Person Inhalte beliebig publizieren kann.
 Ein Ansatz, bei dem auf Mittler eingewirkt wird, wie es beim klassischen
 Urheberrecht, Jugendschutz und anderen sozialen Kontrollinstanzen der Fall
 war, funktioniert hier nicht, da es keine Mittler mehr gibt. Anbieter und
@@ -188,7 +188,7 @@ Welding formuliert es in einem
 [Blogartikel](http://www.malte-welding.com/2010/11/30/jugendmedienschutz-ist-furs-arsch/)
 so: "Obst verdirbt, Kinder nicht, Kinder schalten ab.". Wichtiger ist es,
 eine Wertung zu vermitteln, wenn Kinder Inhalte wahrnehmen. "Medienkompetenz
-vermitteln" ist konkret umgesetzt genau das: Kindern zu lehren, daß es
+vermitteln" ist konkret umgesetzt genau das: Kindern zu lehren, dass es
 erstens okay ist, bestimmte Dinge im Netz schlecht zu finden und ihnen
 zweitens klar zu machen, welche Dinge wir bei unserem Stamm schlecht und
 welche wir gut finden.
