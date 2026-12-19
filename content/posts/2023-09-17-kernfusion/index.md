@@ -57,7 +57,7 @@ Die Zutaten in unserem Fantasiebaukasten sind 100% Buzzword-Compliant:
 Alles muss unbedingt auf eine einsame Insel mit einem Vulkan, und wir brauchen auch eine weiße Perserkatze!
 
 ![2023/09/strategyand-06.jpg](strategyand-06.jpg)
-*Hier eine technisch aussehende Zeichnung einsetzen, und diesmal nicht wieder eine von diesen Perry-Rhodan Rißzeichnungen, bitte!*
+*Hier eine technisch aussehende Zeichnung einsetzen, und diesmal nicht wieder eine von diesen Perry-Rhodan Risszeichnungen, bitte!*
 
 Und jetzt bitte: FOMO Alarm! FOMO Alarm! Release the Fördermittelkraken!
 Denn: Es ist ein Rennen zwischen den Nationen!
