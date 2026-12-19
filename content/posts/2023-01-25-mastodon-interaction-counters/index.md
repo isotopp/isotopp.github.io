@@ -7,7 +7,7 @@ tags:
   - lang_en
   - mastodon
   - fediverse
-  - social-networking
+  - social networking
 aliases:
   - /2023/01/25/mastodon-interaction-counters.html
 ---
