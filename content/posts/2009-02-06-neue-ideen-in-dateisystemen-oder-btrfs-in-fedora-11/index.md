@@ -18,7 +18,7 @@ Neue Ideen in Dateisystemen sind so eine Sache. Es handelt sich bei einem Dateis
 Neue Ideen in Dateisystemen sind auch langsam. 1984 bis 1992 gab es das 
 [Sprite Projekt](http://en.wikipedia.org/wiki/Sprite_operating_system) in Berkeley, bei dem es um die Entwicklung eines rechnerübergreifenden Betriebssystems ging. Teil von Sprite war auch etwas, das sich [LFS (Log Structured Filesystem)](http://en.wikipedia.org/wiki/Log-structured_file_system) nannte.
 
-LFS basiert auf der Idee, daß nur noch Writes auf eine Platte übrig bleiben, wenn man nur genug RAM zum Cachen aller Reads hat. Also quasi die Situation, in der Google jetzt grad ist. Wenn das aber so ist, so geht die Überlegung weiter, dann muß man Daten auf der Platte nicht zum Lesen optimiert ablegen, sondern das Schreiben optimieren.
+LFS basiert auf der Idee, dass nur noch Writes auf eine Platte übrig bleiben, wenn man nur genug RAM zum Cachen aller Reads hat. Also quasi die Situation, in der Google jetzt grad ist. Wenn das aber so ist, so geht die Überlegung weiter, dann muss man Daten auf der Platte nicht zum Lesen optimiert ablegen, sondern das Schreiben optimieren.
 
 ## Ein Exkurs in Fragmentierung
 
@@ -43,17 +43,17 @@ Beim Lesen folgt man dem neusten Superblock, findet man die neuste Version der I
 
 ## LFS Performance stinkt
 
-Nun ist es so, daß außerhalb des Googleplex RAM endlich und die Laufzeiten von Computern begrenzt sind. Daher ist es auch so, daß es zu Situationen kommen kann, in denen der File System Buffer Cache das aus Lesesicht absolut pessimale Layout von LFS nicht abschirmen kann. In solchen Fällen - die besonders von Datenbanken gerne provoziert werden - ist die Performance von LFS nur mit geologischen Fachbegriffen zu erfassen.
+Nun ist es so, dass außerhalb des Googleplex RAM endlich und die Laufzeiten von Computern begrenzt sind. Daher ist es auch so, dass es zu Situationen kommen kann, in denen der File System Buffer Cache das aus Lesesicht absolut pessimale Layout von LFS nicht abschirmen kann. In solchen Fällen - die besonders von Datenbanken gerne provoziert werden - ist die Performance von LFS nur mit geologischen Fachbegriffen zu erfassen.
 
-Schon LFS auf Sprite, und sein späterer Port auf BSD Unix haben daher einen Repacker gehabt. Das ist ein Prozeß der Idlezeiten der Platte nutzt und die Daten auf dem Medium ein wenig read-freundlicher anordnet. Man kann sich das wie eine dauernd laufende Defragmentierung im Hintergrund vorstellen. Auch ReiserFS 4, das auf ähnlichen Ideen basiert hat einen solchen Repacker.
+Schon LFS auf Sprite, und sein späterer Port auf BSD Unix haben daher einen Repacker gehabt. Das ist ein Prozess der Idlezeiten der Platte nutzt und die Daten auf dem Medium ein wenig read-freundlicher anordnet. Man kann sich das wie eine dauernd laufende Defragmentierung im Hintergrund vorstellen. Auch ReiserFS 4, das auf ähnlichen Ideen basiert hat einen solchen Repacker.
 
 ## In with the out, old with the new
 
-Die Idee, Daten niemals zu überschreiben ist sicherlich gut. Sie läßt sich jedoch auch mit Dateisystemen implementieren, die Daten gleich beim ersten Schreiben sinnvoll auf der Platte layouten ohne dabei eine Ringpuffer-Struktur zu erzeugen.
+Die Idee, Daten niemals zu überschreiben ist sicherlich gut. Sie lässt sich jedoch auch mit Dateisystemen implementieren, die Daten gleich beim ersten Schreiben sinnvoll auf der Platte layouten ohne dabei eine Ringpuffer-Struktur zu erzeugen.
 
 Dateisysteme wie 
 [WAFL](http://en.wikipedia.org/wiki/Write_Anywhere_File_Layout) auf einer NetAPP sind ein erster Schritt in diese Richtung, Suns 
-[ZFS](http://en.wikipedia.org/wiki/ZFS) geht ihn noch konsequenter. Beide Dateisysteme stammen aus Projekten, in denen Leute arbeiten, die vorher mit verschiedenen Versionen von LFS gearbeitet haben. Insofern ist es auch nicht weiter verwunderlich, daß solche Ideen in diesen Dateisystemen auftauchen - [außer man ist Patentanwalt](http://www.sun.com/lawsuit/zfs/) und wundert sich aus beruflichen Gründen.
+[ZFS](http://en.wikipedia.org/wiki/ZFS) geht ihn noch konsequenter. Beide Dateisysteme stammen aus Projekten, in denen Leute arbeiten, die vorher mit verschiedenen Versionen von LFS gearbeitet haben. Insofern ist es auch nicht weiter verwunderlich, dass solche Ideen in diesen Dateisystemen auftauchen - [außer man ist Patentanwalt](http://www.sun.com/lawsuit/zfs/) und wundert sich aus beruflichen Gründen.
 
 Solche Dateisysteme, die nie überschreiben (und daher laufend snapshotten), aber die Platte nicht als Ringpuffer betrachten sondern schon noch layouten, nennt man Copy-On-Write Dateisysteme (COW-FS).
 
@@ -71,7 +71,7 @@ Eine andere gute Idee, die ZFS aus der Datenbankwelt übernommen hat, sind Prüf
 
 ## Open Source Management
 
-Nun hat Sun ein sehr sauberes und durchaus [politisches-strategisches Intellectual Property Management](http://en.wikipedia.org/wiki/CDDL). Das bewirkt, daß der Source von ZFS unter der [CDDL](http://en.wikipedia.org/wiki/CDDL) ("cuddle", eine modifizierte MPL 1.1) verfügbar ist - er ist Teil von Opensolaris, FreeBSD, MacOS X und einigen anderen Systemen. Die CDDL verletzt aber die additional restrictions clause der GPL und ist mit der GPL nicht kompatibel - es wäre zwar technisch möglich einen Linux-Kernel zu bauen, der ZFS enthielte, aber es ist keinem Distributionshersteller juristisch möglich so etwas zu verteilen. ZFS läuft daher unter Linux nur als Userland-Prozeß als Teil von [FUSE](http://en.wikipedia.org/wiki/Filesystem_in_Userspace).
+Nun hat Sun ein sehr sauberes und durchaus [politisches-strategisches Intellectual Property Management](http://en.wikipedia.org/wiki/CDDL). Das bewirkt, dass der Source von ZFS unter der [CDDL](http://en.wikipedia.org/wiki/CDDL) ("cuddle", eine modifizierte MPL 1.1) verfügbar ist - er ist Teil von Opensolaris, FreeBSD, MacOS X und einigen anderen Systemen. Die CDDL verletzt aber die additional restrictions clause der GPL und ist mit der GPL nicht kompatibel - es wäre zwar technisch möglich einen Linux-Kernel zu bauen, der ZFS enthielte, aber es ist keinem Distributionshersteller juristisch möglich so etwas zu verteilen. ZFS läuft daher unter Linux nur als Userland-Prozess als Teil von [FUSE](http://en.wikipedia.org/wiki/Filesystem_in_Userspace).
 
 ## COW-FS in Linux - BTRFS
 
