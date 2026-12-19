@@ -50,7 +50,7 @@ und
 
 Ein anderer Effekt von Rotorflüglern jeder Art ist Newtons Gesetz:
 Jede Kraft erzeugt eine gleiche, entgegengesetzte Gegenkraft. 
-Wenn ein Flugtaxi also bei Erdanziehung 1250 kg Schub aufwärts erzeugt, dann muß es auch einen 1250 kg Downwash geben.
+Wenn ein Flugtaxi also bei Erdanziehung 1250 kg Schub aufwärts erzeugt, dann muss es auch einen 1250 kg Downwash geben.
 
 [![2023/09/flugtaxi-02.jpg](flugtaxi-02.jpg)](https://wiki.ivao.aero/en/home/training/documentation/Ground_effect)
 
