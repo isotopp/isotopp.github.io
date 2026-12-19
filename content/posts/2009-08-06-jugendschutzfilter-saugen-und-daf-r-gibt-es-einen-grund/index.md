@@ -29,7 +29,7 @@ Ach!
 > Jugendmedienschutz (KJM) bei der länderübergreifenden Stelle
 > jugendschutz.net. Beide Mängel seien nicht wünschenswert.
 
-Der Bericht hebt weiter darauf ab, daß die Anzahl der zu bewertenden Sites
+Der Bericht hebt weiter darauf ab, dass die Anzahl der zu bewertenden Sites
 sehr groß sei und die Inhalte sich zum Teil recht schnell ändern würden.
 Eine automatische Klassifizierung von Inhalten funktioniere nicht, und daher
 wolle man eine Selbstklassifizierung der Anbieter erzwingen.
@@ -48,10 +48,10 @@ Das korrekt formulierte Ziel ist es, die aus jugendschützerischer Sicht
 **ungeeigneten Webseiten zu sperren _und_ alle anderen zu erlauben**.
 
 Das wird auch weiter oben im Text zugegeben, denn dort wird unter anderem
-beklagt, daß zu viele zulässige Inhalte blockiert würden. So formuliert ist
+beklagt, dass zu viele zulässige Inhalte blockiert würden. So formuliert ist
 dieses Ziel aber weitaus schwieriger zu erreichen, weil man nun nicht mit
 einer kleineren Zahl von jugendgefährdenden Webseiten zu tun hat, sondern
-mit allen Webseiten, die es gibt. Insbesondere muß man nun Aussagen über
+mit allen Webseiten, die es gibt. Insbesondere muss man nun Aussagen über
 nicht bewertete Webseiten machen.
 
 Bei Filmen und Videospielen ist das einfach - ein Film oder ein Videospiel
@@ -77,7 +77,7 @@ ist die Motivation sein Werk bewerten zu lassen im Internet sehr viel
 geringer - 'Mir doch egal, ob Jugendliche oder Kinder auf meine Site
 zugreifen können' ist keine so ungewöhnliche Formulierung.
 
-Selbst wenn jemand seine Site selbst bewertet oder bewerten läßt besteht das
+Selbst wenn jemand seine Site selbst bewertet oder bewerten lässt besteht das
 Problem, welche Bewertung man denn vergibt. Denn wenn man eine Site zu hoch
 bewertet - frei ab 18, obwohl sie frei ab 12 wäre - ist das folgenlos.
 Bewertet man sie anders herum falsch - frei ab 12, obwohl sie frei ab 18
@@ -89,11 +89,11 @@ Die höchste Einstufung - frei ab 18 - bekommt man aber sowieso, wenn man gar
 nichts tut und seine Site nicht selbst bewertet. Warum also überhaupt etwas
 tun und ein rechtliches Risiko eingehen?
 
-**Die Folge ist, daß ein Klassifikationssystem für den Jugendschutz bei
+**Die Folge ist, dass ein Klassifikationssystem für den Jugendschutz bei
 Webseiten nicht greift.**
 
 Versuche hat es viele gegeben, aber im Allgemeinen sind diese nicht
-erfolgreich gewesen in dem Sinne, daß sie eine Abdeckung hergestellt hätten.
+erfolgreich gewesen in dem Sinne, dass sie eine Abdeckung hergestellt hätten.
 Einige kommerzielle Sites haben sich selbst bewertet oder bewerten lassen,
 aber die Masse der Sites eben aus den dargelegten Gründen nicht. Damit tritt
 bei einer Sperrung unbewerteter Sites in einem Filter noch immer die
@@ -131,5 +131,5 @@ Die Debatte über den Jugendschutz im Internet wird jedenfalls keinen
 Millimeter von der Stelle kommen, solange die kommerziellen Verhältnisse im
 Netz und wie die sich von denen in anderen Medien unterscheiden nicht
 einbezogen werden. Sie wird auch nicht von der Stelle kommen, solange nicht
-zugegeben und akzeptiert wird, daß Automatisierung in dieser Frage ein
+zugegeben und akzeptiert wird, dass Automatisierung in dieser Frage ein
 sinnloses Unterfangen ist.
