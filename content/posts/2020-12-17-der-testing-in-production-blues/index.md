@@ -46,7 +46,7 @@ Ref:            https://rdap.arin.net/registry/ip/104.16.0.0
 ...
 ```
 
-Cloudflare ist ein Betreiber eines CDN (Content Delivery Networks), das Frontend-Dienste mit DDoS-Schutz für alles und jeden anbietet. Cloudflare arbeitet mit [DNS basierendem Global Loadbalancing](https://www.cloudflare.com/de-de/learning/cdn/glossary/global-server-load-balancing-gslb/) oder mit [TCP Anycast](https://www.cloudflare.com/de-de/learning/cdn/glossary/anycast-network/). Auf diese Weise kann entweder derselbe DNS-Name oder gar dieselbe IPv4-Adresse zu dem Server aufgelöst werden, der dem Verbindung Suchenden am nächsten liegt. Das Maß "am Nächsten" ist dabei meist auf der Netzwerk-Topologie definiert, also "mit den wenigsten Hops" oder "mit der geringsten Zugriffsverzögerung (Latenz)", und das muß nicht unbedingt der geographisch am nächsten liegende Server sein.
+Cloudflare ist ein Betreiber eines CDN (Content Delivery Networks), das Frontend-Dienste mit DDoS-Schutz für alles und jeden anbietet. Cloudflare arbeitet mit [DNS basierendem Global Loadbalancing](https://www.cloudflare.com/de-de/learning/cdn/glossary/global-server-load-balancing-gslb/) oder mit [TCP Anycast](https://www.cloudflare.com/de-de/learning/cdn/glossary/anycast-network/). Auf diese Weise kann entweder derselbe DNS-Name oder gar dieselbe IPv4-Adresse zu dem Server aufgelöst werden, der dem Verbindung Suchenden am nächsten liegt. Das Maß "am Nächsten" ist dabei meist auf der Netzwerk-Topologie definiert, also "mit den wenigsten Hops" oder "mit der geringsten Zugriffsverzögerung (Latenz)", und das muss nicht unbedingt der geographisch am nächsten liegende Server sein.
 
 Hinter dem Loadbalancer liegen also nicht nur mehr als zwei Server, sondern möglicherweise sogar mehr als ein Standort. Es ist die Dienstleistung und das Geschäft von Cloudflare, schlechte (DDoS) von guten Verbindungen zu trennen, und für die guten Verbindungen den netztopologisch am günstigsten gelegenen Server zu verbinden.
 
@@ -56,7 +56,7 @@ Die Nutzung von Cloudflare macht natürlich auch die Erklärung "es ist ein DDoS
 
 - [Mebis hatte mal ganze sechs, mittlerweile 28 Server, um 1.7 Millionen Schüler:innen multimediale Lerninhalte zu übermitteln](https://twitter.com/watch_union/status/1339320827381239808)
 
-Das muß nichts schlimmes heißen. Insbesondere dann nicht, wenn man ein CDN wie Cloudflare davor schaltet.
+Das muss nichts schlimmes heißen. Insbesondere dann nicht, wenn man ein CDN wie Cloudflare davor schaltet.
 
 Disclaimer: Ich kenne das Design von mebis nicht. Ich kenne aber Anwendungen von Cloudflare in anderen Kontexten.
 
@@ -74,7 +74,7 @@ Zum Vergleich: Eine Freemail-Datenbank von web.de im Jahre 2004 (eine HP DL380 G
 
 28 Server ist also nicht vollkommen unrealistisch, je nachdem was die Anforderungen sind und was genau man dahinter stellt.
 
-Es erscheint wenig, wenn man auf AWS VM-Serverhäppchen groß geworden ist und nie einen richten Baremetal-Server ganz für sich allein gehabt hat. Aber man sollte dabei auch bedenken, daß wir den ganzen Quatsch mit Virtualisierung oder Kubernetes ja genau deswegen machen, weil die meisten Anwendungen nicht in der Lage sind, selbst eine kleine Maschine wie die o.a. 3000-Euro-Blade voll zu machen.
+Es erscheint wenig, wenn man auf AWS VM-Serverhäppchen groß geworden ist und nie einen richten Baremetal-Server ganz für sich allein gehabt hat. Aber man sollte dabei auch bedenken, dass wir den ganzen Quatsch mit Virtualisierung oder Kubernetes ja genau deswegen machen, weil die meisten Anwendungen nicht in der Lage sind, selbst eine kleine Maschine wie die o.a. 3000-Euro-Blade voll zu machen.
 
 Und selbst wenn, wollte man das eventuell nicht, sondern die Anwendung stattdessen in drei oder mehr Instanzen aufteilen, die auf drei bis fünf Drittelservern laufen, der Ausfallsicherheit wegen.
 
@@ -90,7 +90,7 @@ Niemand macht Cloud weil es billiger ist, im Gegenteil - man kann mit Mehrkosten
 
 Das Bundesland Berlin hat [nach dem Statistikserver des Landes](https://www.statistik-berlin-brandenburg.de/BasisZeitreiheGrafik/Bas-Schulen.asp?Ptyp=300&Sageb=21001&creg=BBB&anzwer=5) circa 365k Schüler und noch einmal 87k Berufsschüler.
 
-Das braucht nicht nur eine gewisse Menge an Bandbreite, Speicher und Datenbank, um so viele Kunden abzufackeln, sondern auch ein getestetes und eingespieltes Systemdesign, das auf die Größe zugeschnitten sein muß.
+Das braucht nicht nur eine gewisse Menge an Bandbreite, Speicher und Datenbank, um so viele Kunden abzufackeln, sondern auch ein getestetes und eingespieltes Systemdesign, das auf die Größe zugeschnitten sein muss.
 
 Dazu machen es sich Schulen notlos schwer, falls sie weiter Frontalunterricht im Internet simulieren und insbesondere Unterrichtsbeginn und Login landesweit minutengenau synchronisieren. Das wäre, wenn man es so machte, ein selbst organisierter und durch ein Ministerium verordneter Eigen-DDoS. Mit dem Gong drücken alle Return und die Server fallen um.
 
@@ -102,9 +102,9 @@ Die oben erwähnten Freemail-Datenbanken (25 davon in 25 Clustern) haben ein zen
 
 Und er enthielt auch drei Lastlogin-Daten (web, IMAP und POP). Jedes dieser Felder ist ca. 4 Byte lang und sie stehen also an derselben Stelle in jedem User-Record, also etwa 1 KB weit auseinander. Die Datenbank hat Seiten von 8 KB Größe (es war damals ein rotes Oracle), es stehen also 6-8 User-Records in einer Datenbank-Seite.
 
-Wenn sich jetzt also ein User anmeldet, dann wird dessen Record aktualisiert und eine Datenbankseite in der Datenbank ist "dirty" und muß irgendwann einmal zurück geschrieben werden. Falls sich in der Zeit bis zum Zurückschreiben noch ein User anmeldet, dann ist das gut, weil wir so zwei Updates zum Preis eines Writes bekommen. 
+Wenn sich jetzt also ein User anmeldet, dann wird dessen Record aktualisiert und eine Datenbankseite in der Datenbank ist "dirty" und muss irgendwann einmal zurück geschrieben werden. Falls sich in der Zeit bis zum Zurückschreiben noch ein User anmeldet, dann ist das gut, weil wir so zwei Updates zum Preis eines Writes bekommen. 
 
-Bei 8-9m Unique Logins pro Tag und einer Gleichverteilung der aktiven User über die Records kann man aber annehmen, daß alle Pages der Userdatenbank mindestens einmal am Tag zurück geschrieben werden müssen. Das war anstrengend für die Userdatenbank, hat aber unter normaler Last einigermaßen okay funktioniert.
+Bei 8-9m Unique Logins pro Tag und einer Gleichverteilung der aktiven User über die Records kann man aber annehmen, dass alle Pages der Userdatenbank mindestens einmal am Tag zurück geschrieben werden müssen. Das war anstrengend für die Userdatenbank, hat aber unter normaler Last einigermaßen okay funktioniert.
 
 Wenn es nun bei web.de zu irgendeiner Störung kam, dann kommt es dabei meist auch zu einem Verlust der Session-Caches mit den Login-Tokens und die User werden alle ausgeloggt. 
 
@@ -114,7 +114,7 @@ Dabei werden die Lastlogind-Daten aller derzeit aktiven User aktualisiert und wi
 
 Jede beliebige Störung hatte also einen Ausfall der User Datenbank als Folgestörung, zwangsläufig.
 
-Das klingt so erzählt unmittelbar einleuchtend und ist auch leicht zu beheben, wenn man die Ursache identifiziert hat. Aber damals waren es mehrere Teams und einige Monate Arbeit, überhaupt zu verstehen, daß es sich um zwei Störungen handelt (die ursächliche Störung und den Folgefehler "UserDB überlastet"), und daß die 2. Störung immer dieselbe ist, egal was die ursächliche Störung war.
+Das klingt so erzählt unmittelbar einleuchtend und ist auch leicht zu beheben, wenn man die Ursache identifiziert hat. Aber damals waren es mehrere Teams und einige Monate Arbeit, überhaupt zu verstehen, dass es sich um zwei Störungen handelt (die ursächliche Störung und den Folgefehler "UserDB überlastet"), und dass die 2. Störung immer dieselbe ist, egal was die ursächliche Störung war.
 
 Die Lösung ist übrigens recht einfach:
 
@@ -122,7 +122,7 @@ Man zieht die volatilen Felder (die drei Lastlogin-Daten) aus den statischen Sta
 
 Man hat also die Schreiblast für die Updates von 1024 Byte auf 16-32 Byte verkleinert, also um den Faktor 32-64 gesenkt. Das konnte die UserDB leicht abhandeln und das Problem trat nie wieder auf.
 
-Was hat das mit mebis und itslearning zu tun? Direkt nichts, aber es zeigt, daß die Skalierung von Anwendungen in der Regel nicht einfach mit "mehr Server" zu machen ist.
+Was hat das mit mebis und itslearning zu tun? Direkt nichts, aber es zeigt, dass die Skalierung von Anwendungen in der Regel nicht einfach mit "mehr Server" zu machen ist.
 
 ### Skalierung geht nicht allein am Reißbrett
 
@@ -130,7 +130,7 @@ Eine Anwendung um den Faktor 10 zu skalieren heißt in der Regel, dieselben Deli
 
 Die Deliverables sind immer dieselben: SMTP, Antispam, Antivirus, Mailstore, IMAP, POP, Web, SMTP Auth+Submit. Die Architekturen und die Orgstrukturen unterscheiden sich in jeder dieser Ausbaustufen grundlegend, und das jeweils größere System wäre für den kleineren Fall heillos überdesigned, und das kleinere Design würde unter der Last des nächstgrößeren Anwendungsfalls zusammenbrechen oder zumindest sehr bedenklich knirschen und wackeln.
 
-Was genau die Knackpunkte sein werden sieht man aber vorher in der Regel nicht, sondern man muß es unter Last testen.
+Was genau die Knackpunkte sein werden sieht man aber vorher in der Regel nicht, sondern man muss es unter Last testen.
 
 Schlaue Leute gehen also nicht von Woche 50 mit 0 Usern auf Woche 51 mit 350k Usern. Das wird nirgendwo bei niemandem so reibungslos funktionieren.
 
@@ -146,13 +146,13 @@ Im März und auch jetzt wieder gab es deswegen keine großen Technikprobleme, so
 
 Die Server stehen natürlich nicht in der Schule, wo sie kaum stabil zu betreiben wären, sondern in einer Reihe von Clouds (Google und wo immer Gynzi und die anderen Anwendungen gehostet werden).
 
-Entsprechend beschränkte sich der technische Teil der Umstellung darauf, daß die Schule fragt, welche Schüler daheim keine angemessene Ausstattung haben und ob sie eventuell ein Chromebook nach Daheim mitnehmen müssen - wir nicht, das Kind hat sich auf seinem Notebook in Chrome vor langer Zeit schon eine Schul-Persona gemacht und wechselt zwischen seinen privaten Google-Accounts und seinem gemanagten Schulaccount frei hin und her.
+Entsprechend beschränkte sich der technische Teil der Umstellung darauf, dass die Schule fragt, welche Schüler daheim keine angemessene Ausstattung haben und ob sie eventuell ein Chromebook nach Daheim mitnehmen müssen - wir nicht, das Kind hat sich auf seinem Notebook in Chrome vor langer Zeit schon eine Schul-Persona gemacht und wechselt zwischen seinen privaten Google-Accounts und seinem gemanagten Schulaccount frei hin und her.
 
 Organisatorisch gab es eine Menge zu regeln und das war schwer genug - und Fernunterricht ist deutlich anders als Präsenzunterricht. In dieser 2. Runde haben sich die Jufen und Meester jetzt andere Dinge überlegt und es wird Arbeitsaufgaben zum Selbstabholen im Drive geben, zwei feste Walk-in Videosprechstunden für die Kinder und wahrscheinlich dann Termine nach Vereinbarung bei Fragen.
 
-Wie neuer Stoff präsentiert werden wird weiß ich noch nicht, aber ich hoffe, daß man sich da an den einschlägigen Youtubern ([Lehrer Schmidt](https://www.youtube.com/channel/UCy0FxMgGUlRnkxCoNZUNRQQ), [Max macht Musik](https://www.youtube.com/channel/UCEmOTjOuZU_RkDJfRdn8y1A) und ähnliche) orientieren wird. Die Kinder werden also sehr viel freier und selbstständiger Stoff erarbeiten müssen, und bekommen dann hoffentlich gezielt und eher einzeln genau die Hilfe, die sie brauchen um weiter zu kommen. Es wird sich zeigen, wie sich das entwickelt und wie man von dort weiter iterieren wird.
+Wie neuer Stoff präsentiert werden wird weiß ich noch nicht, aber ich hoffe, dass man sich da an den einschlägigen Youtubern ([Lehrer Schmidt](https://www.youtube.com/channel/UCy0FxMgGUlRnkxCoNZUNRQQ), [Max macht Musik](https://www.youtube.com/channel/UCEmOTjOuZU_RkDJfRdn8y1A) und ähnliche) orientieren wird. Die Kinder werden also sehr viel freier und selbstständiger Stoff erarbeiten müssen, und bekommen dann hoffentlich gezielt und eher einzeln genau die Hilfe, die sie brauchen um weiter zu kommen. Es wird sich zeigen, wie sich das entwickelt und wie man von dort weiter iterieren wird.
 
-Wie gesagt, die Umstellung bei uns ist kein technisches Problem, weil man die Technik sowieso schon seit Jahren jeden Tag verwendet. Das Problem ist eines einer komplett anderen Organisation und Unterrichtsmethodik (die sich bei jüngeren Kindern eventuell auch so nicht anwenden lässt), und die muß gefunden werden. Das ist auch ohne Technikprobleme nicht einfach.
+Wie gesagt, die Umstellung bei uns ist kein technisches Problem, weil man die Technik sowieso schon seit Jahren jeden Tag verwendet. Das Problem ist eines einer komplett anderen Organisation und Unterrichtsmethodik (die sich bei jüngeren Kindern eventuell auch so nicht anwenden lässt), und die muss gefunden werden. Das ist auch ohne Technikprobleme nicht einfach.
 
 ## Hätte man das nicht alles vermeiden können?
 
@@ -168,7 +168,7 @@ Wo ich arbeite haben wir gemeinsam und jeder für sich dieses Buch gelesen und v
 
 Nein, eigentlich ließ sich das nicht vermeiden, denn Organisationen lernen so. Solche Fehlschläge sind auch wichtig, weil man jetzt gemeinsam geteilte Erfahrungen hat und auch aus der Krise weiß, welche Kollegen wie reagieren oder welche Kollegen schon vorher Ratschläge hatten, auf die man hätte hören sollen. Organisationen springen nicht, sie bewegen sich immer linear vorwärts, und das Beste was man erreichen kann ist ihr Gleiten umzulenken oder zu beschleunigen. "Sprunginnovationen" sind nie das Werk von größeren strukturierten Gruppen und Verwaltungen.
 
-Jedenfalls glaube ich, daß jetzt in diversen Bundesländern auch Leute mit einem nassen Lappen neben anderen Leuten sitzen, die brennende Server haben löschen müssen. "Heiß!" sagen sie und deuten auf den Server. "Heiß!" sagen die Admins mit den verbrannten Fingern und nicken wissend.
+Jedenfalls glaube ich, dass jetzt in diversen Bundesländern auch Leute mit einem nassen Lappen neben anderen Leuten sitzen, die brennende Server haben löschen müssen. "Heiß!" sagen sie und deuten auf den Server. "Heiß!" sagen die Admins mit den verbrannten Fingern und nicken wissend.
 
 Oder, wie Terry Pratchett sagt "Pan Narrans", the story telling ape, instead of "Homo sapiens", thinking man.
 
@@ -176,8 +176,8 @@ Oder, wie Terry Pratchett sagt "Pan Narrans", the story telling ape, instead of 
 
 Die beste Simulation von Schülerhordern auf einem Medienserver sind... Schülerhorden auf einem Medienserver.
 
-Daher sollte man nicht nur graduell onboarden, sondern auch die Schülerhorden dann jeden Tag auf dem Server haben, und nicht nur wenn gerade Pandemie ist. Nur so kann man jeden Tag und nach jedem Upgrade und jedem Change wissen, daß man ein System hat, das funktioniert. Nur so kann man realistisch Kapazität messen. Und nur so kann man ein Team von Admins haben, das mit kleinen Störungen jeden Tag Erfahrungen gesammelt hat, daß große Störungen keine unerwartete Herausforderung mehr sind.
+Daher sollte man nicht nur graduell onboarden, sondern auch die Schülerhorden dann jeden Tag auf dem Server haben, und nicht nur wenn gerade Pandemie ist. Nur so kann man jeden Tag und nach jedem Upgrade und jedem Change wissen, dass man ein System hat, das funktioniert. Nur so kann man realistisch Kapazität messen. Und nur so kann man ein Team von Admins haben, das mit kleinen Störungen jeden Tag Erfahrungen gesammelt hat, dass große Störungen keine unerwartete Herausforderung mehr sind.
 
-Testing in Production und Testing with Production sorgt dafür, daß man Methoden und Architekturen entwickelt, die *Survivability* eingebaut haben, bei denen also die Struktur des Systems dafür sorgt, daß Fehler und Mißgeschicke sich auf eine Weise manifestieren, von der man sich erholen kann.
+Testing in Production und Testing with Production sorgt dafür, dass man Methoden und Architekturen entwickelt, die *Survivability* eingebaut haben, bei denen also die Struktur des Systems dafür sorgt, dass Fehler und Missgeschicke sich auf eine Weise manifestieren, von der man sich erholen kann.
 
-Ich bin nur froh, daß ich nicht die Person bin, die einer Öffentlichen Verwaltung beibringen muß so zu arbeiten, auch wenn ich glaube, daß es die einzige Arbeitsweise ist, die für so eine Problemstellung Erfolg haben kann...
+Ich bin nur froh, dass ich nicht die Person bin, die einer Öffentlichen Verwaltung beibringen muss so zu arbeiten, auch wenn ich glaube, dass es die einzige Arbeitsweise ist, die für so eine Problemstellung Erfolg haben kann...
