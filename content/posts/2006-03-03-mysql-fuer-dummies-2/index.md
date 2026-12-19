@@ -129,7 +129,7 @@ Max_data_length: 214748364799
 ```
 
 Die `Data_length` bei `SHOW TABLE STATUS` gibt also die Größe der MYD-Datei an, die `Index_length` ist die Größe der MYI-Datei.
-`Data_free` sagt, daß in der MYD-Datei keine Lücken existieren.
+`Data_free` sagt, dass in der MYD-Datei keine Lücken existieren.
 
 Das ist sehr wichtig, wenn in eine MyISAM-Tabelle mit `INSERT` Daten eingefügt werden: 
 Neue Werte werden nun *am Ende* der MYD-Datei angefügt, und zwar ohne Locking - `SELECT` können also auf diese Tabelle ausgeführt werden, ohne sich mit den `INSERT` um den Zugriff zu prügeln - aber das funktioniert nur, solange `Data_free: 0` ist.
