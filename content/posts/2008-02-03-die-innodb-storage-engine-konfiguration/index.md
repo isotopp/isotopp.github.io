@@ -23,12 +23,12 @@ kein Versprechen gemacht. Entsprechend brauchen die Daten aus einer solchen
 Transaktion auch noch nicht persistent gemacht zu werden.
 
 InnoDB versucht, eine Transaktion im Speicher zusammen zu bauen. Dies ist
-der `innodb_log_buffer`. Er sollte ausreichend groß gewählt werden, daß eine
+der `innodb_log_buffer`. Er sollte ausreichend groß gewählt werden, dass eine
 solche Transaktion in den meisten Fällen im Speicher gehalten werden kann
-und nicht partiell in ein Redo-Log geschrieben werden muß. Eine Größe von 1
+und nicht partiell in ein Redo-Log geschrieben werden muss. Eine Größe von 1
 MB bis 8 MB ist normal.
 
-Wenn die Transaktion comitted wird, muß InnoDB die Speicherseite von der
+Wenn die Transaktion comitted wird, muss InnoDB die Speicherseite von der
 Platte laden, in der der zu ändernde Record enthalten ist und die Änderung
 im Speicher durchführen - die Seite wird im InnoDB Bufferpool gespeichert.
 Seiten auf der Platte und im InnoDB Bufferpool sind jeweils 16 KB groß, und
@@ -43,7 +43,7 @@ einer von drei Fällen eintritt:
 
 1. Das Redo-Log, das als Ring Puffer organisiert ist, ist voll. Um
    zusätzlichen Platz zu gewinnen müssen als Dirty markierte Seiten in
-   Redo-Log Reihenfolge herausgeschrieben werden, sodaß der hintere Zeiger
+   Redo-Log Reihenfolge herausgeschrieben werden, sodass der hintere Zeiger
    des Redo-Log Ringpuffers nach vorne verschoben werden kann und so
    ausreichend Platz im Redo-Log geschaffen wird. Diese Situation nennt man
    einen `Innodb_log_wait` und sie wird im gleichnamigen Statuscounter
@@ -52,7 +52,7 @@ einer von drei Fällen eintritt:
    Speicherseite, aber findet keine, die frei ist. Normalerweise kann eine
    solche Seite frei gemacht werden, indem man irgendeine Seite aussucht,
    die nicht Dirty ist und sie freigibt: Wenn eine Seite nicht dirty ist,
-   bedeutet daß, daß ihr Inhalt irgendwo auf der Platte zum Neu laden
+   bedeutet dass, dass ihr Inhalt irgendwo auf der Platte zum Neu laden
    rumsteht. Wenn aber ausschließlich als Dirty markierte Seiten im
    Bufferpool stehen, geht das nicht und es müssen erst einmal Seiten auf
    Platte geschrieben werden, damit Platz im Bufferpool geschaffen werden
@@ -115,10 +115,10 @@ ist jedoch (nahezu) gleich.
 Das Redo-Log loggt Transaktionen und die Einträge im Log sind proportional
 zur Größe der Transaktion, denn es werden Rows geloggt, keine Pages. Der
 Sinn des Logs ist es, das Zurückschreiben der 16KB großen Seiten in den
-Tablespace verzögern zu können: Vielfach ist es so, daß in einer
-Speicherseite mehr als eine Row abgelegt wird und daß mehrere zeitlich eng
+Tablespace verzögern zu können: Vielfach ist es so, dass in einer
+Speicherseite mehr als eine Row abgelegt wird und dass mehrere zeitlich eng
 beeinander liegende Transaktionen Daten in Rows ändern, die in derselben
-Page liegen, oder daß eine Row wieder und wieder überschrieben wird. Durch
+Page liegen, oder dass eine Row wieder und wieder überschrieben wird. Durch
 das Schreiben ins Redo-Log werden diese Änderungen alle persistent gemacht,
 aber die Schreibzugriffe können als lineare Writes ohne Seeks recht schnell
 abgewickelt werden. Die Seeks, die beim Schreiben in den Tablespace
@@ -129,7 +129,7 @@ laufen. Entsprechend sollte Innodb_log_waits immer 0 sein oder zumindest
 sich nicht bewegen, wenn man zwei Mal in Folge den Wert des Statuscounters
 abruft. Hat man regelmäßig Innodb_log_wait-Events, kann eine von zwei
 Situationen vorliegen: Der Server hat Write-Bursts, die größer sind als das
-aktuelle Redo-Log - das Redo-Log ist zu klein und muß vergrößert werden.
+aktuelle Redo-Log - das Redo-Log ist zu klein und muss vergrößert werden.
 Oder der Server hat dauerhaft eine sehr große Schreiblast und das Redo-Log
 würde überlaufen, egal wie groß es ist. Dann braucht der Server mehr
 Spindeln, um schneller schreiben zu können oder die Daten müssen
@@ -144,20 +144,20 @@ MB = 4 GB, auch nicht auf einer Maschine mit 64 Bit Architektur.
 
 Früher (vor MySQL 5.0) war es einmal wesentlich, das Redo-Log nicht zu groß
 zu machen: Wenn der Server crashte, ging InnoDB in die Log Recovery Phase
-und mußte diese erst abarbeiten bevor der Server wieder Verbindungen annahm.
+und musste diese erst abarbeiten bevor der Server wieder Verbindungen annahm.
 Seit MySQL 5.0 ist das nicht mehr so: Die Log Recovery Phase kann vom Server
-im Hintergrund abgearbeitet werden, sodaß die Größe des Redo-Logs nicht mehr
+im Hintergrund abgearbeitet werden, sodass die Größe des Redo-Logs nicht mehr
 bestimmend für die Dauer der Server-Recovery ist.
 
 Ändert man diese Variable wenn ib_logfile0 und ib_logfile1 schon existieren,
 wird InnoDB sich weigern zu starten und im Error-Log des Servers eine
-Meldung hinterlassen, die im wesentlichen sagt, daß die Größe von
+Meldung hinterlassen, die im wesentlichen sagt, dass die Größe von
 vorgefundenen Logfiles nicht mit der Größe der konfigurierten Logfiles
 übereinstimmt.
  
-Um die Größe des Redo-Logs zu ändern muß der Server runtergefahren werden,
-danach kontrolliert werden, daß der Shutdown sauber war und daß kein
-Serverprozeß mehr läuft. Dann kann man die existierenden ib_logfile?-Dateien
+Um die Größe des Redo-Logs zu ändern muss der Server runtergefahren werden,
+danach kontrolliert werden, dass der Shutdown sauber war und dass kein
+Serverprozess mehr läuft. Dann kann man die existierenden ib_logfile?-Dateien
 zur Seite moven und den Wert der Konfigurationsvariablen ändern, um
 schließlich den Server zu starten. InnoDB wird nun Meldungen über neu
 angelegte Logfiles in das Error-Log schreiben und die Files generieren. Ist
@@ -210,9 +210,9 @@ Undo-Log abgelegt. Auf solchen Installationen erhält man am Ende meist ein
 ibdata1 in der Größe von 256M bis 1024M, je nach Maximalbelastung des
 Undo-Logs.
 
-Muß oder will man InnoDB mit `innodb_file_per_table = 0` betreiben, dann
+Muss oder will man InnoDB mit `innodb_file_per_table = 0` betreiben, dann
 werden die Daten ebenfalls im ibdata1-File abgelegt. Man sollte vorher
-sicherstellen, daß das Betriebssystem und auch alle Utilities zur
+sicherstellen, dass das Betriebssystem und auch alle Utilities zur
 Datensicherung mit sehr großen Dateien korrekt umgehen können. Ist das nicht
 der Fall, wird man ein sehr kompliziertes innodb_data_file_path-Statement
 benötigen, das ausreichend viele ibdata-Files definiert - jedes von ihnen
@@ -231,7 +231,7 @@ Allocation Requests um die Datei weitgehend unfragmentiert zu erzeugen. Auf
 einem Dateisystem mit 200G Platz wird man also eine Schrittweite von 2048
 (2048M = 1% von 200G) oder gar 10240 (10G = 10240M = 5% von 200G) wählen.
 
-In jedem Fall sollte ein Tablespace-File so definiert sein, daß es auf
+In jedem Fall sollte ein Tablespace-File so definiert sein, dass es auf
 "autoextend" konfiguriert ist, insbesondere auch bei `innodb_file_per_table =
 1`. Wenn nämlich durch viele Schreibzugriffe während einer lang andauernden
 Transaktion das Undo-Log vorübergehend anschwillt und dabei nicht genug
@@ -239,7 +239,7 @@ Platz im ibdata-File ist, kommt es zu sehr seltsamen und schwer zu
 diagnostizierbaren Fehlermeldungen, obwohl auf Dateisystemebene noch genug
 Platz vorhanden ist.
 
-Außerdem ist zu bedenken, daß InnoDB mehr Filehandles verbraucht, wenn
+Außerdem ist zu bedenken, dass InnoDB mehr Filehandles verbraucht, wenn
 `innodb_file_per_table = 1` gesetzt ist - entsprechend sollte man
 `innodb_open_files` größer wählen, zum Beispiel ein Filehandle pro Tabelle.
 Das zieht unter Umständen auch eine Anpassung von `open_files_limit` nach sich - 
@@ -307,18 +307,18 @@ aus batteriegepuffertem RAM besteht. Daher besteht die Möglichkeit, InnoDB
 auf eine Weise zu betreiben, bei das Warten auf die Platte vom Commit mehr
 oder weniger stark entkoppelt wird.
 
-Bei `innodb_flush_log_at_trx_commit = 2` ist es so, daß ein Commit die Daten
+Bei `innodb_flush_log_at_trx_commit = 2` ist es so, dass ein Commit die Daten
 aus dem MySQL in die Betriebssystem-Puffer überträgt ("WRITE"), aber ein
 Schreiben der Betriebssystem-Puffer auf die Platte ("FLUSH") nur einmal pro
-Sekunde erzwingt. Dies bewirkt, daß bei einem Absturz des MySQL
+Sekunde erzwingt. Dies bewirkt, dass bei einem Absturz des MySQL
 Serverprozesses keine Daten verloren gehen können, bei einem Absturz der
 Server-Hardware jedoch bis zu einer Sekunde Redo-Log fehlen kann. Es
 existieren also möglicherweise Daten, für die der Anwendung signalisiert
-wurde, daß sie geschrieben wurden, die aber nicht geschrieben worden sind.
+wurde, dass sie geschrieben wurden, die aber nicht geschrieben worden sind.
 Dafür ist diese Betriebsart durch die Wegfallenden Wartezeiten auf die
 langsamen Festplatten sehr viel schneller.
 
-Je nach Geschäftsprozeß, der hier implementiert wird, kann es sein, daß
+Je nach Geschäftsprozess, der hier implementiert wird, kann es sein, dass
 dieser Fehler relevant ist oder nicht - aus der Sicht der Informatik ist
 `innodb_flush_log_at_trx_commit = 2` eine Verletzung des
 [ACID](http://en.wikipedia.org/wiki/ACID)-Prinzips nach Codd und daher
@@ -344,7 +344,7 @@ Unterschiedlich wird lediglich der Punkt in der Zeit sein (die letzte
 gesehene Transaktionsnummer, zu der hin recovert wird), den die Datenbank
 nach dem Wiederanlauf und der Recovery erreicht.
 
-Das Verhalten von InnoDB läßt sich außerdem noch mit Hilfe der
+Das Verhalten von InnoDB lässt sich außerdem noch mit Hilfe der
 `innodb_flush_method` beeinflussen. In Unix sind die zugelassenen Werte für
 diese Variable `fdatasync` (der Default), `O_DSYNC`, `O_DIRECT`,
 `littlesync`, `nosync`, in Windows werden `normal` und `unbuffered` (der
@@ -381,22 +381,22 @@ gleichzeitig `innodb_thread_concurrency` viele Threads in InnoDB aufhalten. Es
 existieren verschiedene Formeln, mit denen man auf sinnvolle Werte für diese
 Variable kommen kann ("Anzahl der Cores mal zwei", "Summe aus Cores und
 Platten = Anzahl der Dinge, die wir in Bewegung halten wollen"), aber es ist
-klar, daß aktuelle Versionen von InnoDB schlechtere Performance zeigen, wenn
+klar, dass aktuelle Versionen von InnoDB schlechtere Performance zeigen, wenn
 der Wert zu hoch wird - derzeit scheint das Limit je nach Load 16 oder 32 zu
 sein.
 
 Hat man mehr gleichzeitige Transaktionen als `innodb_thread_concurrency`
-zuläßt, müssen überzählige Threads warten. Oft ist es jedoch so, daß ein
+zulässt, müssen überzählige Threads warten. Oft ist es jedoch so, dass ein
 Thread über das Handler Interface in die Storage Engine hineingeht, dort
 eine Operation wie Key Lookup durchführt, um dann in die MySQL SQL-Schicht
 zurück zu kehren. Um eine einzelne Query zu beantworten sind unter Umständen
 sehr viele solche Übergänge notwendig.
 
-Damit ein Thread nun nicht jedesmal warten muß, wenn er in die InnoDB
+Damit ein Thread nun nicht jedesmal warten muss, wenn er in die InnoDB
 Storage Engine will, bekommt er `innodb_concurrency_tickets` viele "Tickets",
 wenn ihm Zugang zur Engine gewährt wird. Er kann also entsprechend viele
-Wechsel zwischen SQL-Schicht und Storage Engine machen, ohen daß er erneut
-warten muß. Man kann hier mit verschiedenen Werten experimentieren, wenn man
+Wechsel zwischen SQL-Schicht und Storage Engine machen, ohen dass er erneut
+warten muss. Man kann hier mit verschiedenen Werten experimentieren, wenn man
 eine Maschine mit sehr vielen CPUs und Festplatten hat und eine sehr hohe
 Thread Concurrency für InnoDB hat. Sinnvolle Werte sind "Anzahl der Records
 in einem Block", "... in einem Segment" oder "Anzahl der Records, die in
