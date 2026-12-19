@@ -39,7 +39,7 @@ Deutschland irreführend benannte
 [Datenschutz](http://de.wikipedia.org/wiki/Datenschutz), der im englischen
 Sprachraum unter dem besseren Begriff
 [Privacy](http://de.wikipedia.org/wiki/Privatsph%C3%A4re) ('The Right To Be
-Left Alone') gefaßt wird, während das deutsche "Privatsphäre" im Kontext
+Left Alone') gefasst wird, während das deutsche "Privatsphäre" im Kontext
 dieser Diskussionen weniger gebräuchlich ist.
 
 Das zugehörige Grundrecht ist das 
@@ -70,7 +70,7 @@ uns auf einen Platz stellen können und dort auf eine Kiste steigen können,
 oder in der Menge zu Füßen des Redners stehen und ihm zuhören können. Aber
 das setzt der Reichweite des Einzelnen recht enge Grenzen.
 
-Wann immer wir eine größere Menge Menschen erreichen wollten, mußten wir
+Wann immer wir eine größere Menge Menschen erreichen wollten, mussten wir
 publizieren und dabei haben wir auf das direkte Engagement von vielen
 Personen zurückgreifen müssen, die an der Publikation beteiligt waren: Neben
 dem Autor, dem Sender, waren immer auch ein Verleger, ein Lektor, ein
@@ -133,22 +133,22 @@ Interessierten ist durch das Follower-Prinzip und die Idee der schwachen
 Bindungen ebenfalls noch einmal erleichtert und ebenfalls casual, nebenbei,
 mal eben so.
 
-In einer Weise kann man behaupten, daß sowohl Sender als auch Empfänger in
+In einer Weise kann man behaupten, dass sowohl Sender als auch Empfänger in
 einer solchen Kommunikation nicht mehr als volle Personen zählen, da sie
 ihren Anteil an der Kommunikation nebenbei erbringen. Wir haben also eine
 Kommunikationspipeline mit einer Länge, die kleiner ist als zwei Personen.
-Der Rest der Kommunikation ist so automatisiert, daß wir das Auffinden von
+Der Rest der Kommunikation ist so automatisiert, dass wir das Auffinden von
 Kommunikationspartnern, das Generieren mancher Meldungen oder die Auswertung
 dieser Meldungen einer technischen Infrastruktur überlassen.
 
 Noch einen Schritt weiter gehen Peer-to-Peer Netzwerke. Für die Übertragung
 einer einzelnen, sehr großen Datei finden sich Maschinen zusammen in einer
 Gruppe. Sie finden sich über
-[Magnet-Links](http://de.wikipedia.org/wiki/Magnet-Link) automatisch, ohne daß ein 
+[Magnet-Links](http://de.wikipedia.org/wiki/Magnet-Link) automatisch, ohne dass ein 
 [Tracker](http://de.wikipedia.org/wiki/BitTorrent#Tracker) zur
 Kommunikationskoordination oder als zentrale Datenquelle notwendig wäre.
 Wenn eine Maschine Daten hat, an der eine andere Maschine interessiert ist,
-dann stellt sie diese zur Verfügung. Wenn eine Maschine Daten vermißt, die
+dann stellt sie diese zur Verfügung. Wenn eine Maschine Daten vermisst, die
 zur Komplettierung der Datei notwendig sind, dann sucht sie einen Partner,
 der den gesuchten Dateiteil hat. Die Dateiübertragung erfolgt dabei weder
 auf Sender- noch auf Empfängerseite eins-zu-eins, sondern die Datei wird an
@@ -164,10 +164,10 @@ zurechenbar sind.
 
 Dabei wird nicht nur die direkte Strecke zwischen einem Sender und einem
 Empfänger verkürzt. Stattdessen ergibt sich einer der Hauptnutzen des Netzes
-aus der Tatsache, daß auch die Vernetzung einer Publikation teilweise oder
+aus der Tatsache, dass auch die Vernetzung einer Publikation teilweise oder
 ganz automatisiert wird. Unter der Vernetzung einer Publikation verstehe ich
-dabei einmal, daß Sender und Empfänger einer Kommunikation einander finden
-können, daß man also die richtigen Leute erreicht. Zum anderen, daß die
+dabei einmal, dass Sender und Empfänger einer Kommunikation einander finden
+können, dass man also die richtigen Leute erreicht. Zum anderen, dass die
 Kommunikation mit anderen, unter bestimmten Aspekten verwandten Dokumenten
 vorwärts und rückwärts verknüpft wird. Das Internet verknüpft also Leute mit
 Leuten - über starke und schwache Bindungen von sozialen Netzen. Es
@@ -176,9 +176,9 @@ Subscriptions. Und es verknüpft Dokumente mit Dokumenten, über Links und
 Trackbacks, Threads, in Suchmaschinen geworfene Zitate, Tags oder
 Klickzähler und Gewichtungen.
 
-Der Effekt ist, daß populäre Dokumente und Meinungen populärer werden und
-mehr Verbreitung erfahren, daß populäre Personen populärer werden und mehr
-Reichweite bekommen und daß so Kommunikation und Diskurs auf eine Weise
+Der Effekt ist, dass populäre Dokumente und Meinungen populärer werden und
+mehr Verbreitung erfahren, dass populäre Personen populärer werden und mehr
+Reichweite bekommen und dass so Kommunikation und Diskurs auf eine Weise
 ermöglicht wird die vorher nicht existiert hat, weil Transaktionskosten für
 eine individuelle Publikation, aber auch Transaktionskosten für Vernetzung
 und Organisation vor dem Hintergrund der allgemeinen Infrastrukturkosten
@@ -218,7 +218,7 @@ wird sie eigenartigerweise vor dem Hintergrund des Jugendschutzes geführt...
 
 
 Dieses aus der Erfahrung der Netznutzung gewonnene Wissen um den Wert der
-unbeeinflußten neutralen Kommunikation ist es, das 134.000 Personen bewogen
+unbeeinflussten neutralen Kommunikation ist es, das 134.000 Personen bewogen
 hat, die
 [Petition gegen das Zugangserschwerungsgesetz](http://www.netzpolitik.org/2010/zensursula-anhoerung-es-bleibt-viel-zu-tun/)
 zu unterzeichnen und gegen Spielereien am DNS oder gar providerseitige
@@ -238,7 +238,7 @@ gehen Transaktionskosten in die Höhe und der Nutzen der vernachlässigbaren
 Kosten geht verloren -
 [kostenlos wird teurer]({{< relref "2010-01-26-ab-18.md" >}}).
 
-Das Problem ist, daß die Idee der Regulierung von Kommunikation und
+Das Problem ist, dass die Idee der Regulierung von Kommunikation und
 gesellschaftlichem Diskurs tief in den Institutionen unserer Gesellschaft
 verankert ist. Die Zensursula-Debatte ist dabei nur die erste in einer lange
 Reihe, und die Nächste steht dabei schon auf der Agenda:
@@ -284,7 +284,7 @@ Gewährleistung der Vertraulichkeit und Integrität informationstechnischer
 Systeme. Das sind aber die Eckpunkte eines weiter reichenden Komplexes von
 zusammengehörenden Dingen, die am Ende das Recht des Menschen darstellen,
 andere Menschen zu finden und mit Ihnen Kontakt aufzunehmen und mit Ihnen zu
-kommunizieren ohne daß sich ein Mittler dabei einmischt und diese
+kommunizieren ohne dass sich ein Mittler dabei einmischt und diese
 Kommunikation belauscht, verhindert, verändert, beschränkt oder sonstwie
 darin eingreft.
 
