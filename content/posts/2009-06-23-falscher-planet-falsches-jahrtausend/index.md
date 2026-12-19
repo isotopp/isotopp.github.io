@@ -24,7 +24,7 @@ schockiert hat.
 
 Das, was Herr Scholz da erzählt und argumentiert hat, kam mir sehr
 altmodisch und weltfremd vor. Hat der die letzten 20 Jahre keinen Strom und
-kein Netz gehabt? Und dann ging mir auf, daß genau das der Fall war.
+kein Netz gehabt? Und dann ging mir auf, dass genau das der Fall war.
 
 Mein Name ist Kristian Köhntopp. Ich bin in etwa seit dem Jahresende 1987
 online, mit Modem an Mailboxen. Morgen feiere ich mein [21-jähriges
@@ -60,12 +60,12 @@ Firmensitz von innen zu sehen.
 Ich habe in einem Bewerbungsgespräch gesessen, bei dem mein zukünftiger
 Arbeitgeber das Gespräch mit den Worten 'Wir haben uns dann im Web schon mal
 über sie informiert. Fachlich ist wahrscheinlich alles klar, wir müssen nur
-noch sehen, ob das menschlich auch paßt.' eröffnet hat. 
+noch sehen, ob das menschlich auch passt.' eröffnet hat. 
 
 Ich mache mir Sorgen, was mit meinem Arbeitsplatz ist, wenn einmal das DSL
-ausfällt und überlege mir einen Backup-Anschluß via Kabelfernsehen ins Haus
-legen zu lassen. Dann fällt mir ein, daß mein Mobiltelefon ja eine UMTS-Flat
-hat und daß ich damit wahrscheinlich überbrücken kann.
+ausfällt und überlege mir einen Backup-Anschluss via Kabelfernsehen ins Haus
+legen zu lassen. Dann fällt mir ein, dass mein Mobiltelefon ja eine UMTS-Flat
+hat und dass ich damit wahrscheinlich überbrücken kann.
 
 Ich reiste beruflich fast drei Jahre durch Europa und die USA, aber ich war
 immer zu Hause -
@@ -79,11 +79,11 @@ jeden Tag umgehe. Sie sind für mich real. Sie definieren und sie finanzieren
 meine Existenz in dieser Welt, seit mehr als zwei Dekaden.
 
 Ich bin kein Einzelfall. Alle Leute die ich kenne leben auch so, mehr oder
-weniger. Und deren Freunde auch. Wir sind viele, so viele, daß wir in sechs
+weniger. Und deren Freunde auch. Wir sind viele, so viele, dass wir in sechs
 Wochen 134000 Unterschriften zusammenbekommen ohne das Haus verlassen zu
 müssen. Wir sind definitiv keine 80 Millionen und wir haben den Rest dieses
 Landes so
-[dermaßen weit abgehängt](http://blog.fefe.de/?ts=b4bff801), daß wir nicht
+[dermaßen weit abgehängt](http://blog.fefe.de/?ts=b4bff801), dass wir nicht
 einmal mehr eine gemeinsame Sprache haben. Wenn irgendwas in dieser
 Diskussion deutlich geworden ist, dann das.
 
@@ -91,21 +91,21 @@ Rupert Scholz und mit ihm die Partei, die er repräsentiert, stehen für diese
 Welt der Zurückgebliebenen. Wir nennen sie 
 [Alte Männer mit Kugelschreibern]({{< relref "2007-09-18-alte-m-nner-mit-kugelschreibern.md" >}})
 oder Internetausdrucker. Wir wissen nicht, wie wir mit ihnen reden sollen
-und wie wir ihnen unsere Welt erklären sollen, und wir hoffen, daß es eine
+und wie wir ihnen unsere Welt erklären sollen, und wir hoffen, dass es eine
 biologische Lösung für dieses Problem gibt.
 
-Dirk Hillbrecht war sanft mit Rupert Scholz - das muß er auch. Diese Leute
-glauben, daß noch politischer Gestaltungsspielraum da wäre, weil sie nicht
+Dirk Hillbrecht war sanft mit Rupert Scholz - das muss er auch. Diese Leute
+glauben, dass noch politischer Gestaltungsspielraum da wäre, weil sie nicht
 verstehen, was Computer eigentlich sind, was das Netz seinem Wesen nach
 eigentlich ist.
 
-Unsere Computer sind Kopiermaschinen. Um ein Programm auszuführen muß es von
+Unsere Computer sind Kopiermaschinen. Um ein Programm auszuführen muss es von
 einem Medium in den Speicher, vom Speicher in den Prozessor kopiert werden,
 ebenso alle Daten. Ergebnisse werden zurück kopiert. Der Befehlssatz eines
 jeden Rechners hat circa zehn Mal mehr Kopier- als Rechenbefehle.
 
 Unsere Netze sind Kopiermaschinen. Wir sagen wir 'senden eine Nachricht',
-aber das Wort ist falsch. 'Senden' impliziert, daß die Nachricht sich bewegt
+aber das Wort ist falsch. 'Senden' impliziert, dass die Nachricht sich bewegt
 und für den "Ab"-Sender nicht mehr da ist. Das ist in der realen Welt so,
 aber nicht im Netz: Wir kopieren eine Nachricht an die Empfänger.
 
@@ -127,7 +127,7 @@ wichtig, denn
 
 Computer sind Kopiermaschinen. Das Netz macht aus allen Computern auf der
 Welt eine einzige Kopiermaschine. Und die Generation Rupert Scholz glaubt,
-daß sie noch politischen Gestaltungsspielraum hat.
+dass sie noch politischen Gestaltungsspielraum hat.
 
 Hier ist die Wahl. Sie ist die einzige Wahl. Sie ist digital, wie das
 Medium, das die Wahl erzwingt: 
@@ -137,11 +137,11 @@ Medium, das die Wahl erzwingt:
    untersuchen und filtern.
 
 Im Fall 2 bildet sich sofort ein Overlay-Netzwerk und Fall 1 tritt ein - es
-wird weiter kopiert. Nur daß wir halt eine Gesellschaft mit Überwachung und
+wird weiter kopiert. Nur dass wir halt eine Gesellschaft mit Überwachung und
 heimlichem Kopieren bekommen.
 
 Jede der beiden Entscheidungen verändert unsere Lebensart.
 
-Ja, ich habe auch keine Lösung. Ich kann nur garantieren, daß dies die Wahl
-ist, und daß sie unausweichlich ist. Und meine Präferenz ist auch klar. Sie
+Ja, ich habe auch keine Lösung. Ich kann nur garantieren, dass dies die Wahl
+ist, und dass sie unausweichlich ist. Und meine Präferenz ist auch klar. Sie
 hängt damit zusammen wie ich lebe.
