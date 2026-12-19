@@ -18,6 +18,6 @@ Ja, da kann man mal sehen, wie weit ich mit den Reviews hinterher bin. Schwarze-
 
 [Influx](https://www.amazon.de/Influx-Daniel-Suarez-ebook/dp/B00DMCPOBI)
 
-Jetzt beginnt die Technik aber zu leaken, und es kommt zu einem Showdown. Muß unbedingt verfilmt werden, jede Menge richtig große Explosionen und nicht zu viel innere Logik. Leider auch eine Ecke zu viel Torture Porn.
+Jetzt beginnt die Technik aber zu leaken, und es kommt zu einem Showdown. Muss unbedingt verfilmt werden, jede Menge richtig große Explosionen und nicht zu viel innere Logik. Leider auch eine Ecke zu viel Torture Porn.
 
 "[Influx](https://www.amazon.de/Influx-Daniel-Suarez-ebook/dp/B00DMCPOBI)", Daniel Suarez, EUR 10,34
