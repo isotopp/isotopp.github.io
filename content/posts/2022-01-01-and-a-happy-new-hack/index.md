@@ -44,7 +44,7 @@ Das ging gut: Die Maschine hat 8 Cores, 32 GB Speicher und ist sowieso an, weil 
 Die Anbindung ist mit Glasfaser und fester IP auch überaus zufriedenstellend.
 
 Als der ganze Server größer wurde, habe ich mit externen Anbietern herumexperimentiert und am Ende einen VPS besorgt.
-Wichtig dabei ist nur, daß es eine Maschine ist, die nicht zu Hause steht, auf der nichts als Minecraft läuft und die keine Vertrauensbeziehung in irgendeiner Form mit anderen Maschinen von uns hat.
+Wichtig dabei ist nur, dass es eine Maschine ist, die nicht zu Hause steht, auf der nichts als Minecraft läuft und die keine Vertrauensbeziehung in irgendeiner Form mit anderen Maschinen von uns hat.
 
 Das hat sich nun bezahlt gemacht.
 
@@ -68,7 +68,7 @@ Der kompromittierte Account von `<user>` loggt sich ein und fängt an, `/lp` Kom
 Er listet alle User mit Rechten, und kickt und bannt diese dann.
 Danach entzieht er ihnen Rechte.
 
-Das Plugin `WorldEdit` ist installiert und der Account von `<user>` teleportiert sich auf den Spawn und fängt dort an, mit grossflächigen Brushes umzudekorieren.
+Das Plugin `WorldEdit` ist installiert und der Account von `<user>` teleportiert sich auf den Spawn und fängt dort an, mit großflächigen Brushes umzudekorieren.
 Das Vorgehen sieht jedoch nicht systematisch und auch nicht schnell aus:
 Die Aktion dauert beinahe 30 Minuten.
 Das spricht nicht für einen gescripteten Angriff, und ist inkonsistent mit meinem Bild von einem "Free Nitro" Scammer und Angreifer.
@@ -86,13 +86,13 @@ Als engagierter und intensiver Spieler oft mit Sonderrechten.
 Alle diese Server sind beschädigt, viele weniger automatisiert als unserer.
 
 Account-Recovery ohne 2FA ist schwierig.
-Account-Recovery bei gleichem Paßwort für Minecraft und die Recovery-Mailadresse unmöglich.
-Daraus folgt, daß man seine Recoveryadresse für den Minecraft Account eventuell nicht bei Hotmail haben sollte.
-Daraus folgt auch, daß man Kindern Passwort Re-Use gar nicht früh genug aberziehen kann.
+Account-Recovery bei gleichem Passwort für Minecraft und die Recovery-Mailadresse unmöglich.
+Daraus folgt, dass man seine Recoveryadresse für den Minecraft Account eventuell nicht bei Hotmail haben sollte.
+Daraus folgt auch, dass man Kindern Passwort Re-Use gar nicht früh genug aberziehen kann.
 
 ## Maßnahmen und Fazit
 
-Wir verlangen in Zukunft für alle Benutzer mit Rechten auf dem Server oder im Discord zu beweisen, daß sowohl ihr Minecraft (Microsoft) Account als auch ihr Discord-Account mit Zwei-Faktor-Authentisierung gesichert sind.
+Wir verlangen in Zukunft für alle Benutzer mit Rechten auf dem Server oder im Discord zu beweisen, dass sowohl ihr Minecraft (Microsoft) Account als auch ihr Discord-Account mit Zwei-Faktor-Authentisierung gesichert sind.
 Das wird helfen, den Schaden von solchen falschen Klicks zu minimieren und Accounts recoverbar zu machen.
 
 Die Analyse der Logfiles war hilfreich bei der Rekapitulation der Vorgänge, und um das Ausmaß des Schadens und den Reifegrad des Angreifers zu bestimmen.
