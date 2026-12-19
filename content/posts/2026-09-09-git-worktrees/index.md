@@ -18,7 +18,7 @@ ausgecheckt ist.
 Das ist nützlich, wenn im Hauptverzeichnis ein Server läuft, ein Test lange
 arbeitet oder man eine angefangene Änderung nicht wegräumen will, nur um kurz
 einen anderen Branch anzusehen. Ein zweiter Clone würde ebenfalls
-funktionieren, dupliziert aber die Repository-Daten und muß separat aktuell
+funktionieren, dupliziert aber die Repository-Daten und muss separat aktuell
 gehalten werden. Worktrees teilen sich dagegen dasselbe Repository.
 
 # Worktrees und Branches
@@ -27,7 +27,7 @@ Ein Branch ist in Git zunächst nur ein beweglicher Name für einen Commit. Ein
 Worktree ist ein Arbeitsverzeichnis mit ausgecheckten Dateien, einem eigenen
 `HEAD` und einem eigenen Index, also einer eigenen Staging Area.
 
-Im Normalfall ist jeder Worktree mit genau einem Branch verbunden. Git läßt
+Im Normalfall ist jeder Worktree mit genau einem Branch verbunden. Git lässt
 denselben Branch nicht gleichzeitig in zwei Worktrees auschecken. Sonst könnten
 zwei Arbeitsverzeichnisse unabhängig voneinander versuchen, denselben
 Branch-Zeiger zu verschieben.
@@ -121,7 +121,7 @@ git branch -d new-feature
 ```
 
 Die Reihenfolge ist wichtig. Solange der Branch im Worktree ausgecheckt ist,
-läßt Git ihn nicht löschen. `git worktree remove` verweigert außerdem ohne
+lässt Git ihn nicht löschen. `git worktree remove` verweigert außerdem ohne
 `--force` das Entfernen eines Worktrees mit nicht committeten Änderungen, und
 `git branch -d` verweigert das Löschen eines nicht gemergten Branches. Diese
 Sicherungen sollte man nicht ohne konkreten Grund abschalten.
@@ -215,5 +215,5 @@ benutzt; Arbeitsdateien, `HEAD` und Index sind pro Worktree getrennt.
 Darum braucht ein Worktree kaum zusätzlichen Platz jenseits seiner
 ausgecheckten Dateien. Darum sieht er neue Commits und Branches sofort. Und
 darum sollte man ihn mit `git worktree remove` statt durch bloßes Löschen des
-Verzeichnisses entfernen: Git muß nicht nur Dateien, sondern auch seine
+Verzeichnisses entfernen: Git muss nicht nur Dateien, sondern auch seine
 Verwaltungsdaten aufräumen.
