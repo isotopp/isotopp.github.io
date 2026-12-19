@@ -46,14 +46,14 @@ A> Ich meine, klar, die koennten das wohl sogar an andere Firmen noch
 verkaufen. Und damit halt noch einen Vielfachfaktor einbauen. Aber das
 rentiert /nicht mal dann/.
 
-B> Laß es 100mio sein und vergleiche das mit Googles Quartalszahlen.
+B> Lass es 100mio sein und vergleiche das mit Googles Quartalszahlen.
 
 A> LOL, eben. Da fehlen einfach noch ein paar 0en.
 
 I> A: Ein Kundenprofil ist so viel Wert wie Du potentiellen Gewinn damit
 machen kannst, das ist sehr variabel. Aber Umsatz pro kunde bei Amazon ist
 dreistellig im Mittel, bei den anonymen Amazonikern sogar vierstellig. Da
-muß man natürlich nun auch auf die Margen sehen, die sind im Einzelhandel
+muss man natürlich nun auch auf die Margen sehen, die sind im Einzelhandel
 eher dünn.
 
 I> A: Will sagen: 50k echte Personen sind sehr unspezifisch. Aber 50k
@@ -73,7 +73,7 @@ USA wie auch hier.
 
 I> Schon alleine um die Nachhaltigkeit ihres Geschäftsbetriebes
 sicherzustellen. Also im Sinne von 'ist der Aktienkurs denn auch
-gerechtfertigt mit Blick auf die Zukunft'. Zudem muß bei Einnahmen ja auch
+gerechtfertigt mit Blick auf die Zukunft'. Zudem muss bei Einnahmen ja auch
 verbucht werden wofür. Die können sich nicht mal so 100 Mio aus dem Arsch
 ziehen.
 
