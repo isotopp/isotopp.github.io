@@ -21,7 +21,7 @@ von einer späteren Aufführung des Vortrages.
 ![](img0.png)
 
 Der Vortrag basiert auf den Kommunikationserfahrungen, die ich mit einigen Freunden im USENET in verschiedenen Foren gemacht habe.
-Aber ich denke, daß die Erkenntnisse hier auf mehr als eine Weise auch auf andere Umgebungen übertragbar sind.
+Aber ich denke, dass die Erkenntnisse hier auf mehr als eine Weise auch auf andere Umgebungen übertragbar sind.
 
 # Was ist eine Flame?
 
@@ -69,7 +69,7 @@ Das Modell von Schulz von Thum und den vier Ebenen der Kommunikation ist dabei h
 
 Jede Kommunikation ist am Ende immer eine Störung.
 Der Empfänger einer Nachricht sitzt da so und geht friedlich seinen eigenen Sachen nach, aber wenn ich mit diesem Menschen kommuniziere, dann will ich etwas von dem.
-Ich möchte, daß er seine aktuelle Tätigkeit unterbricht und etwas anderes tut.
+Ich möchte, dass er seine aktuelle Tätigkeit unterbricht und etwas anderes tut.
 Das ist dann der Appell in der Nachricht.
 
 # Kommunikationsmodell II
@@ -82,7 +82,7 @@ Das ist dann der Appell in der Nachricht.
 
 Kommunikation ist Verhalten und es gibt kein Nicht-Verhalten.
 Das bedeutet, jede Aktivität, selbst eine Flame, ist eigentlich eine Form von Kommunikation.
-Die besonderen Umstände der Kommunikation im Netz machen es notwendig, daß man die erlernten Verhaltensmuster aus der realen Welt mal kurzschließt und sein Verhalten umstellt, damit man mit Flames korrekt umgehen kann.
+Die besonderen Umstände der Kommunikation im Netz machen es notwendig, dass man die erlernten Verhaltensmuster aus der realen Welt mal kurzschließt und sein Verhalten umstellt, damit man mit Flames korrekt umgehen kann.
 Das muss man sich aber bewusst antrainieren.
 Wenn man da seinen Instinkten und normalen Verhaltensweisen folgt, dann geht es schief, denn die normalen Offline-Verhaltensmuster sind online wirkungslos und deswegen falsch.
 
@@ -100,11 +100,11 @@ In einer Onlinesituation ist das meiste davon nicht vorhanden.
 Alles, was noch da ist, ist der Text.
 Damit fehlen viele soziale Kommunikationshilfen, die der Empfänger gewohnt ist.
 
-Dazu kommt, daß ich über die Grenzen von Zeit und Raum kommuniziere:
+Dazu kommt, dass ich über die Grenzen von Zeit und Raum kommuniziere:
 Meine Kommunikation wird unter Umständen zu einem späteren Zeitpunkt von einer mir unbekannten Person in einem unbekannten Kontext gelesen und interpretiert.
 Der Kontext wird dadurch sehr viel offener für Interpretation, weil Leser und Schreiber ganz andere Erwartungen haben.
 
-Im Netz kommt noch dazu, daß viele Leute im Netz zwar ein schriftliches Medium benutzen, aber Formulierungen, Ansprache und Kontext wie in einer gesprochenen Kommunikation setzen.
+Im Netz kommt noch dazu, dass viele Leute im Netz zwar ein schriftliches Medium benutzen, aber Formulierungen, Ansprache und Kontext wie in einer gesprochenen Kommunikation setzen.
 Der so entstehende Text hat also alle die persistenten Eigenschaften von einem Buch, einem Artikel oder sonst einem geschriebenen Text:
 Ich kenne als Autor den Empfänger nicht, ich habe den zeitlichen Versatz darin, ich habe den sozialen Kontext nicht und unter Umständen kenne ich den größeren Kontext des Empfängers nicht.
 Auf der anderen Seite haben wir aber all die offenen, vieldeutigen Formulierungen und Interpretationsmöglichkeiten des gesprochenen Wortes.
@@ -127,7 +127,7 @@ Dadurch sind die Regulars schnell genervt, weil sie sich vorkommen als seien sie
 
 ![](img8.png)
 
-In der realen Welt erwarten wir von Personen, daß sie sich in einer bestimmten Situation dem sozialen Kontext entsprechend verhalten.
+In der realen Welt erwarten wir von Personen, dass sie sich in einer bestimmten Situation dem sozialen Kontext entsprechend verhalten.
 Es gibt entsprechend in allen diesen Systemen Methoden zur Erzwingung von Konformität.
 In der realen Welt:
 - Konformes Verhalten wird belohnt.
@@ -141,7 +141,7 @@ Das geht im Netz so nicht.
 
 "The social dynamics of the net are a direct consequence of the fact that nobody has yet developed a Remote Strangulation Protocol" -- Larry Wall
 
-Das Zitat erklärt, daß im Netz die negativen Mechanismen zur Erzwingung von Konformität nicht funktionieren.
+Das Zitat erklärt, dass im Netz die negativen Mechanismen zur Erzwingung von Konformität nicht funktionieren.
 Man kann niemanden remote Erwürgen, ihm nicht remote auf's Maul hauen, aber auch nicht dauerhaft aus der Diskussion aussperren.
 Keiner der negativen Steuermechanismen, die wir gewohnt sind, funktioniert.
 
@@ -174,13 +174,13 @@ Was kann ich tun, wenn ich mich ausschließlich auf positive Feedbackmechanismen
 ![](img12.png)
 
 Wir reden im Grunde über Krieg.
-Ich möchte eigentlich mit Gewalt - ohne daß ich Gewalt ausüben kann, weil mir die Mittel dazu fehlen - etwas bewirken:
+Ich möchte eigentlich mit Gewalt - ohne dass ich Gewalt ausüben kann, weil mir die Mittel dazu fehlen - etwas bewirken:
 Bei meinem Gegenüber eine Verhaltensänderung erzwingen.
 
 Man muss sich also als Erstes überlegen, was das Kriegsziel - hier das Kommunikationsziel - ist, das man erreichen möchte.
 Eine Siegbedingung festlegen, auf die man hin arbeiten kann.
 
-Eigentlich möchte ich, daß sich diese Leute so verhalten, wie es für dieses Forum angemessen ist.
+Eigentlich möchte ich, dass sich diese Leute so verhalten, wie es für dieses Forum angemessen ist.
 Dafür muss ich das erst einmal definieren.
 Wenn ich also eine bestimmte Kultur etablieren möchte, dann muss ich die erst einmal definieren und aufschreiben.
 
@@ -265,7 +265,7 @@ In der deutschen Linux-Gruppe hat eine Person mit Technik- und Soziologie-Hinter
 mit viel Aufwand vergiftete Antworten geschrieben.
 Sie waren richtig, gut und technisch vollständig.
 
-Diese waren aber auch so gestaltet, daß der Leser sich beim Lesen aufgeregt hat,
+Diese waren aber auch so gestaltet, dass der Leser sich beim Lesen aufgeregt hat,
 und dadurch nicht mehr in der Lage war, die Antwort zu verstehen und sinnvoll zu nutzen.
 Das waren brillante textliche Werke, die auf eine einzigartige Weise Leute manipuliert haben.
 
@@ -337,7 +337,7 @@ In "de.rec.spiele.rpg.misc" ein ähnliches Projekt von Azundris.
 Kein Hard Science Thema, keine objektive Wahrheit.
 
 Man will also Erinnerung schaffen und Erkenntnisse aus vorherigen Diskussionen aufbewahren.
-Dabei muss man berücksichtigen, daß es viele Regulars und wenig Laufkundschaft gibt.
+Dabei muss man berücksichtigen, dass es viele Regulars und wenig Laufkundschaft gibt.
 
 Die drsrm-FAQ ist [hier archiviert](http://azundris.com/output/rp/drsrm/faq/).
 
@@ -388,13 +388,13 @@ Die sind nicht in der Lage, dtb zu verarbeiten und stürzen ab.
 ## "Wahrheitsfindung ohne Wahrheitsnennung":
 
 Es ist in dtb gelungen, einen Gruppenkonsens herzustellen, ohne diesen zu verbalisieren.
-Es begann damit, daß Personen in dtb eintrafen und versucht haben,
+Es begann damit, dass Personen in dtb eintrafen und versucht haben,
 mit einer Organisation zu reden, also jemanden zu sprechen, der verantwortlich war.
 
 Ähnliches war zuvor in den kiel.* Netzwerkgruppen passiert, 
 wo jemand aus dem Fido-Netz den Netzwerkkoordinator für kiel.* sprechen wollte.
 Es war einfacher, sich als die betreffende Person zu kennzeichnen als dem Gegenüber zu erklären,
-daß es solche Strukturen für kiel.* nicht gibt.
+dass es solche Strukturen für kiel.* nicht gibt.
 
 So auch in dtb, wo ich Anordnungen erlassen habe,
 und diese mit "Fünfter und Sprecher des Hohen Rathes der 13 Weisen vom Feed" gezeichnet habe.
@@ -422,7 +422,7 @@ dtb hat das Usenet als Kommunikationsmedium an seine Grenzen gebracht
 Drei Tage die Gruppe durch den Cancelbot leer gehalten.
 Das hat auch alle Crosspostings gelöscht.
 Alle Artikel nach drei Tagen wiederhergestellt, aber mit geändertem Betreff:
-`ONLY THREAD EVER` - und mit geänderten Referenzen, sodaß ein gigantischer verketteter Megathread entstand.
+`ONLY THREAD EVER` - und mit geänderten Referenzen, sodass ein gigantischer verketteter Megathread entstand.
 
 Dabei sind auch die Crosspostings wiederhergestellt worden, und haben so die anderen, nicht-dtb Gruppen getroffen.
 
