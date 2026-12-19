@@ -42,7 +42,7 @@ und der Fansub zu
 
 Beide Projekte sind auf eine unterschiedliche Weise weitaus besser und
 schneller als jeder kommerzielle Ansatz auf dem Gebiet es jemals sein
-könnte. Das ist spürbar - Dirk gab zu Bedenken, daß zu gutes Fansubbing in
+könnte. Das ist spürbar - Dirk gab zu Bedenken, dass zu gutes Fansubbing in
 den USA Läden umgebracht hat.
 
 Es sind die Fans, die den Kram kaufen, wie die Studie korrekt feststellt.
@@ -95,7 +95,7 @@ Internetausdrucker und
 Lauf der Welt aufzuhalten oder doch zumindest die Richtung ein wenig zu
 beeinflussen.
 
-Ich glaube nicht, daß man den Lauf der Welt betreffend Internet und
+Ich glaube nicht, dass man den Lauf der Welt betreffend Internet und
 Copyright aufhalten oder auch nur nennenswert beeinflussen kann, denn die
 partizipatorische Struktur der Internetkultur ist eine 
 [emergente Eigenschaft](http://de.wikipedia.org/wiki/Emergenz#Emergenz_als_disziplin.C3.BCbergreifendes_Konzept),
@@ -106,7 +106,7 @@ zwangsläufig ergibt - die meisten Menschen sind
 und wenn man ihnen die Gelegenheit gibt, die Welt als Ganzes mit niedrigen
 Transaktionskosten zu verbessern, dann tun sie es auch.
 
-Die einzige Möglichkeit überhaupt Einfluß zu nehmen besteht darin, diese
+Die einzige Möglichkeit überhaupt Einfluss zu nehmen besteht darin, diese
 Mittlerfreiheit einzuschränken. Und da sind wir wieder bei Zensursula.
 
 Jeder Angriff auf die mittlerfreie Kommunikation - sei es durch Filter,
