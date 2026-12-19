@@ -18,7 +18,7 @@ einer ATI Radeon HD 2600 XT Karte) und schließt diesen an sein Windows Vista
 an.
 
 Als er dann Streaming Video von Netflix schauen möchte, mault ihn sein Vista
-mit einer Meldung an, daß ein DRM-Tool alle Lizenzen von seinem Rechner
+mit einer Meldung an, dass ein DRM-Tool alle Lizenzen von seinem Rechner
 löschen möchte, auch die von anderen Firmen als Netflix und Microsoft. Er
 gibt die Auskunft des Supports wieder:
 
