@@ -21,7 +21,7 @@ Zwei Monate später, am 1. November, habe ich dann meinen neuen Job angetreten.
 
 Die ersten zwei Wochen habe ich Peter Zaitsev beim c't DVD-Shop Benchmark begleitet und dabei eine Menge über MySQL Performance Tuning gelernt.
 Meine erste Reise hat mich nach Stockholm geführt, wo mir Tobias Asplund dann die Grundlagen des Geschäfts gezeigt hat und mein erster Alleinflug ging gleich danach nach 
-Trondheim, wo ich nicht nur Replikation bis zum Abwinken habe spielen können, sondern auch gleich noch gelernt habe, daß Migrationen nach 5.0 nicht immer ganz einfach sein müssen.
+Trondheim, wo ich nicht nur Replikation bis zum Abwinken habe spielen können, sondern auch gleich noch gelernt habe, dass Migrationen nach 5.0 nicht immer ganz einfach sein müssen.
 Den November habe ich in Amsterdam abgeschlossen, wo ich von Kai mit der "Using und Managing MySQL"-Class druckbetankt worden bin, und Kai und ich mit Eric vom (damals) JDBC-Connector-Team durch die Kneipen gezogen sind.
 
 ![](helsinki_hotel.jpg)
@@ -41,7 +41,7 @@ Was für eine Übung in Jet-Set!
 Aber alles hatte geklappt und so habe ich dann im Januar meinen ersten Shadow in Dublin delivered, d.h. weitere Kollegen angelernt.
 Im Januar hat auch einer der entschieden cooleren Aufträge angefangen: 
 Eine Oracle-Migration bei einem Kunden in Rom.
-So kam es, daß ich an meinem Geburtstag in einem Cafe gegenüber dem Nationalmonument gesessen habe und meinen Espresso geschlürft habe.
+So kam es, dass ich an meinem Geburtstag in einem Cafe gegenüber dem Nationalmonument gesessen habe und meinen Espresso geschlürft habe.
 
 Um ein Haar wäre es mir in der Woche darauf gelungen, meine Mama unangekündigt an ihrem Geburtstag zu überraschen, denn ich hatte in Hamburg zu tun - zum Glück rief ich dann doch noch an, sonst hätte ich vor einer leeren Hütte gestanden. 
 
@@ -52,7 +52,7 @@ Der Februar ging sehr schnell vorbei: Rom, Zürich, Rom.
 Nach einer kurzen Bürowoche dann Anfang März ein Einsatz für Training statt Consulting: 
 Kurs halten in Washington, DC - Yay!
 Die Woche drauf war ich in Belgien und habe außerdem noch ein wenig Remote gearbeitet. 
-Dann Mitte März die MySQL Developers Conference in Sorrento mit Abschlußausflug nach 
+Dann Mitte März die MySQL Developers Conference in Sorrento mit Abschlussausflug nach 
 Pompeii.
 Süditalien, wenn es noch nicht so heiß ist - wunderbar!
 Die beiden Wochen danach waren ein wenig ruhiger:
@@ -65,7 +65,7 @@ Santa Clara.
 
 ![](raygun.jpg)
 
-Gut daß ich nach der Rückkehr Anfang Mai relativ ruhig daheim bleiben konnte: 
+Gut dass ich nach der Rückkehr Anfang Mai relativ ruhig daheim bleiben konnte: 
 Jobs in Stuttgart, in Heidelberg und Remote Work für einen Kunden in den USA.
 Eine mehrtägige Schulung über SkypeOut und `screen -x` halten. 
 Das geht!
@@ -100,7 +100,7 @@ In Köln treffe ich auch
 [Serendipity's Garvin](http://garv.in/serendipity/archives/976-Koelnisch-Walking-mit-Kris-und-Barbara-Schoeneberger.html).
 Die Office-Woche darauf bringe ich in Kiel zu, um meine Eltern zu besuchen. 
 Die Woche darauf bin ich dann prompt richtig antibiotikamäßig krank statt in Amsterdam.
-Danach bin ich Ende September dann aber immerhin so fit, daß ich das Projekt in Rom abschließen kann, und die zwei verbleibenden Tage der Woche nutze, um mit der Katze Rom zu erkunden.
+Danach bin ich Ende September dann aber immerhin so fit, dass ich das Projekt in Rom abschließen kann, und die zwei verbleibenden Tage der Woche nutze, um mit der Katze Rom zu erkunden.
 
 ![](i_am_sterdam.jpg)
 
