@@ -16,11 +16,11 @@ Daniel Suarez, USD 12.99
 
 Nach
 [Daemon und Freedom™]({{< relref "2011-05-08-fertig-gelesen-daemon-freedom.md" >}}) und
-waren die Hoffnungen hoch, daß das neue Buch von Daniel Suarez den Standard
+waren die Hoffnungen hoch, dass das neue Buch von Daniel Suarez den Standard
 halten kann, den er mit seinen ersten beiden Büchern gesetzt hat.  TL;DR:
 Das hat funktioniert.
 
-Die Geschichte: Linda, eine Ameisenforscherin lernt, daß ihr
+Die Geschichte: Linda, eine Ameisenforscherin lernt, dass ihr
 Ameisen-Schwarm-Modell ganz ausgezeichnet funktioniert, um das
 Schwarmverhalten autonomer (nicht ferngesteuerter) Drohnen zu kontrollieren. 
 Es wird gestohlen, militarisiert und man ist hinter ihr her - mit eben
