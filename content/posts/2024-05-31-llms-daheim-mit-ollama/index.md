@@ -61,7 +61,7 @@ Auf Windows geht dasselbe mit [Scoop](https://scoop.sh/), `scoop install ollama`
 Ollama wird als Server ausgeführt. 
 Dazu muss man `ollama serve` starten.
 
-Alle weiteren Operationen setzen voraus, daß in einem Fenster irgendwo `ollama serve` aktiv ist,
+Alle weiteren Operationen setzen voraus, dass in einem Fenster irgendwo `ollama serve` aktiv ist,
 denn alle weiteren Operationen tun nichts anderes als REST-Requests an `ollama serve` zu senden.
 Dies kann mit der `ollama`-Kommandozeile passieren, oder man schreibt sich eigene Python-Programme, die das tun
 
@@ -136,7 +136,7 @@ phi3:14b-instruct       	1e67dff39209	7.9 GB	7 days ago
 ```
 
 Der Ollama-Server bindet sich an localhost, Port 11434 und lauscht nun auf eingehende REST-Requests.
-Diese können dazu führen, daß ein Model geladen und ausgeführt wird.
+Diese können dazu führen, dass ein Model geladen und ausgeführt wird.
 Das kann beim ersten Mal einige Zeit dauern, da viele Gigabyte Daten geladen werden müssen.
 
 Der Server hält das Model einige Zeit im Speicher, `OLLAMA_KEEP_ALIVE` viele Minuten.
@@ -157,7 +157,7 @@ Ein guter Startpunkt ist das Mistral AI-Model [Mistral](https://ollama.com/libra
 Man lädt es mit `ollama pull mistral:instruct` herunter.
 Das wird Zeit lang dauern und das Model-Directory entsprechend voll machen.
 
-**HINWEIS:** Noch einmal die Erklärung, daß alle Arbeit von `ollama serve` erledigt wird.
+**HINWEIS:** Noch einmal die Erklärung, dass alle Arbeit von `ollama serve` erledigt wird.
 Wenn dieses Kommando nicht aktiv ist, funktioniert keines der anderen Kommandos.
 `ollama pull`, `ollama run` und auch `ollama rm` senden lediglich REST-Requests an den Server,
 der dann die Arbeit macht.
@@ -200,7 +200,7 @@ eval duration:        1.245361s
 eval rate:            32.92 tokens/s
 ```
 
-Wir sehen hier, daß mein M2 pro mini 32 GB 1.56 Sekunden gebraucht hat, um diese Antwort zu generieren.
+Wir sehen hier, dass mein M2 pro mini 32 GB 1.56 Sekunden gebraucht hat, um diese Antwort zu generieren.
 Die Frage hat "23 Token" belegt, die mit 75 Token/s analysiert worden sind.
 
 Die Generierung der Ausgabe hat 41 Token erzeugt, 1.25s gedauert und ist mit 33 Token/s gelaufen.
@@ -400,7 +400,7 @@ Diese tut nicht mehr, als Requests an `ollama serve` zu senden:
 - [ollama-python](https://github.com/ollama/ollama-python)
 - [ollama API Dokumentation](https://github.com/ollama/ollama/tree/main/docs), api.md
 - [Mistral Model Documentation](https://docs.mistral.ai/), die Code-Beispiele dort gehen davon aus, 
-  daß man deren Server verwendet. Das tun wir nicht, wir verwenden Ollama und eine lokale Instanz. 
+  dass man deren Server verwendet. Das tun wir nicht, wir verwenden Ollama und eine lokale Instanz. 
 
 Die REST API ist in `api.md` im Ollama Quelltext-Tree auf Github dokumentiert.
 
