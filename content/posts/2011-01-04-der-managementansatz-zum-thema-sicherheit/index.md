@@ -12,13 +12,13 @@ aliases:
 ---
 In der aktuellen KES findet sich der Artikel _Epische Macht_ (
 [keine stabile URL](http://www.kes.info/aktuell/akheft/artikel1.htm), da der
-Archivzugang mit den stabilen URLs paßwortgeschützt und nur für Abonnenten
+Archivzugang mit den stabilen URLs passwortgeschützt und nur für Abonnenten
 ist).
 
 Der Artikel konzentriert sich auf die Machtfülle von Systemadministratoren,
 und prägt das Wort "Machtumsetzungsgeschwindigkeit" in Bezug auf
 Systemadministratoren. Damit will der Autor (Stephen Feldke) darauf abheben,
-daß Root-Arbeiter besonders schnell besonders viel Schaden gemessen in Mio
+dass Root-Arbeiter besonders schnell besonders viel Schaden gemessen in Mio
 Euro/Minute anrichten können. Der Autor zieht Parallelen zu Prokura- und
 Budget-Regelungen, bei denen man bei bestimmten Transaktionen absichtlich
 mehr als eine Unterschrift für eine Entscheidung fordert, um Prozesse
@@ -58,9 +58,9 @@ automatisch zu administrieren.
 
 In dieser Welt ist eine EPIS-Zertifizierung Augenwischerei.
 
-Sie erhöht den Organisationswiderstand gegen Prozeßveränderungen und
+Sie erhöht den Organisationswiderstand gegen Prozessveränderungen und
 schwächt damit die Anpassungsfähigkeit des Unternehmens an Veränderungen des
-Umfeldes. Sie bringt keine meßbare Verbesserung der Sicherheit, solange man
+Umfeldes. Sie bringt keine messbare Verbesserung der Sicherheit, solange man
 nicht auch im Bereich der Feature-Entwickler und im Bereich der
 Infrastrukturentwickler die Prozesse mächtig aufbläst - E4 bis E6 lassen
 grüßen und damit geht jedwede mühsam erarbeitete Agilität verloren.
