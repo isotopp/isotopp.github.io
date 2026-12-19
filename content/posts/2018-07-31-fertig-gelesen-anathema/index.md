@@ -12,7 +12,7 @@ title: 'Fertig gelesen: Anathema'
 aliases:
   - /2018/07/31/fertig-gelesen-anathema.html
 ---
-Die Grundidee hinter Anathema ist gar nicht schlecht, auch wenn die Verpackung so Klischee ist, daß es schmerzt: Ein Mädchen wächst behütet (als Sklavin in einem Haushalt) auf und weiß nix über die Welt. Sie ist zugleich das Subjekt einer Prophezeihung (in diesem Fall ein Orakel) und wird große Veränderung herbei führen. Das Expose in einem Gratiskapitel las sich spannend.
+Die Grundidee hinter Anathema ist gar nicht schlecht, auch wenn die Verpackung so Klischee ist, dass es schmerzt: Ein Mädchen wächst behütet (als Sklavin in einem Haushalt) auf und weiß nix über die Welt. Sie ist zugleich das Subjekt einer Prophezeihung (in diesem Fall ein Orakel) und wird große Veränderung herbei führen. Das Expose in einem Gratiskapitel las sich spannend.
 
 Die Geschichte selbst ist dann leider inkonsistent erzählt, die Charactere sind flach und die Geschichte hätte mit einem ordentlichen Editor gewonnen - straffer, bessere Ausgestaltung und zielgerichteter erzählen. So war es verschwendete Zeit und ich habe abgebrochen.
 
