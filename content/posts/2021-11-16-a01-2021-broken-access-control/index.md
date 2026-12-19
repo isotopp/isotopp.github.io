@@ -95,7 +95,7 @@ Artikel:
 > Uns fällt eine Liste mit den Personen, die auf der Plattform registriert sind, entgegen.
 > Insgesamt fast 400.000 mit allen Daten, die bei einem Corona-Test eben so erfasst werden.
 
-Zerforschung demonstriert dann auch noch, daß sie in beiden Fällen lustig ihre Identität oder ihre Verankerung (die Schulzugehörigkeit) ändern können (und vermutlich ohne daß das in einem Audit-Log landet), und daß sie nach Belieben Daten schreiben können, indem sie dem 177-jahre alten Robert Koch ein Corona-Testergebnis ausstellen.
+Zerforschung demonstriert dann auch noch, dass sie in beiden Fällen lustig ihre Identität oder ihre Verankerung (die Schulzugehörigkeit) ändern können (und vermutlich ohne dass das in einem Audit-Log landet), und dass sie nach Belieben Daten schreiben können, indem sie dem 177-jahre alten Robert Koch ein Corona-Testergebnis ausstellen.
 
 # Autorisierung
 
@@ -119,7 +119,7 @@ Das ist dann eine Matrix von "Wer darf was tun?".
 
 ## Role Based Access Control
 
-Wir sehen dann, daß die Tabelle schnell umfangreich wird, und werden anfangen, die Subjekte zu gruppieren.
+Wir sehen dann, dass die Tabelle schnell umfangreich wird, und werden anfangen, die Subjekte zu gruppieren.
 Subjekte mit gleichen Rechten gruppieren wir zusammen, in einer *Role*, und benennen diese (zum Beispiel *Schüler der HHS*).
 Objekte kann man ebenso gruppieren.
 Wir bekommen *Role Based Access Control*, *RBAC*:
@@ -136,7 +136,7 @@ Nämlich immer dann, wenn die interne Struktur innerhalb der Anwendung nicht wei
 ## Attribute Based Access Control
 
 Oft will man Regeln formulieren, die Eigenschaften von Subjekten und Objekten abgleichen.
-Ich kann die Zugangsregeln für Schülerkontakte zum Beispiel so vereinfachen, daß ich die Kontakte zulasse, wenn der aufrufende Schüler und der aufgerufenen Schüler dieselbe Schule besuchen.
+Ich kann die Zugangsregeln für Schülerkontakte zum Beispiel so vereinfachen, dass ich die Kontakte zulasse, wenn der aufrufende Schüler und der aufgerufenen Schüler dieselbe Schule besuchen.
 
 - "Schüler der HHS können mit anderen Schülern der HHS Kontakte anbandeln."
 - "Schüler der MPS können mit anderen Schülern der MPS Kontakte anbandeln."
@@ -149,7 +149,7 @@ alle diese RBAC-Regeln werden zu
 also wenn Schüler A und B denselben Wert im Attribut `schule_id` stehen haben.
 
 Die Zugriffsrechte werden nun also durch Attribute von Subjekten definiert und können so stark vereinfacht werden.
-Das setzt natürlich voraus, daß ich die sicherheitsrelevanten Attribute identifiziere und Änderungen an denen kontrolliere, denn sonst ist der Schutz wirkungslos.
+Das setzt natürlich voraus, dass ich die sicherheitsrelevanten Attribute identifiziere und Änderungen an denen kontrolliere, denn sonst ist der Schutz wirkungslos.
 
 Beispiel: Wenn ein Schüler seine `schule_id` nach Belieben unkontrolliert ändern kann, dann ist ein Vergleich `A.schule_id == B.schule_id` wirkungslos.
 
