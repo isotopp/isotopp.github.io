@@ -25,7 +25,7 @@ Im Artikel geht es um [OAuth2](https://en.wikipedia.org/wiki/OAuth). OAuth2 ist 
 3. des Anwenders erlaubt und
 4. einen Scope (einen Satz eingeschränkte Zugriffsrechte) hat.
 
-Um also auf den Google Kalender oder in Zukunft bald auch IMAP zugreifen zu können, muß eine Drittanwendung ein Token vorzeigen. Das Token, das etwa Busycal auf dem Mac verwendet, ist von dem Token verschieden, mit dem ACal+ auf Android auf meinen Google Kalender zugreift. Theoretisch könnte Busycal auch Vollzugriff auf den Kalender haben, während das ACal+ Token einen Read-Only Scope hat.
+Um also auf den Google Kalender oder in Zukunft bald auch IMAP zugreifen zu können, muss eine Drittanwendung ein Token vorzeigen. Das Token, das etwa Busycal auf dem Mac verwendet, ist von dem Token verschieden, mit dem ACal+ auf Android auf meinen Google Kalender zugreift. Theoretisch könnte Busycal auch Vollzugriff auf den Kalender haben, während das ACal+ Token einen Read-Only Scope hat.
 
 Beide sind verschieden von meinem mit 2FA gesicherten Zugang zu meinem Google Account, der nicht nur Kalender und Mail enthält, sondern auch mein Wallet, meine gekauften Inhalte, mein Youtube, meinen Google Cloud Zugang und meine Google Ads. Wird durch eine Sicherheitslücke eines der Token publik, ist das kein Beinbruch (der Schaden ist auf den Scope begrenzt) und leicht zu korrigieren (die Zugriffsrechte sind wiederrufbar).
 
@@ -35,7 +35,7 @@ Google gibt einem eine Security-Übersicht für Deinen Account in [Google Accoun
 
 [Permissions](https://myaccount.google.com/permissions) Seite für OAuth2 Anwendungen in [Google Account](https://myaccount.google.com/security).
 
-Das alles ist eine Feine Sache™ und ein großer Fortschritt. In der Vergangenheit hätte man sich bei einem CalDAV oder IMAP Server mit dem Usernamen und Paßwort eingeloggt, und hätte dadurch den gesamten Google Account mit allen Diensten, die da dran hängen, exponiert und gefährdet. In so einem Kontext ist insbesondere der Wiederruf und die Recovery nach einem Security-Problem so gut wie unmöglich.
+Das alles ist eine Feine Sache™ und ein großer Fortschritt. In der Vergangenheit hätte man sich bei einem CalDAV oder IMAP Server mit dem Usernamen und Passwort eingeloggt, und hätte dadurch den gesamten Google Account mit allen Diensten, die da dran hängen, exponiert und gefährdet. In so einem Kontext ist insbesondere der Wiederruf und die Recovery nach einem Security-Problem so gut wie unmöglich.
 
 Das weiß Google auch, und daher gab es bisher für Programme, die OAuth2 nicht beherrschen, eine Sonderlocke: "Application Specific Passwords for Less Secure Applications" (LSA).
 
@@ -43,7 +43,7 @@ Das weiß Google auch, und daher gab es bisher für Programme, die OAuth2 nicht 
 
 "Application Specific Passwords for Less Secure Applications" (LSA) ist auch in Google Account zu finden und hoffentlich leer.
 
-Mit LSA legt man ein Kennwort für seinen Loginnamen fest, das an eine Anwendung gebunden ist und gescoped ist, also im Zugriff beschränkt. Da Google dieses Paßwort generiert, ist es auch sicher vom Accountpaßwort verschieden.
+Mit LSA legt man ein Kennwort für seinen Loginnamen fest, das an eine Anwendung gebunden ist und gescoped ist, also im Zugriff beschränkt. Da Google dieses Passwort generiert, ist es auch sicher vom Accountpasswort verschieden.
 
 Man kann sich also mit einem Legacy Client, der auch in 2020 noch kein OAuth2 kann, auf einem GMail IMAP oder CalDAV einloggen und riskiert dennoch nicht seinen ganzen Account. Gut so.
 
@@ -57,7 +57,7 @@ Wenn man den OAuth2 Playground einmal durchspielt passiert dies:
 
 ![2020/01/lsa-oauth2-playground-1.png](lsa-oauth2-playground-1.png)
 
-Schritt 1: Wähle einen OAuth2 Scope aus, hier gmail.readonly. Auf der rechten Seite sieht man die entsprechenden REST Requests und Responses, sodaß ein Entwickler gleich sehen kann, wie so etwas auf dem Kabel aussieht. In der Praxis wird dieser Schritt vom Anwendungsentwickler ausgeführt und man sieht ihn nicht.
+Schritt 1: Wähle einen OAuth2 Scope aus, hier gmail.readonly. Auf der rechten Seite sieht man die entsprechenden REST Requests und Responses, sodass ein Entwickler gleich sehen kann, wie so etwas auf dem Kabel aussieht. In der Praxis wird dieser Schritt vom Anwendungsentwickler ausgeführt und man sieht ihn nicht.
 
 Er legt die Identität der Anwendung fest, so wie sie für den Endanwender nachher in Google Account erscheint.
 
@@ -69,11 +69,11 @@ Sagt man ja, gibt es einen Alarm via Push Notification und eine Nachricht in Goo
 
 Terror auf meinem Handy: "Google OAuth2 Playground" darf jetzt auf mein GMail.
 
-Das ist auch eine Gute Sache™, denn auf diese Weise ist sichergestellt, daß so ein Zugriff nicht leise und aus Versehen erfolgt.
+Das ist auch eine Gute Sache™, denn auf diese Weise ist sichergestellt, dass so ein Zugriff nicht leise und aus Versehen erfolgt.
 
 ![2020/01/lsa-oauth2-playground-2.png](lsa-oauth2-playground-2.png)
 
-Mit dem Authorization Code aus Schritt 1 kann die Anwendung sich jetzt ein Zugriffstoken holen, das eine Stunden gilt. Der Grund ist, daß auf diese Weise die Anwendung auf jeden Fall spätestens eine Stunde nach dem Widerruf von Rechten ausgesperrt ist, auch wenn dieses spezifische Token nicht gesondert widerrufen wird.
+Mit dem Authorization Code aus Schritt 1 kann die Anwendung sich jetzt ein Zugriffstoken holen, das eine Stunden gilt. Der Grund ist, dass auf diese Weise die Anwendung auf jeden Fall spätestens eine Stunde nach dem Widerruf von Rechten ausgesperrt ist, auch wenn dieses spezifische Token nicht gesondert widerrufen wird.
 
 ![2020/01/lsa-oauth2-playground-3.png](lsa-oauth2-playground-3.png)
 
@@ -107,18 +107,18 @@ Das heißt, zum Zugriff auf Google Dienste wird LSA erschwert oder ganz abgescha
 
 Aber: Ein Mailserver hat bisher via LSA Vollzugriff auf einen GMail Account und einen Kalender bekommen, ohne sich dem für Restricted Scopes notwendigem Review zu unterziehen.
 
-Dadurch, daß OAuth2 jetzt verpflichtend wird, werden Firmen wie Open Exchange und Mailbox.org also OAuth2 Reviews aufgezwungen, weil das LSA Schlupfloch nicht mehr existiert. Und das ist genau der Punkt, der beklagt wird, nur daß der Artikel das nicht erklärt.
+Dadurch, dass OAuth2 jetzt verpflichtend wird, werden Firmen wie Open Exchange und Mailbox.org also OAuth2 Reviews aufgezwungen, weil das LSA Schlupfloch nicht mehr existiert. Und das ist genau der Punkt, der beklagt wird, nur dass der Artikel das nicht erklärt.
 
 > Mailbox.org-Betreiber Peer Heinlein kritisiert Googles Vorgehen, das ab 15. Januar die Zertifizierung von "Less Secure Apps" vorschreibt. Im Gespräch mit der iX erklärt Heinlein, es sei grundsätzlich nicht verkehrt, wenn unseriöse Anbieter vom Zugriff auf Google-Konten ausgeschlossen werden und Missbrauch minimiert wird.
 
 Das ist irreführtend, weil es primär gar nicht um LSA geht, sondern um OAuth2, und spezifisch um die mit OAuth2 Restricted Scopes verknüpften Audit-Anforderungen. LSA abzuschalten ist eine gute Sache, und LSA zu verwenden, um den Anforderungen für OAuth2 Restricted Scope zu entgehen eine mittelfristig zum Scheitern verurteilte Strategie.
 
-Die Frage, um die es eigentlich gehen muß ist:
+Die Frage, um die es eigentlich gehen muss ist:
 
 Darf Google für den Zugriff auf ihre Plattform einen solchen Audit verlangen oder ist dies eine unzulässige Wettbewerbseinschränkung?
 
-Im Lichte der Entscheidung [Banken vs. Sofortüberweisung](https://www.heise.de/newsticker/meldung/Sofortueberweisung-vs-Banken-Kartellamt-sieht-Wettbewerb-behindert-3255361.html) kann man annehmen, daß es nicht das Problem von Google ist, Anforderungen an die Anwendungen zu stellen, die ein Anwender für seinen Account zuläßt. Insbesondere wenn der Anwender eine Firma ist und der Account Teil eines GSuite Business Accounts ist.
+Im Lichte der Entscheidung [Banken vs. Sofortüberweisung](https://www.heise.de/newsticker/meldung/Sofortueberweisung-vs-Banken-Kartellamt-sieht-Wettbewerb-behindert-3255361.html) kann man annehmen, dass es nicht das Problem von Google ist, Anforderungen an die Anwendungen zu stellen, die ein Anwender für seinen Account zulässt. Insbesondere wenn der Anwender eine Firma ist und der Account Teil eines GSuite Business Accounts ist.
 
-Und das ist die eigentliche Frage, die geklärt werden muß.
+Und das ist die eigentliche Frage, die geklärt werden muss.
 
 OAuth2 ist eine gute Sache. Auch Mailbox.org und OX wissen das und haben das korrekt implementiert, sind dabei aber in die OAuth2 Restricted Scope Requirements für Serverbetreiber gelaufen.
