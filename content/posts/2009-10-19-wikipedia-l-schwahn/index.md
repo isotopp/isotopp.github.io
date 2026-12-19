@@ -49,14 +49,14 @@ Zwischendurch war vorübergehend sogar der
 [Diskussionsseite Benutzer:Mogis](http://de.wikipedia.org/wiki/Benutzer_Diskussion:Mogis) ist
 ebenfalls spannend zu lesen.
 
-Ich glaube wie Fefe, daß Wikipedia sich mit dem derzeitigen Löschregime
+Ich glaube wie Fefe, dass Wikipedia sich mit dem derzeitigen Löschregime
 keine großen Freunde macht - weder was die Motivation zur Mitarbeit noch die
-finanzielle Situation angeht. Insbesondere glaube ich, daß die deutsche
+finanzielle Situation angeht. Insbesondere glaube ich, dass die deutsche
 Wikipedia sich zu ernst nimmt und mit dem Löschen nach Relevanzkriterien,
 wie immer die das im Detail definieren, zu schnell bei der Hand ist.
 
 Auch ist an der unterschwelligen Aggressivität an vielen Stellen erkennbar,
-daß sich bei kontroversen Themen der
+dass sich bei kontroversen Themen der
 [NPOV](http://de.wikipedia.org/wiki/Wikipedia:NPOV) nicht sehr bewährt. Ein
 Stil wie in der
 [drsrm FAQ](http://azundris.com/output/rp/drsrm/faq/faq.xml#Tolkien) oder 
