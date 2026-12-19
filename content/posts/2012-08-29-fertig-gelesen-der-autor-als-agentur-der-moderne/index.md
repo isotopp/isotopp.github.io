@@ -89,7 +89,7 @@ außerdem noch durch die Korrespondenz des Autors durchgebissen.
 
 Das entstehende Portrait des Menschen Hans Dominik ist für mich noch
 faszinierender als seine Romane: Dominik war Schreiber für technische
-Dokumentation bei Siemens im Büro und lernt schnell, daß er technische
+Dokumentation bei Siemens im Büro und lernt schnell, dass er technische
 Zusammenhänge echt gut erklären kann.  Er macht sich selbstständig und hat
 schnell ein prosperierendes Geschäft, auf dem er eine solide Existenz und
 eine gewisse Prominenz aufbauen kann.
@@ -99,9 +99,9 @@ Texte, die unter einem anderen Namen oder als Whitelabel veröffentlicht
 werden, weil sie nicht zur Marke "Hans Dominik" passen, und er
 veröffentlicht Texte von anderen unter seinem Namen, weil diese wiederum zum
 Markenbild passen.  Er schreibt Texte als Auftragsarbeiten, in Stil, Länge
-und Inhalt nach Wünschen des Auftraggebers angepaßt.  Dominik agiert sich
+und Inhalt nach Wünschen des Auftraggebers angepasst.  Dominik agiert sich
 als Agentur für Texte, der Auftraggeber, Autoren und Autorennamen als Marke
-zusammenmischt und in Kontakt bringt, sodaß alles paßt.
+zusammenmischt und in Kontakt bringt, sodass alles passt.
 
 Dabei bleibt er selbst auch in den politischen Wirren seiner Zeit er
 selbst und seiner politischen Linie treu (...  und die ist, anders als die
@@ -114,5 +114,5 @@ verstrickt ist.)
 Hrachowy gelingt es, uns einen Menschen in einer Zeit nahe zu bringen, die
 uns und unseren Denkweisen zugleich näher und ferner ist, als wir gemeinhin
 glauben, und uns zu erklären und zu belegen, wie diese Person und ihr
-Schreiben in ihre Zeit gepaßt haben.  Für mich eine extrem faszinierende
+Schreiben in ihre Zeit gepasst haben.  Für mich eine extrem faszinierende
 Lektüre, trotz des eher drögen Gewandes...
