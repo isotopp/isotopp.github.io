@@ -21,9 +21,9 @@ John Scalzi, USD 11.99
 Star Trek so aufzuweisen hat.  Was passiert, wenn die rothemdigen Extras der
 Serie jene hoch intelligente und gut ausgebildete Elite und die Teamarbeiter
 wären, die der Handlung nach von der Star Fleet Academy angeblich produziert
-würden?  Richtig, sie würden binnen allerkürzester Zeit herausfinden, daß
+würden?  Richtig, sie würden binnen allerkürzester Zeit herausfinden, dass
 sie die Extras in einer billigen Fernsehserie wären, und würden die
-Plotdevices ihres Schiffes so riggen, daß sie im Swingby um eine Sonne in
+Plotdevices ihres Schiffes so riggen, dass sie im Swingby um eine Sonne in
 die reale Realität katapultiert würden.  Wo sie sich dann bei den Autoren
 bitterlich über die Ungerechtigkeiten ihrer Welt beschweren würden.
 
