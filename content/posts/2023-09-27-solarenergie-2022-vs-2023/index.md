@@ -56,13 +56,13 @@ Die Investments waren
 
 - ca. 11k für das Solardach, 8k nach Förderung.
 - ca. -2.6k für den Ladepunkt 11kW.
-- ca. 35k für das Auto (das alte Auto mußte sowieso ersetzt werden).
+- ca. 35k für das Auto (das alte Auto musste sowieso ersetzt werden).
 
 Auf der Liste stehen noch einmal ~10k für Aircondition/Luft-Luft Wp.
 
 Weit unten auf der Liste stehen noch einmal 10k für eine 10-15 kW Hausbatterie,
 aber das hat die kleinste Priorität. 
-Die Batterie wird im Nov-Feb nicht voll werden, sodaß wir dort Netzstrom beziehen werden.
+Die Batterie wird im Nov-Feb nicht voll werden, sodass wir dort Netzstrom beziehen werden.
 Sie kann im Rest des Jahres 3-5 kWh Nachtverbrauch puffern. 
 Eine 5 kWh-Batterie hat nicht die Amps, die geliefert werden müssen, wenn Leistung gebraucht wird,
 also sind mindestens 10 kWh (ca 7 k Euro) fällig.
