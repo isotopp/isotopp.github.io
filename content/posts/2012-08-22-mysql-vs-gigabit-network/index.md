@@ -92,7 +92,7 @@ Create Table: CREATE TABLE `...` (
 
 Wir haben hier also ein System, bei dem Daten materialisiert und als Blob
 mit dem Namen 'body' in der Tabelle gespeichert werden.  Ist der Blob schon
-vorhanden und auf Stand, muß der Blob selber nicht geändert werden, aber es
+vorhanden und auf Stand, muss der Blob selber nicht geändert werden, aber es
 wird das Feld 'last_check' aktualisiert.
 
 Außerdem ist Row Based Replication konfiguriert: 
@@ -132,9 +132,9 @@ mysql> select count(command) as c from processlist where command = 'binlog dump'
 ```
 
 Wir drücken diese 140 KB pro Change also an 45 unabhängige Slaves raus (das
-ist hier hauptsächlich der Tatsache geschuldet, daß das Zielsystem
+ist hier hauptsächlich der Tatsache geschuldet, dass das Zielsystem
 eigentlich eine leicht andere Aufgabe hat und für diese Tests, die
-eigentlich keinen meßbaren Impact hätten haben sollen, zweckentfremdet
+eigentlich keinen messbaren Impact hätten haben sollen, zweckentfremdet
 wurde).
 
 Das Problem ist in MySQL 5.6 gelöst, wo man mit der neu eingeführten
@@ -151,6 +151,6 @@ In normalen Umständen, also ohne Blob oder Text-Typen, sind RBR-Logfiles
 zwischen 50% und 66% kleiner als SBR (Statement Based Replication)-Logfiles. 
 Nur bei extrem breiten Rows explodiert dies.
 
-Man beachte, daß der Master diese Last auf der linken Backe absitzt.  Er
-zeigt tatsächlich auch nicht mal meßbar Disk-I/O, weil er seine Slaves aus
+Man beachte, dass der Master diese Last auf der linken Backe absitzt.  Er
+zeigt tatsächlich auch nicht mal messbar Disk-I/O, weil er seine Slaves aus
 dem File System Buffer Cache bedient.
