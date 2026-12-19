@@ -19,7 +19,7 @@ konnektierten Netzwerken.
 Insbesondere kann der openvpn-Server auch etwa auf Port 443
 laufen. Daher ist openvpn sehr bequem, wenn man hinter einem
 Proxy-Server eines Netzwerkes sitzt, der ausgehende
-https-Verbindungen nur auf https-Ports zuläßt, wie es etwa in
+https-Verbindungen nur auf https-Ports zulässt, wie es etwa in
 vielen Firmen der Fall ist.
 
 Mit einem openvpn-Server, der auf Port 443 lauscht, kommt man
@@ -27,8 +27,8 @@ aus den meisten dieser Netze bequem heraus und kann alle seine
 Zugriffe dann über die VPN-Verbindung tunneln. Der Proxy sieht
 nur eine normale CONNECT-Anweisung auf einen https-Port, danach
 ist alles verschlüsselt. Der Verbindung ist also nicht
-anzusehen, daß es sich nicht um eine https-Verbindung handelt -
-um das zu erkennen müßte der Proxy schon umschlüsseln, dann wäre
+anzusehen, dass es sich nicht um eine https-Verbindung handelt -
+um das zu erkennen müsste der Proxy schon umschlüsseln, dann wäre
 die Verbindung aber wegen des durch den Proxy gefälschten
 Zertifikates aus unsicher zu erkennen.
 
@@ -79,7 +79,7 @@ client-config-dir client-config-dir
 
 
 Dies erzeugt einen Server, der auf Port 443 an der an Stelle von
-{SERVERIP} eingesetzten IP lauscht. Der Server läßt Verbindungen
+{SERVERIP} eingesetzten IP lauscht. Der Server lässt Verbindungen
 von Clients zu, die ein Zertifikat haben, das mit ca.crt
 signiert ist -
 [Zertifikate erzeugen](http://www.openvpn.net/index.php/open-source/documentation/howto.html#pki).
@@ -137,7 +137,7 @@ http-proxy-retry
 
 Hier ist dieselbe {SERVERIP} einzutragen wie bei der
 Server-Konfiguration. Wenn die Verbindung durch einen Web-Proxy
-getunnelt werden muß, muß man die beiden http-proxy Kommandos am
+getunnelt werden muss, muss man die beiden http-proxy Kommandos am
 Ende der Datei anpassen, zum Testen daheim kann man sie
 weglassen. Der Rest der Konfiguration entspricht der
 Server-Config, nur die Keepalives habe ich für mich noch
