@@ -14,12 +14,12 @@ aliases:
 Das Thema "Mittlerfreie Kommunikation" ist ein Komplex von Gedanken, mit dem
 ich mich im Laufe der Jahre immer wieder auseinandergesetzt habe und das mir
 in einer ganzen Reihe von Diskussionen immer wieder begegnet ist. Weil dabei
-jedesmal dieselben URLs raussuchen muß, habe ich sie mir hier einmal als
+jedesmal dieselben URLs raussuchen muss, habe ich sie mir hier einmal als
 Zusammenfassung weggebloggt.
 
 Ausgangspunkt war eine 
 [Diskussion im Usenet in 1997](http://kris.koehntopp.de/inkomploehntopp/00951.html), 
-wo jemand behauptete, daß sich das Medium Buch in den letzten paar tausend
+wo jemand behauptete, dass sich das Medium Buch in den letzten paar tausend
 Jahren nicht geändert habe. Ich fühlte mich gezwungen, zu widersprechen: Das
 Aussehen von Büchern mag sich wenig geändert haben, aber die Art und Weise,
 wie sie produziert werden, hat sich massiv geändert. Und diese Änderungen
@@ -34,14 +34,14 @@ Kommunikation inhaltlich beeinflussen kann.
 
 Im Rahmen der immer wiederkehrenden 
 [Zensurdiskussionen (hier: Oktober 1998)](http://groups-beta.google.com/group/de.admin.news.misc/msg/2167033d3858f411) 
-gehe ich darauf ein, daß solche Mittler in der Vergangenheit auch eine
+gehe ich darauf ein, dass solche Mittler in der Vergangenheit auch eine
 gesellschaftlich wichtige Kontrollfunktion wahrgenommen haben. Diese
 Kontrollfunktion fällt jetzt weg, wenn die Vermittlungstätigkeit zu einer
 Infrastrukturtätigkeit wird, der Mittler also nicht mehr am Zustandekommen
 einer einzelnen Kommunikation beteiligt ist, sondern nur noch allgemein eine
 Kommunikationsplattform betreibt.
 
-Der Wegfall dieser dieser Kontrollfunktion führt unter anderem dazu, daß
+Der Wegfall dieser dieser Kontrollfunktion führt unter anderem dazu, dass
 diejenigen Parteien, die sich bisher auf die Kontrollfunktion der Mittler
 verlassen haben nun versuchen, den Betreiber der Infrastruktur für die
 Inhalte verantwortlich zu machen, die über sie transportiert werden
@@ -64,7 +64,7 @@ nicht zu reden...
 
 Lustigerweise macht der Text eine Kostenvorhersage, die - wenn man sie heute
 nachrechnet und die Inflation auch noch berücksichtigt - tatsächlich
-einigermaßen bei den Kosten für einen DSL-Anschluß herauskommt. Zwei
+einigermaßen bei den Kosten für einen DSL-Anschluss herauskommt. Zwei
 Megabit/sec ist das, was die Uni Kiel zur Zeit meines Studiums zur
 Versorgung der ganzen Universität bereitgestellt hat - aber nicht zu den
 Kosten eines DSL-Anschlusses, sondern für Tausende von DM...
@@ -106,7 +106,7 @@ kommunizieren dürfen und wieso das eine wichtige Frage ist.
 
 Ebenfalls aus dem April 2000 stammt ein Artikel zum Thema 
 [Jugendschutzfilter](http://www.fitug.de/debate/0004/msg00561.html) unter
-dem Gesichtspunkt, daß diese Zwangsmittler sind. Der Artikel ist
+dem Gesichtspunkt, dass diese Zwangsmittler sind. Der Artikel ist
 stellvertretend für die ganze Jugendschutzdiskussion ausgewählt und geht das
 Thema Mittler, Skalierung von Kontrollmechanismen und poltiische
 Kontrollziele unter diesem Gesichtspunkt "Jugendschutz" an, aber die
@@ -115,7 +115,7 @@ Gedanken sind im Grunde verallgemeinerbar.
 Schließlich taucht das Thema im Januar 2003 noch einmal auf. Um das Thema
 "Zensur, Filterung und Zugangskontrolle" korrekt zu behandeln, fordere ich,
 die Fragen korrekt zu formulieren. Die Frage, die eine Gesellschaft sich
-stellen muß, lautet:
+stellen muss, lautet:
 [Wollen wir mittlerfreie Kommunikation zulassen?](http://www.fitug.de/debate/0301/msg00303.html) 
-Die Frage, die auch kommen muß: Ist das Konzept des Zwangsmittlers technisch
+Die Frage, die auch kommen muss: Ist das Konzept des Zwangsmittlers technisch
 und rechtlich durchsetzbar? Ist es gesellschaftlich erwünscht?
