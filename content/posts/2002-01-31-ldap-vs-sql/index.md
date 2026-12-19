@@ -45,7 +45,7 @@ Attribute haben eine Syntax (einen Typ). Attribute können einwertig (etwa: `dn`
 Mehrwertige Attribute sind ein Verstoß gegen die 1NF in SQL und müssen in SQL in externe Tabellen ausgelagert werden.
 Denormalisierungen ziehen idR Anomalien bei INSERT/UPDATE/DELETE nach sich.
 
-Der `dn` beschreibt den Pfad durch den Baum und ist PK. PKs sollen strukturlos und invariant sein. Daß der `dn` nicht strukturlos ist, wird sich als bitteres Problem herausstellen. Daß der `dn` Positionsinformation enthält wird ihn nahezu unbrauchbar als PK machen (aber LDAP offeriert keine Alternative).
+Der `dn` beschreibt den Pfad durch den Baum und ist PK. PKs sollen strukturlos und invariant sein. Dass der `dn` nicht strukturlos ist, wird sich als bitteres Problem herausstellen. Dass der `dn` Positionsinformation enthält wird ihn nahezu unbrauchbar als PK machen (aber LDAP offeriert keine Alternative).
 
 # SQL im Schnelldurchlauf
 
@@ -96,7 +96,7 @@ Konfigurationsdaten
 - sendmail Aliases etc.
 
 Verzeichnis (Recherche)
-- Adreßverzeichnisse
+- Adressverzeichnisse
 
 Characteristika:
 - kurze Verbindungen
@@ -165,7 +165,7 @@ Kein Zugriff, insbesondere kein schreibender Zugriff an dieser Logik vorbei mög
 
 - Sollte ich nicht doch lieber ein RDBMs nehmen?
 
-Das Hauptproblem besteht oft darin, daß versucht wird, LDAP für mehr als simple Logins einzusetzen.
+Das Hauptproblem besteht oft darin, dass versucht wird, LDAP für mehr als simple Logins einzusetzen.
 Selektion und Projektion sind vorhanden; Aggregation, Join und Rename nicht.
 LDAP-Struktur muss die auftretenden Anfragen antizipieren.
 
@@ -409,7 +409,7 @@ Wie kann es sein? Haben die alle in Datenbanken 101 gepennt?
 Deutschland, 9.00 Uhr:
 - 150.000 MA loggen sich ein.
 - Jedes Login ist ein Connect, gefolgt von einem Disconnect.
-- Jeder Connect erzeugt in Oracle einen fork, einen exec und einen 5 MB schweren Subprozeß, der dann sofort weggeworfen wird.
+- Jeder Connect erzeugt in Oracle einen fork, einen exec und einen 5 MB schweren Subprozess, der dann sofort weggeworfen wird.
 
 - LDAP als wire-protocol ist genormt.
 - LDAP als query-language ist unbrauchbar, aber sehr rigide genormt.
@@ -438,7 +438,7 @@ MySQL?
 - In kommerziellen Clients nicht unterstützt.
   - aber mod_auth_mysql, PAM usw
 - Trivial zu implementieren.
-- Kein IETF-Prozeß.
+- Kein IETF-Prozess.
 
 MySQL ist in vielen Fällen gegenüber LDAP eine echte Alternative:
 bessere Performance und Skalierbarkeit.
