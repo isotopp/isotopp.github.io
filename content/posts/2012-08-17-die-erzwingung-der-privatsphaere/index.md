@@ -44,7 +44,7 @@ Gemeinschaft.  Die 0.01% können nicht mehr marginalisiert werden, die 1%
 oder die LBGT 10% noch viel weniger."
 
 Die Struktur, um die es hier geht, und die Leute ermächtigt, ist die
-horizontale Kommunikation und der Zusammenschluß von geographisch
+horizontale Kommunikation und der Zusammenschluss von geographisch
 verteilten, interessengleichen Personen, und die Ermöglichung der
 Gruppenbildung.  Gruppeninteressen, die sich auf diese Weise bilden können,
 werden Machtfaktoren, und sind plötzlich Mitspieler in der öffentlichen
@@ -74,7 +74,7 @@ gerade von den Republikanern nicht mehr marginalisiert werden, weil sie
 jetzt als eine Gruppe auftreten können und seit dem Internet auch massiv
 Sichtbarkeit gewonnen haben.  In Charles Stross Termen ist aus etwas, das
 vor 40 Jahren Material für eine Erpressung geliefert hätte, weil es privat
-war und privat bleiben mußte, eine mächtige, normale und anerkannte
+war und privat bleiben musste, eine mächtige, normale und anerkannte
 politische Bewegung und eine anerkannte gesellschaftliche Normalität
 geworden.
 
@@ -123,9 +123,9 @@ Protest und Facebook-Party zur selben Zeit aufweisen.
 Das erklärt auch die Stärke der Abwehrreaktion aller etablierten und
 konserativen Interessengruppen gegen Facebook-Parties: den bestehenden
 Machtgruppen und Organisationen ist die Isomorphie von Facebook-Party und
-Anonymous-Aktion sehr wohl bewußt, wenn auch nicht unbedingt immer auf einer
+Anonymous-Aktion sehr wohl bewusst, wenn auch nicht unbedingt immer auf einer
 verbalisierbaren Ebene.  Der Kampf gegen Facebook-Parties ist auch der Kampf
-darum, neue und sich selbst noch nicht bewußte gesellschaftliche
+darum, neue und sich selbst noch nicht bewusste gesellschaftliche
 Interessengruppen in Form von vereinzelten Personen hinter ihren
 Gartenzäunen zu halten - es geht darum, die Privatsphäre dieser Leute
 untereinander zu erzwingen, um keine Konkurrenz zu den eigenen Strukturen
