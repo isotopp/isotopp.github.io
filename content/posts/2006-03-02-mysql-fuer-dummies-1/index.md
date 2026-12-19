@@ -103,12 +103,12 @@ Max_data_length: 38654705663
 
 (Indem man ein Kommando im MySQL-Kommandozeilenclient nicht mit `;` oder `\g`, sondern mit `\G` abschließt, bekommt man eine vertikale Ausgabe der Daten und dies ist in manchen Fällen übersichtlicher)
 
-Wir sehen hier, daß das Row_Format der Tabelle `t` fixed ist.
-Das bedeutet, daß die Datensätze in der MYD-Datei eine feste Länge haben.
+Wir sehen hier, dass das Row_Format der Tabelle `t` fixed ist.
+Das bedeutet, dass die Datensätze in der MYD-Datei eine feste Länge haben.
 MySQL kann auf die Datensätze hier mit Datensatznummern zugreifen, statt mit Byte-Offsets zu arbeiten. 
 Eine Datensatznummer oder ein Byte-Offset können bis zu 32 Bit unsigned groß sein - daraus ergibt sich eine Max_data_length von 4 GB für Row_Format:
 dynamic und von 4 GB \* Datensatzgröße bei `Row_format: Fixed`.
-Ist das nicht ausreichend, muss man durch Angabe der Tabellenoptionen `avg_row_length` und `max_rows` dafür sorgen, daß MySQL z.B. intern 8 Byte Zahlen zur Adressierung verwendet - dies ist aber nur empfohlen, wenn notwendig, weil es den Server generell ein wenig langsamer macht.
+Ist das nicht ausreichend, muss man durch Angabe der Tabellenoptionen `avg_row_length` und `max_rows` dafür sorgen, dass MySQL z.B. intern 8 Byte Zahlen zur Adressierung verwendet - dies ist aber nur empfohlen, wenn notwendig, weil es den Server generell ein wenig langsamer macht.
 
 An den Datenbankdateien von MySQL sollte man generell nicht zu Fuß herumfummeln, solange der Datenbankserver läuft (Manche Leute trauen sich das nach einem `FLUSH TABLES WITH READ LOCK` zu, aber generell ist es besser, ein `/etc/init.d/mysql stop` zu machen, bevor man was in `datadir` anfasst).
 
