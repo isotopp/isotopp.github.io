@@ -18,7 +18,7 @@ Die zerbrochene Puppe kam hier quasi zeitgleich mit Aetherhertz von Anja Bagus 
 
 [Die zerbrochene Puppe](http://www.amazon.de/Die-zerbrochene-Puppe-Steampunk-Roman-ebook/dp/B00BD16NPQ)
 
-Dabei ist das Setting eigentlich spannend und hat eine Menge Potential: Vulkanausbrüche im Norden haben zur Wikingerzeit das Klima zum Kälteren beeinflußt und so ist die Welt der "Zerbrochenen Puppe" vom Eis geprägt und die technische Entwicklung hat einen anderen Weg genommen.
+Dabei ist das Setting eigentlich spannend und hat eine Menge Potential: Vulkanausbrüche im Norden haben zur Wikingerzeit das Klima zum Kälteren beeinflusst und so ist die Welt der "Zerbrochenen Puppe" vom Eis geprägt und die technische Entwicklung hat einen anderen Weg genommen.
 
 Die Physikerin Æmelie von Erlenhofen wird auf einer Konferenz in Venedig ermordet. Ihr Mann Naþan, ein Maler und Weichei, wird durch den Mord traumatisiert und stolpert Konversationen mit einer beschädigten Porzellanpuppe habend ohne viel Agency durch die Handlung, bis die Bösen am Ende aufgeben und die Handlung sich von selbst in Wohlgefallen auflöst. Oder fast jedenfalls.
 
