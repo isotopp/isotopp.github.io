@@ -27,11 +27,11 @@ abzusichern und seine Leistung zu optimieren.
 ## Der Aufbau des Apache-Webservers
 
 Der Apache-Webserver ist auf eine Weise konstruiert, die
-es leicht macht, den Serverprozeß zu erweitern, und die ihn
+es leicht macht, den Serverprozess zu erweitern, und die ihn
 besonders wenig anfällig gegen Betriebsstörungen gleich welcher
 Art macht.
 
-Der Server besteht aus einem Managerprozeß, der eine Reihe von
+Der Server besteht aus einem Managerprozess, der eine Reihe von
 Bearbeiterprozessen startet. Diese Prozesse führen die eigentliche
 Request-Abarbeitung durch. Eingehende Requests werden vom
 Manager registriert und an einen freien Bearbeiter
@@ -40,7 +40,7 @@ Requests fertig ist, beendet er sich nicht, sondern meldet
 sich beim Manager zurück, und dieser teilt dem Bearbeiter den
 nächsten Request zu.
 
-Ein Bearbeitungsprozeß ist oftmals nicht in der Lage, einen
+Ein Bearbeitungsprozess ist oftmals nicht in der Lage, einen
 Prozessor voll auszulasten: Er muss auf das Eintreffen von Daten
 von der Festplatte warten, oder er muss auf den Client auf der
 anderen Seite des Netzes warten und sich mit der Abarbeitung des
@@ -54,7 +54,7 @@ ganzen Reihe von Parametern ab. Zunächst einmal wäre es
 sicherlich schön, wenn immer genau so viele Bearbeiter vorhanden
 sind, wie gleichzeitige Requests bei der Maschine ankommen. Nun
 kann ein Rechner aber nicht beliebig viele Prozesse starten, und
-speziell im Fall von Apache ist es so, daß der Webserver in
+speziell im Fall von Apache ist es so, dass der Webserver in
 genau dem Moment sehr viel langsamer wird, in dem die Maschine
 anfangen muss, Webserverprozesse mangels RAM in den Swapbereich
 auszulagern. Das ist ein sehr unangenehmer Moment, denn bei
@@ -63,7 +63,7 @@ gleich") dauert die Abarbeitung eines einzelnen Requests nun
 viel länger ("Durchsatz sinkt"), und damit steigt die Anzahl der
 ausstehenden Requests ("Ressourcenverbrauch steigt"). Das
 Gesamtsystem versucht darauf mit einer weiteren Erhöhung der
-Serverprozeßzahl zu antworten und treibt die Maschine nur noch
+Serverprozesszahl zu antworten und treibt die Maschine nur noch
 weiter in den Swap - die Requests werden noch langsamer
 bearbeitet und als Antwort werden nur um so mehr
 Serverprozesse erzeugt.
@@ -71,11 +71,11 @@ Serverprozesse erzeugt.
 In dieser Situation bricht die Systemleistung zusammen, oder das
 System kommt im Extremfall vollständig zum Halt. Mithilfe des
 Parameters "MaxClients" kann man in der `httpd.conf` die Anzahl
-der Serverprozesse nach oben begrenzen und so verhindern, daß
+der Serverprozesse nach oben begrenzen und so verhindern, dass
 die Maschine in diesen fatalen Zustand gerät - die Zahl muss so
-gewählt werden, daß die Maschine sicher nicht ins Swappen gerät.
+gewählt werden, dass die Maschine sicher nicht ins Swappen gerät.
 Als hilfreich hat sich hier die Analyse der Zahlen in
-`/proc/<pid>/statm` erwiesen, wobei als <pid>> die Prozeßnummern
+`/proc/<pid>/statm` erwiesen, wobei als <pid>> die Prozessnummern
 der httpd-Prozesse einzusetzen sind:
 ```bash
 $ server=`grep -l httpd /proc/*/cmdline`
@@ -121,7 +121,7 @@ DNS-Lookups, Plattenbandbreite, CPU-Leistung).
 
 Bei nachlassender Last ist es natürlich nicht notwendig, die
 ganzen Serverprozesse im Speicher herumstehen zu haben. Der
-Managerprozeß kontrolliert laufend, wie viele unbeschäftigte
+Managerprozess kontrolliert laufend, wie viele unbeschäftigte
 Bearbeiter er zur Verfügung hat und wenn dies mehr als
 `MaxSpareServers` viele sind, wird er beginnen, die Anzahl der
 Serverprozesse zu verringern. Bei steigender Last wird der
@@ -147,7 +147,7 @@ wie viele Serverprozesse schon beim Hochfahren des Managers mit
 erzeugt werden.
 
 Für eine dedizierte Maschine mit einem Speicherverbrauch von 200
-KB pro Serverprozeß und einem freien RAM von 100 MB nach dem
+KB pro Serverprozess und einem freien RAM von 100 MB nach dem
 Start aller anderen Systemdienste kann man einen `MaxClients`-Wert
 von weniger als 500 ansetzen, wenn nur httpd-Prozesse laufen
 (bei Ausführung von CGI-Programmen ist dies nicht der Fall -
@@ -198,27 +198,27 @@ wie unbedingt nötig zu halten. Solange alle drei immer mit ca.
 
 Apache ist ein sehr gutmütiger Webserver: Da er nicht
 multithreaded ist, ist er sehr leicht durch selbstgeschriebene
-Module zu erweitern, ohne daß diese Module aufwendig reentrant
-gemacht werden müßten oder anders aufwendig anzupassen sind. Die
+Module zu erweitern, ohne dass diese Module aufwendig reentrant
+gemacht werden müssten oder anders aufwendig anzupassen sind. Die
 Server-API unterstützt die Integration von Modulen durch die
 Bereitstellung von Schnittstellen zu Speicherverwaltung, zur
 Request-Verarbeitung und zur Response-Generierung. Leider sind
 nicht alle Module sauber programmiert: Manche von ihnen erzeugen
 Core Dumps, andere stürzen zwar nicht ab, aber sie belegen mehr
-und mehr Speicher und lassen den Serverprozeß so ins Grenzenlose
+und mehr Speicher und lassen den Serverprozess so ins Grenzenlose
 wachsen.
 
-Apache ist so konstruiert, daß er mit dieser Situation fertig
+Apache ist so konstruiert, dass er mit dieser Situation fertig
 werden kann, ohne den Betrieb des gesamten Serversystems zu
-gefährden: Ein abstürzender Bearbeiterprozeß wird durch den
+gefährden: Ein abstürzender Bearbeiterprozess wird durch den
 Manager registriert, und der Manager erzeugt ggf. einen neuen
-Bearbeiterprozeß, wenn die Lastsituation es erfordert.
+Bearbeiterprozess, wenn die Lastsituation es erfordert.
 Ein Bearbeiter kann durch das Setzen des Parameters
 `MaxRequestsPerChild` auf einen von 0 verschiedenen Wert so
-konfiguriert werden, daß er maximal so viele Requests wie
+konfiguriert werden, dass er maximal so viele Requests wie
 angegeben bearbeitet und sich dann beendet. Durch Speicherlecks
 verlorengegangener Speicher wird dann wieder freigegeben - der
-Manager wird den beendeten Bearbeiterprozeß wie bei einem
+Manager wird den beendeten Bearbeiterprozess wie bei einem
 Absturz ersetzen, falls notwendig.
 
 Das Regenerieren von verlorengegangenen Serverprozessen kostet
@@ -227,10 +227,10 @@ durchführen muss, aber der Webserver bleibt immerhin verfügbar.
 Bei einem Single-Process-Server mit Multithreading wäre eine
 solche Fehlerresistenz nicht machbar.
 
-Der Managerprozeß und alle seine Bearbeiterprozesse laufen unter
+Der Managerprozess und alle seine Bearbeiterprozesse laufen unter
 der in der Hauptkonfiguration mit den Direktiven "User" und
 "Group" angegebenen UID- und GID-Werten. Man kann dies auch in
-der Prozeßliste sehen, indem man sich den Eigentümer der
+der Prozessliste sehen, indem man sich den Eigentümer der
 httpd-Prozesse ansieht:
 ```bash
 valiant:/proc/2544 # ls -ld .
@@ -238,7 +238,7 @@ dr-xr-xr-x   3 wwwrun   nogroup         0 Jun  1 21:55 .
 valiant:/proc/2544 # cat cmdline | xargs -0 echo
 /usr/local/apache/bin/httpd -f /usr/local/apache/conf/httpd.conf
 ```
-Es ist wichtig zu verstehen, daß diese Werte für den gesamten
+Es ist wichtig zu verstehen, dass diese Werte für den gesamten
 Server, also für alle von ihm verwalteten virtuellen Server,
 gelten. Das heißt: Alle Zugriffe durch den Webserver auf Dateien
 werden unter dieser UID und GID durchgeführt, auch dann, wenn in
@@ -255,7 +255,7 @@ Tatsache, die man unbedingt im Hinterkopf behalten sollte, wenn man
 Webserver aufsetzt, auf denen mehrere unterschiedliche Kunden
 eigene Scripte ausführen können. Da alle diese Scripte immer
 unter derselben UID/GID ausgeführt werden, gibt es nichts, das
-verhindern könnte, daß ein Kunde auf die Dateien eines anderen
+verhindern könnte, dass ein Kunde auf die Dateien eines anderen
 Kunden zugreift. Ein solches Konzept ist für das Webhosting
 untauglich.
 
@@ -267,7 +267,7 @@ Systemverwalterrechten ausgestattet (ein SUID-root-Programm) und
 stellt danach die UID/GID des neuen Prozesses auf die User- und
 Group-Angaben des zuständigen virtuellen Hosts um. Außerdem
 setzt es noch eine Reihe von Ressourcelimits, bereinigt das
-Prozeßenvironment und führt eine Reihe von anderen
+Prozessenvironment und führt eine Reihe von anderen
 Aufräumarbeiten durch. Erst dann ersetzt es sich selbst durch
 das auszuführende CGI-Script. Dieses Script läuft dann mit der
 eingestellten Identität, die von der Identität des Webservers
@@ -290,7 +290,7 @@ den Apache, die wesentlich weniger restriktiv bei der Prüfung
 der User- und Gruppenrechte an der auszuführenden Datei und
 dem enthaltenden Verzeichnis ist, die dafür aber eine
 `chroot()`-Umgebung aufsetzt, in der dieses Programm ablaufen
-kann. Dadurch, daß das Programm in der `chroot()`-Umgebung
+kann. Dadurch, dass das Programm in der `chroot()`-Umgebung
 eingesperrt ist, wird ein zusätzlicher Grad an Sicherheit
 erreicht.
 
@@ -317,15 +317,15 @@ In CGI PHP wird auf einer Webseite irgendwann einmal ein
 `mysql_connect()` oder `mysql_pconnect()` ausgeführt. PHP stellt in
 diesem Moment eine Verbindung zu Datenbank her und arbeitet dann
 mit dieser Verbindung. Spätestens am Ende der Seite endet das
-PHP-Programm und mit ihm auch der PHP-Interpreterprozeß selbst.
+PHP-Programm und mit ihm auch der PHP-Interpreterprozess selbst.
 
 Dadurch werden alle Filehandles dieses Prozesses geschlossen,
 also auch die Datenbankverbindung. CGI PHP wird also in
 schneller Folge Datenbankverbindungen öffnen und schließen, und
 es wird maximal so viele Datenbankverbindungen geben, wie es
 parallele PHP-Interpreter geben kann, nämlich `MaxClients` viele.
-Man muss den Datenbankserver vom RAM und vom Serverprozeß
-her so konfigurieren, daß er mit einer solchen Anzahl von
+Man muss den Datenbankserver vom RAM und vom Serverprozess
+her so konfigurieren, dass er mit einer solchen Anzahl von
 parallelen Sessions fertig werden kann!
 
 Wenn in mod_php mit `mysql_connect()` gearbeitet wird, verhält es
@@ -334,32 +334,32 @@ Datenbankverbindung geschlossen. Anders bei `mysql_pconnect()`: Da
 der Interpreter als Modul Bestandteil des Bearbeiterprozesses
 des Webservers ist, kann dieser die Verbindung auch nach dem
 Ende der Webseite offen halten. Fordert später eine andere
-Webseite eine Verbindung mit denselben Host/User/Paßwort-Daten
-an, kann der Bearbeiterprozeß diese existierende Verbindung
+Webseite eine Verbindung mit denselben Host/User/Passwort-Daten
+an, kann der Bearbeiterprozess diese existierende Verbindung
 anbieten, anstatt erneut eine solche Verbindung eröffnen zu
 müssen. Bei `mysql_pconnect()` hat dies wegen der Geschwindigkeit
 von MySQL nur vergleichsweise geringe Auswirkungen; verwendet
 man hingegen Oracle, sind mod_php und `ora_plogon()` absolut
 essenziell, wenn man Performance braucht.
 
-Jeder Bearbeiterprozeß muss für sich alleine einen Connect zum
+Jeder Bearbeiterprozess muss für sich alleine einen Connect zum
 Datenbankserver offen halten, da solche Connects nicht zwischen
 unterschiedlichen Prozessen austauschbar sind. Ein einzelner
-Bearbeiterprozeß hält jedoch unter Umständen mehrere
+Bearbeiterprozess hält jedoch unter Umständen mehrere
 Datenbankconnects mit unterschiedlichen
-User/Paßwort-Kombinationen offen, wenn dies in der Konfiguration
+User/Passwort-Kombinationen offen, wenn dies in der Konfiguration
 so vorkommt. Man muss daher im Extremfall auf dem Datenbankserver
 mit `MaxClients` mal "Anzahl der vorkommenden
-User/Paßwort-Kombinationen" vielen parallelen Connects
-klarkommen. Es ist klar, daß sich dies schlecht skaliert.
+User/Passwort-Kombinationen" vielen parallelen Connects
+klarkommen. Es ist klar, dass sich dies schlecht skaliert.
 
 PHP geht bei der Verwaltung von MySQL-Datenbankverbindungen
-übrigens von der falschen Annahme aus, daß eine
+übrigens von der falschen Annahme aus, dass eine
 Datenbankverbindung zustandslos ist und daher gefahrlos
 wiederverwendet werden könne, wenn ein zweiter Connect mit
-derselben Username/Paßwort/Hostname-Kombination gemacht wird.
+derselben Username/Passwort/Hostname-Kombination gemacht wird.
 Man kann dies beobachten, indem man das folgende Stück Code
-ausführen läßt:
+ausführen lässt:
 ```php
 kk@land:~/Source/php3 > ./php
 <?php
@@ -413,7 +413,7 @@ immer `LOAD DATA INFILE LOCAL` zu verwenden. Beim Load sehr großer
 Tabellen kann es jedoch notwendig werden, die CPU-Zeitbegrenzung
 des PHP-Interpreters hochzusetzen.
 
-Im Übrigen ist zu beachten, daß es der PHP-Interpreter ist, der
+Im Übrigen ist zu beachten, dass es der PHP-Interpreter ist, der
 sich an den Datenbankserver connected, und nicht der Browser des
 Anwenders. Die MySQL-Ports können daher an der Firewall
 problemlos abgedichtet werden, um direkte Zugriffe eines
@@ -447,20 +447,20 @@ diesen Übergängen besondere Aufmerksamkeit zu widmen.
 abzuhandeln, da es sich um Übergänge aus einem Bereich mit hohem
 Vertrauen in einen Bereich mit weniger hohem Vertrauen handelt.
 Besondere Maßnahmen muss man hier genau dann ergreifen, wenn man
-für die herausgegebenen Daten etwas garantieren möchte: Etwa daß
-sie beim Empfänger unverfälscht oder gar nicht ankommen oder daß
+für die herausgegebenen Daten etwas garantieren möchte: Etwa dass
+sie beim Empfänger unverfälscht oder gar nicht ankommen oder dass
 außer dem Empfänger niemand Kenntnis von den Daten bekommen kann
-oder daß der Empfänger sicher sein kann, daß er tatsächlich mit
+oder dass der Empfänger sicher sein kann, dass er tatsächlich mit
 dem Webserver und nicht mit einem Angreifer redet, der sich als
 der Webserver ausgibt.
 
 In allen diesen Fällen ist der Einsatz von SSL auf dem Server
 empfehlenswert. Eine SSL-Verbindung ist wie ein gepanzerter
-Tunnel zwischen dem Webserverprozeß auf dem Server und dem
-Browserprozeß beim Abrufer. Er kann durch Dritte nicht
+Tunnel zwischen dem Webserverprozess auf dem Server und dem
+Browserprozess beim Abrufer. Er kann durch Dritte nicht
 eingesehen werden, und die Daten, die darin fließen, können durch
 Dritte nicht verfälscht werden. Durch ein Server-Zertifikat kann
-der Abrufer außerdem sicher sein, daß das andere Ende des
+der Abrufer außerdem sicher sein, dass das andere Ende des
 Tunnels wirklich beim Webserver liegt und nicht bei jemand anderen.
 
 Zwar ist eine Anwendung leicht auf SSL umzustellen (es muss
@@ -495,7 +495,7 @@ OSI-Protokollstacks.
 +------------------------+   +------------------------+
 ```
 
-Dies bedeutet, daß bei dem Abruf einer Webseite per SSL zuerst
+Dies bedeutet, dass bei dem Abruf einer Webseite per SSL zuerst
 die TCP/IP-Netzwerkverbindung, dann die SSL-Zertifikate
 ausgetauscht werden und danach erst die HTTP-Requests übertragen
 werden. Da beim HTTP-Request mit dem Host-Header festgelegt
@@ -506,7 +506,7 @@ zu betreiben. Stattdessen müssen SSL-Server auf IP-basierte
 virtuelle Hosts aufgesetzt werden, und jeder SSL-Server
 verbraucht eine IP-Nummer.
 
-Dazu kommt, daß anders als bei unverschlüsseltem HTTP eine
+Dazu kommt, dass anders als bei unverschlüsseltem HTTP eine
 SSL-Verbindung nicht mit HTTP/1.1 Keepalive offen gehalten
 werden kann. Anderenfalls könnte man nämlich recht leicht einen
 Angriff mit bekannten Klartexten gegen den Server fahren: Würde
@@ -514,14 +514,14 @@ ein SSL-Server eine Verbindung mit Keepalive offen halten,
 würden nach Austausch der Zertifikate Session-Keys ausgetauscht
 werden. Mit diesen Session-Keys verschlüsselte Daten würden dann
 über die SSL-Verbindung ausgetauscht werden. Wird die Verbindung
-für mehr als einen Request benutzt, sind die Chancen gut, daß
+für mehr als einen Request benutzt, sind die Chancen gut, dass
 geheime Daten (etwa die Kreditkartennummer) und bekannte Daten
 (etwa ein Logo-GIF) über dieselbe Verbindung mit demselben
 Session-Key verschlüsselt übertragen werden. Ist dies der Fall,
 kann man mit Hilfe der bekannten Daten nach dem verwendeten
 Session-Key suchen und dann die unbekannten Daten entschlüsseln.
 
-Dadurch, daß SSL-Verbindungen die Vorteile von HTTP/1.1
+Dadurch, dass SSL-Verbindungen die Vorteile von HTTP/1.1
 Keepalives nicht nutzen können, müssen sie für jede einzelne
 Komponente einer Webseite eine neue Verbindung aufbauen. Diese
 einzelnen Verbindungen sind nicht nur ständig durch den
@@ -531,7 +531,7 @@ zusätzliche Datenaustausche zwischen den beiden Partnern
 notwendig macht - jeder dieser Datenaustausche dauert jedoch
 eine Umlaufzeit (die Zeit, die von Ping als RTT ausgegeben
 wird). Es ist also sehr viel damit geholfen, SSL-Seiten so
-aufzubauen, daß sie aus möglichst wenigen Komponenten
+aufzubauen, dass sie aus möglichst wenigen Komponenten
 zusammengesetzt sind, also wenige Bilder und Plugins enthalten,
 die getrennt nachgeladen werden müssen. Über diesen
 Verzögerungswerten kann man die zusätzliche Belastung der CPU
@@ -564,29 +564,29 @@ werden.
 
 Die Anwendung läuft bei Webprogrammen zum Teil auf dem Browser
 des Anwenders, und dieser liegt außerhalb der Vertrauensgrenze
-unseres Systems. Man kann nicht davon ausgehen, daß der Browser
+unseres Systems. Man kann nicht davon ausgehen, dass der Browser
 des Anwenders bestimmten Anforderungen genügt, und man kann
-daher nicht voraussetzen, daß die gelieferten Daten bestimmten
+daher nicht voraussetzen, dass die gelieferten Daten bestimmten
 Anforderungen genügen, bevor diese Anforderungen nicht alle
 einzeln abgetestet worden sind.
 
 Man kann beispielweise ein Formular an den Browser des Anwenders
 schicken, und dieses Formular kann in Javascript geschriebene
-Validatoren enthalten, die sicherstellen, daß in numerischen
+Validatoren enthalten, die sicherstellen, dass in numerischen
 Feldern auch nur Ziffern enthalten sind und so weiter. Man kann
-nicht voraussetzen, daß der Browser des Anwenders Javascript
+nicht voraussetzen, dass der Browser des Anwenders Javascript
 interpretiert, da diese Funktionalität ggf. ausgeschaltet oder
-gar nicht vorhanden ist. Es ist auch denkbar, daß eine Firewall
+gar nicht vorhanden ist. Es ist auch denkbar, dass eine Firewall
 auf dem Weg zum Abrufer jeden aktiven Content aus Seiten
-herausfiltert und daß daher Javascript gar nicht beim Browser
-ankommen kann. Es wäre weiterhin denkbar, daß die Anwendung zwar
+herausfiltert und dass daher Javascript gar nicht beim Browser
+ankommen kann. Es wäre weiterhin denkbar, dass die Anwendung zwar
 ein Formular mit Javascript zum Anwender gesendet hat, dort aber
 gar kein Browser läuft, sondern der Anwender stattdessen seine
 Requests und die Replies manuell mit "telnet" bearbeitet. Dann
 wäre der Anwender prinzipiell in der Lage, beliebig defekte
 Daten einzuliefern.
 
-Man kann ebenfalls nicht davon ausgehen, daß die Daten, die der
+Man kann ebenfalls nicht davon ausgehen, dass die Daten, die der
 Anwender abgesendet hat, und die Daten, die der Webserver
 erhält, identisch sind. Eine Instanz auf dem Weg - ein Proxy
 oder ein Angreifer - könnten diese Daten verändern oder
@@ -596,7 +596,7 @@ Es bleibt also nicht anderes übrig, als alle Daten beim Erhalt
 und beim Eintritt in die Zone hohen Vertrauens genauestens zu
 prüfen. Danach müssen diese Daten in der Zone hohen Vertrauens
 verbleiben und dürfen diese nicht mehr verlassen - täten sie es,
-müßten sie beim Wiedereintritt in die Zone hohen Vertrauens
+müssten sie beim Wiedereintritt in die Zone hohen Vertrauens
 erneut geprüft werden. Es ist daher keine gute Idee, Daten in
 Form von <INPUT TYPE="hidden"> über mehrere Formulare hinweg
 mitzuschleppen - in einem solchen Fall würden die Daten nämlich
@@ -632,7 +632,7 @@ Daten, die die Trust Boundary einmal passiert haben, verbleiben
 nun auf der Serverseite und können durch den Client nicht mehr
 direkt manipuliert werden. Der Client kann nur noch mittelbar
 durch Veränderung der Session-ID versuchen, einen anderen
-Datensatz mit anderen Daten zu referenzieren. Daraus folgt, daß
+Datensatz mit anderen Daten zu referenzieren. Daraus folgt, dass
 die Session-ID selbst keine fortlaufende Nummer oder eine andere
 vorhersagbare und ratbare Zahl sein darf.
 
@@ -645,14 +645,14 @@ wird daraus eine 128 Bit lange (32 Hexziffern lange) Zahl, aus
 der nicht auf den Ausgangsstring geschlossen werden kann. Wenn
 die ungefähre Uhrzeit des Servers bekannt ist, zu dem eine
 bestimmte Session gestartet ist, kann man jedoch versuchen, die
-Session-ID zu erraten. Daher ist es wichtig, daß jede Anwendung
+Session-ID zu erraten. Daher ist es wichtig, dass jede Anwendung
 einen anderen, geheimgehaltenen Prefix-String "geheim" als Salt
 für ihre Session-IDs verwendet.
 
 Um die Sessiondaten an einen Browser zu binden, muss bei jedem
 Request die Session-ID vom Browser mitgeschickt werden. Am
 einfachsten erreicht man dies mit Hilfes eines Session-Cookies,
-der im Browser gesetzt wird. Dies hat außerdem den Vorteil, daß
+der im Browser gesetzt wird. Dies hat außerdem den Vorteil, dass
 die ID nicht Bestandteil der URL wird und daher auch nicht mit
 gebookmarked werden kann oder gar als Bestandteil einer URL mit
 abgedruckt wird.
@@ -693,7 +693,7 @@ Session in eine andere Session hinüberdiffundieren können.
 
 Einige Systeme zur Verwaltung von Sessions und Session-IDs
 merken sich zu jeder Session auch die IP-Nummer, aus der die
-Session kommt. Auf diese Weise soll verhindert werden, daß ein
+Session kommt. Auf diese Weise soll verhindert werden, dass ein
 Angreifer eine Session-ID ausschnüffelt und mit dieser ID dann
 die Session übernimmt. In der Praxis ist dies jedoch keine gute
 Idee, weil sich die IP-Nummer, mit der eine Session an einem
@@ -707,7 +707,7 @@ kann die IP-Nummer bei Benutzern, die per Dialup-PPP eine
 IP-Nummer dynamisch zugewiesen bekommen und bei denen sich die
 PPP-Verbindung kurzzeitig abgebaut hat.
 
-Sobald sichergestellt ist, daß Daten nicht zwischen Sessions
+Sobald sichergestellt ist, dass Daten nicht zwischen Sessions
 überspringen können, kann man daran gehen, die Wege zu sichern,
 auf denen Daten in eine Session übernommen werden können. In PHP
 gibt es prinzipiell die folgenden Wege, auf denen eine Anwendung
@@ -720,13 +720,13 @@ Daten von jenseits der Trust Boundary übernehmen kann:
 GET- und POST-Parameter müssen bzw. können der Anwendung in
 codierter Form übergeben werden. Wenn die Daten von der
 Anwendung nicht ausschließlich in einer Standardform (nämlich
-decodiert) verarbeitet werden, kann es dazu kommen, daß es
+decodiert) verarbeitet werden, kann es dazu kommen, dass es
 mehrere äquivalente Darstellungen derselben Werte gibt. Zum
 Beispiel sind "hello+world", "hello%20world" und "hello world"
 drei äquivalente Darstellungen desselben Strings. Arbeitet man
 mit Stringoperationen auf solchen Daten, kann es zu Anomalien
 kommen, bei denen ein Suchmuster oder Substring in einem Fall
-auf die Daten paßt, in einem anderen Fall jedoch nicht. Es ist
+auf die Daten passt, in einem anderen Fall jedoch nicht. Es ist
 also wichtig, die Daten ggf. erst vollständig zu decodieren und
 dann erst Suchmuster und Stringerkennungen auf sie anzuwenden.
 
@@ -767,7 +767,7 @@ werden alle Eingabedaten je nach Herkunft noch in die drei
 Hashes `HTTP_GET_VARS[]`, `HTTP_POST_VARS[]` und `HTTP_COOKIE_VARS[]`
 einsortiert.
 
-Prinzipiell ist es möglich, daß ein GET-Parameter, ein
+Prinzipiell ist es möglich, dass ein GET-Parameter, ein
 POST-Parameter und ein Cookie dieselben Namen verwenden. Hier
 steht derjenige Wert in einer globalen Variablen zur Verfügung,
 der als letzter importiert wird. Die Reihenfolge des Imports
@@ -899,7 +899,7 @@ Benutzers in einer Tabelle anzeigt.
 ``` 
 In diesem Script wird eine Tabelle mit drei bearbeitbaren
 Eingabefeldern `f_vorname`, `f_name` und `f_credits` generiert. Die
-Selektionsbedingung im SQL sorgt dafür, daß nur der Datensatz
+Selektionsbedingung im SQL sorgt dafür, dass nur der Datensatz
 des angemeldeten Benutzers angezeigt wird. Es wird jedoch auch
 ein Eingabefeld erzeugt, das den Namen des aktuellen Benutzers
 enthält. Übernimmt das Zielscript `doit.php3` diese Daten
@@ -909,7 +909,7 @@ ungeprüft, kann der bearbeitende Anwender einfach eine URL wie
 http://www.server.de/doit.php3?f_key=someuser&amp;f_name=some+name&amp;f_vorname=some+other+name&amp;f_credits=10000
 ```
 abrufen und damit beliebige Datensätze bearbeiten. Das Script
-`doit.php3` darf sich nicht darauf verlassen, daß der Inhalt von
+`doit.php3` darf sich nicht darauf verlassen, dass der Inhalt von
 `f_key`, der zurückgesendet wird, derselbe Inhalt ist, der
 ursprünglich erzeugt wurde. Besser wäre es, den Wert von `f_key`
 auf der Serverseite zu halten (etwa als eine zu einer Session
@@ -961,9 +961,9 @@ erlaubte Zeichen abprüfen.
 Diese Beispielfunktionen liefern entweder den Eingabestring
 zurück, wenn dieser nur erlaubte Zeichen enthält oder den Wert
 false, falls der Eingabestring verdächtigt aussieht. Die
-Anwendung muss nun damit rechnen, daß die Felder `$vorname`, `$name`
+Anwendung muss nun damit rechnen, dass die Felder `$vorname`, `$name`
 und `$credits` leer (false) sein können, kann sich aber darauf
-verlassen, daß die Strings das erwartete Aussehen haben, wenn
+verlassen, dass die Strings das erwartete Aussehen haben, wenn
 sie nicht leer sind.
 
 Einer der größten Fehler, den man machen kann, ist es, die
