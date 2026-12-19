@@ -14,7 +14,7 @@ aliases:
 Neulich hatte ich wieder einmal die Standard-Diskussion mit jemandem, der
 gegen IPV6 war, weil er dann ja kein NAT mehr habe. Dadurch, so die
 Argumentation, würde er ja die Sicherheitsfunktionen verlieren - derzeit
-verhindere sein Türstopper-Plastikrouter halt, daß man seine internen
+verhindere sein Türstopper-Plastikrouter halt, dass man seine internen
 Rechner von außen angreifen könne.
 
 Diesen Zahn zu ziehen ist oft eine schmerzhafte Operation. Aber schon immer
@@ -39,7 +39,7 @@ werden soll.
 Die Nummer 192.168.1.4 ist eine Nummer aus einem sogenannten RFC-Netz
 (gemeint ist [RFC 1918](http://tools.ietf.org/html/rfc1918), der IP-Nummern
 für die Verwendung in privaten Netzwerken definiert). Sie kann draußen, im
-'richtigen Internet' nicht verwendet werden und muß durch NAT ersetzt
+'richtigen Internet' nicht verwendet werden und muss durch NAT ersetzt
 werden, damit der Rechner im privaten Netz überhaupt auf das Netz zugreifen
 kann.
 
@@ -57,7 +57,7 @@ Dann sendet er das modifizierte Paket ins Internet.
 Durch den Eintrag in der State Table wird jedes auf Port 2001 eingehende
 Paket an den internen Host weiter geleitet.
 
-So weit so gut. Der Router muß aber auch mit einem Antwortpaket fertig
+So weit so gut. Der Router muss aber auch mit einem Antwortpaket fertig
 werden und dies an den internen Rechner zustellen können. Er legt sich also
 eine Tabelle an, in der er vermerkt: "Eintreffende Pakete auf Port 2001 an
 192.168.1.4:33231 zurück leiten". Durch diese NAT State Table kann er für
@@ -70,13 +70,13 @@ Speicher verbraucht, denn diese Variante verbraucht pro aktiver "Verbindung"
 am wenigsten Speicher, und Speicher ist auf einem Plastik-Türstopper nun
 einmal begrenzt.
 
-Und selbst dann kann diese interne Tabelle so groß machen, daß der Speicher
+Und selbst dann kann diese interne Tabelle so groß machen, dass der Speicher
 des Türstoppers einfach überläuft und er sich spontan resettet, etwa wenn
 das innere Netz eine WG ist, auf der 3 oder 4 Leute gleichzeitig
 P2P-Programme laufen lassen, von denen jedes pro Download an die 200
 Einträge in der NAT State Table belegt.
 
-Leider ist diese NAT-Implementierung so einfach, daß bei auf Port 2001
+Leider ist diese NAT-Implementierung so einfach, dass bei auf Port 2001
 eintreffenden Paketen keine Information darüber vorliegt, von wo diese
 eintreffen dürfen. Jedes beliebige Paket von Port 2001 wird also nach innen
 weitergeleitet - das solche, die von irgendwelchen anderen IP-Nummern außen
