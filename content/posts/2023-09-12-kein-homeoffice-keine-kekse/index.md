@@ -34,7 +34,7 @@ Sehr viele Mitarbeiter haben sehr schnell gelernt,
 dass zweimal eine Stunde Commute pro Tag mehr Belastung waren, als sie bewusst bemerkt haben.
 Sie waren sehr froh, diese Lebenszeit zurückzubekommen.
 
-Zudem haben sie gemerkt, daß Management by Objectives – nahezu die einzige Methode, die Remote First funktioniert – 
+Zudem haben sie gemerkt, dass Management by Objectives – nahezu die einzige Methode, die Remote First funktioniert – 
 viel sinnvoller ist als fast alles andere.
 
 Wer mehr wissen will: 
@@ -64,7 +64,7 @@ Er tut das am Beispiel von Amsterdam,
 aber meiner Erfahrung nach ist das weltweit so, mit unterschiedlichen Limits bei den lokalen Märkten.
 Unternehmen müssen wissen, aus welchem Pool sie Personen ansprechen und einstellen wollen,
 und sie müssen wissen, wie man mit der entsprechenden Gruppe Leute arbeitet.
-Der Vorteil von Remote First Unternehmen ist, daß sie aus dem globalen Markt einstellen können, 
+Der Vorteil von Remote First Unternehmen ist, dass sie aus dem globalen Markt einstellen können, 
 aber oft zu Preisen aus einem nationalen Markt.
 
 Ein frühes Beispiel dafür war MySQL AB, die mit 500 Leuten in 26 Ländern ein extremes Beispiel für eine verteilte Firma waren,
@@ -106,7 +106,7 @@ die der Arbeitgeber zuerst verliert.
 Das ist immer und für jede Firma ein sehr großer Nettoverlust, und noch dazu ein schlecht gesteuerter.
 
 Wenige Läden können einen Verlust von 50 % der Belegschaft verkraften,
-ohne dass es zu einem massiven Verlust an Qualität, Produktivität, organisatorischem Wissen und Prozeßreife kommt.
+ohne dass es zu einem massiven Verlust an Qualität, Produktivität, organisatorischem Wissen und Prozessreife kommt.
 
 Neben dem Verlust an Know-How und nicht verschriftlichtem Wissen, 
 der erhöhten Arbeitslast für die verbleibenden Mitarbeiter kommt noch der Druck auf alle für Interviews 
@@ -117,7 +117,7 @@ Es gibt kein Wertmodell für eine Firma, in der so etwas positive Auswirkungen h
 ## Auch Entlassungen fördern ungesteuerte Verluste 
 
 Etwas Ähnliches passiert bei Entlassungen: 
-Neben den Leuten, die man entläßt (gesteuert und nach Ansicht der Firma am unteren Ende)
+Neben den Leuten, die man entlässt (gesteuert und nach Ansicht der Firma am unteren Ende)
 wird man gewiss noch 2x mehr Leute verlieren, 
 aber am oberen Ende.
 Für diese Menschen ist der zweite, ungeschriebene Vertrag gebrochen worden,
