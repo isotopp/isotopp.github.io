@@ -12,7 +12,7 @@ aliases:
 ---
 Lustige Dinge passieren. Alle Welt rüstet ihre Android-Telefone zum Beispiel
 auf das aktuelle 2.2 "FroYo" auf, nur Vodafone nicht. Als strikte Anhänger
-der Auffassung, daß es den Geschmack verbessern wenn sie in etwas
+der Auffassung, dass es den Geschmack verbessern wenn sie in etwas
 hineinpinkeln, lassen sie stattdessen eine Branding-Welle über die Benutzer
 rollen.
 
