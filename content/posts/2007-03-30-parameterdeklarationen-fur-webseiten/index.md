@@ -215,4 +215,4 @@ Mit diesem Code und ein wenig Suchen und Ersetzen sollte sich jede framework-fre
 
 Nein, auch das ist nicht 100% wasserdicht, dürfte aber das meiste Feld-, Wald- und Wiesen-PHP schon mal gründlich gegen die größten Dummheiten schützen.
 
-Und das alles mit weniger als 60 Minuten Codieraufwand. Vielleicht sollte man eine Extension draus machen, und die so konfigurieren, daß sie die echten `$_REQUEST`, `$_GET`, `$_POST`, `$_FILES` und `$_COOKIE` verbirgt und durch zwangsweise von `clean()` generierte Arrays gleichen Namens ersetzt.PHP-Seiten ohne `$cleaners[]`-Array können dann gar keine Parameter mehr im Zugriff haben.
+Und das alles mit weniger als 60 Minuten Codieraufwand. Vielleicht sollte man eine Extension draus machen, und die so konfigurieren, dass sie die echten `$_REQUEST`, `$_GET`, `$_POST`, `$_FILES` und `$_COOKIE` verbirgt und durch zwangsweise von `clean()` generierte Arrays gleichen Namens ersetzt.PHP-Seiten ohne `$cleaners[]`-Array können dann gar keine Parameter mehr im Zugriff haben.
