@@ -23,7 +23,7 @@ Machs richtig.
 
 **B>** Nimm 4. Oder 5, wenn es geht. Vier im Raid, eine als Hot Spare.
 
-**I>** Raid-5 nur mit Hot Spare (außer bei mir daheim). Raid-5 im Degraded Mode hat einen tierischen Overhead. So hoch, daß man sich die Frage "Prio auf normale Accesses oder Prio auf Reconstruct" nicht stellen muss.
+**I>** Raid-5 nur mit Hot Spare (außer bei mir daheim). Raid-5 im Degraded Mode hat einen tierischen Overhead. So hoch, dass man sich die Frage "Prio auf normale Accesses oder Prio auf Reconstruct" nicht stellen muss.
 
 **B>**
 I: ah? Danke für den Hinweis.
@@ -85,8 +85,8 @@ Wenn wir short Reads haben, wird also jeder Read auf die failed Disk zu einem Re
 Mit Caches geht es dann wieder.
 
 **I>**
-Mit einem Hot Spare geht das Array bei einem Failure sofort in den Reconstruct und sollte so konfiguriert sein, daß es so viel Power als möglich in den Reconstruct steckt:
-Alle Idlezeit und garantierte Mindestbandbreite so konfiguriert, daß Wirkbetrieb gerade noch erträglich geserved wird. 
+Mit einem Hot Spare geht das Array bei einem Failure sofort in den Reconstruct und sollte so konfiguriert sein, dass es so viel Power als möglich in den Reconstruct steckt:
+Alle Idlezeit und garantierte Mindestbandbreite so konfiguriert, dass Wirkbetrieb gerade noch erträglich geserved wird. 
 
 **I>**
 Sobald das hotspare dann in sync ist, kann der Wirkbetrieb wieder ohne degraded Performance sauber geliefert werden. 
