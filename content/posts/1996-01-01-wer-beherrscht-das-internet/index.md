@@ -57,7 +57,7 @@ Presence des EuNet weitergeleitet. Die Telekom kann durch den Preis
 und die Verfügbarkeit dieser Leitungen die Dauer meiner 
 Präsenz im Internet ziemlich regulieren. Auf den Inhalt der 
 übertragenen Daten hat sie nach deutschem Recht zum Glück 
-keinen Einfluß.
+keinen Einfluss.
 
 Meine Datenpakete, die inzwischen beim EuNet-POP Kiel angekommen 
 sind, werden nun über verschiedene Standleitungen innerhalb des 
@@ -78,7 +78,7 @@ ist nicht gestattet. Transitverkehr ist ebenso untersagt, dabei
 versteht der DFN unter Transit den Transport von Daten aus einem 
 Drittnetz durch das Wissenschaftsnetz in ein anderes Drittnetz. Das 
 Wissenschaftsnetz soll nicht als Trägernetz für andere 
-Netzwerke mißbraucht werden.
+Netzwerke missbraucht werden.
 
 Über das Wissenschaftsnetz gelangen meine Datenpakete 
 schließlich in das lokale Ethernet der Universität Kiel 
@@ -125,7 +125,7 @@ würden. Und - in Europa noch ohne Internet-Zugang - Microsoft,
 bei denen Internet-Zugang ein Abfallprodukt ihres hauseigenen 
 Microsoft Network ist.
 
-Einige dieser Provider nehmen ziemlich starken Einfluß darauf, 
+Einige dieser Provider nehmen ziemlich starken Einfluss darauf, 
 was ihre Kunden mit dem Internet machen können und dürfen. 
 Manchmal ist die Einflussnahme technisch bedingt, zum Beispiel ist 
 der Internet-Zugang der Telekom nicht transparent: Bei 
@@ -156,14 +156,14 @@ Natürlich macht so etwas auch Probleme, jedenfalls aus der Sicht
 einer Person, die das Internet nicht gewohnt ist: So ist es zum 
 Beispiel nicht möglich, gegen die Anbieter 
 nationalsozialistischer Propaganda auf ausländischen 
-Serverrechnern vorzugehen oder auch nur zu verhindern, daß 
+Serverrechnern vorzugehen oder auch nur zu verhindern, dass 
 solche Seiten in Deutschland abrufbar sind. Erfahrene 
 Internet-Benutzer haben mit solchen Dingen weniger Probleme: Sie 
-wissen, daß ein Verbot solcher Seiten sowieso nur die Symptome 
+wissen, dass ein Verbot solcher Seiten sowieso nur die Symptome 
 bekämpfen würde, aber am eigentlichen Problem, der 
 Überzeugung der Anbieter, nichts ändern würde. Entscheidend 
-ist nicht, daß man solche Seiten unterdrücken kann, 
-sondern daß man die Freiheit hat, Gegenmeinungen im gleichen 
+ist nicht, dass man solche Seiten unterdrücken kann, 
+sondern dass man die Freiheit hat, Gegenmeinungen im gleichen 
 Forum an gleicher Stelle zu präsentieren.
 
 ## Die Dritte Macht
@@ -206,7 +206,7 @@ Welt eingereicht werden, aber in der Praxis wird er meistens von
 einer Arbeitsgruppe der Internet Engineering Task Force (IETF) 
 erarbeitet. Wenn ein solches Papier eingereicht wird, entscheidet die 
 Internet Engineering Steering Group, ob das Thema es wert ist, 
-dafür den Standardisierungsprozeß in Gang zu setzen und ob 
+dafür den Standardisierungsprozess in Gang zu setzen und ob 
 ausreichend Bedarf nach einer Regelung besteht. Wenn dies der Fall 
 ist, beginnt der neue Internet Standard sein Leben als "proposed 
 standard", als Standardisierungsvorschlag.
@@ -215,8 +215,8 @@ Der Vorschlag kann nach Ablauf einer gewissen Wartezeit auf der
 Leiter der Internet Standardhierarchie weiter vorrücken, wenn 
 mindestens zwei unabhängige Implementationen des Standards 
 existieren, die in der Lage sind, zusammenzuarbeiten. Dies stellt 
-sicher, daß erstens Interesse innerhalb der Gemeinschaft der 
-Entwickler vorhanden ist und daß zweitens der Standard 
+sicher, dass erstens Interesse innerhalb der Gemeinschaft der 
+Entwickler vorhanden ist und dass zweitens der Standard 
 detailliert genug ist, um ihn als Basis für eine Entwicklung zu 
 nehmen. Die bei der Arbeit mit dem Standard gewonnen Erfahrungen 
 fließen in der Regel in dieser Phase in eine Überarbeitung des 
@@ -230,8 +230,8 @@ Normungsgremien auf den Kopf: Statt eine neue Norm zu spezifizieren
 und nach der Festlegung der Norm anhand der vorhandenen Texte zu 
 arbeiten, dokumentiert ein Internet Standard meistens nur schon 
 jahrelang gebräuchliche, existierende Praxis. Das hat nicht nur 
-zur Folge, daß es relativ wenige "tote" Standards gibt, sondern 
-auch, daß Internet Standards in der Regel wesentlich leichter 
+zur Folge, dass es relativ wenige "tote" Standards gibt, sondern 
+auch, dass Internet Standards in der Regel wesentlich leichter 
 zu lesen und zu verstehen sind als andere Normen.
 
 Gleichzeitig ist dieses Standardisierungsverfahren auch wesentlich 
@@ -264,7 +264,7 @@ werden. Das Internet hat zu diesem Zweck die Internet Assigned
 Numbers Authority (IANA), eine zentrale Registratur, die über 
 alle Zahlen und Namen wacht, die dieser Einschränkung der 
 Eindeutigkeit unterliegen. Wer am Netz teilnehmen möchte, 
-muß sich eine solche Netznummer und einen Namen zuteilen lassen.
+muss sich eine solche Netznummer und einen Namen zuteilen lassen.
 
 Die IANA gibt im keine einzelnen Namen oder Nummern heraus und 
 arbeitet auch nicht mit Einzelpersonen oder -institutionen zusammen. 
@@ -283,7 +283,7 @@ echten Problem geworden. Mit dem explosionsartigen Wachstum des
 Internet drängen immer mehr Firmen in das Netz und 
 selbstverständlich ist für eine Firma eine Adresse wie 
 http://www.firma.namedesproviders.land vollkommen unakzeptabel. Das 
-bedeutet, daß beim zuständigen NIC hunderte, wenn nicht 
+bedeutet, dass beim zuständigen NIC hunderte, wenn nicht 
 tausende von Anträgen auf Namen wie "firma.de" oder gar 
 "produkt.de" eingehen. Einige dieser Namen sind von vorneherein als 
 kurzfristige Werbegags gedacht und es ist bei der Vergabe des Namens 
@@ -299,27 +299,27 @@ denselben Namen zu schlichten.
 ## Teilnehmer: Auch mächtig?
 
 In der obigen Aufzählung von "Mächtigen" im Internet fehlt 
-eine Gruppe: Die Netzteilnehmer. Welchen Einfluß haben sie auf 
+eine Gruppe: Die Netzteilnehmer. Welchen Einfluss haben sie auf 
 die Entwicklung des Internet oder die Gestaltung von Netzlandschaften?
 
 Nun, zum einen steht es ihnen jederzeit frei, die Lager zu wechseln 
 und etwa Informationsanbieter zu werden oder aktiv an der Gestaltung 
-von Standard im Internet teilzunehmen. Aber welchen Einfluß 
+von Standard im Internet teilzunehmen. Aber welchen Einfluss 
 haben Anwender in ihrer Rolle als Anwender? Nun, aktiv werden kann 
 ein Anwender nur als Abrufer von Information und als solcher ist er 
 bei der Nutzung fast aller Internet-Dienste gegenüber den 
 anderen Nutzern fast unsichtbar. Er bestimmt sicherlich, welche 
 Informationsangebote durch hohe Nutzerzahlen populär werden, 
-aber das ist nur eine sehr indirekte Art der Einflußnahme.
+aber das ist nur eine sehr indirekte Art der Einflussnahme.
 
 Ein einziger Dienst des Internet fällt hier aus der Rolle, weil 
-in ihm die Nutzer den entscheidenden Einfluß haben und das sind 
+in ihm die Nutzer den entscheidenden Einfluss haben und das sind 
 die USENET News. Die USENET News sind ein Diskussionsforum, in dem 
 sich jeder Nutzer zu Wort melden und seine eigenen Beiträge 
 einbringen kann. Die Verwaltung dieser Diskussionsforen findet 
 vollständig durch die Nutzer statt.
 
-Da ist einmal der Prozeß der Einrichtung neuer 
+Da ist einmal der Prozess der Einrichtung neuer 
 Diskussionsgruppen: Technisch ist es sehr leicht, neue 
 Diskussionsgruppen einzurichten oder wieder zu entfernen. Damit eine 
 solche Gruppe jedoch weit verbreitet wird und vom Netz angenommen 
@@ -327,9 +327,9 @@ wird, ist es notwendig, vorher einen Konsenz über die Namen und
 die Zweckbestimmung solcher Gruppen zu erzielen. Also hat die 
 Netzgemeinschaft im Laufe ihrer Entwicklung ein Dokument erarbeitet, 
 das einen formalen Weg zur Einrichtung solcher Gruppen vorsieht. Eine 
-neue Gruppe muß formal vorgeschlagen werden und dabei muß 
+neue Gruppe muss formal vorgeschlagen werden und dabei muss 
 außer dem Namen auch eine kurze Erläuterung zum Zweck der 
-Gruppe gegeben werden. Außerdem muß klar werden, wie sich 
+Gruppe gegeben werden. Außerdem muss klar werden, wie sich 
 diese Gruppe von anderen Gruppen thematisch unterscheidet. Dieser 
 formale Vorschlag wird dann einige Zeit in den News diskutiert und 
 unter Umständen einige Male verändert, bevor es zu einer 
@@ -341,7 +341,7 @@ noch für sich und alleine entscheiden, ob er eine bestimmte
 Gruppe auf seinem eigenen Rechner führen möchte. Es handelt 
 also mehr um eine Meinungsumfrage als um eine Abstimmung. Aber wenn 
 das Ergebnis einer solchen Abstimmung nach den Regeln positiv 
-ausfällt, kann man einigermaßen sicher sein, daß die 
+ausfällt, kann man einigermaßen sicher sein, dass die 
 neue Gruppe von der überwiegenden Anzahl der Systeme akzeptiert 
 und eingerichtet wird.
 
