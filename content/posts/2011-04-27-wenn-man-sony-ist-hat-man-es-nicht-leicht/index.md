@@ -34,8 +34,8 @@ und
 will es nicht mal gewesen sein.
 
 Als ich vor zwei Leben einmal einen Security-Job hatte wurde mir recht
-schnell klar, daß man eine Security effektiv nicht sinnvoll gegen die Leute
-umsetzen kann, mit denen man dort arbeiten muß. Es ist also notwendig, auf
+schnell klar, dass man eine Security effektiv nicht sinnvoll gegen die Leute
+umsetzen kann, mit denen man dort arbeiten muss. Es ist also notwendig, auf
 eine positive und konstruktive Weise mit den Subjekten seiner Security
 Policy (vulgo: "Der Community") zusammenzuarbeiten. Der PSN-Hack ist
 irgendwie ein Symptom von Sonys systematischen Fail sich eine Community
