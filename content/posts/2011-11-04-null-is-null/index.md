@@ -31,7 +31,7 @@ wird zugelassen.
 
 Kris> Du kaufst bitte mal 
 [SQL für Smarties: Advanced SQL Programming](http://www.amazon.de/Joe-Celkos-SQL-Smarties-Programming/dp/0123820227)
-und ißt das dann auf.
+und isst das dann auf.
 
 ```sql
 mysql> select * from t;
@@ -77,11 +77,11 @@ mysql> select 0=0, 1=1, 0=1, NULL=0, NULL=1, NULL=NULL;
 1 row in set (0.00 sec)
 ```
 
-Q> Ah, es liegt also daran, daß NULL kein Wert ist, sondern einfach NICHTS.
+Q> Ah, es liegt also daran, dass NULL kein Wert ist, sondern einfach NICHTS.
 
 Kris> NICHTS ist das falsche Wort. Es ist NULL. Das hat viele verschiedene
 Bedeutungen in SQL, es ist nicht mal konsistent. Es ist auch nicht undef,
-wie in Perl. Es ist NULL. Und was dann passiert, das muß man wissen.
+wie in Perl. Es ist NULL. Und was dann passiert, das muss man wissen.
 
 ```sql
 mysql> create table tt ( t int null, unique (t));
@@ -114,7 +114,7 @@ mysql> select * from tt;
 4 rows in set (0.00 sec)
 ```
 
-Kris> Das liegt daran, daß der UNQIUE INDEX schaut, ob für irgendeinen
+Kris> Das liegt daran, dass der UNQIUE INDEX schaut, ob für irgendeinen
 vorhandenen wert = der neue wert wahr ist. Wenn ja, wird der Wert abgelehnt.
 Wenn du aber ein vorhandenes NULL mit dem neuen NULL vergleichst, dann ist
 das nie wahr, und auch nie falsch, sondern immer NULL.
