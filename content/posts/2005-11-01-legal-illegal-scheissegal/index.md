@@ -15,7 +15,7 @@ Sony BMG baut ein Rootkit, um damit das ihrer Meinung nach illegale Kopieren
 von Dateien auf den Rechnern ihrer Kunden zu verhindern. Die Software
 gefährdet die Stabilität der Kundensysteme, ist nicht Bestandteil der
 Lizenzvereinbarung und tut mehr, als sie für die Erreichung ihres Ziels tun
-müßte. Die
+müsste. Die
 [Meldung bei Heise](http://www.heise.de/newsticker/meldung/65602) zieht man das folgende Fazit: 
 
 > In den Lizenzvereinbarungen (EULA) der CD &#8211; der man zustimmen muss,
