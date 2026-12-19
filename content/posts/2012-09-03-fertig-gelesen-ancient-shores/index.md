@@ -19,7 +19,7 @@ Jack McDevitt, USD 7.99
 
 Irgendwo in North Dakota, mitten in der Prärie, gräbt ein Farmer ein Schiff
 aus, das aus einem Material ist, das unmöglich auf der Erde hergestellt
-worden sein kann.  Es stellt sich heraus, daß vor 10.000 Jahren, kurz nach
+worden sein kann.  Es stellt sich heraus, dass vor 10.000 Jahren, kurz nach
 der Eiszeit, die Prärie der Boden eines großen Süßwasser-Sees war, und bei
 der Suche nach einem logischen Hafen findet man ein Roundhouse mit einem
 Stargate - auf altem Indianerland.
