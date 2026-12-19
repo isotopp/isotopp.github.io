@@ -18,7 +18,7 @@ Das Schuljahr ist also noch lange nicht zu Ende, aber alle Arbeit ist getan.
 
 *Das Snackphone One, Zubehör und Nachfolgemodelle im Webshop.*
 
-Letzten Freitag kam der Schnuppel aus der Schule und berichtete davon, daß er mit einigen Freunden und Banknachbarn "Mobiltelefone" gebaut habe.
+Letzten Freitag kam der Schnuppel aus der Schule und berichtete davon, dass er mit einigen Freunden und Banknachbarn "Mobiltelefone" gebaut habe.
 Also, auf Papier gezeichnet und als Bastelset ausgeschnittene Mobiltelefonmodelle.
 Man habe jeweils unterschiedliche "Firmen gegründet" und den Schulkameraden jeweils sein Modell vermarktet.
 
@@ -44,7 +44,7 @@ Und außerdem ist der Spaß ja im Basteln.
 
 *Der Snackphone Webshop.*
 
-Man kam also auf die Idee, daß man einen Webshop brauche für Mobiltelefone.
+Man kam also auf die Idee, dass man einen Webshop brauche für Mobiltelefone.
 Von dem man PDFs mit Bastelbögen runterladen könne.
 Und Bauanleitungen als Video.
 Und eine limitierte Anzahl vorgebastelter Geräte.
@@ -88,7 +88,7 @@ Alles in allem haben wir zu Dritt gut drei Tage in das Projekt versenkt.
 Wir haben als Team tatsächlich alle notwendigen Fertigkeiten um so ein Projekt grundlos aus dem Boden zu stampfen.
 
 Dem Kind macht das themenübergreifende Arbeiten einen großen Spaß.
-Er hat bemerkt, daß er in einigen Bereichen (Mitsingen in Aufführungen an der Oper, Videoschnitt, Frontend-Design) erwachsenenwertige Fertigkeiten ausbildet.
+Er hat bemerkt, dass er in einigen Bereichen (Mitsingen in Aufführungen an der Oper, Videoschnitt, Frontend-Design) erwachsenenwertige Fertigkeiten ausbildet.
 Das macht ihn sehr stolz.
 
 Wieder ist ein zufällig aufgekommenes Thema zu einem Haken geworden, mit dem man tausend Dinge, Interessen und Challenges anbieten kann.
