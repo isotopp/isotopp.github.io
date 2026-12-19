@@ -35,4 +35,4 @@ Damit ist sie fast 30 mal kleiner als die
 gescheiterte EU-Verfassung.
 
 Es gibt viele gute Gründe, das Ding **jetzt** durchzulesen und zu versuchen, es zu verstehen. 
-Ihr werdet alle in dem Umfeld arbeiten, daß hier definiert wird.
+Ihr werdet alle in dem Umfeld arbeiten, dass hier definiert wird.
