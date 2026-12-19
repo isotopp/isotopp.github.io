@@ -20,9 +20,9 @@ Hardcover, 1008 Seiten. 1400 Gramm. Kindle auf dem Android ist eine feine Sache.
 [Der Name des Windes]({{< relref "2010-08-08-fertig-gelesen-der-name-des-windes.md" >}}).
 
 Kvothe, unser Held aus dem ersten Band, macht sich an der Universität
-ernsthaft Feinde und muß sich eine Weile zurückziehen, um Gras über die
+ernsthaft Feinde und muss sich eine Weile zurückziehen, um Gras über die
 Sache wachsen zu lassen. Er macht sich auf den Weg in das ferne Land Vint,
-wo er einem Gönner, dem Maer von Severen, helfen muß eine Braut zu werben
+wo er einem Gönner, dem Maer von Severen, helfen muss eine Braut zu werben
 und Banditen in den fernen Wäldern des Nordens zu besiegen. Das gelingt ihm
 auch, aber auf dem Weg zurück wird er von einer Fae verführt, entkommt und
 gelangt mit einem Umweg über das mysteriöse Land Adem zurück nach Severen
