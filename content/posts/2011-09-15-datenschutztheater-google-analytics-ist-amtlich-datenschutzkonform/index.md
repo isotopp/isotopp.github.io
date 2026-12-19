@@ -28,10 +28,10 @@ Google Analytics ist ein Trackingdienst, der in etwa genau dasselbe macht
 wie ein 
 [IVW Zählpixel]({* link _posts/2011-08-10-ivw-jetzt-datenschutzkonform-updated.md %}),
 die auch von hamburg.de eingesetzt werden - hamburg.de hatte die Web-Präsenz
-von Caspar gehosted (Wir erinnern uns: Caspar mußte seine Web-Präsenz erst
+von Caspar gehosted (Wir erinnern uns: Caspar musste seine Web-Präsenz erst
 einmal offline nehmen, als das herauskam).
 
-Caspars Kritik an Google Analytics zog sich unter anderem daran hoch, daß
+Caspars Kritik an Google Analytics zog sich unter anderem daran hoch, dass
 die Verarbeitung der Daten durch Google außerhalb von Deutschland oder
 Europa erfolgte. Wie schon in dem Artikel über die 
 [IVW Zählpixel]({{< relref "2011-08-10-ivw-jetzt-datenschutzkonform-updated.md" >}})
@@ -48,11 +48,11 @@ Caspars Erfolge:
 
 1. Das Google-Analytics Opt-Out, das vorher schon für alle wichtigen Browser
    verfügbar war, ist nun auch für Randgruppenbrowser zu haben.
-1. Das letzte Byte der IP-Adresse kann (und muß für Anbieter mit
+1. Das letzte Byte der IP-Adresse kann (und muss für Anbieter mit
    Geschäftssitz in Hamburg!) maskiert werden. Naturgemäß wird die IP-Adresse
    vollständig zu Google übertragen (Datenpakete müssen schließlich irgendwo
    ankommen), aber Google hat auf Drängen von Caspar zugesagt, diese
-   Adreßverkürzung auf Servern durchzuführen, die sich physikalisch in Europa
+   Adressverkürzung auf Servern durchzuführen, die sich physikalisch in Europa
    befinden
    ([witzlos!?!](http://www.wiwo.de/politik-weltwirtschaft/google-server-in-europa-vor-us-regierung-nicht-sicher-476338/)).
 1. Damit dem deutschen Recht genüge getan wird, müssen alle Anwender von
@@ -68,17 +68,17 @@ Was ändert sich praktisch nach 2 Jahren härtester Verhandlungen?
 
 - Ein Haufen Papier wird in die ABC-Straße in Hamburg geschickt werden.
 - Anwender von GA müssen ihre bisherigen Google Analytics Statistiken
-  löschen lassen, weil sie ja böse und illegal sind (nicht, daß man da
+  löschen lassen, weil sie ja böse und illegal sind (nicht, dass man da
   personenbezogene Daten raus extrahieren könnte, das ist alles ja
   aggregiert - aber die sind ja ohne Vertrag und unter Verwendung
   naturbelassener verstrahlter Voll-IPs generiert worden). 
-- Eine Zeile JS wird in den GA-Aufruf eingefügt, um die IP-Adreßmaskierung
+- Eine Zeile JS wird in den GA-Aufruf eingefügt, um die IP-Adressmaskierung
   anzufordern.
 
 Damit sendet das böse Google Analytics endlich nicht mehr meine IP-Adresse
 direkt zu amerikanischen Servern, sondern Bedarfsträger müssen auf die
 europäischen Google-Server zugreifen, um an die Daten zu kommen. Und Google
-muß auf andere, wirksamere und stabilere Identifikationsmerkmale als
+muss auf andere, wirksamere und stabilere Identifikationsmerkmale als
 IP-Adressen zurückgreifen, um Browser zu identifizieren (Google
 Login-Cookie,
 [UTMA](http://helpful.knobs-dials.com/index.php/Utma,_utmb,_utmz_cookies)
@@ -86,7 +86,7 @@ oder User-Agent).
 
 Zur Perspektive: Unterdessen ist es 
 [weiterhin vollkommen Datenschutz-konform](http://de.wikipedia.org/wiki/SWIFT-Abkommen), 
-daß die amerikanische Regierung meine innerdeutschen Überweisungen von in
+dass die amerikanische Regierung meine innerdeutschen Überweisungen von in
 Europa betriebenen Bankrechnern abschnorchelt.
 
 Danke, Johannes Caspar, für diesen wesentlichen Beitrag zur Rettung der
