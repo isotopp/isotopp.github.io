@@ -10,7 +10,7 @@ aliases:
   - /2011/05/20/namensregeln-f-r-schemadesign.html
 ---
 Ein Freund fragte mich nach Konventionen für die Benennung von Tabellen bei
-der Entwicklung von Schemata für MySQL Datenbanken. Es begann damit, daß er
+der Entwicklung von Schemata für MySQL Datenbanken. Es begann damit, dass er
 mich fragte, wie man denn wohl eine Relation benennen soll, also eine
 Hilfstabelle, die zwei Tabellen in einer n:m-Beziehung miteinander
 verbindet.
