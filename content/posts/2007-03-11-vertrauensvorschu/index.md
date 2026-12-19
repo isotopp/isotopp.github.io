@@ -7,11 +7,11 @@ tags:
   - terror
   - überwachung
   - lang_de
-title: Vertrauensvorschuß
+title: Vertrauensvorschuss
 aliases:
   - /2007/03/11/vertrauensvorschu.html
 ---
-Soll ich meiner Regierung, meinem Staat vertrauen, daß er seine
+Soll ich meiner Regierung, meinem Staat vertrauen, dass er seine
 investigativen Möglichkeiten lediglich zu meinem Schutz und nicht zu meiner
 Ausforschung einsetzt? Die Süddeutsche schreibt in 
 "[Der Staat zieht seine Bürger aus](http://www.sueddeutsche.de/deutschland/artikel/401/102299/)": 
@@ -42,8 +42,8 @@ wir auf dem Heise Newsticker:
 > bestätige "die schlimmsten Befürchtungen" über den von der Bush-Regierung
 > forcierten Patriot Act.
 
-Es gibt überhaupt keinen Grund anzunehmen, daß sich solche Dinge auf die USA
-beschränken. Vertrauensvorschuß verspielt. Die Verteidgung gegen illegale
+Es gibt überhaupt keinen Grund anzunehmen, dass sich solche Dinge auf die USA
+beschränken. Vertrauensvorschuss verspielt. Die Verteidgung gegen illegale
 Schnüffelmaßnahmen des eigenen Staates ist inzwischen ein realistisches und
 aktuelles Szenario beim Design von IT-Sicherheitseinrichtungen geworden.
 
