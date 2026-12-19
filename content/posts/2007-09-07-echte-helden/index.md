@@ -38,13 +38,13 @@ So ein Typ, der gar kein Modem braucht, sondern den Carrier auch selber Pfeifen 
 Das Telefonnetz war damals, für die Jüngeren unter Euch, übrigens noch Analog.
 
 Cornelius hat den Unix-Kram hier in Kiel mit aufgebracht.
-Ich war damals ja noch so ein Amiga-Kiddie und dachte, ich bin cool, weil ich Freunde hatte, die sich selber mit einem Frequenzzähler auf dem Adreßbus eine echte Megahertz-Anzeige gebaut hatten statt so ein Fake-Teil, das immer dieselbe Zahl anzeigte. 
+Ich war damals ja noch so ein Amiga-Kiddie und dachte, ich bin cool, weil ich Freunde hatte, die sich selber mit einem Frequenzzähler auf dem Adressbus eine echte Megahertz-Anzeige gebaut hatten statt so ein Fake-Teil, das immer dieselbe Zahl anzeigte. 
 Damals war so was noch einstellig, also so eine Megahertz-Anzeige, da ging so was mit dem Taschengeld.
 
 ![](source.jpg)
 
 Cornelius ist so die Sorte Typ, für die die Dateiendung ".c" für Configuration stand und "cc" für "Configuration Converter".
-Ich glaube, Cornelius hat sich damals ein wenig darüber geärgert, daß sein Nachname mit "K" anfing und nicht mit "C", denn so hatte er nicht die Initialen "cc" wie sein Compiler.
+Ich glaube, Cornelius hat sich damals ein wenig darüber geärgert, dass sein Nachname mit "K" anfing und nicht mit "C", denn so hatte er nicht die Initialen "cc" wie sein Compiler.
 
 Cornelius hat damals jedenfalls die ersten Unix-Kisten eingeschleppt.
 Natürlich gab es so etwas damals nicht fertig, sonst hätte ihn das wohl auch nicht interessiert.
@@ -58,7 +58,7 @@ Die haben sonst so Flipperautomaten gebaut.
 Flipperautomaten sind, für die Jüngeren unter Euch, so analoge Videospiele mit echten Kugeln drin.
 
 Cornelius lebt inzwischen übrigens in Texas. 
-Wenn ich so drüber nachdenke paßt das schon, so irgendwie.
+Wenn ich so drüber nachdenke passt das schon, so irgendwie.
 
 Ich hab dann später mit SCO Xenix weiter gemacht und so eine Mailbox geerbt.
 SCO, für die Jüngeren unter euch, waren damals noch die Guten. Damals gab es weniger Juristen und von Patentanwälten hatte noch nie jemand was gehört.
@@ -71,14 +71,14 @@ Der hat die Grafikkarte in seinem Mega ST noch selbst gebaut, und auch den Treib
 Und die Mailbox-Software für seine Mailbox auch.
 
 Jens braut inzwischen übrigens sein eigenes Bier. 
-Das paßt auch so, irgendwie.
+Das passt auch so, irgendwie.
 
-Xenix hatte so das Problem, daß da kein richtiges TCP/IP bei war.
+Xenix hatte so das Problem, dass da kein richtiges TCP/IP bei war.
 Das war kein Problem, solange man mit Modems und UUCP gearbeitet hat - wir hatten damals noch kein Online und auch kein X, sondern nur eine Kommandozeile.
 Will man X, braucht man Netz, so für localhost.
-Also mußte ein System V her, ein Interaktive Unix, von Kodak.
+Also musste ein System V her, ein Interaktive Unix, von Kodak.
 
-Jedenfalls, wenn man in so einem Interactive das TCP/IP in Betrieb nimmt, etwa weil man X machen will, und das localhost braucht, dann stellt man fest, daß so ein System V Kernel Memory Leaks hat und daß dann binnen einer Viertelstunde schon mal 500K Speicher voll laufen.
+Jedenfalls, wenn man in so einem Interactive das TCP/IP in Betrieb nimmt, etwa weil man X machen will, und das localhost braucht, dann stellt man fest, dass so ein System V Kernel Memory Leaks hat und dass dann binnen einer Viertelstunde schon mal 500K Speicher voll laufen.
 Ein Kilobyte, für die Jüngeren unter Euch, ist übrigens ein Millionstel Gigabyte.
 
 So stand ich also damals, ich weiß es noch wie heute, vor dem Problem, ein
@@ -103,11 +103,11 @@ Mit dem Linux auf dem Tape bin ich dann nach Hause geradelt, wieder durch den Sc
 Und hab mir den Kram compiliert und installiert.
 Danach hab ich dann erst mal die Permissions und Owner von dem Zeug richtig gesetzt, denn wir hatten damals noch keine Distributionen.
 
-Und so kam es, daß ich am 31. Dezember 1992 mit einem SLS und einem Kernel 0.96.6 in das neue Jahr startete.
+Und so kam es, dass ich am 31. Dezember 1992 mit einem SLS und einem Kernel 0.96.6 in das neue Jahr startete.
 Das war schon ziemlich cool.
 SLS war übrigens von Donald Becker.
 Der schreibt inzwischen übrigens Netzwerktreiber.
-Das paßt auch, irgendwie.
+Das passt auch, irgendwie.
 
 ![](twm.png)
 
@@ -158,7 +158,7 @@ Der entscheidende Punkt hier ist: Er hat es getan.
 Linus hat mit seinem Tun die Welt verändert.
 Also nicht bloß ein bisschen, sondern so richtig fundamental.
 Leute schreiben da Bücher drüber.
-Bill Gates paßt seine Geschäftsstrategie an.
+Bill Gates passt seine Geschäftsstrategie an.
 Linus hat Macht.
 Er ist hingegangen und hat gesagt: Das ist jetzt so, und dann war es so.
 Ein Informatikstudent aus Finnland, hier gleich um die Ecke.
@@ -181,22 +181,22 @@ Da war Richard natürlich sauer und hat sich überlegt, wie er die Welt verände
 ![](20040415-gnu-head-sm.jpg)
 
 Damit das ganze juristisch wasserdicht wird ist das Ganze ein ziemlich langer Text geworden, aber im wesentlichen steht da drin: Du kannst Zeugs, das ich ins Netz gekippt habe, nehmen und dran rumbasteln und damit spielen.
-Aber wenn Du Dein verändertes Spielzeug nicht zum selber spielen verwendest, sondern Dritte damit spielen läßt, dann mußt Du denen (und damit effektiv uns allen) die Veränderungen geben, damit wir genau wie Du spielen können.
+Aber wenn Du Dein verändertes Spielzeug nicht zum selber spielen verwendest, sondern Dritte damit spielen lässt, dann musst Du denen (und damit effektiv uns allen) die Veränderungen geben, damit wir genau wie Du spielen können.
 
-Also, mit anderen Worten, wenn wir Zeugs ins Netz kippen, damit Du spielen kannst, dann mußt Du, wenn Du das verbastelst Dein verbasteltes Zeug ebenfalls ins Netz kippen, damit wir genau wie Du weiter spielen können.
+Also, mit anderen Worten, wenn wir Zeugs ins Netz kippen, damit Du spielen kannst, dann musst Du, wenn Du das verbastelst Dein verbasteltes Zeug ebenfalls ins Netz kippen, damit wir genau wie Du weiter spielen können.
 
 Simpel genug. 
 
 ![](sourceforge.png)
 
-So simpel, daß ein Haufen Leute die Idee kopiert haben. 
+So simpel, dass ein Haufen Leute die Idee kopiert haben. 
 Weil Richard hat das nicht nur auf seine Editing Macros angewendet,  sondern er hat die Metaidee, also den Regelsatz, als solchen formuliert, da raus abstrahiert und auch ins Netz gekippt.
 Und ein Haufen Leute haben nicht nur seine Editing Macros genommen und damit gespielt, sondern haben ihr Spielzeug nach seinen Regeln ins Netz gekippt damit andere auch damit spielen können.
 
 Okay, Stallman war also nicht alleine.
 Auf Sourceforge stehen tausende von Softwarepakete, aber letztendlich ist seine Idee, die GPL, als Lizenz bei der überwiegenden Mehrzahl aller Projekte gewählt.
 Es gibt einen Haufen Lizenzen, die zur Auswahl stehen, aber es ist die Lizenz von Stallman, die letztendlich die bestimmende Macht bei allen diesen Paketen ist.
-Es ist etwas an der GPL, das sie uns anderen Nichthelden attraktiver, fairer oder sonstwie besser erscheinen läßt.
+Es ist etwas an der GPL, das sie uns anderen Nichthelden attraktiver, fairer oder sonstwie besser erscheinen lässt.
 
 Das kommt, weil die GPL eine Formulierung einer anderen, viel, viel älteren Idee ist.
 Diese Idee hatte ein anderer Held, Immanuel Kant.
@@ -205,15 +205,15 @@ Diese Idee hatte ein anderer Held, Immanuel Kant.
 
 Kant war ein Student der Philosophie, weil damals gab es noch keine Informatik, hat die GPL viel kürzer aufgeschrieben als Stallman, weil damals gab es auch weniger Juristen.
 Er sagte, etwas geschraubt, weil er Philosoph war:
-"Handle stets so, daß die Maxime Deines Handelns als Grundlage allgemeinen Handelns genommen werden kann." 
+"Handle stets so, dass die Maxime Deines Handelns als Grundlage allgemeinen Handelns genommen werden kann." 
 und nannte das den kategorischen Imperativ.
 
 Kant meint, das sei eine coole Idee, weil es die Welt und das Universum als solches automatisch in einen besseren Ort verwandelt.
 
 Manche Leute heute formulieren Kant etwas weniger geschraubt als "Was Du nicht willst, das man Dir tu, das füg auch keinem anderen zu."
-Das geht leicht von der Zunge und macht klar, wieso Kant der Meinung war, daß es die Welt und das Universum als solches in einen besseren Ort verwandelt, erklärt aber irgendwie gar nicht was das mit der GPL zu tun hat.
+Das geht leicht von der Zunge und macht klar, wieso Kant der Meinung war, dass es die Welt und das Universum als solches in einen besseren Ort verwandelt, erklärt aber irgendwie gar nicht was das mit der GPL zu tun hat.
 
-Wenn man da drüber nachdenkt, dann stellt man aber fest, daß man das noch anders formulieren kann: "Baue die Spielregeln einer Gemeinschaft stets so, also ob Du Dich an jeder Position in dieser Gemeinschaft, und sei es die niedrigste und schlechteste, befinden mögest." 
+Wenn man da drüber nachdenkt, dann stellt man aber fest, dass man das noch anders formulieren kann: "Baue die Spielregeln einer Gemeinschaft stets so, also ob Du Dich an jeder Position in dieser Gemeinschaft, und sei es die niedrigste und schlechteste, befinden mögest." 
 In anderen Worten:
 Man stelle sich einmal vor, man sei, hmm, die kranke dunkelhäutige Frau eines fundamental-religiösen Hartz IV-Empfängers mit Migrationshintergrund mit einem behinderten Kind in einem Plattenbau in Sachsen - Deutschland funktioniert als Gemeinschaft, sagt Immanuel, wenn man sich selbst in dieser Situation vorstellen kann und das nicht schlimm wäre.
 
@@ -249,7 +249,7 @@ Erst mal sind wir.
 Das ist unbestritten.
 Jedenfalls bin ich, das ist leicht zu testen - ich denke, also bin ich.
 Ob Ihr seid, ist nicht so leicht zu testen, aber im Grunde irrelevant.
-Weil: wenn ich nicht widerlegen kann, daß Ihr seid, Ihr mich aber beeinflussen könnt und ich ich Euch, dann muß ich Euch erst mal als real annehmen - es macht ja keinen Unterschied für mein Handeln.
+Weil: wenn ich nicht widerlegen kann, dass Ihr seid, Ihr mich aber beeinflussen könnt und ich ich Euch, dann muss ich Euch erst mal als real annehmen - es macht ja keinen Unterschied für mein Handeln.
 
 Das ist cool, weil ich jetzt schon mal Folgerungen ziehen kann.
 
@@ -262,7 +262,7 @@ Ich bin nicht alleine, sondern es gibt mehr wie mich, und die wollen auch weiter
 
 Und das ändert die Regeln fundamental.
 
-Eine ganze Menge Leute, Helden der Mathematik in diesem Fall, haben auf dem Problem "Die Anderen" rum gerechnet und festgestellt, daß das wegen der Existenz der Anderen die Welt und das Universum als solches kein Nullsummenspiel ist.
+Eine ganze Menge Leute, Helden der Mathematik in diesem Fall, haben auf dem Problem "Die Anderen" rum gerechnet und festgestellt, dass das wegen der Existenz der Anderen die Welt und das Universum als solches kein Nullsummenspiel ist.
 
 ![](haeftling.jpg)
 
@@ -275,7 +275,7 @@ Die Welt ist, sagen uns die Mathematiker, nicht ein Spiel, sondern eine Folge vo
 Zustände kriegt man, sobald man sich erinnern kann, also den Ausgang vorheriger Spiele zur Grundlage seines fortgesetzten Handelns macht.
 Oder wie der große Held Henry Spencer so treffend gesagt hat, "Those who do not remember Unix are forced to reinvent it, poorly."
 
-Darum ist für die Politiker Fernsehen so wichtig, weil das verhindern soll, daß wir Zustände kriegen.
+Darum ist für die Politiker Fernsehen so wichtig, weil das verhindern soll, dass wir Zustände kriegen.
 
 Die Frage war, ob wir Helden sind.
 
@@ -283,8 +283,8 @@ Und die Antwort ist: wir sind, und wir sind nicht alleine, und weil das so ist, 
 Indem wir etwas verschenken machen wir langfristig Gewinn.
 
 Die Helden der Philosophie und der Mathematik sagen uns, und das haben sie
-oft nachgerechnet, daß das eine Eigenschaft der Welt und des Universum als
-solches ist. Die Welt um uns herum ist so aufgebaut, daß es gut und
+oft nachgerechnet, dass das eine Eigenschaft der Welt und des Universum als
+solches ist. Die Welt um uns herum ist so aufgebaut, dass es gut und
 persönlich gewinnbringend für uns ist, kurzfristig etwas zu opfern, um die
 Welt und das Universum als solches in einen besseren Ort für uns alle zu
 verwandeln.
