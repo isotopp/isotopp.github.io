@@ -17,7 +17,7 @@ Die 80 % sind eine Art magische Grenze, weil die Ladegeschwindigkeit des Autos 
 vom Füllstand der Batterie abhängig ist, und ab 80 % stark absinkt. 
 Die letzten 20 % dauern also lange.
 
-Dazu kommt, daß das Auto auch beim elektrischen Bremsen – beim Rekuperieren – lädt und wenn der Akku-Füllstand über 80 % ist,
+Dazu kommt, dass das Auto auch beim elektrischen Bremsen – beim Rekuperieren – lädt und wenn der Akku-Füllstand über 80 % ist,
 ist das Rekuperationsvermögen durch die geringere Ladegeschwindigkeit der Batterie eingeschränkt.
 Ist das Auto also in städtischen Umgebungen unterwegs, wird man beim dauernden Bremsen im Stadtgebiet oberhalb von 80 %
 Energie durch mechanischen Bremsen verschwenden, anstatt sie durch elektrisches Bremsen zurückzugewinnen.
@@ -53,20 +53,20 @@ Daheim fährt das Auto also gratis.
 ![2023/09/energiekosten-02.png](energiekosten-02.png)
 
 *Unsere Solaranlage in O/W-Lage produziert ihr Maximum am späten Nachmittag, um circa 17:00 Uhr. Auch dann werden 5 kW nicht überschritten.
-Das Laden des Autos zieht jedoch 11 kW, sodaß ein reines Überschußladen ohne spezielle Steuerung nicht möglich ist.
+Das Laden des Autos zieht jedoch 11 kW, sodass ein reines Überschussladen ohne spezielle Steuerung nicht möglich ist.
 Selbst dann sind 42 kWh Ertrag am Tag nur an guten Tagen im Hochsommer machbar.*
 
 Um den Anteil des selbst erzeugten Stromes zu maximieren, wäre es sinnvoll, das Auto oft zu laden,
-und auch die Ladeleistung des Anschlusses auf die Menge des selbst produzierten Stromes zu begrenzen ("Überschußladen").
+und auch die Ladeleistung des Anschlusses auf die Menge des selbst produzierten Stromes zu begrenzen ("Überschussladen").
 
 Viele Ladepunkte können das nicht von Hause aus, und selbst bei denen, die es können, setzt die Elektronik enge Grenzen:
 Der Regelbereich für den Ladestrom geht vom Maximum von 16 Ampere bis auf minimal 6 Ampere herab.
 Bei drei Phasen ist die minimale Ladeleistung also `6 Ampere * 230 V * 3 Phasen = 4140 Watt`,
 kann man Auto und Ladesäule auf eine Phase einschränken, kann man immerhin auf 1380 Watt herunter.
 
-Im Bild ist erkennbar, daß der Energieverbrauch am Meßtag für den Gesamthaushalt 50.8 kWh war,
+Im Bild ist erkennbar, dass der Energieverbrauch am Messtag für den Gesamthaushalt 50.8 kWh war,
 dem 17.2 kWh Produktion gegenüber stehen. Davon wurden 6.9 kWh eingespeist, und 40.5 kWh bezogen.
-Insgesamt hatten wir an diesem Tag einen Unterschuß von 33.65 kWh.
+Insgesamt hatten wir an diesem Tag einen Unterschuss von 33.65 kWh.
 
 Ohne den heimischen Ladepunkt hätten wir an einen öffentlichen Ladepfahl gegen müssen.
 Der nächstgelegene Ladepunkt ist eine Querstraße weiter und auch nicht teurer:
