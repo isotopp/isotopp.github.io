@@ -43,7 +43,7 @@ Was also ist die Bilanz bisher?
 
 Die ganze Aktion hat zu einer beispiellosen Politisierung von Menschen mit Lebensmittelpunkt im IT-Bereich geführt:
 
-Die ganze Affäre sollte auch dem letzten Geek und Websurfer klargemacht haben, daß es nicht mit Demonstrationen und dem Unterzeichnen von Petitionen getan ist. 
+Die ganze Affäre sollte auch dem letzten Geek und Websurfer klargemacht haben, dass es nicht mit Demonstrationen und dem Unterzeichnen von Petitionen getan ist. 
 Diese werden bestenfalls zur Kenntnis genommen, dann aber effektiv ignoriert und es wird weitergemacht wie bisher.
 Das Bild, das Politiker vom 'gemeinen Menschen auf der Straße', von 'Otto Normalverbraucher' haben, beinhaltet kein Counterstrike, keine DSL-Modems und auch keine nennenswerten IT-Kenntnisse. 
 Diese Fehlannahme zieht sich mehr oder minder stark durch alle existierenden politischen Parteien, mit Ausnahme der Piratenpartei und Teilen der Grünen.
