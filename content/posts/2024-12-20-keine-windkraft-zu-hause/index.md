@@ -36,17 +36,17 @@ Das wird nie in Wohngebieten sein.
 Es gibt immer mal Ideen für "Windräder, die mit Wind aus wechselnden Richtungen" klar kommen,
 aber die Instabilität bodennaher Winde ist nur der kleinere Teil des Problems.
 Die Energie, die man ab-ernten will, ist in bodennahen und verwirbelten Schichten nicht vorhanden.
-Man muß nach oben in die stabilen laminaren Schichten, um die Energie da heraus zu holen.
+Man muss nach oben in die stabilen laminaren Schichten, um die Energie da heraus zu holen.
 
 Die Folge ist:
 Zwar ist die Summe von Wind- und Sonnenenergie-Ertrag im Jahr in unseren Breiten im Mittel ungefähr konstant, 
 aber Du kannst Windstrom nicht autonom daheim erzeugen.
 
-Das heisst, Du wirst vier Monate im Jahr Strom aus dem Netz beziehen.
+Das heißt, Du wirst vier Monate im Jahr Strom aus dem Netz beziehen.
 
 Das heißt auch, dass wir Wind und Sonnenenergie balanciert ausbauen müssen. 
 Ein einziger Ausbau wird nicht funktionieren.
 
 Und weil der Ertrag nur ein Teil der Nennleistung ist, werden wir außerdem überbauen müssen, ggf. um den Faktor 2-3.
-Das heisst, dass wir an ertragreichen Tagen einen Stromüberschuss haben werden – 
+Das heißt, dass wir an ertragreichen Tagen einen Stromüberschuss haben werden – 
 und entweder abregeln oder Wasser elektrolysieren werden, auch wenn das ineffizient ist.
