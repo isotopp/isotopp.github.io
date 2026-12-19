@@ -28,7 +28,7 @@ Aber wenn man über Zugriffsrechte reden möchte, sind sie eher schädlich als h
 Natürlich öffnet ein User niemals eine Datei oder greift auf ein Verzeichnis zu.
 Prozesse tätigen Systemaufrufe und der Kernel öffnet Dateien oder liest Verzeichnisse im Auftrag und mit den Rechten dieses Prozesses.
 Solche Unterscheidungen sind auf den ersten Blick Haarspaltereien.
-Aber wenn man sich den Spaß macht und die Sache einmal zu Ende verfolgt, wird man feststellen, daß sich auf diese Weise einige Dinge besser verstehen und leichter erklären lassen. 
+Aber wenn man sich den Spaß macht und die Sache einmal zu Ende verfolgt, wird man feststellen, dass sich auf diese Weise einige Dinge besser verstehen und leichter erklären lassen. 
 Der Autor will sich also in  diesem Artikel einer besonders genauen Sprache befleißigen.
 
 ## Woher kommen Zugriffsrechte?
@@ -41,7 +41,7 @@ Drei Bits mit den Bezeichnungen `sst` und dann jeweils drei Dreiergruppen `rwx`.
 `sst` sind gewissermaßen Allzweckbits, die je nach Typ der Datei und Systemaufruf unterschiedliche Bedeutung haben können.
 Die Auswertung der übrigen neun Bits erfolgt dagegen relativ zentral in einer Funktion `permission()`, auf die wir weiter unten eingehen werden.
 
-Was dem UNIX-Neuling noch auffallen wird, ist die Tatsache, daß sich in der I-Node der Datei nicht der Username und der Gruppenname findet, sondern nur jeweils eine ID.
+Was dem UNIX-Neuling noch auffallen wird, ist die Tatsache, dass sich in der I-Node der Datei nicht der Username und der Gruppenname findet, sondern nur jeweils eine ID.
 Diese ID-Nummern werden vom ls-Kommando in Namen umgewandelt, falls man es ihm nicht verbietet.
 Man kann das ls-Kommando zwingen, die Angaben numerisch zu machen, indem man die Option `-n` verwendet oder indem man dem Benutzer, der ls aufruft, den Lesezugriff auf /etc/passwd und /etc/group verweigert ([Experiment 1](#experiment-1)).
 
@@ -67,15 +67,15 @@ root@white:~# ls -l /tmp
 drwxr-xr-x   2 root     root         1024 Nov 17 07:31 root
 ```
 
-Indem man kris die Leserechte auf die Dateien `/etc/passwd` und `/etc/group` entzieht, kann man demonstrieren, daß in einer I-Node nur numerische Information über Eigentümer und Gruppe einer Datei gespeichert wird.
-ls kann diese Zahlen durch Zugriff auf die Paßwortdatenbank in Namen übersetzen.
+Indem man kris die Leserechte auf die Dateien `/etc/passwd` und `/etc/group` entzieht, kann man demonstrieren, dass in einer I-Node nur numerische Information über Eigentümer und Gruppe einer Datei gespeichert wird.
+ls kann diese Zahlen durch Zugriff auf die Passwortdatenbank in Namen übersetzen.
 Dazu existiert eine Familie von Bibliotheksfunktionen, die in `getpwent(3)`, `getpwuid(3)`, `getgrent(3)` und `getgrgid(3)` dokumentiert ist.
 
 <hr />
 
 Zugriffe auf Dateien erfolgen durch den Kernel im Auftrag eines Prozesses.
 Der Kernel entscheidet anhand der Rechtebits in der Inode der Datei einer Datei, ob er den Zugriff auf die Datei ausführen wird oder nicht.
-Entscheidend für die Interpretation dieser Rechtebits ist noch, mit welcher UID und GID der Prozeß abläuft, der auf die Datei zugreifen möchte.
+Entscheidend für die Interpretation dieser Rechtebits ist noch, mit welcher UID und GID der Prozess abläuft, der auf die Datei zugreifen möchte.
 Wie man in `/usr/include/linux/sched.h` nachlesen kann, hat ein `struct task_struct` in Linux die Felder
 
 ```console
@@ -88,7 +88,7 @@ Wie man in `/usr/include/linux/sched.h` nachlesen kann, hat ein `struct task_str
 
 Linux unterscheidet sich hier von einem normalen UNIX:
 Für Zugriffe auf Dateien sind die Felder `fsuid`, `fsgid` und `groups[]` relevant, während ein normales UNIX `euid` und `egid` verwendet.
-Natürlich unterscheidet sich Linux nicht so sehr von einem normalen UNIX, daß es inkompatibel wäre:
+Natürlich unterscheidet sich Linux nicht so sehr von einem normalen UNIX, dass es inkompatibel wäre:
 Normalerweise ist die `fsuid/fsgid` mit der `euid/egid` des Prozesses identisch.
 Die Zugriffe auf Dateien erfolgen also mit der sogenannten effektiven User-ID und Group-ID eines Prozesses.
 
@@ -125,7 +125,7 @@ Werden Programme mit gesetztem *Set User ID*-Bit ausgeführt, kann sich die effe
 <hr />
 
 Wir halten fest:
-Dateien haben genau einen Eigentümer und gehören zu genau einer Gruppe, während ein Prozeß einen Eigentümer hat, aber zu bis zu 32 Gruppen gehören kann.
+Dateien haben genau einen Eigentümer und gehören zu genau einer Gruppe, während ein Prozess einen Eigentümer hat, aber zu bis zu 32 Gruppen gehören kann.
 Zugriffsrechte werden an Dateien in 12 Bit vermerkt.
 Die Interpretation dieser 12 Bit hängt ab vom Typ der Datei und von der Identität des zugreifenden Prozesses.
 
@@ -134,7 +134,7 @@ Die Interpretation dieser 12 Bit hängt ab vom Typ der Datei und von der Identit
 Linux prüft Zugriffsrechte mit Hilfe der Funktion `permission()`.
 Sie ist in `/usr/src/linux/fs/namei.c` in den Zeilen 91 bis 114 definiert.
 Ein Parameter von `permission()` ist ein Zeiger auf die I-Node der Datei, auf die zugegriffen wird.
-Außerdem muß der Funktion noch gesagt werden, welche Art von Zugriff auf die Datei gewünscht wird.
+Außerdem muss der Funktion noch gesagt werden, welche Art von Zugriff auf die Datei gewünscht wird.
 `/usr/include/linux/fs.h` definiert dazu in den Zeilen 35 bis 37 die Werte MAY_EXEC, MAY_WRITE und MAY_READ, die zu einer mask zusammengebaut werden können.
 Der [Kasten](#experiment-3) zeigt den Quelltext von `permission()` und die Definitionen aus `fs.h`.
 
@@ -228,7 +228,7 @@ In diesem Verzeichnis wird mittels der Funktion `lookup()` die I-Node der ersten
 Diese I-Node wird jetzt als Startpunkt genommen, um die nächste Komponente des Pfadnames durch `lookup()` suchen zu lassen und so weiter bis zum Ende des Pfades.
 Am Ende des Pfades ist das Ergebnis dieser Operation genau die I-Node des Verzeichnisses, das durch den Pfadnamen bezeichnet wird.
 
-Der Code von `lookup()` ist nicht ganz so einfach wie diese Erklärung, weil er so unschöne Dinge wie Mountpoints, ".."-Komponenten im Pfadnamen und ungültige Pfadnamen berücksichtigen muß, aber er ist auch nicht sonderlich kompliziert.
+Der Code von `lookup()` ist nicht ganz so einfach wie diese Erklärung, weil er so unschöne Dinge wie Mountpoints, ".."-Komponenten im Pfadnamen und ungültige Pfadnamen berücksichtigen muss, aber er ist auch nicht sonderlich kompliziert.
 Für unsere Zwecke sind jedoch nur wenige Zeilen von `lookup()` wesentlich:
 
 ```console
@@ -241,7 +241,7 @@ Für unsere Zwecke sind jedoch nur wenige Zeilen von `lookup()` wesentlich:
    184          }
 ```
 
-Um in einem Verzeichnis einen Namen nachschlagen zu können, muß der aufrufende Prozeß das `x`-Recht an diesem Verzeichnis haben.
+Um in einem Verzeichnis einen Namen nachschlagen zu können, muss der aufrufende Prozess das `x`-Recht an diesem Verzeichnis haben.
 Hat er dieses `x`-Recht nicht, schlägt der Aufruf fehl - ganz gleich, welche Kernelfunktion aufgerufen wurde.
 Die Folgen können ziemlich fatal sein, wie [Experiment 4](#experiment-4) demonstriert.
 
@@ -277,14 +277,14 @@ Das Hauptverzeichnis `/` hat normalerweise die Rechte 755.
 Jeder Benutzer hat also `x`-Recht am Verzeichnis `/` und kann damit absolute Pfadnamen auflösen.
 Nimmt man dem Root-Verzeichnis die `x`-Rechte, kann kein normaler Benutzer mehr absolute Pfadnamen auflösen und jeder Aufruf eines Systemkommandos schlägt fehl.
 Insbesondere ist auch kein `su` mehr möglich, um die Operation rückgängig zu machen.
-Daher muß schon vor dem Beginn des Experimentes eine zweite, aktive Rootshell bereitstehen, um die Zugriffsrechte wieder zu reparieren.
+Daher muss schon vor dem Beginn des Experimentes eine zweite, aktive Rootshell bereitstehen, um die Zugriffsrechte wieder zu reparieren.
 
 <hr />
 
 Wir halten fest:
-Jede richtige Antwort auf die Frage "Welche Rechte braucht man, um mit einer Datei  eine bestimmte Operation (Öffnen, Löschen, Umbenennen und so weiter) durchführen zu können?" muß mit den Worten "Man braucht die `x`-Rechte an den Verzeichnissen entlang des Pfades und ..." beginnen.
+Jede richtige Antwort auf die Frage "Welche Rechte braucht man, um mit einer Datei  eine bestimmte Operation (Öffnen, Löschen, Umbenennen und so weiter) durchführen zu können?" muss mit den Worten "Man braucht die `x`-Rechte an den Verzeichnissen entlang des Pfades und ..." beginnen.
 Ohne diese `x`-Rechte kann der Pfadname von Linux nicht aufgelöst werden und was immer sich an seinem Ende befindet, ist nicht zugreifbar.
-Weil wirklich jede Antwort mit diesem Halbsatz beginnen muß, wird er oft weggelassen - vergessen darf man ihn trotzdem nicht!
+Weil wirklich jede Antwort mit diesem Halbsatz beginnen muss, wird er oft weggelassen - vergessen darf man ihn trotzdem nicht!
 Die einzelne Operation (`open(2)`, `unlink(2)`, `rename(2)` und so weiter) kann dann noch zusätzlich weitere Zugriffsrechte verlangen.
 
 ## Lese- und Schreibrechte an Dateien
@@ -296,7 +296,7 @@ Die Funktion `sys_open()`, die diese Kernelfunktion realisiert, ist nur sehr kur
 Sie tut kaum mehr, als `do_open()` in derselben Datei mit den richtigen Parametern aufzurufen.
 Der Code von `do_open()` beschäftigt sich hauptsächlich mit der Verwaltung der Dateitabelle des Kernels und ist für die Klärung unserer Frage nicht interessant.
 
-Die eigentliche Arbeit des Öffnens der Datei überläßt er der Funktion `open_namei()`, die wie bereits erklärt, den filename in eine I-Node umwandelt.
+Die eigentliche Arbeit des Öffnens der Datei überlässt er der Funktion `open_namei()`, die wie bereits erklärt, den filename in eine I-Node umwandelt.
 Der Aufruf findet sich in Zeile 442 in `open.c`:
 
 ```console
@@ -312,7 +312,7 @@ Der Code von `open_namei()` steht dann in `/usr/src/linux/fs/namei.c`, von dem w
 `open_namei()` ist eine lange Funktion, sie erstreckt sich von Zeile 333 bis Zeile 439.
 Die Umwandlung des `filename`-Parameters in die `inode` erfolgt in zwei Schritten.
 In einem ersten Schritt wird mithilfe von `dir_namei()` erst einmal die I-Node des Verzeichnisses lokalisiert, in dem sich die zu öffnende Datei befindet.
-Der zweite Schritt ist dann leicht unterschiedlich, je nachdem, ob die die öffnende Datei bereits existiert oder ob sie wegen eines gesetzten O_CREAT erst noch erzeugt werden muß.
+Der zweite Schritt ist dann leicht unterschiedlich, je nachdem, ob die die öffnende Datei bereits existiert oder ob sie wegen eines gesetzten O_CREAT erst noch erzeugt werden muss.
 
 In Zeile 342 von `namei.c` wird zunächst die I-Node des Verzeichnisses lokalisiert, in dem eine Datei geöffnet werden soll. Das ist der erste Schritt zum Öffnen der Datei.
 
@@ -323,12 +323,12 @@ In Zeile 342 von `namei.c` wird zunächst die I-Node des Verzeichnisses lokalisi
 Dabei wird von `dir_namei()` die Variable `basename` mit dem Namen der Datei im Verzeichnis belegt, `namelen` mit der Länge dieses Namens. `dir` ist ein Zeiger auf die I-Node des Verzeichnisses, indem die Datei geöffnet werden soll, das eigentliche Ergebnis dieses Aufrufes (und wird in Zeile 361 weiterverwendet).
 Wenige Zeilen später wird fallweise unterschieden, ob eine Datei angelegt werden soll oder nicht (Zeile 359).
 
-Soll eine Datei angelegt werden, muß überprüft werden, ob eine Datei dieses Namens schon existiert (Zeile 361).
-Wenn dies der Fall ist und außerdem O_EXCL als Parameter beim `open()` angegeben war, muß das `open()` fehlschlagen (Zeile 362-366).
+Soll eine Datei angelegt werden, muss überprüft werden, ob eine Datei dieses Namens schon existiert (Zeile 361).
+Wenn dies der Fall ist und außerdem O_EXCL als Parameter beim `open()` angegeben war, muss das `open()` fehlschlagen (Zeile 362-366).
 
 Existiert die Datei im Verzeichnis noch nicht, kann versucht werden, sie zu erzeugen.
-Dazu müssen w- und x-Recht am Verzeichnis vorhanden sein, daß die Datei einmal enthalten soll (Zeile 367).
-Außerdem muß eine `create`-Funktion in den I-Node-Operations für das Verzeichnis definiert sein (Zeile 369-370).
+Dazu müssen w- und x-Recht am Verzeichnis vorhanden sein, dass die Datei einmal enthalten soll (Zeile 367).
+Außerdem muss eine `create`-Funktion in den I-Node-Operations für das Verzeichnis definiert sein (Zeile 369-370).
 Ist dies nicht der Fall, wird ebenfalls  `permission denied` gemeldet.
 
 Auf Dateisystemen, die read-only angemeldet sind, dürfen selbstverständlich ebenfalls keine Dateien angelegt werden (Zeile 371-372).
@@ -360,12 +360,12 @@ Wir halten fest: Um eine Datei in einem Verzeichnis neu anlegen zu können, wird
    381          } else
 ```
 
-Soll dagegen eine bereits existierende Datei geöffnet werden, muß zunächst ihr Name im Verzeichnis gesucht werden, um eine I-Node für diese Datei zu bekommen (Zeile 382).
+Soll dagegen eine bereits existierende Datei geöffnet werden, muss zunächst ihr Name im Verzeichnis gesucht werden, um eine I-Node für diese Datei zu bekommen (Zeile 382).
 
-Es kann sein, daß die so gefundene I-Node nicht die I-Node der wirklich zu öffnenden Datei ist, sondern daß es sich um ein Symlink handelt.
+Es kann sein, dass die so gefundene I-Node nicht die I-Node der wirklich zu öffnenden Datei ist, sondern dass es sich um ein Symlink handelt.
 Ein Aufruf von `follow_link()` regelt dies (Zeile  387).
 
-Der folgende Code stellt dann sicher, daß ein Verzeichnis niemals zum Schreiben geöffnet werden darf (Zeile 390-393).
+Der folgende Code stellt dann sicher, dass ein Verzeichnis niemals zum Schreiben geöffnet werden darf (Zeile 390-393).
 Wäre dies nicht so, könnte man in Verzeichnissen beliebige I-Node-Nummern eintragen und so die Zugriffsrechte entlang des Pfades unterlaufen.
 
 Der eigentliche Rechtetest erfolgt dann in den Zeilen 394-397, in denen die gewünschten Zugriffsrechte in `flag` mit den vorhandenen Rechten in der inode verglichen werden.
@@ -403,9 +403,9 @@ Für Intel-Prozessoren befindet sich in `/usr/src/linux/arch/i386/kernel/process
 Der Funktion `do_execve()` werden außer dem Namen der zu startenden Binärdatei auch noch ein Feld von Parameterstrings und ein Feld von Environmentvariablen sowie ein Satz initiale Prozessorregister mitgegeben.
 
 `do_execve()` beschafft sich durch einen Aufruf von `open_namei()` zunächst einmal die I-Node der auszuführenden Datei.
-Weiter oben ist schon gezeigt worden, daß dies nur gelingen kann, wenn auf allen Verzeichnissen entlang des Pfades zu dieser Datei x-Rechte vorhanden sind.
+Weiter oben ist schon gezeigt worden, dass dies nur gelingen kann, wenn auf allen Verzeichnissen entlang des Pfades zu dieser Datei x-Rechte vorhanden sind.
 
-Der folgende Code stellt sicher, daß die ausführbare Datei ein `regular file` ist.
+Der folgende Code stellt sicher, dass die ausführbare Datei ein `regular file` ist.
 Wenn das Dateisystem mit der Option `noexec` gemountet ist, schlägt der Aufruf von `execve()` in jedem Fall fehl, ebenso wenn der Superblock zugehörigen Dateisystems nicht erreichbar ist.
 
 Nach diesen elementaren Überprüfungen folgt der Code, der *set user id/set group id* handhabt und das x-Recht testet.
@@ -452,7 +452,7 @@ Falls das Dateisystem, auf dem sich diese Datei befindet, mit der Option `nosuid
 Danach wird bestimmt, unter welcher UID und GID das neue Programm zur Ausführung kommen wird.
 
 Falls das Programm zur Zeit mittels `ptrace()` in einem Debugger bearbeitet wird, werden sich seine Rechte nicht ändern (Zeilen 592-595).
-Auf diese Weise wird verhindert, daß man durch tracen eines SUID-Programmes und nachträgliches Verändern seines Codes zusätzliche Rechte gewinnen könnte.
+Auf diese Weise wird verhindert, dass man durch tracen eines SUID-Programmes und nachträgliches Verändern seines Codes zusätzliche Rechte gewinnen könnte.
 
 Bei normalen Programmen (Zeilen 596-599) wird die effektive UID aus der I-Node der auszuführenden Datei übernommen, wenn das SUID-Bit an der Datei gesetzt ist, andernfalls wird die UID des Vorläufers ererbt.
 Analog wird mit der GID verfahren.
@@ -464,7 +464,7 @@ Der folgende, sehr umfangreiche Code beschäftigt sich dann mit dem Handling von
 Erst ab Zeile 701 kann der Kernel versuchen, tatsächlich ein Programm mit den gegebenen Eigenschaften auszuführen.
 
 Wir halten fest:
-Um ein Programm starten zu dürfen, muß außer den x-Rechten an den Verzeichnissen entlang des Pfades auch das x-Recht an der Datei vorhanden sein.
+Um ein Programm starten zu dürfen, muss außer den x-Rechten an den Verzeichnissen entlang des Pfades auch das x-Recht an der Datei vorhanden sein.
 Ein Superuser kann eine Datei immerhin dann als Programm starten, wenn wenigsten irgendein x-Recht an der Datei vorhanden ist.
 Wenn das SUID-Bit an der zu startenden Datei gesetzt ist, wird die Datei unter der `euid` des Dateieigentümers ausgeführt, sonst unter der `euid` des aufrufenden Prozesses - Prozesse mit einer bestehenden Verbindung zu einem Debugger werden jedoch aus Sicherheitsgründen immer nur unter der `euid` des aufrufenden Prozesses ausgeführt.
 Analog wird auch mit dem SGID-Bit verfahren.
@@ -491,21 +491,21 @@ Shellscripte mit gesetztem SUID- und SGID-Bit werden trotzdem mit normalen euid-
 <hr />
 
 [Experiment 5](#experiment-5) zeigt, wie der Kernel mit Shellscripten umgeht, die mit SUID- oder SGID-Rechten versehen sind.
-Das liegt daran, daß bei der Interpretation von #!-Zeichen der Name des auszuführenden Programmes verändert wird und danach der `execve()`-Aufruf komplett neu gestartet wird.
+Das liegt daran, dass bei der Interpretation von #!-Zeichen der Name des auszuführenden Programmes verändert wird und danach der `execve()`-Aufruf komplett neu gestartet wird.
 Aus dem Aufruf von `/tmp/x` wird so durch die Interpretation der #!-Zeile der Aufruf `/bin/sh -- /tmp/x`, der vom Kernel komplett neu bewertet wird.
 
 An `/bin/sh` ist aber weder das SUID- noch das SGID-Bit gesetzt, also wird die Shell mit normalen Rechten gestartet.
-Daß es sich bei einem Parameter des Aufrufes um den Namen einer Datei handelt, an der SUID und SGID gesetzt sind, darf den Kernel nicht interessieren und die Shell wertet es nicht aus - sie könnte es auch nicht, wenn sie wollte.
-Dieser Effekt ist durchaus beabsichtigt: Ein nichttriviales Shellscript zu schreiben, daß sicher und ohne Lücken für eventuelle Hacker unter einer fremden User-ID laufen kann, ist so gut wie unmöglich.
+Dass es sich bei einem Parameter des Aufrufes um den Namen einer Datei handelt, an der SUID und SGID gesetzt sind, darf den Kernel nicht interessieren und die Shell wertet es nicht aus - sie könnte es auch nicht, wenn sie wollte.
+Dieser Effekt ist durchaus beabsichtigt: Ein nichttriviales Shellscript zu schreiben, dass sicher und ohne Lücken für eventuelle Hacker unter einer fremden User-ID laufen kann, ist so gut wie unmöglich.
 
 
 ## Rückblick
 
 Wie wir gesehen haben, findet die Kontrolle der Zugriffsrechte an Dateien in Linux so gut es geht zentral statt.
 Wenige Funkionen wie `permission()` und die Funktionen der `namei()`-Familie spielen dabei eine sehr wichtige Rolle.
-Trotzdem muß jeder Systemaufruf noch für sich selbst die Rechte des aufrufenden Prozesses an der Datei testen, die durch den Systemaufruf manipuliert werden soll.
+Trotzdem muss jeder Systemaufruf noch für sich selbst die Rechte des aufrufenden Prozesses an der Datei testen, die durch den Systemaufruf manipuliert werden soll.
 Dabei müssen viele Sonderfälle wie *immutable files*, *append only directories* und andere exotische Dinge beachtet werden.
-Wollte man eine vollständige und genaue Aufstellung von Zugriffsrechten in Linux machen, müßte man eine Liste von Systemaufrufen machen und für jeden Systemaufruf eine vollständige Liste von Vorbedingungen aufschreiben.
+Wollte man eine vollständige und genaue Aufstellung von Zugriffsrechten in Linux machen, müsste man eine Liste von Systemaufrufen machen und für jeden Systemaufruf eine vollständige Liste von Vorbedingungen aufschreiben.
 Ein Eintrag würde sich dann in etwa so lesen:
 
 
@@ -514,6 +514,6 @@ unlink:
 
 
 Letztendlich wird eine solche Tabelle jedoch sehr unübersichtlich und lang.
-Man sieht, daß Zugriffsrechte in UNIX im allgemeinen und Linux im besonderen nur auf den ersten Blick einfach und harmlos aussehen.
+Man sieht, dass Zugriffsrechte in UNIX im allgemeinen und Linux im besonderen nur auf den ersten Blick einfach und harmlos aussehen.
 Wenn man über das einfache `rwx` hinausgeht, wird die ganze Angelegenheit ziemlich kompliziert und unübersichtlich, da viele Sonderfälle betrachtet werden müssen.
 Zum Glück kommen solche Sonderfälle in einer normalen Installation nur sehr selten vor, denn sonst würde das eingangs erwähnte Kapitel 2 eines UNIX-Handbuches sehr lang werden ...
