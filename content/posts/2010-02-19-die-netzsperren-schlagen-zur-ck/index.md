@@ -14,7 +14,7 @@ aliases:
 ---
 [Bundespräsident Horst Köhler](http://www.spiegel.de/netzwelt/netzpolitik/0,1518,678608,00.html)
 hat das Zugangserschwerungsgesetz, vulgo Zensursula-Gesetz, nun doch
-unterschrieben. Das muß er tun, denn der Bundespräsident hat gemäß
+unterschrieben. Das muss er tun, denn der Bundespräsident hat gemäß
 Konstruktion unserer Verfassung nicht das Recht eines Vetos gegenüber der
 Regierung wie das etwa in der Weimarer Republik gewesen wäre.
 
@@ -28,7 +28,7 @@ Der Spiegel beschreibt das Ergebnis mit dem Absatz
 > Und die jetzige schwarz-gelbe Koalition, die das Gesetz eigentlich gar
 > nicht mehr haben will, nun aber umsetzen muss.
 
-und faßt die Situation so sehr schön zusammen.
+und fasst die Situation so sehr schön zusammen.
 
 Die ganze Geschichte dieses Gesetzes ist ein Testament fortdauernden
 Politikversagens: Erst die fragwürdigen Geheimverträge zwischen Regierung,
@@ -47,7 +47,7 @@ allesamt von der Opposition eingebracht worden sind und man einem
 politischen Gegner aus taktischen Gründen keinen Erfolg gönnen darf.
 
 Wie dem auch sei: Jetzt ist das Gesetz, das plötzlich keiner mehr will,
-unterzeichnet und muß umgesetzt werden, bis auch dieses Gesetz für
+unterzeichnet und muss umgesetzt werden, bis auch dieses Gesetz für
 [verfassungswidrig](http://ak-zensur.de/2010/02/unterzeichnung.html) erklärt
 wird - wenn man nicht vorher schon ein
 [Aufhebungsgesetz](http://www.internet-law.de/2010/02/bundesprasident-unterzeichnet.html)
@@ -73,5 +73,5 @@ einsetzen.
 
 Es gibt also wieder viel zu tun, solange wir noch offensiv dumme und
 internet-analphabetische Politiker haben. Oder, wenn man die böse
-Zynikerbrille aufsetzt, dann faßt man es wie
+Zynikerbrille aufsetzt, dann fasst man es wie
 [Aleks](http://oerks.de/blog/2010/02/19/) und Alvar zusammen.
