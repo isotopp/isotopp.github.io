@@ -19,7 +19,7 @@ Die deckt auf: DE-Mail ist nicht sicher, weil es nicht durchgehend
 verschlüsselt, sondern "Auf den Servern jedoch werden die Mails aus
 technischen Gründen kurz entschlüsselt und sofort wieder verschlüsselt".
 
-Das muß wohl auch so sein, jedenfalls wenn man Antivirus und Antispam
+Das muss wohl auch so sein, jedenfalls wenn man Antivirus und Antispam
 implementieren will, insofern scheint die Lösung erst mal grob legitim zu
 sein, auch wenns komisch klingt.
 
@@ -35,7 +35,7 @@ Verweise auf PGP und ähnliches auch am Thema vorbei.
 
 Das entscheidende Merkmal ist nicht die technische Konstruktion von DE-Mail, sondern das 
 [DE-Mail Gesetz](http://www.netzpolitik.org/wp-upload/100702_De-Mail-Gesetz_Referentenentwurf.pdf)
-(PDF, Entwurf), das festlegt, daß auf Grund der besonderen technischen
+(PDF, Entwurf), das festlegt, dass auf Grund der besonderen technischen
 Konstruktion von DE-Mail besondere juristische Regeln wirksam werden. Diese
 stellen eine DE-Mail dann je nach Versandart einem Brief oder einem
 eingeschriebenen Brief oder einem eingeschriebenen Brief mit
@@ -52,7 +52,7 @@ technische Überlegungen wichtig, aus denen man DE-Mail wahrscheinlich eher
 nicht nutzen will.
 
 _Beweislastumkehr:_ Das DE-Mail Gesetz baut sich einen Anscheinsbeweis ein,
-d.h. der Richter muß bis zum Beweis des Gegenteiles per Gesetz annehmen, daß
+d.h. der Richter muss bis zum Beweis des Gegenteiles per Gesetz annehmen, dass
 DE-Mail sicher ist und zuverlässig zustellt. Es obliegt dem Kläger, Fehler
 in DE-Mail nachzuweisen, die Vertraulichkeit oder Zuverlässigkeit des
 Systems betreffen, wenn er Recht bekommen will.
