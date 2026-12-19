@@ -10,9 +10,9 @@ title: MySQL Performanceprobleme mit einem Profiler analysieren
 aliases:
   - /2006/10/14/mysql-performanceprobleme-mit-einem-profiler-analysieren.html
 ---
-[Oprofile](http://oprofile.sourceforge.net) ist ein Profiler. Und zwar einer, der die Performance Measurement Instrumentation verwendet, die in moderne CPUs eingebaut ist, wenn diese vorhanden ist. Der Profiler braucht also keine speziell für Profiling compilierten Binaries, sondern zieht sich statische Samples des Programmzählers aus dem laufenden System und analysiert diese: Es findet heraus, welcher Prozeß gerade aktiv ist, welche Bibliothek in diesem Prozeß gerade verwendet wird und wenn Symboltabellen vorhanden sind (Kein "strip" auf die Bibliothek oder das Programm angewendet), dann weiß Oprofile sogar, welche Funktion oder Methode gerade aktiv ist.
+[Oprofile](http://oprofile.sourceforge.net) ist ein Profiler. Und zwar einer, der die Performance Measurement Instrumentation verwendet, die in moderne CPUs eingebaut ist, wenn diese vorhanden ist. Der Profiler braucht also keine speziell für Profiling compilierten Binaries, sondern zieht sich statische Samples des Programmzählers aus dem laufenden System und analysiert diese: Es findet heraus, welcher Prozess gerade aktiv ist, welche Bibliothek in diesem Prozess gerade verwendet wird und wenn Symboltabellen vorhanden sind (Kein "strip" auf die Bibliothek oder das Programm angewendet), dann weiß Oprofile sogar, welche Funktion oder Methode gerade aktiv ist.
 
-Das kann man auch auf ein laufendes MySQL anwenden. Dies hier zum Beispiel ist ein mysqld, der mit einem Haufen MyISAM Tabellen arbeitet und nicht zu busy ist. Man kann sehen, daß aus irgendeinem Grund sehr viel Zeit in memcpy verbracht wird:
+Das kann man auch auf ein laufendes MySQL anwenden. Dies hier zum Beispiel ist ein mysqld, der mit einem Haufen MyISAM Tabellen arbeitet und nicht zu busy ist. Man kann sehen, dass aus irgendeinem Grund sehr viel Zeit in memcpy verbracht wird:
 
 ```console
 CPU: CPU with timer interrupt, speed 0 MHz (estimated)
@@ -50,7 +50,7 @@ Hier eine schnelle Kommandoübersicht:
 - `opcontrol --init` Kernel Modul wird geladen
 - `opcontrol --setup --separate=lib,kernel,thread --no-vmlinux` 
 Wir teilen dem System mit, wie es Daten sammeln soll. Das CentOS her hat kein vmlinux Kernel Image. Wenn jemand weiß wie man ein vmlinuz in ein vmlinux umwandelt, würde ich das gerne wissen.
-- `opcontrol --start-daemon` Dann laden wir den Daemon vor, der die Performancedaten sammelt, damit es später die Meßdaten nicht verfälscht...
+- `opcontrol --start-daemon` Dann laden wir den Daemon vor, der die Performancedaten sammelt, damit es später die Messdaten nicht verfälscht...
 - `ps axuwww| grep opro` Schnell prüfen, ob der Daemon läuft...
 - `opcontrol --start` Datensammlung starten
 - `opcontrol --dump` Daten auf die Platte zwingen (sie werden sowieso in regelmäßigen Intervallen gedumpt)
