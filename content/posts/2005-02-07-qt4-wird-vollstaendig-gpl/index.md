@@ -13,7 +13,7 @@ aliases:
 ---
 ![](trolltech.jpg)
 
-Trolltech teilt mit, daß
+Trolltech teilt mit, dass
 [Qt4 für Windows](http://www.trolltech.com/newsroom/announcements/00000192.html)
 jetzt auch unter der GPL lizensiert wird.
 
