@@ -39,7 +39,7 @@ Du kannst Teile des Bildes durch Photoshop mit AI Inpainting retuschieren lassen
 Ab irgendeinem Punkt ist es kein Werk von einem Menschen mehr,
 oder nur noch Ausschnitte des Werkes sind von einem Menschen gemacht.
 
-Es ist offen, und darum geht es in diesem Prozeß, ab wieviel menschlichem Anteil etwas ein Werk ist.
+Es ist offen, und darum geht es in diesem Prozess, ab wieviel menschlichem Anteil etwas ein Werk ist.
 Und ob dann das Gesamtbild ein Werk ist, oder nur die Teile, die von einem Menschen gemacht sind.
 
 # Bildgebende Werkzeuge
@@ -47,7 +47,7 @@ Und ob dann das Gesamtbild ein Werk ist, oder nur die Teile, die von einem Mensc
 Es ist damit im Grunde auch offen, welche bildgebenden Werkzeuge, die durch einen Menschen benutzt werden,
 ein menschliches Werk erzeugen und welche nicht.
 
-Fotos, also Bilder, die durch einen physikalischen Prozeß erzeugt werden, sind urheberrechtlich geschützt.
+Fotos, also Bilder, die durch einen physikalischen Prozess erzeugt werden, sind urheberrechtlich geschützt.
 
 Aber nur dann, wenn das Werkzeug durch einen Menschen bedient wird.
 Ein
