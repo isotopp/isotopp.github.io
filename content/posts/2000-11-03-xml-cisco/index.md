@@ -199,12 +199,12 @@ CiscoIPPhoneImage
 
 ![2000/11/xml-cisco.010.jpg](xml-cisco.010.jpg)
 
-- "generiere 4 Pixel: dunkel, schwarz, hell, weiss" -> 1 3 2 0
+- "generiere 4 Pixel: dunkel, schwarz, hell, weiß" -> 1 3 2 0
 - als Bits: `01 11 10 00`
 - als Byte: `00 10 11 01`
 - als Value: `2D`
 
-- Bild muß ein Vielfaches von 4 Pixeln pro Zeile haben
+- Bild muss ein Vielfaches von 4 Pixeln pro Zeile haben
 
 wird dann zu:
 
