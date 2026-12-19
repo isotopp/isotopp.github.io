@@ -46,7 +46,7 @@ Ausdruck den Typ, zu dem der rechte Teil des Ausdrucks hin konvertiert wird.
 Das `c` wird also zu einem Integer umgewandelt, also zu `0`. Damit ist 
 `0 = 0` und das ist wahr, also `1`.
 
-Ist es ungewöhnlich, daß MySQL so etwas tut? 
+Ist es ungewöhnlich, dass MySQL so etwas tut? 
 
 Auch in Sybase und in Oracle ist das Symbol `EQ` (der
 Vergleichheitszeichen-Operator) ein `%left`.
