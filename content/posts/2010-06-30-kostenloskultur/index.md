@@ -12,7 +12,7 @@ aliases:
 ---
 Dirk von Gehlen schreibt in 
 [Journalistisches Freibier](http://www.dirkvongehlen.de/index.php/netz/journalistisches-freibier/) 
-über den Kampfbegriff der 'Kostenloskultur' im Internet und daß es diese so nicht gebe. Er sagt 
+über den Kampfbegriff der 'Kostenloskultur' im Internet und dass es diese so nicht gebe. Er sagt 
 
 > Es ist dringend notwendig, neue Erlösmodelle für verlegerische Angebote im
 > Netz zu entwickeln. Vermutlich wird das aber so lange nicht gelingen, wie
@@ -71,9 +71,9 @@ Das ist es, was sich durch das Internet ändert und darauf müssen die
 Marktakteure reagieren lernen: Wenn sich ein Produkt nicht verbraucht und
 nicht verknappt, dann kann es nur durch Qualität verdrängt werden. Das aber
 bedeutet, auf der Arbeit von anderen aufbauen und verbessern, statt auf der
-Grünen Wiese etwas eigenes von Null zu starten - es bedeutet, daß das
+Grünen Wiese etwas eigenes von Null zu starten - es bedeutet, dass das
 Überleben in Kooperation und Weiterentwicklung statt in Konkurrenz und
 Verdrängung liegt. Und das wiederum bedeutet erst einmal, als Firma sinnvoll
 kommunizieren zu lernen.
 
-Kein Wunder, daß sich damit so viele Firmen schwer tun.
+Kein Wunder, dass sich damit so viele Firmen schwer tun.
