@@ -28,7 +28,7 @@ und wurde gelesen.
 
 Mailadressen sahen so aus: `kriski!tpki!mcshh!thw (Thomas Wieske)`.  Das ist
 ein sogenannter Bangpath, wegen der ganzen Ausrufezeichen (Bang Sign).  Der
-Bangpath gab die Schritte zum Zielsystem an, die mußte man wissen, und die
+Bangpath gab die Schritte zum Zielsystem an, die musste man wissen, und die
 Adresse verkürzte sich mit jedem Schritt von links her.  O.a.  Adresse
 bezeichnet also eine Zustellung an den Rechner `kriski`, der die Mail dann
 (minus den kriski-Part) an `tpki` weiter kopierte, der sie an `mcshh` weiter
@@ -38,10 +38,10 @@ Man kann auch im Kreis routen: `kriski!tpki!mcshh!unido!tpki!kriski!kris` -
 eine Mail an mich selber mit Umweg über `mcshh` in Hamburg und `unido` in
 Dortmund.  Weil so was sinnlos ist und Geld kostet wurde so etwas nicht
 gerne gesehen.  Außerdem nervt es natürlich, wenn man jeden Hopser der Mail
-selber in die Adresse rein froggern muß.
+selber in die Adresse rein froggern muss.
 
 Also braucht man eine Notation für einen Verbindungsgraphen im Netz - "maps"
-und ein Programm, daß aus diesem Graphen einen minimalen Spannbaum
+und ein Programm, dass aus diesem Graphen einen minimalen Spannbaum
 berechnet, bei dem die Wurzel der eigene Systemknoten ist - "pathalias".
 
 Holger Koepke fand nun einen Mapschnipsel des Systems tpki von 1990, mit
@@ -92,11 +92,11 @@ kann man 9600 Bit/s übertragen.  Das ist V.32 zum Beispiel.
 
 Ist die Leitung gestört, sieht das visuell so aus, als seien diese Punkte,
 die durch das Signal beschrieben werden, unscharf.  Werden sie so unscharf,
-daß sie ineinanderlaufen, ist das Signal nicht mehr erkennbar und die
-Übertragung gestört.  Das Modem muß dann auf eine langsamere Geschwindigkeit
+dass sie ineinanderlaufen, ist das Signal nicht mehr erkennbar und die
+Übertragung gestört.  Das Modem muss dann auf eine langsamere Geschwindigkeit
 runterschalten ("Renegotiation").
 
-Das bedeutet, daß das Modem einen Datenträgerton ("Carrier") hat, der ein
+Das bedeutet, dass das Modem einen Datenträgerton ("Carrier") hat, der ein
 relativ breites Frequenzband (ideal den gesamten zur Verfügung stehenden
 Bereich) belegt.  Gibt es in diesem Bereich Dämpfungen oder - schlimmer noch - 
 eine Bandsperre oder Störung, etwa durch eine Schwebung, dann bricht die
@@ -109,7 +109,7 @@ superbreiten Carriers sehr viele (512) Carrier gesendet haben, von denen
 jeder 0, 2, 4 oder 6 Bit überträgt und die sehr langsam wechseln (6 mal pro
 Sekunde).
 
-6 Baud sind so langsam, daß man sie hören kann - ein Telebit-Modem erzeugt
+6 Baud sind so langsam, dass man sie hören kann - ein Telebit-Modem erzeugt
 ein sehr characteristisches Carrierwummern ("Wop Wop Wop Wop Wop Wop").  Und
 da die einzelnen Carrier sehr schmalbandig sind, kann man sie einzeln runter
 regeln oder abschalten, wenn es Probleme gibt.
