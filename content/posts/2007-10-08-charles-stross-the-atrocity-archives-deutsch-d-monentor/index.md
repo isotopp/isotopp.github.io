@@ -83,7 +83,7 @@ Zu Charles Stross schrieb ich im IRC:
 > es mit seinem Eigenvektor bekannt gemacht." und bürstet sich den Staub vom
 > Palmtop.
 
-Charles Stross ist ein Autor, der sich relativ genau überlegt hat, daß SciFi
+Charles Stross ist ein Autor, der sich relativ genau überlegt hat, dass SciFi
 sowieso nie Mainstream wird.  Und der dann aufgegeben hat, für ein
 nicht-geekiges Publikum zu schreiben, damit er sich besser an die Kultur
 seiner Stammleserschaft anpassen kann.
