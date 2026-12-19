@@ -133,7 +133,7 @@ Dies erfolgt mit dem Kommando `dd`.
 $ dd if=/dev/zero of=/var/spool/news/cycbuffs/file_de.1 bs=1024k count=512
 ```
 INN selber arbeitet immer nur mit "metacycbuffs".
-Ein "metacycbuff" faßt dabei einen oder mehrere einzelne "cycbuff" zu einer für den INN benutzbaren Einheit zusammen.
+Ein "metacycbuff" fasst dabei einen oder mehrere einzelne "cycbuff" zu einer für den INN benutzbaren Einheit zusammen.
 Der "metacycbuff" DE besteht dabei ausschließlich aus dem einzelnen cycbuff "DE1".
 
 Das Beispiel definiert außerdem noch sechs jeweils 512 MB umfassende cycbuffs INTL1 bis INTL6.
@@ -209,7 +209,7 @@ mit deren Hilfe Usernamen zu Mailadressen komplettiert werden, wenn dies notwend
 ```
 Dieser Eintrag ist optional.
 Wenn man jedoch später statistische Auswertungen auf dem System für den Betrieb plant,
-sollten laufende Meßdaten für die Auslastung der CNFS-Puffer vorliegen.
+sollten laufende Messdaten für die Auslastung der CNFS-Puffer vorliegen.
 Dazu muss dieser Eintrag aktiv geschaltet sein.
 
 ## Crontab aufsetzen
