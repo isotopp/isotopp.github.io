@@ -66,7 +66,7 @@ Bedrock ist danach modelliert, aber halt kein Computer-Tablet-ökosystem, sonder
 
 Die tatsächliche Definition von "Metaverse" sind also nicht 3D-Brillen, sondern "die Integration der Computerspieleindustrie mit der Wertschöpfungskette der Unterhaltungsindustrie für einen offenen, digitalen Assetmarkt".
 
-Oder offener: Das Anzapfen der Spieleverwertungskette an jeder Stelle im Produktionsfluß, und das Aufwerten der Spieleverwertungskette durch Integration mit Intellectual Property aus Filmen und Büchern.
+Oder offener: Das Anzapfen der Spieleverwertungskette an jeder Stelle im Produktionsfluss, und das Aufwerten der Spieleverwertungskette durch Integration mit Intellectual Property aus Filmen und Büchern.
 
 Es geht also darum, aus dem Lebenszeit-Konsum-Budget einer Person mehr Geld herauszuziehen, ohne zu viel Lebenszeit bei dieser Person zu verbrauchen, also um eine Aufweitung von Ausgaben für "Medien" im aller weitesten Sinne.
 
@@ -82,10 +82,10 @@ Arbeitet man mit Computerspielen der AAA-Klasse, dann schafft man eventuell 4-6 
 
 Das setzt eine Größenordnung von Lebensumsatz pro Person für diese Dinge, also ~70k Euro in Büchern oder 20k Euro in Spielen pro Personenleben.
 
-Wir sehen insbesondere, daß Spiele im Vergleich zu ihrem Produktionsaufwand viel zu billig sind, aber ein höherer Preis als 60 Euro ist auch für einen AAA-Titel nicht durchsetzbar.
+Wir sehen insbesondere, dass Spiele im Vergleich zu ihrem Produktionsaufwand viel zu billig sind, aber ein höherer Preis als 60 Euro ist auch für einen AAA-Titel nicht durchsetzbar.
 Das ist einer der Gründe, warum in jedem einzelnen dieser Spiele weitere Möglichkeiten zum Geldausgeben enthalten sind.
 
-Generell ist es aber bei beiden Medien so, daß das Geldausgeben im Vergleich zu der aufgewendeten Zeit zu langsam ist:
+Generell ist es aber bei beiden Medien so, dass das Geldausgeben im Vergleich zu der aufgewendeten Zeit zu langsam ist:
 Die Burnrate muss hoch.
 Bücher, aber auch Filme und insbesondere AAA-Titel von Computerspielen sind viel zu werthaltig, und ihr Konsum ist zu aufwendig.
 Wir suchen was anderes, bei dem nicht so viele Minuten Lebenszeit pro ausgegebenem Euro aufgewendet werden müsse.
@@ -187,11 +187,11 @@ Das wird dann aber auch - zähneknirschend - zu Interoperabilität führen.
 # Metaverse, überarbeitete Definition
 
 Das führt uns zur überarbeiteten Definition von Metaverse: 
-Die Integration der Spieleindustrie mit der Unterhaltungsindustrie und die Integration der Wertschöpfungsketten, mit der Möglichkeit die Verwertungskette an jeder Stelle im Produktionsfluß mit einer Art Steuer zu belegen.
+Die Integration der Spieleindustrie mit der Unterhaltungsindustrie und die Integration der Wertschöpfungsketten, mit der Möglichkeit die Verwertungskette an jeder Stelle im Produktionsfluss mit einer Art Steuer zu belegen.
 Ein systematisches Anzapfen des Lifetime Intellectual Property-Konsumbudgets einer Person, und die Aufweitung des Marktes, der für einen Konsumenten relevant ist. 
 
-Die Erkenntnis, daß Buch, Filme und Spiele zu zeitaufwendig zu erstellen und zu konsumieren sind.
-3D Assets ist viel größere Verkaufsgelegenheit, ohne daß der Kunde so viel Lebenszeit investieren muss, um tatsächlich den Kauf zu konsumieren.
+Die Erkenntnis, dass Buch, Filme und Spiele zu zeitaufwendig zu erstellen und zu konsumieren sind.
+3D Assets ist viel größere Verkaufsgelegenheit, ohne dass der Kunde so viel Lebenszeit investieren muss, um tatsächlich den Kauf zu konsumieren.
 
 Vor diesem Hintergrund ist auch die laufende Auseinandersetzung von Epic vs. Apple und Google vor Gericht zu lesen: Es geht darum, das Anzapf-Monopol von Apple und den von Apple dominierten Markt für andere zu Öffnen zu unterminieren.
 
@@ -222,7 +222,7 @@ Unikate gibt es nur mit:
 - Rechner zunageln,
 - TPM,
 - in-game nur lizenzierte Assets und Mods verwendbar, und
-- NFT Laser Eyes Kryptoscheisse, die den Planeten verbrennt.
+- NFT Laser Eyes Kryptoscheiße, die den Planeten verbrennt.
 
 In diesem Kontext ist auch das aktuelle Engagement von Epic im NFT Misthaufen zu lesen sehen.
 Daher: korrekte Standards sind wichtig, und Identität ist die Grundlage für "Eigentum".
