@@ -14,7 +14,7 @@ aliases:
 ---
 Vor drei Jahren schrieb ich etwas zu 
 [Echten Helden]({{< relref "2007-09-07-echte-helden.md" >}})
-und daß das Wunder unserer Zeit darin liegt, daß es leichter denn je ist,
+und dass das Wunder unserer Zeit darin liegt, dass es leichter denn je ist,
 ein Held zu werden, indem man einfach etwas tut und dadurch die Welt
 fundamental verändert.
 
