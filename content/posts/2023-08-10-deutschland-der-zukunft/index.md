@@ -32,7 +32,7 @@ Die Simulationsparameter kann man rechts oben einstellen und darunter ablesen, w
 *Legende und Erklärungen.*
 
 Auch die Altersgruppen kann man umstellen, etwa das Rentenalter hochdrehen.
-Die Farbschattierungen sind Männer/Frauenüberschuß: 1.06 Männer pro 1 Frau bei der Geburt, aber Frauen leben länger.
+Die Farbschattierungen sind Männer/Frauenüberschuss: 1.06 Männer pro 1 Frau bei der Geburt, aber Frauen leben länger.
 Die Parameter sind Geburtenraten von 1.44, 1.55 und 1.67 (alle niedriger als für Reproduktion notwendig, aber 2.05 ist unrealistisch für Deutschland).
 Die Parameter für Lebenserwartung sind 82/86, 84/88, 86/90.
 Die Parameter für Zuwanderung sind 180k, 290k und 400k pA.
@@ -41,4 +41,4 @@ Die Parameter für Zuwanderung sind 180k, 290k und 400k pA.
 *Deutschland 2070.*
 
 Wir sagen "Bevölkerungspyramide", aber das ist nur in agrarischen Gesellschaften mit hoher Reproduktion und hoher Sterblichkeit korrekt.
-In Deutschland müßte man Bevölkerungsdönerspieß sagen.
+In Deutschland müsste man Bevölkerungsdönerspieß sagen.
