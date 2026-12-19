@@ -15,7 +15,7 @@ jeweilige Kirche direkt? Wieso ist an einigen Tagen Tanzverbot? Wieso
 verbietet das Bundesverfassungsgericht dem Land Berlin die Öffnung von
 Einkaufszentren an Sonntagen, hat aber mit Busfahrern, die Sonntags arbeiten
 müssen keine Probleme? Wieso meinen deutsche Bischöfe selbst entscheiden zu
-können, welche Fälle von Kindsmißbrauch den Staat angehen und welche die
+können, welche Fälle von Kindsmissbrauch den Staat angehen und welche die
 Kirche intern klärt?
 
 Im preisgekrönten 
@@ -32,7 +32,7 @@ Volltext:
 Man hat also im Grundgesetz Teile der Weimarer Verfassung übernommen,
 zusammen mit dem Deutungskontext der damaligen Zeit - eine
 Verlegenheitslösung, die deswegen existiert, weil man sich in der
-vorhandenen Zeit nicht auf einen Kompromiß einigen konnte und es wichtiger
+vorhandenen Zeit nicht auf einen Kompromiss einigen konnte und es wichtiger
 war, überhaupt erst einmal eine Verfassung zu haben. Daher mutet das alles
 ein wenig wunderlich an.
 
@@ -62,7 +62,7 @@ entsprechend wahrgenommen.
 Insbesondere liegt dem Ganzen 
 [eine Idee](http://books.google.de/books?id=H4Bn7y61250C&lpg=PA126&ots=F8bA6iwHWT&dq=Weimarer%20Kirchenkompromiss&pg=PA129#v=onepage&q=Weimarer%20Kirchenkompromiss&f=false)
 zugrunde, die angesichts der aktuellen katholischen Kinderschändungskrise
-lächerlich erscheinen muß:
+lächerlich erscheinen muss:
 
 > »Wenn es [ ... ] nicht der Staat selber ist, der die Aufgabe der
 > Sinnstiftung betreibt, er aber gleichwohl ein grundlegendes Interesse
@@ -122,17 +122,17 @@ Organisation, die sich teilweise außerhalb der garantierten Rechte des
 Grundgesetzes stellen kann und die auch im 2. Vatikanischen Konzil noch
 behauptet, die
 [einzig seligmachende Heilslehre im Wortsinn](http://de.wikipedia.org/wiki/Ad_Gentes) 
-zu vertreten, daß diese
+zu vertreten, dass diese
 Organisation selbst in ihren eigenen Reihen für die Aufrechterhaltung der
 Mindeststandards sorgt, die in dem Staat gelten, in dem sie tätig ist, wenn
 sie nicht sogar darüber hinaus geht. Das tut die katholische Kirche in ihrer
-Reaktion auf die Aufdeckung der Massenmißbräuche in vielen Nationen der Erde
+Reaktion auf die Aufdeckung der Massenmissbräuche in vielen Nationen der Erde
 nicht - sie reagiert stattdessen abwehrend, überheblich, verzögernd und
-kritikunfähig. Daß dies der Weg zu Seelenheil und einer besseren Welt ist
+kritikunfähig. Dass dies der Weg zu Seelenheil und einer besseren Welt ist
 glauben hoffentlich nicht einmal die Mitglieder dieses Vereins.
 
 Oder man zieht die Konzequenzen und beschneidet die Körperschaften
-Öffentlichen Rechts so, daß sie zwar weiter Organisationsfreiheit haben
+Öffentlichen Rechts so, dass sie zwar weiter Organisationsfreiheit haben
 können, aber nicht hinter den Stand des Grundgesetzes zurück fallen dürfen.
 Die katholische Kirche hat das ja anders herum auch gemacht, in
 [GS 5](http://de.wikipedia.org/wiki/Gaudium_et_Spes#Kurze_Inhaltsbeschreibung): 
