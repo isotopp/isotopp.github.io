@@ -22,14 +22,14 @@ Klimakatastrophe, in einer Welt der ubiquitären Kommunikation und
 permanenten Netzwerkzuganges über augmented reality devices a la Google
 Glasses, in einer Welt nach dem großen Crash des Kapitalismus und einer
 nicht näher spezifizierten Terrorkatastrophe, in dieser Welt geht es den
-Menschen eigentlich recht gut.  Sie haben sich angepaßt, neue Wege des
+Menschen eigentlich recht gut.  Sie haben sich angepasst, neue Wege des
 Zusammenleben gefunden und wieder so etwas wie Stabilität gefunden.
 
 Bis einer von ihnen im Orbit um die Erde einen eineinhalb Meter langen
 ellipsoiden Kristall findet, und damit das 
 [Fermit Paradox](http://en.wikipedia.org/wiki/Fermi_paradox)
 klärt: Die Menschen sind nicht alleine im Weltraum, und auch nicht die
-ersten.  Es ist nur so, daß 
+ersten.  Es ist nur so, dass 
 [SETI](http://en.wikipedia.org/wiki/SETI)
 nach dem Falschen gesucht hat: Radiowellen empfängt man nur, wenn man zur
 richtigen Zeit am richtigen Ort ist und selbst dann ist die Kommunikation
