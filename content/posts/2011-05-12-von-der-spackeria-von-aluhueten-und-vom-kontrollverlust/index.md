@@ -24,7 +24,7 @@ Schon einige Zeit vorher - nämlich mindestens seit dem 25C3 - haben ein paar
 Leute angefangen, sich über den
 [Kontrollverlust](http://www.ctrl-verlust.net/the-rise-of-spackeria/) zu
 unterhalten. Michael Seemann ([@mspro](http://twitter.com/mspro)) bezeichnet
-mit diesem weitgefaßten Begriff eine Reihe von Effekten, die das
+mit diesem weitgefassten Begriff eine Reihe von Effekten, die das
 Vorhandensein der Kommunikationsmöglichkeiten des Netzes auf Menschen und
 Daten hat: Offenbar scheint es unmöglich zu sein, die Verwendung von Daten
 zu kontrollieren, wenn sie erst einmal existieren und zugreifbar sind. Und
@@ -77,7 +77,7 @@ Aber naja, wir werden sehen, was daraus wird.
 Piratenpad Chat
 
 Der Gedanke, der wahrscheinlich allen Mitgliedern der Spackeria gemeinsam
-ist, ist die Beobachtung, daß der Datenschutz politisch und real auf ganzer
+ist, ist die Beobachtung, dass der Datenschutz politisch und real auf ganzer
 Linie versagt.
 
 Der Datenschutz versagt politisch: Im 
@@ -94,7 +94,7 @@ nebensächlichen Ziele.
 Vor allen Dingen versagt der Datenschutz aber inhaltlich: 
 [Wer wirklich wichtige Dinge zu schützen hat](http://www.heise.de/tp/artikel/13/13211/1.html), 
 der kann auf die Bestimmungen und Regelungen des Datenschutzes nicht
-vertrauen, sondern muß den Schutz seiner Daten selbst in die Hand nehmen -
+vertrauen, sondern muss den Schutz seiner Daten selbst in die Hand nehmen -
 sie also geheim halten. Die Deutsche Telekom formuliert es so:
 
 > ...weil, so wörtlich, "eine Veröffentlichung geheimer Daten zum
@@ -121,10 +121,10 @@ Millionenbündeln, die EU exportiert innereuropäische Kontobewegungsdaten
 grundlos in die USA, ...
 
 Der Startpunkt der Spackeria ist also ein entschieden nichtpolitischer, ja
-fast sogar antipolitischer: Weil der Datenschutz versagt, versagen muß (denn
+fast sogar antipolitischer: Weil der Datenschutz versagt, versagen muss (denn
 der Kontrollverlust scheint ein dem System inhärentes Merkmal zu sein), weil
-die Welt also so ist, ich aber in ihr Leben muß, muß ich mein Leben so
-gestalten, daß ich in so einer Welt leben kann. Das ist ein sehr ehrlicher,
+die Welt also so ist, ich aber in ihr Leben muss, muss ich mein Leben so
+gestalten, dass ich in so einer Welt leben kann. Das ist ein sehr ehrlicher,
 wenn vielleicht auch ein wenig zynischer Ausgangspunkt.
 
 Dem Gegenüber stellt die Aluhutfraktion die Forderung, die idealistischen
@@ -137,7 +137,7 @@ Ziele noch mehr Überwachung erforderlich machen würde.
 
 > "Privatsphäre ist auch der Ort, wo Ehemänner ihre Frauen schlagen."  -- Julia Schramm
 
-Die Spackeria ist der Ansicht, daß man gegen die Entstehung einer Datenspur
+Die Spackeria ist der Ansicht, dass man gegen die Entstehung einer Datenspur
 nichts tun kann. Der Grünen-Poltiker Malte Spitz hat dies sehr deutlich
 gemacht, indem er die Vorratsdaten seines Mobiltelefons genommen und 
 [sein Leben anhand der Vorratsdatenspeicherung für DIE ZEIT visualisiert hat](http://www.zeit.de/datenschutz/malte-spitz-vorratsdaten). 
@@ -146,7 +146,7 @@ Mit weniger ad-hoc gestrickten Werkzeugen wie
 kann man dies noch besser tun und auch die Daten aus mehreren Datenquellen
 zusammenführen.
 
-Dabei muß man sich vor Augen führen, daß nicht das Zeit-Tool und auch nicht
+Dabei muss man sich vor Augen führen, dass nicht das Zeit-Tool und auch nicht
 Geotime das Problem sind - sie sind nur Werkzeuge, die aus den sowieso
 vorhandenen Daten nette Grafiken machen. Die Daten fallen sowieso an, und
 sie fallen an, weil sie für das Funktionieren all der netten dienstbaren
@@ -154,10 +154,10 @@ Geister in unserem Leben zwingend notwendig sind. Gegen diese Werkzeuge an
 zu kämpfen bedeutet den Boten wegen seiner Nachricht zu töten, ändert aber
 überhaupt nichts an der Lage.
 
-Bemerkenswert auch, daß Malte Spitz für die Erlangung seiner Daten eine
+Bemerkenswert auch, dass Malte Spitz für die Erlangung seiner Daten eine
 Klage nach dem Informationsfreiheitsgesetz gegen die Telekom hat führen
 müssen - der Telekom war schon klar, was sie da hat und warum sie nicht
-möchte, daß diese Daten in einer ansprechenden grafischen Form aufbereitet
+möchte, dass diese Daten in einer ansprechenden grafischen Form aufbereitet
 werden.
 
 Dieselben Daten fallen auch auf meinem Mobiltelefon selber an. Ich nehme
@@ -167,20 +167,20 @@ Personen dort ebenfalls eingecheckt sind. Meiner Meinung nach nutzen zu
 wenige meiner Freunde Latitude - viele Verrichtungen meines Lebens wären
 sehr viel leichter zu organsieren, wenn der Dienst populärer wäre.
 
-So kommt es, daß ich auf das Anfallen der Daten keinen Einfluß habe - die
+So kommt es, dass ich auf das Anfallen der Daten keinen Einfluss habe - die
 Daten sind für den Betrieb eines Mobiltelefons zwingend notwendig: damit der
-Anruf an das Telefon durchgestellt werden kann, muß das Netz und der
+Anruf an das Telefon durchgestellt werden kann, muss das Netz und der
 Netzbetreiber wissen, wo ich gerade bin. Zugleich kann ich die qualitativ
-hochwertigen Daten nicht selber nutzen, sondern muß den Akku meines armen
-Mobiltelefons damit schnell-leeren, daß ich außerdem noch einen
+hochwertigen Daten nicht selber nutzen, sondern muss den Akku meines armen
+Mobiltelefons damit schnell-leeren, dass ich außerdem noch einen
 GPS-Empfänger betreibe - ich habe die Kontrolle über meine eigenen
-Location-Datensätze beim Netzbetreiber nicht und es erfordert einen Prozeß
+Location-Datensätze beim Netzbetreiber nicht und es erfordert einen Prozess
 gegen den Netzbetreiber um sie zu bekommen. Und zugleich habe ich keine
 Kontrolle darüber, was genau mit diesen Datensätzen durch Dritte gemacht
 wird. Dies ist ein Aspekt des Kontrollverlustes, dessen zahlreiche Facetten
 Michael Seemann so ausführlich diskutiert.
 
-Anders herum merkt die Spackeria an, daß Datenschutz gerne mißbraucht wird,
+Anders herum merkt die Spackeria an, dass Datenschutz gerne missbraucht wird,
 um Intransparenz zu erzeugen und Mauscheleien zu verbergen. Das Beispiel des
 heutigen Tages findet sich in 
 [Internet-Provider als “virtuelle Grenzübergänge”?](http://www.netzpolitik.org/2011/internet-provider-als-virtuelle-grenzubergange/)
@@ -191,7 +191,7 @@ heutigen Tages findet sich in
 > Vortragenden nicht veröffentlicht – angeblich, um seine Privatsphäre zu
 > schützen.
 
-Die Spackeria behauptet nun, daß wir gesamtgesellschaftlich wahrscheinlich
+Die Spackeria behauptet nun, dass wir gesamtgesellschaftlich wahrscheinlich
 eine ganze Menge gewinnen können, indem wir alle gesellschaftlichen Prozesse
 offenlegen.
 
@@ -211,22 +211,22 @@ entstehende Machtgefälle. Ein Standardszenario in diesem Dialog: Wenn ein
 Arbeitgeber von allen potentiellen Bewerbern wissen könnte, was sie so für
 Krankheiten und Risiken mit sich tragen, dann hätten Bewerber mit gewisser
 Vorgeschichte bei einer Bewerbung schlechtere Karten (oder [solche mit einer
-mißbeliebigen
+missbeliebigen
 Handschrift](http://www.tagesspiegel.de/wenn-personalchefs-aus-der-hand-lesen/1824820.html)).
 Darum müssen solche Informationen geschützt werden.
 
 Andererseits, so die Standard-Antwort der Spackeria, kann man dieses
 Machtgefälle auch dadurch aufheben, indem man beiden Seiten Transparenz auf
-gleicher Ebene verordnet: Der Arbeitgeber muß seinen Besetzungs- und
-Auswahlprozeß genau so offen legen wie der Arbeitnehmer seine Daten, und
+gleicher Ebene verordnet: Der Arbeitgeber muss seinen Besetzungs- und
+Auswahlprozess genau so offen legen wie der Arbeitnehmer seine Daten, und
 dann werde man schon sehen, wie lange Unternehmen sich solche Praktiken im
 Lichte der öffentlichen gesellschaftlichen Diskussion erlauben können.
 
-Ich glaube, daß man ähnliche Beispiele in vielen anderen Situationen
+Ich glaube, dass man ähnliche Beispiele in vielen anderen Situationen
 ebenfalls erfolgreich konstruieren kann - "Positionen von Frauenhäusern
 müssen geheim gehalten werden" "Andererseits: Wenn die Records von
 Überwachungskameras, automatischer Kennzeichenerfassung und
-Handy-Positionsdaten auch öffentlich wären, müßten sie das wahrscheinlich
+Handy-Positionsdaten auch öffentlich wären, müssten sie das wahrscheinlich
 nicht." und so weiter.
 
 Wichtig sei für eine Diskussion auf Augenhöhe, so die Postion der Spackeria,
@@ -236,15 +236,15 @@ Transparenz und nicht die geheimniskrämerische Mauschelei des
 datengeschützten Geheimnisses, das die Weiterentwicklung einer Gesellschaft
 als Ganzes befeuere. Und habe man auch nichts gegen die emergenten Effekte
 der Techniknutzung, die von Leuten wie mspro unter dem Begriff
-"Kontrollverlust" zusammengefaßt werden.
+"Kontrollverlust" zusammengefasst werden.
 
 ## Das meinen die ernst? Was denkst Du, Kris?
 
 Ich denke, das die Ausgangsposition der Spackeria eine sehr sinnvolle und
-realistische ist. Ich kann nicht erkennen, daß der Datenschutz in
+realistische ist. Ich kann nicht erkennen, dass der Datenschutz in
 Deutschland gesetzgeberisch sinnvolle Ergebnisse erzielt hat - in allen
 wichtigen Fragen, die auf der Wikipedia-Überwachungsstaat-Seite so schön
-zusammengefaßt sind, hat er in der Tat versagt.
+zusammengefasst sind, hat er in der Tat versagt.
 
 Wenn Scott McNealy 1999 gesagt hat, 
 "[You have zero privacy anyway, get over it](http://www.wired.com/politics/law/news/1999/01/17538)", 
@@ -258,7 +258,7 @@ doing it in the first place."
 
 Auf eine Weise ist das genau der Punkt, bei dem es um radikale gegenseitige
 Transparenz vs. radikale Privacy geht. Die einen sagen: "Indem wir alle
-gegenseitig Offenlegen, haben wir die Möglichkeit zu erkennen, daß wir alle
+gegenseitig Offenlegen, haben wir die Möglichkeit zu erkennen, dass wir alle
 nicht immer perfekt sind, und wir haben die Wahl, daran entweder zu wachsen
 und bessere Menschen zu werden, oder zu lernen einander zu vergeben." (Das
 ist Schmidt) Die anderen sagen: "Das ist eine gefährliche Utopie und mir zu
@@ -274,11 +274,11 @@ sehen kann, welche Erfahrungen alle im Laufe der Zeit machen werden.
 Und lebe mein Spacko-Leben:  Ich persönlich habe auch mein ganzes Leben lang
 sehr positive Erfahrungen damit gemacht, mich zu publizieren.
 
-Mir ist klar, daß ich als jemand, der von der Arbeit mit Technik lebt, nicht
+Mir ist klar, dass ich als jemand, der von der Arbeit mit Technik lebt, nicht
 umhin kann, eine kilometerbreite Datenspur über diesen Planeten zu legen,
 wenn ich in der Lage sein will, meinen Job gut zu machen. Das Beste, was ich
 tun kann, ist das Highlight auf diesen Daten so zu setzen und die
-Interpretationen meiner Daten anzulegen, daß sie ein positives Licht auf
+Interpretationen meiner Daten anzulegen, dass sie ein positives Licht auf
 mich als Person werfen.
 
 In diesem Sinne <em>bin</em> ich ein Post-Privacy-Spacko. Schon immer
