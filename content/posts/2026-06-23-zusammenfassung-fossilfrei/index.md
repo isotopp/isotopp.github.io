@@ -99,7 +99,7 @@ Nicht wenig, aber für das Ergebnis auch nicht absurd.
 Der Sicherungskasten war von 2002 und über Jahre inkrementell erweitert worden:
 Solar, Ladeanschluss, Klima, Zusatzteile auf die Wand.
 Das war selbst nach niederländischem Maßstab nicht mehr tragbar.
-Die Kontoauszüge legen nahe, daß die Erneuerung des Sicherungskastens etwa 2.500 Euro gekostet hat.
+Die Kontoauszüge legen nahe, dass die Erneuerung des Sicherungskastens etwa 2.500 Euro gekostet hat.
 Der lokale Satz lag bei 70 Euro/Stunde.
 3 x 8 Stunden Elektrikerarbeit wären also 1.680 Euro netto.
 
@@ -131,10 +131,10 @@ Das funktioniert bei uns aus drei Gründen:
 
 Die Anlage ist für +45 Grad bis -15 Grad spezifiziert.
 Bei -10 Grad wird sie aber deutlich ineffizient.
-Eine solche Nacht hatten wir im Januar: zusammen 45 kWh für die Heizung und 88 kWh für das ganze Haus, weil auch das Auto geladen werden mußte.
+Eine solche Nacht hatten wir im Januar: zusammen 45 kWh für die Heizung und 88 kWh für das ganze Haus, weil auch das Auto geladen werden musste.
 
 Wer in einer Gegend mit längeren tiefen Minusgraden lebt, ist mit einer Luft-Wasser-Wärmepumpe, Pufferspeicher und Heizstab vermutlich besser bedient.
-Die kann dann aber nicht trivial kühlen, weil Kondensat behandelt werden muß.
+Die kann dann aber nicht trivial kühlen, weil Kondensat behandelt werden muss.
 
 ---
 
@@ -151,7 +151,7 @@ Es ist außerdem wirkungslos bei Wärme mit hohem Taupunkt, also bei schwülem W
 Eine Split-Airco ist dagegen anders beschränkt: Sie kann im Winter nicht mit einem Heizstab unterstützt werden. Wenn die untere Temperaturgrenze der Anlage nicht reicht, braucht man eine andere Zusatzheizung.
 
 Alle Wärmepumpen werden am unteren Ende ihres Spezifikationsbereichs ineffizienter.
-Bei Luft-Wasser-Anlagen legt man deshalb auf einen großzügigen Durchschnitt aus und läßt sehr kalte Tage selten vom Heizstab abfangen.
+Bei Luft-Wasser-Anlagen legt man deshalb auf einen großzügigen Durchschnitt aus und lässt sehr kalte Tage selten vom Heizstab abfangen.
 Der Heizstab ist dann zwar nur 100% effizient, läuft aber kaum, und die auf den Durchschnitt statt den Extremwert skalierte Anlage macht das an den nicht so kalten Tagen durch höhere Effizienz wieder wett.
 
 Generell gilt als Faustregel:
@@ -163,7 +163,7 @@ Bei 156 m² sind das etwa 64 bis 77 kWh/(m² Jahr).
 # Hub, Vorlauf und Effizienz
 
 Der zentrale Begriff ist der Hub.
-Die Wärmepumpe muß eine Temperatur von einem Eingangswert auf einen Ausgangswert anheben:
+Die Wärmepumpe muss eine Temperatur von einem Eingangswert auf einen Ausgangswert anheben:
 zum Beispiel von 5 Grad Außenluft auf 45 Grad Vorlauf.
 Das sind 40 Grad Hub.
 
@@ -174,7 +174,7 @@ Wenn man im kältesten Raum die Heizkörper aufrüstet und dadurch den Vorlauf a
 
 Klimageräte sind hier "verschweint effizient", weil der Hub klein ist.
 Sie müssen nicht Wasser auf Vorlauftemperatur bringen, sondern Innenluft zwangsbelüftet auf die Zieltemperatur plus etwas Reserve.
-Es muß keine Konvektion über Radiatoren unterhalten werden.
+Es muss keine Konvektion über Radiatoren unterhalten werden.
 
 Der Nachteil ist Schichtung.
 Warme Luft steigt, kalte Luft sinkt.
@@ -183,7 +183,7 @@ Niedrige Räume sind für Luft-Luft deshalb besser als Altbauzimmer mit 3,5 m De
 
 # Zonen und Trägheit
 
-Wir mußten das Haus stockwerkweise in Temperaturzonen unterteilen.
+Wir mussten das Haus stockwerkweise in Temperaturzonen unterteilen.
 Sonst fällt kalte Luft ins Erdgeschoss, oder die ganze warme Luft sammelt sich im Dachgeschoss und der Rest bleibt kalt.
 Man kann das mit Türen oder mit Umbauten an Treppenhäusern lösen.
 Bei uns reichen an einigen Stellen Vorhänge.
@@ -191,7 +191,7 @@ Bei uns reichen an einigen Stellen Vorhänge.
 Eine Luft-Luft-Wärmepumpe hat praktisch keine thermische Trägheit.
 Die Lufttemperatur reagiert binnen Minuten.
 Möbel, Wände und andere Massen brauchen Stunden bis einen Tag, bis sie thermisch nachgezogen haben.
-Das merkt man daran, daß die Temperatur nach kurzem Betrieb schnell wieder auf den alten Wert zurückfällt.
+Das merkt man daran, dass die Temperatur nach kurzem Betrieb schnell wieder auf den alten Wert zurückfällt.
 
 Im Winter ist genau diese geringe Trägheit angenehm.
 Man kommt morgens in ein 18 Grad warmes Wohnzimmer und hat es in weniger als zehn Minuten angenehm.
