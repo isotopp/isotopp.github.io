@@ -64,11 +64,11 @@ alle Caches zu deaktivieren, während das Vorhandensein dieser Caches für den
 Betrieb mit echter Last essentiell gewesen wäre.
 
 Je näher man mit seiner Lastgenerierung, dem Testsystem und dem Testbestand
-an das Echtsystem herankommt, um so besser ist sichergestellt, daß man
+an das Echtsystem herankommt, um so besser ist sichergestellt, dass man
 Ergebnisse erzielt, die in der realen Welt auch Bestand haben.
 
 Am Besten wäre also, man testete auf dem Produktivsystem und mit echten
-Usern.  Damit man das aber sicher tun kann, muß man erst einmal wissen, was
+Usern.  Damit man das aber sicher tun kann, muss man erst einmal wissen, was
 genau man hier tut.
 
 ![Load over Time](benchmark1.png)
@@ -135,7 +135,7 @@ ausreichend Kapazität bereitstellen kann, um die Masse der Requests zu
 beantworten.  Auf die think time müssen wir noch Wartezeit - wait time -
 oben drauf rechnen.  Und da wir laufend und dauerhaft mehr Last in das
 System schicken als es abarbeiten kann, explodiert diese Warteschlange und
-damit auch die Menge an wait time, die ein Request auf sich nehmen muß.
+damit auch die Menge an wait time, die ein Request auf sich nehmen muss.
 
 Das ist keine Theorie, sondern real einsetzbar: Man kann kontrolliert
 realistische Lasttests an Produktivsystemen durchführen, wenn einige
@@ -143,24 +143,24 @@ Voraussetzungen gegeben sind.
 
 ![](benchmark5.png)
 
-Vorraussetzung ist eine Mindestgröße des zu testenden Systems, sodaß eine
-stabile externe Last anliegt.  Will sagen, man muß zunächst einmal
+Vorraussetzung ist eine Mindestgröße des zu testenden Systems, sodass eine
+stabile externe Last anliegt.  Will sagen, man muss zunächst einmal
 ausreichend User haben, damit man das System überhaupt unter Last setzen
 kann und bei denen die durch einen einzigen User generierte Last nicht
 nennenswert ins Gewicht fällt.  In solchen Fällen hat man dann auch ein
 Frontend mit mehr als einem Webserver und einem Load Balancer vorne dran.
 
-Der Lasttest muß zu einer Zeit mittlerer Last stattfinden: In der ruhigsten
+Der Lasttest muss zu einer Zeit mittlerer Last stattfinden: In der ruhigsten
 Phase des Tages ist die verfügbare Gesamtlast oft nicht ausreichend, um
 Überlast zu erzeugen und in der heißesten Phase des Tages will man
-wahrscheinlich nicht testen.  Wo ich arbeite ist die Lastkurve so, daß
+wahrscheinlich nicht testen.  Wo ich arbeite ist die Lastkurve so, dass
 vormittags eine gute Zeit zum Testen ist.  Außerhalb der Haupt- und
-Nebensaison ist es so, daß wir unter Umständen Kapazität ganz abschalten
+Nebensaison ist es so, dass wir unter Umständen Kapazität ganz abschalten
 müssen, um ausreichend Gesamtlast zu haben, die wir konzentrieren können, um
 Überlast zu haben.
 
-Der Lasttest beginnt nun damit, daß wir die Base Load der zu testenden
-Systeme aufnehmen und daß wir einen Apache Siege in das System legen, um
+Der Lasttest beginnt nun damit, dass wir die Base Load der zu testenden
+Systeme aufnehmen und dass wir einen Apache Siege in das System legen, um
 Base Latency zu messen: Dies ist die think time eines nicht überlasteten
 Systems.
 
@@ -168,9 +168,9 @@ Jetzt kann man am Load Balancer spielen und die Gewichte des zu testenden
 Systems (eine einzelne Frontend-Maschine oder eine Clusterzelle) langsam
 hochdrehen, um mehr Last zu erzeugen.  Sobald entweder Fehler im Error Log
 auftauchen oder die Latenz des Siege steil nach oben geht, hat man Sättigung
-erreicht.  Jetzt muß man die Last leicht unter dem Sättigungspunkt
+erreicht.  Jetzt muss man die Last leicht unter dem Sättigungspunkt
 stabilisieren und halten (wir drehen das Gewicht am LB gerade so weit
-runter, daß auch die Spitzen unserer Last aus dem Überlastbereich heraus
+runter, dass auch die Spitzen unserer Last aus dem Überlastbereich heraus
 gehalten werden) und kann dann in sehr, sehr kleinen Schritten das System
 gezielt überlasten.
 
@@ -181,11 +181,11 @@ Auf dem getesteten System kann das dann so aussehen:
 Man erkennt deutlich drei Testdurchläufe mit unterschiedlichen
 Konfigurationen, und eine fiese Lastspitze eines Cronscriptes, die da im 3. 
 Lasttest plötzlich reinspiked und auf den Monitoren der Überwacher die
-Alarme kurz aufblitzen läßt - ein typischer Outlier, der
+Alarme kurz aufblitzen lässt - ein typischer Outlier, der
 behandlungsbedürftig ist.
 
-Man sieht auch, daß der 2.  Lasttest längere Zeit sehr vorsichtig gefahren
-ist, jedenfalls aus der Sicht der Datenbank.  Das Ergebnis war am Ende, daß
+Man sieht auch, dass der 2.  Lasttest längere Zeit sehr vorsichtig gefahren
+ist, jedenfalls aus der Sicht der Datenbank.  Das Ergebnis war am Ende, dass
 die Limitierung dieses Mal nicht in der Datenbank, sondern in der CPU der
 Frontend-Systeme liegt.
 
@@ -195,9 +195,9 @@ aufzeichnen, und bekommt dann Graphen, die so aussehen können:
 ![](benchmark-load-test-comparison.png)
 
 Der Graph zeigt den Vergleich zweier unterschiedlicher Konfigurationen und
-man erkennt, daß die Ergebnisse in der realen Welt ziemlich genau so
+man erkennt, dass die Ergebnisse in der realen Welt ziemlich genau so
 aussehen wie oben in der Theorie diskutiert.  Eine Variante dieses Graphen
-macht die einzelnen Symbole um so größer, je mehr Fehler an diesem Meßpunkt
+macht die einzelnen Symbole um so größer, je mehr Fehler an diesem Messpunkt
 aufgetreten sind.  Auf diese Weise ist dann auch die Art und Weise des
 Systemversagens und der Punkt der letzten Stabilität gut erkennbar.
 
