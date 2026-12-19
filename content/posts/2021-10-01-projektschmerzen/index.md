@@ -59,11 +59,11 @@ Vertragsstrukturen und Kommunikations- und Verhandlungsaufwand machen es schwer,
 
 ## Bärcode
 
-Nun mache ich diese IT-Sache schon mehr als 35 Jahre, und dort ist es meiner Erfahrung nach *immer* so, daß sich die Anforderungen im Laufe des Projektes ändern und man dann das Projekt anpassen muss.
+Nun mache ich diese IT-Sache schon mehr als 35 Jahre, und dort ist es meiner Erfahrung nach *immer* so, dass sich die Anforderungen im Laufe des Projektes ändern und man dann das Projekt anpassen muss.
 
 [![2021/10/baercode.jpg](baercode.jpg)](https://baercode.de)
 
-Selbst bei so simplen Sachen wie [baercode.de](https://baercode.de), den ich ehrenamtlich beratend begleitet habe, und die technisch korrekt und im Zeit- und Kostenbudget waren ist es so, daß die zusammenbrechende Kontrollpraxis zeigt, daß man einen wirksamen Test- und Covid-Pass eigentlich grundsätzlich anders gestalten muss.
+Selbst bei so simplen Sachen wie [baercode.de](https://baercode.de), den ich ehrenamtlich beratend begleitet habe, und die technisch korrekt und im Zeit- und Kostenbudget waren ist es so, dass die zusammenbrechende Kontrollpraxis zeigt, dass man einen wirksamen Test- und Covid-Pass eigentlich grundsätzlich anders gestalten muss.
 
 In einer weiteren Iteration (die nicht geplant ist) würde man grundsätzlich und viel aufwendiger an das Problem herangehen müssen.
 Das ist aber etwas, das zum Zeitpunkt des Requirement Engineerings nicht absehbar war.
@@ -71,7 +71,7 @@ Es wäre auch nicht durchsetzbar gewesen, hätte jemand zu diesem Zeitpunkt dama
 
 ## Experiment early
 
-In meinem Hauptberuf ist es so, daß mein Arbeitgeber deswegen unfertige Features so schnell als möglich in der Produktion testet.
+In meinem Hauptberuf ist es so, dass mein Arbeitgeber deswegen unfertige Features so schnell als möglich in der Produktion testet.
 
 ![2021/10/8-rollouts-1.jpg](8-rollouts-1.jpg)
 
@@ -94,7 +94,7 @@ Weil wir das eigentliche Feature mit so wenig Entwicklungsaufwand als möglich i
 *Das Experiment dient dazu, eine minimale (oder Fake-) Implementation eines Features auszumessen. Dabei ist ausschließlich interessant herauszufinden, ob die Requirements bei echten Usern überhaupt Sinn ergeben.* 
 
 Wir wissen dann jedoch auch, *wieviel* reicher uns so ein Feature macht, und weil das so ist, können wir den Einsatz von Entwickler-Kapazitäten viel besser steuern:
-Entwickler arbeiten nur an Dingen, von denen wir wissen, daß sie Mehreinnahmen generieren, und *wieviel* Mehreinnahmen das sind.
+Entwickler arbeiten nur an Dingen, von denen wir wissen, dass sie Mehreinnahmen generieren, und *wieviel* Mehreinnahmen das sind.
 Wir können dann den Aufwand beim Engineering gegen den Gewinn abwägen.
 
 Das geht nur im Haus. Das kann nicht outsourcen. Denn nur dann ist eine informale, enge Steuerung mit Umsetzungszeiten für Steuerungsinput im Bereich von Stunden möglich .
@@ -155,9 +155,9 @@ Wenn irgendwo ein Flugzeug ein Unglück hat,
 wenn irgendwo ein Patient verstirbt,
 wenn irgendwo in einer gut geführten Softwarefirma eine Outage war, dann setzen sich alle Gruppen zusammen und versuchen herauszufinden, wie *der Prozess* defekt ist, der dazu geführt hat.
 
-Die Annahme ist, daß alle Beteiligten mit den besten Absichten und im Rahmen ihrer Fähigkeiten und zum Zeitpunkt der Entscheidung verfügbaren Informationen gehandelt haben.
+Die Annahme ist, dass alle Beteiligten mit den besten Absichten und im Rahmen ihrer Fähigkeiten und zum Zeitpunkt der Entscheidung verfügbaren Informationen gehandelt haben.
 
-Wenn also die Produktion ausfällt, weil Du (aufgrund der Monitoring-Daten, des Runbooks und Deiner Erfahrungen) angenommen hast, daß (A) der Fall war und deswegen (H) gemacht hast, aber in Wahrheit lag (B) vor und (H) hat alles gecrasht, ...
+Wenn also die Produktion ausfällt, weil Du (aufgrund der Monitoring-Daten, des Runbooks und Deiner Erfahrungen) angenommen hast, dass (A) der Fall war und deswegen (H) gemacht hast, aber in Wahrheit lag (B) vor und (H) hat alles gecrasht, ...
 
 - dann ist es ein Problem, wenn die Monitoring-Daten zu langsam aufbereitet worden sind,
 - wenn nie alle wichtigen Dinge gemessen worden sind,
