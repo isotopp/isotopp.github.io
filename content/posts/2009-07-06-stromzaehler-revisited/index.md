@@ -23,11 +23,11 @@ ernsthaft erwogen, Twitter als Nachrichtentransport vom Zähler zum Endverbrauch
 Mit dem Zähler als Haushalts-Server und [X10](http://en.wikipedia.org/wiki/X10_%28industry_standard%29)
 Kommandozentrale...
 
-Das ist auf so viele verschiedene Weisen kaputt, daß ich nur leise stöhnen kann:
+Das ist auf so viele verschiedene Weisen kaputt, dass ich nur leise stöhnen kann:
 Twitter ist öffentliche Kommunikation und übermittelt meinen Stromverbrauch an die ganze Welt, unzureichend authentisiert, 
 der Stromverbrauch eines solchen Gerätes ist mit Sicherheit höher als der eines Altzählers 
 und ich will ganz bestimmt keine kritische Infrastruktur in meinem Haushalt am Internet angeschlossen wissen.
-Noch mehr will ich verhindern, daß kritische Infrastuktur eines Stromversorgers mit Gateways ins Internet ausgestattet ist.
+Noch mehr will ich verhindern, dass kritische Infrastuktur eines Stromversorgers mit Gateways ins Internet ausgestattet ist.
 
 Die Schmerzen.
 Diese unerträglichen Schmerzen! 
