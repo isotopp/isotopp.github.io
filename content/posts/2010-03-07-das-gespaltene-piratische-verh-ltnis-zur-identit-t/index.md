@@ -11,7 +11,7 @@ aliases:
   - /2010/03/07/das-gespaltene-piratische-verh-ltnis-zur-identit-t.html
 ---
 Die inhaltliche Debatte um Aaron Koenig ist ein wenig abgeklungen, und auch
-der Berliner Landesparteitag der Piratenpartei ist durch, sodaß ich einmal
+der Berliner Landesparteitag der Piratenpartei ist durch, sodass ich einmal
 die Gedanken zu Blog bringen kann, an denen ich im Rahmen der Debatte immer
 wieder hängen geblieben bin, obwohl sie mit den Inhalten primär nur am Rande
 zu tun haben.
@@ -27,7 +27,7 @@ keinen Hinweis auf eine reale Person, eine Homepage oder ein Profil mit
 echten Inhalten in einem Social Network Dingens.
 
 Andererseits ist da Aaron Koenig, von dem jemand herausgefinden haben will,
-daß in seinem Personalausweis Stefan Koenig stehe, und
+dass in seinem Personalausweis Stefan Koenig stehe, und
 [quer](http://www.mein-parteibuch.com/blog/2010/02/22/apropos-stefan-aaron-koenig/) 
 [durch](http://forum.piratenpartei.de/viewtopic.php?f=1&t=15292) 
 [die](http://blog.christian-hufgard.de/ich_habe_stefan_aaron_koenig_nicht_gewaehlt-2010-02-12) 
@@ -58,23 +58,23 @@ zu diesem Thema).
 Auch den Piraten ist die englische Idee von Identität näher als die Deutsche -
 Anonymität ist ihnen wichtig.
 
-So wichtig, daß es zum Teil bis in das Absurde geht, wenn mir etwa gesagt
-wird, daß jemand eine Petition, die ihm wichtig ist, nicht unterzeichnen
+So wichtig, dass es zum Teil bis in das Absurde geht, wenn mir etwa gesagt
+wird, dass jemand eine Petition, die ihm wichtig ist, nicht unterzeichnen
 möchte, weil dann sein Name mit dieser politischen Sache in Verbindung
-gebracht werden kann. Nun ist es in der Tat so, daß
+gebracht werden kann. Nun ist es in der Tat so, dass
 [das Wahlgeheimnis weiter reicht]({{< relref "2009-06-22-unterst-tzerunterschriften-unterliegen-dem-wahlgeheimnis.md" >}})
-als so mancher annimmt, aber es ist auch so, daß man kaum Politik machen
+als so mancher annimmt, aber es ist auch so, dass man kaum Politik machen
 kann, ohne dabei als Person in das Licht der Öffentlichkeit zu treten. Man
 wird damit ab einem bestimmten Punkt nun einmal
 [zu einer Person der Zeitgeschichte](http://de.wikipedia.org/wiki/Person_der_Zeitgeschichte) und
 der rechtliche Status, unter dem man agiert, verändert sich.
 
-Das ändert aber nichts an der Feststellung, daß zur informationellen
+Das ändert aber nichts an der Feststellung, dass zur informationellen
 Selbstbestimmung im Sinne der Piraten auch die freie Wahl des eigenen Namens
-gehört und daß die ganzen süffisanten "Anführungszeichen-Aaron"-Kommentare
+gehört und dass die ganzen süffisanten "Anführungszeichen-Aaron"-Kommentare
 unpiratig und fehl am Platze sind.
 
-Es ändert andererseits auch nichts an der Feststellung, daß ich trotz meiner
+Es ändert andererseits auch nichts an der Feststellung, dass ich trotz meiner
 zwei Dekaden Onlineerfahrung so meine Probleme habe, mit einem "Horst Acker"
 oder einem "Phil Antrop" über Politik oder politische Personen zu reden.
 Politik sollte mit offenem Visier gemacht werden, denn es geht um Menschen
@@ -97,16 +97,16 @@ wahrscheinlich der Name, der in Eurem Personalausweis steht - schaut Euch
 an und wie schwer selbst dieser in meinen Kreisen recht etablierte
 Markenname "padeluun" dem Moderator über die Lippen geht.
 
-Welchen Namen Ihr auch wählt: sorgt dafür, daß diese Marke Kontur bekommt
+Welchen Namen Ihr auch wählt: sorgt dafür, dass diese Marke Kontur bekommt
 und Leute vertrauen dazu fassen können, damit sie wissen, wofür ihr steht.
 
-Und sorgt dafür, daß Ihr Euch mit Inhalten auseinander setzt und nicht den
+Und sorgt dafür, dass Ihr Euch mit Inhalten auseinander setzt und nicht den
 Namen von Personen, egal ob selbstgewählt oder von den Eltern ausgesucht.
 
 Oh, und wenn Ihr Kinder bekommt: Da wir nun einmal das deutsche Namensrecht
 haben, solltet Ihr Euer Kind mit einem Vorrat an Namen ausstatten, damit es
-später einen zum Anlaß passenden Namen im Vorrat hat.
+später einen zum Anlass passenden Namen im Vorrat hat.
 
 Und vielleicht macht Ihr Euch auch für ein liberaleres Namensrecht in
-Deutschland stark. Das geht aber nur, wenn ihr Herrn Koenig den Aaron laßt,
+Deutschland stark. Das geht aber nur, wenn ihr Herrn Koenig den Aaron lasst,
 sonst werdet ihr unglaubwürdig.
