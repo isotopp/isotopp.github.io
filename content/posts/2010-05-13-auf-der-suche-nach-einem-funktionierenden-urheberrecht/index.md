@@ -42,7 +42,7 @@ etwa derselbe Gedanke wie bei mir oben:
 Kreuzer führt aus, wie das Urheberrecht in allen seinen Novellen und Körben
 genau dieser Veränderung _nicht_ Rechnung trägt, sondern noch immer beseelt
 ist vom Modell des auf Pergament kritzelnden Autors, der alleine in seinem
-Kämmerchen das Werk verfaßt („Werke im Sinne dieses Gesetzes sind nur
+Kämmerchen das Werk verfasst („Werke im Sinne dieses Gesetzes sind nur
 persönliche geistige Schöpfungen.“ -- § 2 Absatz 2 UrhG, der „Werkbegriff“) -
 und dies, sowie die mangelnde Differenzierung führt zu einer
 "Legitimationskrise des Urheberrechts".
@@ -93,7 +93,7 @@ nimmt Crack aus dem Internet, um das DRM loszuwerden und verkauft das als
 offizielle Retail-Version).
 
 Urheberrecht, angeblich geschaffen um die Kreativität zu fördern, wird
-zunehmend zu einer Belastung für den kreativen Prozeß, aber auch für
+zunehmend zu einer Belastung für den kreativen Prozess, aber auch für
 Wissenschaft, Lehre und Ausbildung. Urheberrechtsverstöße sind nicht nur an
 der Tagesordnung, sie sind notwendig, um arbeiten zu können. Kreuzer
 formuliert das so:
@@ -129,7 +129,7 @@ Spielraum, den sie brauchen, die jetzigen Probleme angehen zu können.
 
 Die zweite Idee: Ein werkbezogenes Schutzrecht, also Differenzierung. Er
 führt das nicht im Detail aus, aber Anmerkungen weiter vorne im Text machen
-deutlich, daß es ihm vor allen Dingen auch um eine dem Werk angemessene
+deutlich, dass es ihm vor allen Dingen auch um eine dem Werk angemessene
 Schutzdauer geht. Für Skulpturen eine andere als für tagesaktuelle Meldungen
 oder Nachrichtenfilmchen...
 
