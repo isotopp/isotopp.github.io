@@ -42,8 +42,8 @@ Art gesammelt, klassifiziert und belegt.
 Verwendung und Gestaltung von Wikipedia im Rahmen des Schulunterrichtes
 nützlich sein können und macht auf bestimmte wichtige Lernziele aufmerksam.
 
-In den Schlußbemerkungen wird darauf eingegangen, daß diese Lernziele als
-Methodik die 'wissenschaftliche Methode' darstellen und daß diese auch in
+In den Schlussbemerkungen wird darauf eingegangen, dass diese Lernziele als
+Methodik die 'wissenschaftliche Methode' darstellen und dass diese auch in
 anderen, traditionellen Medien nicht immer korrekt angewendet wird - um so
 wichtiger, bei freiem Wissen wie bei Open Source Transparenz und
 Nachvollziehbarkeit als Ziel und Designmerkmal um so mehr in den Vordergrund
