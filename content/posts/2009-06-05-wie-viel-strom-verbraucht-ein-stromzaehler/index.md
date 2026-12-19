@@ -35,7 +35,7 @@ für den Rechner angibt, oder wenn man einen sehr langsamen und leistungsschwach
 
 Tatsächlich behauptet 
 [Smartmetering als neue Effizienzquelle](http://www.wupperinst.org/de/publikationen/entwd/uploads/tx_wibeitrag/bild-des-monats_06-07.pdf)
-(PDF) sogar, daß ein solches Smart Meter substantiell weniger Eigenstromverbrauch hat als ein alter
+(PDF) sogar, dass ein solches Smart Meter substantiell weniger Eigenstromverbrauch hat als ein alter
 [Ferraris-Zähler](http://de.wikipedia.org/wiki/Ferraris-Z%C3%A4hler),
 dessen Eigenverbrauch im Jahr mit 30 kWh/a angegeben wird (das sind dann etwa 3.5 Watt Aufnahme, wenn ich nicht zu naiv gerechnet habe). 
 Das Papier gibt ein Einsparpotential von 900 bis 2500 Gwh/a an.
@@ -47,7 +47,7 @@ Warum glaube ich das so erst mal nicht?
 Einmal träumen die Stromversorger von Zusatzanwendungen, zum Beispiel Geräte im Haushalt ferngesteuert ein- und ausschalten zu können. 
 Wenn diese Dinge vom Zähler aus implementiert werden sollen, kann man nicht unbedingt von einer leistungsschwachen CPU am Zähler ausgehen.
 
-Andererseits ist es so, daß der Zähler eine gewisse Mindestleistung auf der CPU haben muss, wenn er denn die Sicherung der ganzen Kommunikation und Steuerung durch passende Crypto implementieren können soll. 
+Andererseits ist es so, dass der Zähler eine gewisse Mindestleistung auf der CPU haben muss, wenn er denn die Sicherung der ganzen Kommunikation und Steuerung durch passende Crypto implementieren können soll. 
 Man hat also die Wahl, Strom zu sparen und das System leicht hackbar zu machen oder halt ordentlich kryptografisch abzusichern und dafür mehr Watts zu lutschen.
 
 Und schließlich müssen diese Zähler, wenn sie denn tun sollen, was man sich von ihnen verspricht, auch noch irgendwie ans Internet angeschlossen werden.
