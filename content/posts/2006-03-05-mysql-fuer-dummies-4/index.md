@@ -58,7 +58,7 @@ root@localhost [(none)]> select log(20000000)/log(2) as ops;
 1 row in set (0.00 sec)
 ```
 
-Das Beispiel macht Gebrauch von der Beobachtung, daß man mit einer beliebigen Logarithmusfunktion jede andere Logarithmusfunktion berechnen kann, indem man einfach `log(b, n) in log(n)/log(b)` umformt.
+Das Beispiel macht Gebrauch von der Beobachtung, dass man mit einer beliebigen Logarithmusfunktion jede andere Logarithmusfunktion berechnen kann, indem man einfach `log(b, n) in log(n)/log(b)` umformt.
 MySQL stellt mit den Funktionen `exp()` und `log()` die Exponentialfunktionen und Logarithmusfunktionen zur Basis `e = 2.718281828459` zur Verfügung, sodass `log(20000000)/log(2)` hier den `log(2, 20000000)` bestimmt.
 
 Tatsächlich befinden sich auf den Karten in einer Bibliothek aber Reiter, sodass man gleich unter "Z" nachschauen kann, also bei gleich verteilten Autorennamen schon mit dem ersten Schritt nur noch ein Sechsundzwanzigstel aller Bücher durchsuchen muss statt die Hälfte.
@@ -227,7 +227,7 @@ Command: Query
 ```
 
 Dies ist die Anzeige von `SHOW PROCESSLIST`, während sortiert wird und `der myisam_sort_buffer_size` tatsächlich benutzt wird.
-Sieht man sich den Prozess in der Unix-Prozessliste an, kann man sehen, daß auch Speicher belegt wird:
+Sieht man sich den Prozess in der Unix-Prozessliste an, kann man sehen, dass auch Speicher belegt wird:
 
 
 ```console
