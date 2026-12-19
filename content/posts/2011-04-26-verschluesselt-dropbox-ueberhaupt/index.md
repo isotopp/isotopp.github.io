@@ -28,7 +28,7 @@ Da ist einmal der Artikel von Derek Newton:
 
 
 Dann ist da die Änderung der TOS, die vorher ein wenig irreführend
-formuliert waren: Vorher konnte man die TOS so lesen, daß die
+formuliert waren: Vorher konnte man die TOS so lesen, dass die
 Dropbox-Dateien auf den Dropbox-Servern verschlüsselt gespeichert werden und
 Dropbox selber keine Kopien dieser Schüssel hatte. Das ist natürlich nicht
 der Fall: Für den Betreiber ist das alles Klartext, wenn er denn nur will.
@@ -67,7 +67,7 @@ Abkürzung beim Datei-Upload, wenn die Datei schon bei einem anderen
 Dropbox-Kunden liegt.
 
 Existiert eine Datei mit dieser Prüfsumme, dem passenden Datum und Namen
-schon auf den Servern von Dropbox, dann muß Dropbox die Datei selber gar
+schon auf den Servern von Dropbox, dann muss Dropbox die Datei selber gar
 nicht mehr bekommen, denn Dropbox hat ja bereits passende Daten. Es genügt
 also serverseitig, die Datei auf dem Dropbox-Server für diesen Kunden
 sichtbar zu machen. Das ist schnell, spart Bandbreite und für Dropbox spart
@@ -77,7 +77,7 @@ werden.
 
 Die Werkzeuge von Drittanbietern, gegen die Dropbox dort vorgeht, tun nun
 folgendes: Sie 'wissen' Prüfsummen und senden diese Prüfsummen an die
-Dropbox-Server, ohne daß der Anwender diese Dateien auf seiner lokalen
+Dropbox-Server, ohne dass der Anwender diese Dateien auf seiner lokalen
 Platte hat - der Client behauptet also, die Daten zu haben und zeigt eine
 Prüfsumme vor, hat die Daten in Wahrheit aber gar nicht.
 
@@ -86,7 +86,7 @@ wenn Dropbox diese Datei überhaupt in irgendeinem Useraccount hat. Man kann
 also eine Datei-Prüfsumme etwa eines MP3-Verzeichnisses twittern, und jeder
 kann mit diesem Tool und der Prüfsumme, die er über Twitter erhalten hat,
 dann diese MP3s in seine Dropbox importieren und sie sich dann runterladen.
-Klar, daß Dropbox das doof findet.
+Klar, dass Dropbox das doof findet.
 
 Das wäre technisch relativ leicht korrigierbar: Dropbox kennt ja die Datei,
 und ihre Länge. Dropbox kann also den Client nach einem Sample der Daten
@@ -119,7 +119,7 @@ U2FsdGVkX18Fqrwp51fq8Y23MBas01+z4gJBdFs+vWE=
 ```
 
 Beide Dateien haben offensichtlich unterschiedliche Prüfsummen, wenn man
-verschlüsselten Content betrachtet. Die Prüfsumme muß also über den
+verschlüsselten Content betrachtet. Die Prüfsumme muss also über den
 unverschlüsselten Content berechnet werden, damit das vergleichbar wird. Für
 den Client ist das leicht, da die Daten ja auf meiner und Deiner Platte für
 den Client unverschlüsselt vorliegen.
@@ -133,7 +133,7 @@ Daten physikalisch auch nur einmal, um Speicherplatz zu sparen, denn sonst
 hätten sie tausende Kopien von "Sascha Lobo singt" auf dem Server liegen,
 die alle Platz wegnehmen. Naja, ok, Dutzende.
 
-Wahrscheinlicher ist also, daß Dropbox die Daten auf ihren Servern gar nicht
+Wahrscheinlicher ist also, dass Dropbox die Daten auf ihren Servern gar nicht
 verschlüsselt, oder alle Daten mit einem einzigen globalen "Dropbox"-Key
 verschlüsselt oder etwas ähnlich simples. Für die Kommunikation wird dann
 eine Transportverschlüsselung über den Content gebraten, also für mich mein
