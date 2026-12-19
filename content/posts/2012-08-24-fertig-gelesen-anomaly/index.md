@@ -24,7 +24,7 @@ quasi aus der Erde herausgeschnitten und macht die Erddrehung nicht mehr
 mit.
 
 Außerirdisches Leben ist auf der Erde gelandet und ist so fremdartig und der
-Menschheit so weit voraus, daß die Menschen die Kontaktaufnahme beinahe
+Menschheit so weit voraus, dass die Menschen die Kontaktaufnahme beinahe
 nicht als Kommunikationsversuch erkennen.  Als sie es endlich tun, kommt es
 zum Konflikt untereinander - Religionen geraten in die Krise, Ängste
 bestimmen die Reaktion, die Situation eskaliert.  Dem Fremden bleibt am Ende
@@ -33,6 +33,6 @@ nur, den Kontakt abzubrechen.  Jedenfalls offiziell.
 Eine interessant konstruierte Story.  Der Autor hat sich die Aufgabe
 gesetzt, eine Kontaktaufnahme mit etwas wirklich Fremden zu schildern und
 wollte eine Heldenfigur, die Konflikte ohne den Einsatz von Gewalt löst. 
-Das ist gelungen, aber das Lektorat muß über das Resultat noch mal mit der
+Das ist gelungen, aber das Lektorat muss über das Resultat noch mal mit der
 Drahtbürste rüber.  $2.99 und das Geld ist es allemal wert.
 
