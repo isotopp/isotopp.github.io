@@ -41,7 +41,7 @@ Die Autoren beschreiben
 
 Axtell und Epstein gelingt es, wesentliche Prozesse und Verteilungen, die
 wir in der richtigen Welt beobachten können, in Sugarscape mit Agenten
-nachzustellen, deren Regelsatz auf eine halbe Druckseite paßt. Die
+nachzustellen, deren Regelsatz auf eine halbe Druckseite passt. Die
 Sugarscape-Agenten generieren Märkte und Preisfindungssysteme,
 Paretoverteilungen, Power-Laws, aber eben wie in der realen Welt nur fast
 und mit den lokalen Abweichungen und quasi-zufälligen Schwankungen, die wir
@@ -59,13 +59,13 @@ und am
 [SFI](http://en.wikipedia.org/wiki/Santa_Fe_Institute) ebenfalls mit
 [komplexen adaptiven Systemen](http://en.wikipedia.org/wiki/Complex_adaptive_system) und
 zellularen Automaten beschäftigt und der die Arbeiten auf diesem Gebiet
-wesentlich beeinflußt hat.
+wesentlich beeinflusst hat.
 
 Für mich war das Buch unerwartet spannend - die meisten Wirtschaftsbücher
 fand ich bisher langweilig und die Mathematik darin hielt ich für suspekt,
-weil die Annahmen, die gemacht werden mußten, damit die Mathematik
+weil die Annahmen, die gemacht werden mussten, damit die Mathematik
 funktionierte ziemlich unrealistisch waren. Das Buch bestätigt nicht nur
-mein natürliches Mißtrauen gegen diese Methoden, sondern erklärt auch, warum
+mein natürliches Misstrauen gegen diese Methoden, sondern erklärt auch, warum
 sie notwendig waren und findet andere, einfachere Methoden, die Sachverhalte
 genauer auszudrücken und bessere Ergebnisse zu bekommen.
 
