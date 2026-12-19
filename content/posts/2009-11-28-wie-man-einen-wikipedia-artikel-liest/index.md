@@ -20,11 +20,11 @@ Wikipedia - unser Arbeitsbeispiel.
 Wikipedia ist eine Online-Enzyklopädie. Die meisten Menschen nutzen
 Wikipedia zum Nachschlagen, das heißt ihre Nutzung ist lesend und vertikal.
 Lesend bedeutet, die verändern den Artikel nicht, obwohl Wikipedia das
-prinzipiell zuließe, und vertikal heißt, daß sie meistens über einen Deep
+prinzipiell zuließe, und vertikal heißt, dass sie meistens über einen Deep
 Link direkt bei dem Artikel landen und auch nicht nach anderen verwandten
 Artikeln schauen.
 
-Dementsprechend erwarten Benutzer, daß die Informationen in dem Artikel wahr
+Dementsprechend erwarten Benutzer, dass die Informationen in dem Artikel wahr
 und vollständig sind und möglicherweise sind sie das sogar. Dieser
 Blogeintrag soll helfen, die Qualität eines Wikipedia-Artikels beurteilen zu
 können.
@@ -64,7 +64,7 @@ kompletten Überblick bekommt, ist es unbedingt notwendig der BKL zu folgen
 und alle Einzelseiten zum Thema kurz durchzusehen, um festzustellen, welche
 davon für die Fragestellung wichtig sind.
 
-Für jede Seite muß man dann wie weiter unten die Qualität und Strittigkeit
+Für jede Seite muss man dann wie weiter unten die Qualität und Strittigkeit
 der Seite prüfen, um festzustellen, welchen Informationen man vertraut.
 
 **Quellen und Weblinks**
@@ -73,7 +73,7 @@ der Seite prüfen, um festzustellen, welchen Informationen man vertraut.
 
 Quellen und Literaturverweise im Batman-Artikel
 
-Um bewerten zu können, ob der Artikel wahr und vollständig ist, muß man sich
+Um bewerten zu können, ob der Artikel wahr und vollständig ist, muss man sich
 den Quellen zuwenden können, auf denen der Artikel basiert. Als geübter
 Wikipedia-Leser scrollt man also zunächst einmal an das Ende des Artikels
 und sucht dort nach den Belegen für die im Artikel aufgestellten
@@ -105,10 +105,10 @@ nämlich erst einmal nach den verschiedenen Versionen von Batman
 unterschieden, die durchaus unterschiedlich ausgeprägte Geschichten haben,
 selbst wenn man
 [Elseworlds](http://en.wikipedia.org/wiki/Elseworlds) einmal ausklammert.
-Wählt man dann eine Version aus, sieht man auch, daß sich die Geschichte
+Wählt man dann eine Version aus, sieht man auch, dass sich die Geschichte
 einer Comicfigur auch
-[mit Quellen belegen läßt](http://dc.wikia.com/wiki/Bruce_Wayne_%28New_Earth%29#Footnotes).
-Bemerkenswert am Wikipedia-Artikel zum Thema Batman ist dagegen, daß er zwar
+[mit Quellen belegen lässt](http://dc.wikia.com/wiki/Bruce_Wayne_%28New_Earth%29#Footnotes).
+Bemerkenswert am Wikipedia-Artikel zum Thema Batman ist dagegen, dass er zwar
 alle Batman-Filme auflistet, die jemals produziert worden sind, aber nicht
 auf ein einziges Comicheft verweist.
 
@@ -134,7 +134,7 @@ Die Seite [Diskussion:Batman](http://de.wikipedia.org/wiki/Diskussion:Batman).
 
 Zu jedem Artikel in der Wikipedia gibt es eine Diskussionsseite. Will man
 wissen, was nach Meinung der Wikipedianer aktuelle und vergangene Probleme
-mit dem Artikel sind, dann muß man sich die Diskussionsseite zum Artikel
+mit dem Artikel sind, dann muss man sich die Diskussionsseite zum Artikel
 ansehen und diese durchsehen.
 
 Wikipedia hat kein Diskussionsforum in ihr Wiki integriert. Die
@@ -149,14 +149,14 @@ Manupulationen immer nachweisbar.
 
 Einen Diskussionsbeitrag auf der Diskussionsseite einfügen.
 
-Diskussionsseiten sind mühsam - nicht nur muß man die Einrückstufe der
+Diskussionsseiten sind mühsam - nicht nur muss man die Einrückstufe der
 Nachrichten als Diskussionsteilnehmer selbst pflegen, sondern man darf auch
 nicht vergessen, seine Beiträge manuell mit '-- ~~~~' (Strich Strich
 Leerzeichen, 4 Tilden) zu signieren. Dieses Kürzel wird vom Mediawiki durch
 Datum und Benutzernamen ersetzt und ermöglicht zurechenbare
 Diskussionsbeiträge erst.
 
-Die Struktur der Diskussionsseite frei und muß sich nicht an der Struktur
+Die Struktur der Diskussionsseite frei und muss sich nicht an der Struktur
 des Artikels orientieren. Daher sind die Bezüge zwischen Diskussion und
 Artikel, der diskutiert wird, gelegentlich unklar. Im Zweifel gilt: Lieber
 noch einmal nachfragen. Denn: Eine Analyse der Diskussion zu einem Artikel
@@ -168,7 +168,7 @@ Wikipedianer umstritten oder verbesserungsbedürftig sind.
 Sieht man sich die 
 [Diskussion:Batman](http://de.wikipedia.org/wiki/Diskussion:Batman) an,
 findet man Diskussionsbeiträge mit unklarem Bezug
-"[Muß das da rein?](http://de.wikipedia.org/wiki/Diskussion:Batman#Muss_das_da_rein.3F.21)".
+"[Muss das da rein?](http://de.wikipedia.org/wiki/Diskussion:Batman#Muss_das_da_rein.3F.21)".
 Genaueres Lesen zeigt einem: Die Beiträge sind von 2005, und beziehen sich
 auf Abschnitte im Artikel, die nicht mehr existent sind -- aber der
 Abschnitt, auf den sie sich beziehen wird in der Diskussion auch nicht
@@ -204,7 +204,7 @@ Versionsgesichte des Artikels Batman in der
 Mediawiki-Ansicht.
 
 Wir erkennen an den Datumsangaben und den Kommentaren zu den Änderungen im
-Batman-Artikel, daß der Artikel zwar permanent ein wenig Aktivität hat, aber
+Batman-Artikel, dass der Artikel zwar permanent ein wenig Aktivität hat, aber
 keine größeren Änderungen oder Streitpunkte existieren.
 
 Ein schönes Beispiel für einen Krieg finde man in der Historie von 
@@ -224,7 +224,7 @@ Doch zurück zum Batman Artikel: Außerdem werden Änderungen an vielen Wikipedi
 [gesichtet](http://de.wikipedia.org/wiki/Wikipedia:Gesichtete_Versionen).
 Eine Sichtung ist keine Qualitätsprüfung (das wäre eine
 [geprüfte Version](http://de.wikipedia.org/wiki/Wikipedia:Gepr%C3%BCfte_Versionen)),
-sondern nur eine Versicherung, daß die durchgeführte Änderung kein
+sondern nur eine Versicherung, dass die durchgeführte Änderung kein
 offensichtlicher Vandalismus ist. Ein Sichter ist also jemand, der einen
 Artikel gegen Vandalismus bewacht, aber nicht unbedingt jemand, der Ahnung
 vom Thema hat. Unser Sichter hier ist
@@ -248,14 +248,14 @@ die Ausbildung des Urhebers wichtig.
 
 Agenda ergibt sich auch aus Identität: Zwar strebt Wikipedia offiziell einen 
 [Neutralen Standpunkt](http://de.wikipedia.org/wiki/Wikipedia:NPOV) an, aber
-es ist jedem erfahrenen Menschen klar, daß man auch von neutralem Grund aus
+es ist jedem erfahrenen Menschen klar, dass man auch von neutralem Grund aus
 durch Auswahl von Quellen oder sachte Änderungen von Formulierungen durchaus
 eine Agenda vorantreiben kann.
 
 Leider gibt es kein gutes Werkzeug in der Wikipedia, mit der man
 Urheberschaft einzelner Formulierungen oder ihren Umstrittenheitsgrad leicht
 sichtbar machen kann und die einem dabei helfen würden, Agenda oder
-kontroverse Teile eines Artikels gut hervorzuheben. Man muß sich also recht
+kontroverse Teile eines Artikels gut hervorzuheben. Man muss sich also recht
 mühsam durch die Versionshistorie und die Benutzer-Links in dieser klicken,
 um zu sehen, was Sache ist.
 
