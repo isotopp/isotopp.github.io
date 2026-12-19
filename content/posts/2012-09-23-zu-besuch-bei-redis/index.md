@@ -45,7 +45,7 @@ Redis realisiert Persistenz auf genau dieselbe Weise wie MySQL Cluster:
   Darunter verstehen die Redis-Entwickler einen fork() des Servers, und dann im Kindprozess ein Abspeichern des gesamten Datenbereiches auf Platte -  also das Äquivalent eines Coredumps.  
   Wichtig dabei auch: Overcommit auf   OS-Level erlauben, sonst darf man nur sein halbes RAM für Daten nutzen!
 
-  Wir wissen nun schon, daß dieser Schreibprozess auf einer zeitgemäßen Maschine etwa 15 oder 30 Minuten dauern wird und dabei die Bandbreite der Festplatte vollständig belegen wird.
+  Wir wissen nun schon, dass dieser Schreibprozess auf einer zeitgemäßen Maschine etwa 15 oder 30 Minuten dauern wird und dabei die Bandbreite der Festplatte vollständig belegen wird.
   Im Falle eines Crashes hat man damit bei Recovery einen Stand, der bis zu 30 Minuten in der Vergangenheit liegt.
 
 - Redis unterhält außerdem ein Append Only File (AOF), oder, wie man in Datenbanktermen sagen würde, ein Redo-Log.  
