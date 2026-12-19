@@ -18,7 +18,7 @@ Unter der Magie der Geschichten und Bücher liegt die Magie des Gewebes der Welt
 
 [Unbound](https://www.amazon.de/Unbound-Magic-Libris-Book-Three-ebook/dp/B00KWG5U6Q)
 
-Am Ende ist die Welt eine andere, denn in den magischen Kämpfen der verschiedenen Parteien gelangt das Geheimnis der Magie der Bücher an die Öffentlichkeit und es wird, daß "Autor", also jemand, der die Realität umschreiben kann, wenn nur genügend andere daran glauben, eine waffenscheinpflichtige Tätigkeit ist…
+Am Ende ist die Welt eine andere, denn in den magischen Kämpfen der verschiedenen Parteien gelangt das Geheimnis der Magie der Bücher an die Öffentlichkeit und es wird, dass "Autor", also jemand, der die Realität umschreiben kann, wenn nur genügend andere daran glauben, eine waffenscheinpflichtige Tätigkeit ist…
 
 Die ersten beiden Bücher waren Spaß, aber der dritte Band ist hart, dunkel, und blutig. Es geht um nichts weniger als um die Geburt einer neuen Welt und den Tod der alten Welt und die Vernichtung einer Göttin, und so etwas geht nun einmal nicht ohne Schmerzen, Blut und Schreie ab.
 
