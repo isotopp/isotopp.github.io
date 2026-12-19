@@ -36,7 +36,7 @@ keinen Mechanismus, mit dem sich Taten im Netz zu den Tätern sicher in
 Verbindung bringen lassen.
 
 Die Behören reagieren stur - und das bedeutet wirklich stur bis hin zur
-Mißachtung von
+Missachtung von
 [Parlamentsbeschlüssen](http://www.heise.de/newsticker/meldung/60363) - mit
 dem Aufbau der rechtlichen, organisatorischen und technischen Infrastruktur,
 die ihrer Meinung nach notwendig ist, damit sie ihre Aufgabe erfüllen können
@@ -50,5 +50,5 @@ gefühlte Überzeugung der Behörden.
 Die Behörden sehen es dabei nicht als ihre Aufgabe an, das Problem der
 Täterrückverfolgung in irgendeiner Form optimal, kostensparend oder sonstwie
 sinnvoll organisiert zu lösen. Sie bauen einfach Druck auf, in der Hoffnung,
-daß der Markt sich dann unter Berücksichtigung der anderen Markteinflüsse
+dass der Markt sich dann unter Berücksichtigung der anderen Markteinflüsse
 richtig herum sortiert.
