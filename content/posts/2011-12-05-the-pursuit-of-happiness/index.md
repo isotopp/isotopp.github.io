@@ -22,7 +22,7 @@ Beide erzählen dieselbe Story, die Eschbach da bringt. Plutonomie.
 
 Mein Browser hat mehr als 25 Tabs zu diesen Themen offen, und sie zeigen
 alle in dieselbe Richtung - wir müssen wichtige Dinge des Lebens neu denken,
-oder die Welt verändert sich ohne uns und läßt uns zurück.
+oder die Welt verändert sich ohne uns und lässt uns zurück.
 
 Wo fange ich an. Vielleicht mit den TED Talks von Nic Marks und Richard
 Wilkinson. Das kostet Euch eine halbe Stunde Eures Lebens. Ich verspreche,
@@ -33,13 +33,13 @@ erklärt eben diesen: Eine Alternative zum Bruttoinlandsprodukt, die
 persönliches Glück in Relation zu den eingesetzten Ressourcen setzt.
 
 [Richard Wilkinson: How economic inequality harms societies](http://www.ted.com/talks/richard_wilkinson.html)
-zeigt, quasi im Anschluß, wie Gemeinschaften mit geringerer Ungleichheit 
+zeigt, quasi im Anschluss, wie Gemeinschaften mit geringerer Ungleichheit 
 ([Gini coefficient](http://en.wikipedia.org/wiki/Gini_coefficient),
 [Gini coefficient nach Ländern](http://www.informationisbeautiful.net/visualizations/what-are-wallst-protestors-angry-about/))
 besser funktionieren, nach einer ganzen Reihe von Metriken.
 
-Wir können beobachten, daß diese soziale Ungleichheit über die Jahrzehnte in
-Deutschland, den USA und vielen anderen Staaten größer wird, daß der Gini
+Wir können beobachten, dass diese soziale Ungleichheit über die Jahrzehnte in
+Deutschland, den USA und vielen anderen Staaten größer wird, dass der Gini
 Koeffizient wächst. Ein Alternet Special über 
 [Occupy Wallstreet](http://www.alternet.org/occupywallst/152811/the_shocking%2C_graphic_data_that_shows_exactly_what_motivates_the_occupy_movement_/)
 zeigt die Auswirkungen auf vielerlei Weise, und
@@ -83,10 +83,10 @@ rezensiert:
 und 
 [Sugarscape: Growing Artificial Societies](http://www.amazon.de/Growing-Artificial-Societies-Science-Adaptive/dp/0262550253).
 
-Insbesondere Sugarscape zeigt, daß dieses Phänomen der unkontrollierten
+Insbesondere Sugarscape zeigt, dass dieses Phänomen der unkontrollierten
 Anhäufung von Reichtum sich mit allereinfachsten zellularen Automaten
-reproduzieren läßt, wenn bestimmte Regelsätze in Kraft sind. Ebenso wird
-gezeigt, daß wirtschaftlicher Erfolg (und am Ende maximal ungleiche
+reproduzieren lässt, wenn bestimmte Regelsätze in Kraft sind. Ebenso wird
+gezeigt, dass wirtschaftlicher Erfolg (und am Ende maximal ungleiche
 Ressourcenanhäufung) eben nicht von persönlichem Einsatz oder persönlicher
 Begabung abhängt, sondern sehr wesentlich vom Zufall bestimmt wird.
 
