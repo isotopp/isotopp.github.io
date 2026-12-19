@@ -29,12 +29,12 @@ etwa ein Drittel des Gesamtwerks ausmacht.  Wenn man sich für das Schreiben
 (oder besseres Lesen) interessiert, ist es dieser Teil, der den eigentlichen
 Wert des Buches ausmacht und der Geschichte im Vorderteil ihren Kontext und
 ihren Wert zurückgibt - dann ist es sogar faszinierend zu lesen, aber es
-wird auch klar, daß die Form des Fortsetzungsromans als Erzählform nicht zu
+wird auch klar, dass die Form des Fortsetzungsromans als Erzählform nicht zu
 unrecht ausgestorben ist.
 
 Die Geschichte: Auf einer Pflegestation erwacht ein Wachkomapatient, und
 während er langsam in seine Identität und sein altes Leben zurück findet,
-wird ihm klar, daß er inzwischen der Agent einer außerirdischen Macht ist,
+wird ihm klar, dass er inzwischen der Agent einer außerirdischen Macht ist,
 und noch dazu einer Macht, die interne Querelen verstrickt ist, die das
 Schicksal aller Menschen beeinflussen können.
 
