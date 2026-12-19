@@ -19,7 +19,7 @@ Relationenalgebra hat. Was genau ist das?
 Da ist einmal der Begriff der "Algebra". In der Wikipedia findet man 
 [die mathematische Definition](http://de.wikipedia.org/wiki/Algebraische_Struktur#Variante_1)
 der algebraischen Struktur, und sie ist, weil sie mathematischen Formalismen
-genügen muß, für den ungeübten ein wenig unhandlich zu lesen.
+genügen muss, für den ungeübten ein wenig unhandlich zu lesen.
 
 Dort steht aber nix anderes als 'Wir haben eine Grundmenge A und einen
 definierten Satz von erlaubten Operationen auf A, und wir garantieren, das
@@ -27,7 +27,7 @@ das Ergebnis jeder Operation wieder in A liegt.' Mehr nicht. Eine Algebra
 ist also eine Struktur, die Elemente enthält, mit denen man rechnen kann
 (etwa die natürlichen Zahlen), und Operationen, die definieren, was erlaubte
 Rechenoperationen sind (etwa die Addition). Wenn etwas eine Algebra ist,
-dann heißt das, daß man mit dem Ergebnis der Operation wieder in A landet,
+dann heißt das, dass man mit dem Ergebnis der Operation wieder in A landet,
 also mit dem Ergebnis weiter rechnen kann.
 
 Die natürlichen Zahlen und die Addition sind eine Algebra.
@@ -86,7 +86,7 @@ Das ist genug Mathematik. Wir wollen Informatik machen.
 
 Das bedeutet als erstes einmal: Weg mit den doofen Unendlichkeiten.
 Komplexe, reelle, rationale, ja sogar natürliche Zahlen - das ist alles
-unendliches, nicht anfaßbares Gekasper von irgendwelchen Mathespinnern. Wir
+unendliches, nicht anfassbares Gekasper von irgendwelchen Mathespinnern. Wir
 wollen Werte, die man anfassen und mit dem Debugger im Speicher sehen kann.
 Informatik macht 
 [Diskrete Mathematik](http://de.wikipedia.org/wiki/Diskrete_Mathematik),
@@ -107,8 +107,8 @@ In der Informatik gibt es zwei Lager von Leuten. Die einen wollen die
 Grundmengen von Dingen immer überall vorher festgelegt haben, also statische
 Typen. Die anderen wollen an jedem Wert dranstehen haben, aus welcher
 Grundmenge er stammt, also dynamische Typen. Die meisten SQL-Datenbanken
-wollen statische Typen, verlangen also nicht nur, daß eine Tabelle als "Hat
-3 Spalten" definiert wird, sondern daß für jede Spalte auch ein Typ festlegt
+wollen statische Typen, verlangen also nicht nur, dass eine Tabelle als "Hat
+3 Spalten" definiert wird, sondern dass für jede Spalte auch ein Typ festlegt
 wird: (int, char(20), double) wäre eine solche Festlegung. Von allen
 SQL-Datenbanken, die ich kenne, ist nur
 [Sqlite](http://de.wikipedia.org/wiki/Sqlite) dynamisch getypt.
@@ -193,7 +193,7 @@ root@localhost [kris]> select aid, aid*1.19  from a;
 Operation 3: Der Join (Das Kreuzprodukt).
 
 Die dritte Operation ist der **Join** oder das **Kreuzprodukt**. Es
-verknüpft zwei Tabellen so, daß jede Zeile aus der ersten Tabelle mit jeder
+verknüpft zwei Tabellen so, dass jede Zeile aus der ersten Tabelle mit jeder
 Zeile aus der zweiten Tabelle kombiniert wird.
 
 ```sql
@@ -332,7 +332,7 @@ Da das ganze eine Algebra ist, heißt das: Wir können mit den Ergebnissen
 einer Operation weiter Rechnen, also errechnete Tabellen in SQL-Statements
 einsetzen. Dieser Mechanismus heißt in SQL **Subquery**: Wir können an jeder
 Stelle eines SELECT-Statements an der Stelle von Werten oder Tabellen eine
-weitere SELECT-Query einsetzen. Wenn ein einzelner Wert verlangt wird, muß
+weitere SELECT-Query einsetzen. Wenn ein einzelner Wert verlangt wird, muss
 das eingesetzte SELECT ein skalares SELECT sein, also eine 1x1-Tabelle
 zurück liefern.
 
@@ -427,7 +427,7 @@ root@localhost [test_world]> select
 
 In einem ersten Schritt machen wir hier einen Snapshot von
 information_schema.tables. Das ist nicht nur schneller, sondern es bewirkt
-auch, daß wir statische Daten bekommen. Dadurch haben zwei aufeinander
+auch, dass wir statische Daten bekommen. Dadurch haben zwei aufeinander
 folgende Anfragen an die Tabelle auch identische Werte - das ist bei
 information_schema sonst nicht zwingend gegeben.
 
@@ -498,7 +498,7 @@ root@localhost [kris]> select * from t;
 4 rows in set (0.00 sec)
 ```
 
-läßt sich die einfache Anfrage 
+lässt sich die einfache Anfrage 
 
 ```sql
 root@localhost [kris]> select a,b,c from t where a = 'eins' and b = 'one';
@@ -549,7 +549,7 @@ root@localhost [kris]> select a,b,c from t
 ```
 
 ist "Finde mir alle Zeilen, in denen in einer Spalte der Wert 'eins'
-vorkommt.". Auch das geht mit Tupeln. In diesem Fall will ich, daß 'eins'
+vorkommt.". Auch das geht mit Tupeln. In diesem Fall will ich, dass 'eins'
 und 'one' in benachbarten Spalten vorkommen:
 
 ```sql
@@ -571,7 +571,7 @@ in einer Subquery verwenden.
 ## Abfragesprachen, die keine Algebra sind
 
 Viele Abfragesprachen existieren, die keine Algebra sind, bei denen also die
-Ergebnisse nicht von der Art sind, daß man mit ihnen weiter rechnen könnte.
+Ergebnisse nicht von der Art sind, dass man mit ihnen weiter rechnen könnte.
 
 Ein klassisches Beispiel ist LDAP: LDAP definiert Operationen auf einem
 Baum, dem LDAP-Baum. Das Ergebnis einer LDAP-Query ist jedoch kein Teilbaum,
@@ -584,7 +584,7 @@ brauchen in LDAP dann auch hunderttausende von Anfragen.
 Ein weiteres klassisches Beispiel: XPath. XPath definiert ebenfalls einen
 Baum als Datentyp und Operationen darauf. Das Ergebnis einer XPath-Query ist
 jedoch ein Nodeset, kein Baum, kann also mit XPath auch nicht weiter
-verarbeitet werden (aber XSLT ist sowieso so angelegt, daß der Zugriff auf
+verarbeitet werden (aber XSLT ist sowieso so angelegt, dass der Zugriff auf
 Ergebnisse zur Weiterverarbeitung mindestens stark erschwert wird, wenn
 nicht sogar unmöglich gemacht wird).
 
