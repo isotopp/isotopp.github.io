@@ -14,7 +14,7 @@ aliases:
 Da bin ich mir ziemlich sicher. Spätestens seit ich bei Till einen EEE-PC
 von Asus in den Fingern hatte.
 
-Der EEE ist häßlich, aus Plastik und die Tastatur ist für meine Finger zu
+Der EEE ist hässlich, aus Plastik und die Tastatur ist für meine Finger zu
 klein und das Touchpad ist hypersensitiv. Aber das Ding tut alles, was ich
 jemals von ihm wollen könnte. Es hat WLAN, eine Kamera, es hat Firefox, Open
 Office, Mplayer und Skype. Und es hat kein einziges Stück Microsoft Software
