@@ -96,7 +96,7 @@ wenn die Abrechnung nicht sowieso schon in kWh erfolgt.
 
 Wenn man also 1250 Kubikmeter Gas pro Jahr verbrennt, dann sind das 12500 kWh Heizleistung im Jahr.
 
-Das muß man jetzt nicht nur auf ein Jahr, sondern auch auf die beheizte Fläche normieren,
+Das muss man jetzt nicht nur auf ein Jahr, sondern auch auf die beheizte Fläche normieren,
 damit der Wert vergleichbar wird.
 Bei 12500 kWh pro Jahr und 156 qm beheizter Fläche sind das also 80 kWh/(a * qm) (pro Jahr und Quadratmeter)
 
@@ -146,7 +146,7 @@ und bauen dann Wärmepumpen ein, die dieses System weiter verwenden.
 Das heißt speziell, wir verwenden Luft-Wasser-Wärmepumpen.
 
 Das erste Wort, Luft, bezeichnet dabei das Medium, aus dem die Wärme gezogen wird – die Umgebungsluft.
-Es gibt auch Wärmepumpen, die Wärme aus Grund- oder Flußwasser ziehen, oder aus dem Erdreich ("Erdwärmepumpen").
+Es gibt auch Wärmepumpen, die Wärme aus Grund- oder Flusswasser ziehen, oder aus dem Erdreich ("Erdwärmepumpen").
 Allen diesen Technologien ist gemeinsam, dass sie aufwändiger zu bauen sind, 
 und ihre Stückzahlen geringer sind als die von Luftwärmepumpen.
 Daher sind sie meist auch teurer.
