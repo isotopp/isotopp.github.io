@@ -55,7 +55,7 @@ Teilen Lösung wie Problem und sicherlich nicht unbedingt ein Fortschritt.
 
 Webanwendungen haben außerdem ungewöhnliche Anforderungen an Datenbanken und
 andere Systeme: Die sind sehr read-heavy und dabei ist die absolute Anzahl
-der Lesezugriffe bei populären Webanwendungen in der Regel so groß, daß es
+der Lesezugriffe bei populären Webanwendungen in der Regel so groß, dass es
 keine einzelne Maschine gibt -
 [geben kann!]({{< relref "2007-08-11-zehn-zentimeter.md" >}}) -
 die in der Lage ist, die Last zu stemmen. Man braucht mehr als eine Kiste,
@@ -113,14 +113,14 @@ den Entwickler, Anfragen in Schleifen in Code zu gießen und dann entweder im
 Client auszuführen (hohe Latenz) oder generierten Code an die Datenbank zur
 Ausführung zu senden. Dadurch findet man nun wieder eine sehr viel engere
 Kopplung von Code und Datenspeicher - ändern sich Zugriffschemata,
-Tabellendefinitionen oder andere Dinge, muß Code angepaßt und die Anwendung
+Tabellendefinitionen oder andere Dinge, muss Code angepasst und die Anwendung
 neu übersetzt werden, Queries werden als Code mit Schleifen und
 Filterbedingungen geschrieben. Die Form des Codes ist dabei abhängig davon,
 welche Zugriffshilfen in Form von Indices im Datenspeicher existieren - eine
 SQL-Query ist in der Form (nicht jedoch in der Performance) unabhängig von
 den existierenden möglichen Zugriffspfaden.
 
-Zum Teil geht das so weit, daß man zu den Fehlern und Problemen
+Zum Teil geht das so weit, dass man zu den Fehlern und Problemen
 hierarchischer Datenspeicher zurückfällt: Sind Daten als Graph oder Baum
 gespeichert, dann definieren die Kanten im Graphen die festen möglichen
 Zugriffspfade und Abfragen. Speichert man etwa in einer Personaldatenbank
@@ -129,14 +129,14 @@ Person leicht finden, aber es ist sehr viel teurer, alle Personen zu finden,
 die eine bestimmte Sorte Werkzeug/Inventar verwenden.
 
 Wenn mehrere Anwendungen einen Datenspeicher gemeinsam nutzen entsteht das
-Problem, daß man Datenintegrität und Zugriffsregeln aus der konkreten
+Problem, dass man Datenintegrität und Zugriffsregeln aus der konkreten
 Anwendung in eine von allen Anwendungen gemeinsam genutzte Filterschicht
 abstrahieren möchte. In tradionellem SQL sind das Datentypen, Views,
 Integrity-Constraints, Rules und Trigger, die Integritätsbedingungen werden
 also Teil des Datenmodells. Im Ansatz meines Arbeitgebers existiert eine
 Bibliotheksschicht, die Datenbankzugriffe abfängt und filtert - die
 Integritätsbedingungen sind also Teil der Systembibliotheken. In den meisten
-NoSQL-Systemen befaßt man sich mit dem Problem nicht und überläßt es dem
+NoSQL-Systemen befasst man sich mit dem Problem nicht und überlässt es dem
 Anwender, damit klar zu kommen.
 
 Gesucht ist ein 'NoSQL'-System (also eines, das die o.a. genannten vier
