@@ -84,20 +84,20 @@ als 22% auf 157.000 erhoeht. Schon das Symbol, das die Katholiken
 anbeten, das Bildnis eines Gefolterten am Kreuz, ist ein beredtes
 Zeugnis der latenten Gewaltbereitschaft dieser Gruppe. Muss es erst
 soweit kommen, dass sich keine schleswig-holsteinische Frau mehr aus Angst
-vor Katholiken auf die Strasse traut?
+vor Katholiken auf die Straße traut?
  
 Nach wie vor stehen eine Vielzahl der religioesen Rituale der
 Katholiken im eklatanten Widerspruch zum Grundgesetz der
 Bundesrepublik Deutschland. Hierzu nur zwei Beispiele:
 Waehrend das Grundgesetz Ehe und Familie unter den besonderen
 Schutz der Gemeinschaft stellt, verbietet die Katholische Kirche
-ihren Priestern kategorisch die Eheschliessung und
+ihren Priestern kategorisch die Eheschließung und
 Familiengruendung.
 Waehrend nach dem Grundgesetz Maenner und Frauen gleichberechtigt
 sind, ist es den Frauen in der Katholischen Kirche verboten,
 Priesterin zu werden.
 Muss es erst soweit kommen, dass der Erzbischof von Koeln die Macht an sich
-reisst, um das Grundgesetz ausser Kraft zu setzen und einen
+reißt, um das Grundgesetz außer Kraft zu setzen und einen
 sogenannten Gottesstaat ohne demokratische Legitimation zu
 errichten?
  
