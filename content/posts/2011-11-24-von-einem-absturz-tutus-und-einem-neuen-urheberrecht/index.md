@@ -52,12 +52,12 @@ Immerhin gibt es außer mir keine Verletzten, auch wenn es um die Regale
 schade ist.
 
 "Tach," sage ich, und bürste mir die Holzsplitter vom Tutu und den
-Legwarmers, "ich bin die Lobbyistenfee. Sorry, daß sie mich schicken, aber
+Legwarmers, "ich bin die Lobbyistenfee. Sorry, dass sie mich schicken, aber
 die jungen knackigen Mädels sind alle bei den Abgeordneten, Bungabunga,
 wissen schon. Für solche wie Dich bleibe dann leider nur ich." Falk guckt
 irritiert.
 
-Ich räuspere mich und muß lautstark hochziehen - verdammtes Küstenwetter,
+Ich räuspere mich und muss lautstark hochziehen - verdammtes Küstenwetter,
 elende Sinusitis. "Tja, Falk", fahre ich fort, "Du hast Glück." Falk guckt
 fassungslos auf die Trümmer seiner Regalwand und kann sein Glück irgendwie
 nicht fassen.
@@ -70,7 +70,7 @@ umschreiben." Falk schaut noch irritierter, falls so etwas noch möglich ist:
 
 "Nein", entgegne ich, "nicht einfach so. Es gibt eine Deadline, bis zum Ende
 des Monats. Aber das sollte für einen Künstler ja nichts ungewohntes sein.
-Und Du mußt erklären, wieso Du glaubst, daß genau diese Regel, so wie Du sie
+Und Du musst erklären, wieso Du glaubst, dass genau diese Regel, so wie Du sie
 aufstellst, die Probleme der Künstler löst."
 
 Ich schwinge meinen Zauberprügel, eher wenig elegant - für diesen Job bin
