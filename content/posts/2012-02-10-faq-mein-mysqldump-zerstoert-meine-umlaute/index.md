@@ -130,7 +130,7 @@ UNLOCK TABLES;
 ```
 
 
-Wir sehen, daß mysqldump die Verbindung auf utf8 setzt.  Das tut es immer,
+Wir sehen, dass mysqldump die Verbindung auf utf8 setzt.  Das tut es immer,
 egal in welchem Format die Daten auf der Platte vorliegen.  Das ist auch
 kein Problem: Der im Dump verwendete Zeichensatz ist ein Superset aller
 anderen verfügbaren Zeichensätze und kann alle Stringdaten in der Datenbank
@@ -141,7 +141,7 @@ latin1 nach utf8 gewandelt.  Sie sind aber real schon utf8, d.h.  wir
 wandeln real utf8-Daten noch einmal nach utf8.  Das Resultat kann man im
 Dump sehen: 'KÃ¶hntopp' - doppelt codiertes utf8.
 
-Es ist zu beachten: MySQL macht hier alles richtig.  Das Problem ist, daß in
+Es ist zu beachten: MySQL macht hier alles richtig.  Das Problem ist, dass in
 einer latin1-Spalte als utf8 codierte Daten abgespeichert worden sind, weil
 in einer mit "SET NAMES latin1" konfigurierten Verbindung utf8-Daten
 gesendet wurden.  Wir haben den Server angelogen und bekommen unsere
@@ -161,13 +161,13 @@ erzeugt einen Dump, bei dem die Verbindung auf 'SET NAMES latin1'
 eingestellt wird - die Daten werden also genau wie in der Anwendung ohne
 jede Konvertierung ausgelesen.
 
-Allerdings steht im Dump dann immer noch, daß sie in latin1 codiert wären. 
+Allerdings steht im Dump dann immer noch, dass sie in latin1 codiert wären. 
 Das ist immer noch falsch - die Daten sind korrekt in utf8 gespeichert.  Die
 sed-Anweisung korrigiert das, indem sie alle Vorkommen von latin1 in utf8
 ändert - Label und Inhalt stimmen nun überein.
 
 In der neuen Datenbank werden die Daten jetzt also korrekt eingelesen.  In
-der neuen Datenbank muß man nun noch dafür sorgen, daß die Anwendung dort
+der neuen Datenbank muss man nun noch dafür sorgen, dass die Anwendung dort
 korrekt 'SET NAMES utf8' setzt, wenn sie denn utf8 verwendet.
 
 ## Lösung in der Quelldatenbank
@@ -226,10 +226,10 @@ Wir wandeln f dann wieder in einen Zeichensatz um, in diesem Fall
 VARCHAR(20) CHARSET utf8, also der korrekte Zeichensatz.
 
 Wir machen das in zwei Schritten, damit die Datenbank die Assoziation
-zwischen unseren Bits und Zeichensätzen vergißt.  Würden wir direkt von
+zwischen unseren Bits und Zeichensätzen vergisst.  Würden wir direkt von
 VARCHAR(20) CHARSET latin1 nach VARCHAR(20) CHARSET utf8 umwandeln, würde
 die Datenbank uns hilfreicherweise auch die Daten konvertierten.  Das ist im
-Normalfall das, was man will, denn die Datenbank sorgt so dafür, daß heile
+Normalfall das, was man will, denn die Datenbank sorgt so dafür, dass heile
 Daten auch heil bleiben.
 
 In unserem Fall ist es genau nicht das, was wir wollen, denn wir haben ja
