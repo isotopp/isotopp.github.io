@@ -38,7 +38,7 @@ Anhang zu öffnen und so die dort enthaltenen Programme auszuführen.  Auf
 diese Weise installiert sich ein Grundprogramm, das dann anfängt, weitere
 Programmbestandteile aus dem Netz nachzuladen.
 
-Dabei muß der Virus-Autor mehrere Probleme lösen.
+Dabei muss der Virus-Autor mehrere Probleme lösen.
 
 Eines ist die Delivery, also das Ausliefern der Mail mit dem Virus an
 möglichst viele Leute.  Zu diesem Zweck verwendet der Autor bereits durch
@@ -56,19 +56,19 @@ angenommen.
 Im Falle von SOBIG und vielen anderen Viren geht man daher über einen sehr
 leistungsfähigen Mittelsmann vor: Der Virus verbindet sich mit dem Mailer
 eines großen Mailproviders - web.de, 1und1, Telekom und andere sind beliebte
-Ziele.  Im Virus selber sind Adreßdatenbanken mit den Loginnamen und
-Paßworten von geklauten Accounts enthalten, typischerweise einige Hundert
-pro Mailprovider.  Der Virus greift sich nun die Adreßlisten des befallenen
+Ziele.  Im Virus selber sind Adressdatenbanken mit den Loginnamen und
+Passworten von geklauten Accounts enthalten, typischerweise einige Hundert
+pro Mailprovider.  Der Virus greift sich nun die Adresslisten des befallenen
 Rechners, loggt sich beim Provider ein und versendet sich an Leute auf der
-Adreßliste.
+Adressliste.
 
-Natürlich gehen die Virenautoren davon aus, daß die Provider geklauten
+Natürlich gehen die Virenautoren davon aus, dass die Provider geklauten
 Logindaten sperren werden.  Daher ist der Inhalt des Virus selbst
 verschlüsselt, damit man die Logindaten nicht so leicht finden kann, und die
 verwendeten Logindaten wechseln in schnellen Intervallen (alle 30 Minuten
 oder so) auf neue, unverbrauchte Logins.
 
-Die Virenautoren gehen auch davon aus, daß die Hersteller von
+Die Virenautoren gehen auch davon aus, dass die Hersteller von
 Antivirensoftware ihre Suchmuster und Erkennungssysteme aktualisieren. 
 Daher stellen sie alle 4 Stunden eine neue Variante des Virus bereit, die
 inhaltlich gleich ist, aber bei der die Programmelemente intern anders
@@ -76,7 +76,7 @@ angeordnet sind und die natürlich neue geklaute Logindaten enthält.
 Obendrein wird eine neue Welle in der Regel dann gestartet, wenn es in der
 zu infizierenden Zielregion Nacht ist und die Operating Center der Provider
 minimal besetzt sind.  Eine Startzeit zwischen 2 und 4 Uhr nachts ist
-normal, sodaß bei Dienstantritt in der Regel schon die 2.  oder 3.  Welle
+normal, sodass bei Dienstantritt in der Regel schon die 2.  oder 3.  Welle
 aktiv ist.
 
 Auf diese Weise ist der Virus den Abwehrspielern in den Antivirenfirmen und
@@ -85,12 +85,12 @@ dauerhaft zu blockieren.
 
 ## Was bedeutet das für Virenscanner und andere Schutzprogramme? Welche Bedeutung hat eine Erkennungsrate in so einem System?
 
-Es ist klar, daß die Erkennungsrate für neue, aktive Bedrohungen in so einer
+Es ist klar, dass die Erkennungsrate für neue, aktive Bedrohungen in so einer
 Umgebung nahe Null ist: Die gerade jetzt aktiv im Spam versendeten Viren
 sind den Scannern naturgemäß vollkommen unbekannt.  Die Autoren der
 Virensoftware haben selber Testsysteme, auf denen sie sher gut aktualisierte
 Virenscanner aller wichtigen Hersteller installiert haben und natürlich
-stellen sie sicher, daß ihr Virus von keinem der gängigen Produkte bereits
+stellen sie sicher, dass ihr Virus von keinem der gängigen Produkte bereits
 vorab erkannt werden kann.  Damit das so bleibt, variieren sie ihren Angriff
 alle paar Stunden, um schneller als der Update-Zyklus dieser Programme zu
 sein.
@@ -131,25 +131,25 @@ weiter testen, ggf mit einer jeweils frischen Kopie der verseuchten Platte.
 Das ist auf viele verschiedene Weisen nicht aussagekräftig:
 
 Erst einmal ist es nicht das Szenario, gegen das ein Anwender im
-Angriffsfall vermutlich verteidigen muß - siehe oben.  Statt gegen
+Angriffsfall vermutlich verteidigen muss - siehe oben.  Statt gegen
 unbekannte frische Programme zu testen, testet man gegen einen Zoo von nicht
 mehr verwendeter Altware.
 
-Dann ist es so, daß der Testrechner nicht wirklich infiziert worden ist -
+Dann ist es so, dass der Testrechner nicht wirklich infiziert worden ist -
 die Viren liegen inaktiv auf der verseuchten Platte, statt aktiv das
 Systemverhalten des Testsystems zu beeinflussen.  Das ist auch gut so, weil
 so viele verschiedene Virenprogramme, wenn sie alle zugleich aktiv wären,
 vermutlich das Verhalten des Testsystems und sich gegenseitig beeinflussen
-würden.  Bis hin zu dem Punkt wo die Testkiste so instabil wird, daß ein
+würden.  Bis hin zu dem Punkt wo die Testkiste so instabil wird, dass ein
 sinnvoller Test gar nicht mehr möglich ist.
 
 Weil die Viren aber nicht installiert und aktiv sind, sondern nur als
 passive Programme auf der Platte rumgammeln, können die Scanner nur mit
 ihren Signaturdateien operieren.  Die Verhaltensanalyse findet nix, da das
-Verhalten der zu testenden Kiste wie intendiert nicht beeinflußt wird, um
+Verhalten der zu testenden Kiste wie intendiert nicht beeinflusst wird, um
 den Test selbst nicht unmöglich zu machen.
 
-Und schließlich ist es so, daß die meisten Virenscanner einen Benchmarkmodus
+Und schließlich ist es so, dass die meisten Virenscanner einen Benchmarkmodus
 haben: Wenn sie auf einem System in einem Testlauf mehr als n Viren finden
 und eventuell eine von diesen Dateien sogar <a
 href='http://en.wikipedia.org/wiki/EICAR_test_file'>EICAR</a> ist, dann
@@ -158,7 +158,7 @@ operativen Betrieb nichts zu tun hat und der speziell dafür designed ist,
 das Programm in einem Vergleichstest gut aussehen zu lassen.
 
 Auf diese Weise kommt man zu Ergebnissen, die mit dem realen Schutzwert des
-Programmes genau gar nichts zu tun haben.  Und dieser bemißt sich in der
+Programmes genau gar nichts zu tun haben.  Und dieser bemisst sich in der
 realen Welt gegen eine echte Bedrohung vermutlich nicht nach der getesteten,
 aber in der wirklichen Welt eher nutzlosen Signaturdatei, sondern nach der
 Qualität der Verhaltensanalyse von Programmen.
@@ -168,14 +168,14 @@ Qualität der Verhaltensanalyse von Programmen.
 Phishing von eBay-Accounts ("Für die eBay-Disputresolution gehen sie bitte
 auf die folgende wilde Webseite und geben sie unmotiviert ihren eBay-Namen
 und ihr Kennwort ein, oder wir sperren ihren Account!11!!eins!Elf") liefert
-den Angreifern eBay-Namen und Paßworte.  Loggt man sich nun mit diesen Daten
+den Angreifern eBay-Namen und Passworte.  Loggt man sich nun mit diesen Daten
 automatisiert bei eBay ein, kann man dort eine Reihe von spannenden Daten
 absaugen, darunter auch die Mailadresse, an die eBay Benachrichtigungen
 senden soll.
 
-Mit dieser Adresse und dem eBay-Paßwort kann man nun versuchen sich
+Mit dieser Adresse und dem eBay-Passwort kann man nun versuchen sich
 automatisiert bei dem Provider einzuloggen.  Hat der Benutzer bei allen
-seinen Accounts dasselbe Paßwort verwendet, gelingt das und man ist
+seinen Accounts dasselbe Passwort verwendet, gelingt das und man ist
 zusätzlich zu seinem eBay-Account auch noch sein web.de/GMX/T-Online los.
 
 ## _Nachtrag:_ Wieso machen die das?
