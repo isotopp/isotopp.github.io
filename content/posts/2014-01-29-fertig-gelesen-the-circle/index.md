@@ -16,7 +16,7 @@ aliases:
 
 [![2014/01/circle.png](circle.png)](http://www.amazon.de/Circle-Dave-Eggers-ebook/dp/B00EGMQIJ0)
 
-Aber die Handlung ist irrelevant. Dave Eggers ist auf einer Mission, und bastelt daher einen hölzernen Lehr-Roman ohne relevante Handlung oder glaubhafte Personen. Die Handelnden (denn Personen sind es nicht) haben zum Teil Neurosen von Seinfeld-Ausmaßen ohne daß es wie bei Seinfeld Komik-Potential hat, und die Verwicklungen sind konstruiert.
+Aber die Handlung ist irrelevant. Dave Eggers ist auf einer Mission, und bastelt daher einen hölzernen Lehr-Roman ohne relevante Handlung oder glaubhafte Personen. Die Handelnden (denn Personen sind es nicht) haben zum Teil Neurosen von Seinfeld-Ausmaßen ohne dass es wie bei Seinfeld Komik-Potential hat, und die Verwicklungen sind konstruiert.
 
 In einer Szene bekommt Mae zum Beispiel Probleme, weil sie eine Einladung über ein Social Network zu einem Event, für das sie sich nicht angemeldet hat und für das ihr interesse nur inferiert war, nicht beachtet hat und sie weder angenommen noch abgelehnt hat. Jeder, der nur 20 Sekunden lang online gewesen ist, wird solchen Social Spam genau so behandeln, und niemand macht deswegen irgendein Problem, weil es das ist, was man macht. Von diesen konstruierten Problemen stapelt Eggers eines auf das nächste, und langweilt die Geschichte vor sich bin, bis man das Buch irgendwann verärgert schließt und vom Gerät wirft.
 
