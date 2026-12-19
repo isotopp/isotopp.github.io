@@ -23,16 +23,16 @@ Schauen wir also mal:
 
 In §14 definiert dieses Gesetz eines Ablieferungspflicht für Medienwerke,
 die nach §14 (3) auch Webseiten ("Medienwerke in unkörperlicher Form")
-erfaßt. §14 (4) legt fest, daß die Ablieferung binnen einer Woche zu
-erfolgen hat. §15 legt fest, daß der Ablieferungspflichtige derjenige ist,
+erfasst. §14 (4) legt fest, dass die Ablieferung binnen einer Woche zu
+erfolgen hat. §15 legt fest, dass der Ablieferungspflichtige derjenige ist,
 der berechtigt ist, das Medienwerk zu verbreiten oder öffentlich zugänglich
-zu machen, für dieses Blog also ich. §16 definiert, daß die Ablieferung
+zu machen, für dieses Blog also ich. §16 definiert, dass die Ablieferung
 unentgeltlich und auf eigene Kosten bei der Deutschen Nationalbibliothek zu
 erfolgen habe, wobei Medienwerke in unkörperlicher Form auch zur Abholung
 bereitgestellt werden können. Dann hat die Bereitstellung allerdings nach
 den Maßgaben der Bibliothek zu erfolgen.
 
-§19 legt fest, daß es eine Ordnungswidrigkeit ist, das Medienwerk nicht,
+§19 legt fest, dass es eine Ordnungswidrigkeit ist, das Medienwerk nicht,
 nicht rechtzeitig oder nicht in der vorgeschriebenen Weise abzuliefern -
 bewehrt mit einer Geldbuße von bis zu &#8364;10000.
 
