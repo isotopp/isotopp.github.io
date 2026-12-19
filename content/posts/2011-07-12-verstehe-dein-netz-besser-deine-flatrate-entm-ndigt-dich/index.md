@@ -17,7 +17,7 @@ Niemand käme auf die Idee,
 und Strom mit einem Flatrate-Tarif einzukaufen. Andererseits haben wir eine
 recht gute 
 [Vorstellung von den Einheiten und Mengen]({{< relref "2004-07-01-kilowattstunden.md" >}}),  
-die unser Haushalt dort verbraucht. Meßgeräte, die bei Stromversorgern
+die unser Haushalt dort verbraucht. Messgeräte, die bei Stromversorgern
 kostenfrei ausgeliehen werden können, können auch Verbrauch auf einzelne
 Geräte runterbrechen.
 
@@ -29,7 +29,7 @@ Wenn man weiß,
 [wie man ein Gerät nutzt]({{< relref "2011-05-10-handyrechnung.md" >}}), dann
 versteht man sich selbst besser und man kann auch besser einkaufen. Und
 erzeugt langfristig auch Tarife, die im Markt selbst Bestand haben, statt
-irgendwelche Leute dazu einzuladen, einem die Verbindung zu managen, daß es
+irgendwelche Leute dazu einzuladen, einem die Verbindung zu managen, dass es
 nur so kracht.
 
 Also, 
