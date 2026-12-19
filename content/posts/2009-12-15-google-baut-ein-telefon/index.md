@@ -14,8 +14,8 @@ aliases:
 
 Mobilfunkmarkt jetzt
 
-Google hat entschieden, daß der Voice-Anteil des Mobilfunkmarktes irgendwie
-nicht weiter wichtig sein wird in der Zukunft, sondern daß am Ende gewinnt,
+Google hat entschieden, dass der Voice-Anteil des Mobilfunkmarktes irgendwie
+nicht weiter wichtig sein wird in der Zukunft, sondern dass am Ende gewinnt,
 wer das mobile Internet beherrscht. Auch SMS und andere Dienste werden dabei
 langfristig von Chatanwendungen und Twitter geplättet werden. Es kommt also
 mehr darauf an, diese Anwendungen auf einem Mobilfon zu kontrollieren, das
