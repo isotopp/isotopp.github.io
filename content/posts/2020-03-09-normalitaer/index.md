@@ -32,7 +32,7 @@ Was "normal" ist, hat sich innerhalb einer Generation sehr gewandelt, vermutlich
 
 Die Trennlinie ist aber nicht wirklich entlang einer Altersbruchkante, und auch nicht wirklich entlang Wohlstand und nur partiell entlang Ausbildung. In dem Artikel postuliert Schaible eine Trennung zwischen "Normalitär" und "Pluralitär", also zwischen Leuten, die das 1990er oder gar 1960er Weltbild wiederhaben wollen, das klassische Patriarchat mit einem prefeministischen Rollenklischee und "Easy Mode" für weiße Männer, und Leuten, die die Veränderung der Generation 1990-2020 mitgemacht haben und eine neue, pluralere, offenere Gesellschaft mit anderen, humanitären Idealen angenommen haben.
 
-Die Trennung ist auch nicht Rechts-Links: In einem anderen [Twitter Thread](https://twitter.com/beimwort/status/1234167513832923141) ([unroll](https://threadreaderapp.com/thread/1234167513832923141.html)) demonstriert @beimwort, daß die Bruchkante innerhalb bestimmter "rechter" Parteien entlang der "Normalitär"-Kante läuft.
+Die Trennung ist auch nicht Rechts-Links: In einem anderen [Twitter Thread](https://twitter.com/beimwort/status/1234167513832923141) ([unroll](https://threadreaderapp.com/thread/1234167513832923141.html)) demonstriert @beimwort, dass die Bruchkante innerhalb bestimmter "rechter" Parteien entlang der "Normalitär"-Kante läuft.
 
 Noch deutlicher: @DugarToGo zeigt in [einem Antwort-Thread](https://twitter.com/DugarToGo/status/1234175885454069760) ([unroll](https://threadreaderapp.com/thread/1234175885454069760.html)) am Beispiel konkreter Gespräche genau diesen Graben auf.
 
