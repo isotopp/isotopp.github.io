@@ -11,7 +11,7 @@ tags:
 title: "Logging mit journalctl: Grundlagen von journald"
 ---
 
-`systemd` nimmt einem Dienst einen großen Teil der klassischen Daemonologie ab. Ein Programm muß sich nicht selbst in den Hintergrund forken, sein Controlling Terminal verlieren, PID-Dateien verwalten und einen Syslog-Client einbauen. Es kann im Vordergrund laufen und nach `stdout` und `stderr` schreiben. Der Service Manager startet es, hält seinen Zustand fest und verbindet seine Ausgaben normalerweise mit `systemd-journald`.
+`systemd` nimmt einem Dienst einen großen Teil der klassischen Daemonologie ab. Ein Programm muss sich nicht selbst in den Hintergrund forken, sein Controlling Terminal verlieren, PID-Dateien verwalten und einen Syslog-Client einbauen. Es kann im Vordergrund laufen und nach `stdout` und `stderr` schreiben. Der Service Manager startet es, hält seinen Zustand fest und verbindet seine Ausgaben normalerweise mit `systemd-journald`.
 
 `journald` speichert nicht einfach Zeilen in einer Textdatei. Ein Journal-Eintrag besteht aus Feldern wie `MESSAGE`, `PRIORITY`, `_PID`, `_UID`, `_SYSTEMD_UNIT` und `_BOOT_ID`. Viele davon ergänzt `journald` aus vertrauenswürdigen Prozessdaten. Die Einträge lassen sich nach jedem Feld filtern und in verschiedenen Formaten ausgeben.
 
@@ -172,7 +172,7 @@ journalctl _SYSTEMD_UNIT=ssh.service _SYSTEMD_UNIT=cron.service
 
 Mit `+` lassen sich ganze Match-Gruppen durch OR verbinden. Die Regeln stehen im Abschnitt [Description von `journalctl(1)`](https://www.freedesktop.org/software/systemd/man/latest/journalctl.html#Description).
 
-Welche Felder und Werte tatsächlich vorhanden sind, läßt sich aus dem Journal selbst ermitteln:
+Welche Felder und Werte tatsächlich vorhanden sind, lässt sich aus dem Journal selbst ermitteln:
 
 ```bash
 # Alle verwendeten Feldnamen
@@ -249,13 +249,13 @@ journalctl --rotate --vacuum-size=2G
 journalctl --rotate --vacuum-time=90days
 ```
 
-Normalerweise konfiguriert man die gewünschten Grenzen und läßt `journald` die Arbeit machen. `--vacuum-*` ist für eine unmittelbar nötige Bereinigung.
+Normalerweise konfiguriert man die gewünschten Grenzen und lässt `journald` die Arbeit machen. `--vacuum-*` ist für eine unmittelbar nötige Bereinigung.
 
 # Sealing ist keine ewige Signatur
 
 [`Seal=yes`](https://www.freedesktop.org/software/systemd/man/latest/journald.conf.html#Seal=) aktiviert Forward Secure Sealing für persistente Journal-Dateien, wenn zuvor mit `journalctl --setup-keys` Schlüsselmaterial eingerichtet wurde. Dabei werden kryptographische Tags über abgeschlossene Abschnitte gebildet. Mit einem getrennt aufbewahrten Verification Key kann man später Manipulationen erkennen.
 
-Das ist keine allgemeine digitale Signatur jedes Eintrags und macht das Journal nicht unveränderlich. Ein Angreifer mit Root-Rechten kann weiterhin Dateien löschen. Die Forward-Secure-Konstruktion soll verhindern, daß er ältere Einträge unbemerkt verändert und danach passende Tags neu berechnet. Aufbewahrungsgrenzen und Rotation gelten weiterhin.
+Das ist keine allgemeine digitale Signatur jedes Eintrags und macht das Journal nicht unveränderlich. Ein Angreifer mit Root-Rechten kann weiterhin Dateien löschen. Die Forward-Secure-Konstruktion soll verhindern, dass er ältere Einträge unbemerkt verändert und danach passende Tags neu berechnet. Aufbewahrungsgrenzen und Rotation gelten weiterhin.
 
 `journalctl --verify` prüft die interne Konsistenz von Journal-Dateien. Die kryptographische Prüfung der Seals braucht zusätzlich den Verification Key. Details stehen bei [`--setup-keys`, `--verify` und `--verify-key=`](https://www.freedesktop.org/software/systemd/man/latest/journalctl.html#--setup-keys).
 
@@ -271,7 +271,7 @@ systemd-cat -t importer -p info /usr/local/bin/importer --run-once
 
 `-t` setzt den `SYSLOG_IDENTIFIER`, `-p` die Standardpriorität. Das erzeugt jedoch noch keine anwendungsspezifischen Felder.
 
-Wenn Logs nach fachlichen Attributen wie `ORDER_ID`, `TENANT` oder `ERROR_CODE` durchsuchbar sein sollen, muß die Anwendung das native Journal-Protokoll verwenden. In C stellt libsystemd dafür [`sd_journal_send(3)`](https://www.freedesktop.org/software/systemd/man/latest/sd_journal_send.html) bereit:
+Wenn Logs nach fachlichen Attributen wie `ORDER_ID`, `TENANT` oder `ERROR_CODE` durchsuchbar sein sollen, muss die Anwendung das native Journal-Protokoll verwenden. In C stellt libsystemd dafür [`sd_journal_send(3)`](https://www.freedesktop.org/software/systemd/man/latest/sd_journal_send.html) bereit:
 
 ```c
 #include <systemd/sd-journal.h>
