@@ -45,19 +45,19 @@ Zwei große Gruppen:
 - "Insider", (Ex-)Mitarbeiter et. al. Teilweise weitgehendes Wissen über Infrastruktur, verwendet Systemtools, Angriffswerkzeuge und selbstgeschriebene, maßgeschneiderte Programme ("Das Einbruchswerkzeug sitzt zwischen den Ohren").  Will gezielt an bestimmte Netzwerkressourcen herankommen.
 
 "Script Kiddies" oder "Spielkinder" sind eigentlich kein neues Phänomen.
-Neu ist lediglich, daß eine so große Anzahl von Werkzeugen existiert, die es Spielkindern so leicht macht, ihren Neigungen nachzugehen.
+Neu ist lediglich, dass eine so große Anzahl von Werkzeugen existiert, die es Spielkindern so leicht macht, ihren Neigungen nachzugehen.
 
 Spielkinder sollten für den Administrator einer Site eigentlich kein Problem sein, ihre Methoden und Werkzeuge sind beschrieben in
 - "Maximum Linux Security", Anonymous, Taschenbuch - 800 Seiten (1999) Sams Publishing; ISBN: 0672316706
 - "Hacking Exposed - Second Edition", Joel Scambray, Stuart McClure, George Kurtz, Taschenbuch - 700 Seiten (Oktober 2000), Osborne/McGraw-Hill; ISBN: 0072127481
 
-Insider sind ein wesentlich schwierigeres Problem und nur durch ein durchgehendes Sicherheitskonzept zu bekämpfen, das von dem betreffenden Betrieb auch gelebt werden muß.
+Insider sind ein wesentlich schwierigeres Problem und nur durch ein durchgehendes Sicherheitskonzept zu bekämpfen, das von dem betreffenden Betrieb auch gelebt werden muss.
 
 # Welche Ziele verfolgen Angreifer?
 
 ![2000/08/web-security.004.jpg](web-security.004.jpg)
 
-- "Script Kiddies": Warez-Site, IRC "Trading-Bots", Bandbreite, Paßworte als Handelsware
+- "Script Kiddies": Warez-Site, IRC "Trading-Bots", Bandbreite, Passworte als Handelsware
 - "Insider": Rache, spezifische Informationen aus dem Intranetwork, Kundenstammdaten, Kundenverkehrsdaten
 
 "Script Kiddies" sind auf der Suche nach Umschlagplätzen für "Warez", d.h. für geknackte Raubkopien von Programmen, Musik-CDs und Spielfilmen.
@@ -101,7 +101,7 @@ Auf dem Server können Angriffe dem Serverbetriebssystem, dem installierten Webs
   - Angreifer kann unverschlüsselten Datenverkehr abhören.
   - Transitivität!
 
-Es ist davon auszugehen, daß Betriebssystem und Anwendungen auf einem kompromittierten Rechner so verändert sind, daß sie den Administrator belügen.
+Es ist davon auszugehen, dass Betriebssystem und Anwendungen auf einem kompromittierten Rechner so verändert sind, dass sie den Administrator belügen.
 Der Rechner kann nicht wiederhergestellt werden, er muss neu installiert werden.
 
 Zur Sicherung der Beweismittel gelten die folgenden Regeln:
@@ -110,7 +110,7 @@ Zur Sicherung der Beweismittel gelten die folgenden Regeln:
 
 Transitivität ist ein Problem:
 Kompromittierte Rechner sind Sprungbretter für ein weiteres Eindringen in das gehackte Netz oder für Angriffe auf andere Netzwerke:
-- Paßworte können mit Sniffern ausgespäht worden sein.
+- Passworte können mit Sniffern ausgespäht worden sein.
 - Andere Administratoren in anderen Netzen müssen informiert werden.
 
 Gehackt ist nie ein einzelner Rechner, sondern immer mindestens ein Subnetz!
@@ -120,7 +120,7 @@ Aufräumen und Validierung bringt enorme Kosten!
 
 ![2000/08/web-security.007.jpg](web-security.007.jpg)
 
-- Betriebssystem: Der Server bietet Dienste an, die er nicht anbieten muß/sollte.
+- Betriebssystem: Der Server bietet Dienste an, die er nicht anbieten muss/sollte.
 - Webserver: Der Server liefert Daten im Web, die dort nicht stehen müssen/sollten.
 - Webanwendung: Der Server glaubt Daten, die nicht aus vertrauenswürdigen Quellen stammen.
 
@@ -138,12 +138,12 @@ Aufräumen und Validierung bringt enorme Kosten!
 
 Angriffe auf einen Webserver lassen sich in drei Problemklassen einteilen:
 - Angriffe auf das Betriebssystem. Bei dieser Sorte Angriff werden bekannte Schwächen in Diensten ausgenutzt, die das Betriebssystem standardmäßig anbietet.
-  Dies setzt voraus, daß das Betriebssystem diesen Dienst überhaupt anbietet. 
+  Dies setzt voraus, dass das Betriebssystem diesen Dienst überhaupt anbietet. 
   Dienste, die nicht eingeschaltet sind, können über das Netz nicht für einen remoten Angriff genutzt werden.
 - Angriffe, die darauf abzielen, bestimmte Logdaten oder andere Informationen zu beziehen, die der Webserver anbietet (aber nicht anbieten sollte).
   Diese Angriffe sind spezifisch für Webserver und Webanwendungen, meist sind sie nur bei schlechten Defaultkonfigurationen in Zusammenhang mit schlampigem Setup möglich.
 - Angriffe, die spezifisch auf die eingesetzte Webanwendung abzielen und die sich schlechte Programmiergewohnheiten der Entwickler zunutze machen.
-  Viele Webanwendungen gehen davon aus, daß ein Client/Browser vertrauenswürdig ist und nicht manipulierte Daten liefert. Diese Annahme ist im Allgemeinen falsch.
+  Viele Webanwendungen gehen davon aus, dass ein Client/Browser vertrauenswürdig ist und nicht manipulierte Daten liefert. Diese Annahme ist im Allgemeinen falsch.
 
 # Problem 1: Ein Server bietet zuviele Dienste an
 
@@ -164,7 +164,7 @@ Angriffe auf einen Webserver lassen sich in drei Problemklassen einteilen:
     - Wartungszugänge nur verschlüsselt (ssh, SSL, VPN).
     - Keine Wege aus der Produktion ins Intranet.
 
-Für den sicheren Betrieb von Servern gilt generell, daß ein Rollout- und Pflegekonzept vorhanden sein muss.
+Für den sicheren Betrieb von Servern gilt generell, dass ein Rollout- und Pflegekonzept vorhanden sein muss.
 Dies klingt selbstverständlich, ist es aber nicht:
 
 - Werden Systeminstallationen industriell gefertigt?
@@ -225,7 +225,7 @@ Nmap run completed -- 1 IP address (1 host up) scanned in 4 seconds
   - 515/tcp läuft vollkommen sinnlos.
   - 3306/tcp erlaubt Zugriff auf eine Datenbank.
   - **199/tcp führt auf eine Bash mit root-Rechten:**
-  - Die Maschine wurde bereits gehackt und mit einem Rootkit versehen. Für den Administrator sind über die Backdoor eingeloggte Benutzer nicht in der Prozeßliste und der Speicherstatistik zu sehen, der von ihnen verbrauchte Plattenplatz wird versteckt. Die Maschine lauscht auf ihrem Netzwerksegment nach Klartext-Paßworten für andere Maschinen, nur ein Switch hat schlimmeres verhindert.
+  - Die Maschine wurde bereits gehackt und mit einem Rootkit versehen. Für den Administrator sind über die Backdoor eingeloggte Benutzer nicht in der Prozessliste und der Speicherstatistik zu sehen, der von ihnen verbrauchte Plattenplatz wird versteckt. Die Maschine lauscht auf ihrem Netzwerksegment nach Klartext-Passworten für andere Maschinen, nur ein Switch hat schlimmeres verhindert.
   - ipchains waren auf der Maschine installiert, aber nicht in Betrieb.
   - 3 Tage nach Neuinstallation wurde die Maschine wieder gehackt (RedHat mit wuftpd 2.6.0 als Einfallstor).
 
@@ -249,7 +249,7 @@ Zum Intranet oft weitere Dienste:
 Drei goldene Regeln:
 - Minimiere die angebotenen Dienste.
 - Schränke nichtöffentliche Dienste über IP-Number so weit wie möglich ein.
-- Übertrage keine Paßworte im Klartext!
+- Übertrage keine Passworte im Klartext!
 
 Und nicht vergessen, die wichtigste Regel überhaupt:
 - Lies die einschlägigen Securityforen.
@@ -315,7 +315,7 @@ program vers proto port
 100021    1   udp  4045 nlockmgr
 ```
 
-Windows 2000 Advanced Server läßt gerne seinen Active Directory Dienst über den LDAP-Port offen zugänglich.
+Windows 2000 Advanced Server lässt gerne seinen Active Directory Dienst über den LDAP-Port offen zugänglich.
 
 - `ldapsearch -h <ip> -b "" -s base "objectclass=*"` liefert eine Reihe von Naming Contexts. Diese kann man dann der Reihe nach durchprobieren.
 - `ldapsearch -h <ip> -b "<context>" "objectclass=*"` erlaubt es sich, den entsprechenden Kontext anzusehen.
@@ -351,7 +351,7 @@ Noch einmal:
 - Kein Kontakt zum Internet ohne Firewall.
   - Wenigstens ein Paketfilter sollte vorhanden sein, damit auch bei schlampiger Konfiguration im Produktionsnetz nur die intendierten Dienste nach außen sichtbar sind. Verdächtige Pakete sollten gleich gefiltert werden.
 - Keine Ausnahmen während der Installation. (Auch nicht für Slashdot).
-  - Slashdot.org-Hack: Testmaschine mit Defaultpaßworten (Fehlerklasse 1 == nicht intendierte Dienste öffentlich angeboten) plus "eval-Bug" (Fehlerklasse 3 == Anwendung vertraut Daten aus dem Netz).
+  - Slashdot.org-Hack: Testmaschine mit Defaultpassworten (Fehlerklasse 1 == nicht intendierte Dienste öffentlich angeboten) plus "eval-Bug" (Fehlerklasse 3 == Anwendung vertraut Daten aus dem Netz).
 - Keine unverschlüsselte authentisierte Kommunikation.
   - SSL. ssh. tcpwrapper/libwrap.a. Nichts  anderes.
 - Wer nach Ausnahmen fragt, wird geLARTet.
@@ -418,7 +418,7 @@ Leider nicht sehr übliche Konfiguration
 
 ![2000/08/web-security.016.jpg](web-security.016.jpg)
 
-- Bedeutung einer Firewall im Datenfluß:
+- Bedeutung einer Firewall im Datenfluss:
   - Protokollbegrenzer
   - Authentisierung
   - Trust Boundary
@@ -481,7 +481,7 @@ Warum Sessions?
 
 - Dem Anwender steht nur ein einzelnes Token zur Referenzierung des Sessiondatensatzes zur Verfügung.
   - Klare Fehlersemantik: Sessiondaten sind entweder komplett und vertrauenswürdig, oder gar nicht vorhanden (-> neue Session).
-  - Klarer Datenfluß (GPC/HTTP-Daten -> Validierung -> Session -> Anwendung), Umgehung der Validierung ist nicht möglich.
+  - Klarer Datenfluss (GPC/HTTP-Daten -> Validierung -> Session -> Anwendung), Umgehung der Validierung ist nicht möglich.
 - Viel Code wird einfacher, da die Anwendung sich nun "erinnern" kann.
 - Anwendungsstruktur wird klarer.
   - Saubere Trennung von "statekeeping", "authentication", "authorization", wie sie in PHPLIB durchgeführt wird.
@@ -499,7 +499,7 @@ Andere Gründe:
 - Rapid Prototyping ersetzt keine Designphase.
 - Es ergänzt die Analysephase.
 
-Datei-Struktur der Anwendung vs. Datenfluß
+Datei-Struktur der Anwendung vs. Datenfluss
 - An welcher Stelle übernimmt die Webanwendung Benutzerdaten?
 - Was passiert, wenn man ihr an anderen Stellen Daten übergibt?
 - Was passiert, wenn der Anwender URLs wahllos aufruft?
@@ -508,7 +508,7 @@ Eingabevalidierung ist mühsam.
 - Findet an allen Stellen Eingabevalidierung statt?
 - Ist diese vollständig?
 
-Struktur in der Anwendung kommt nur durch Struktur im Entwicklungsprozeß.
+Struktur in der Anwendung kommt nur durch Struktur im Entwicklungsprozess.
 Hemmungslose Kaufempfehlung:
 - "Web Application Programming", Gerken/Ratschiller, New Riders
 
