@@ -12,11 +12,11 @@ aliases:
   - /2011/10/15/der-trojaner-nach-dem-trojaner.html
 ---
 Ich bin Informatiker, kein Jurist. Die Juristen und Verwaltungsmenschen, die
-ich kenne, haben mich jedoch gelehrt, daß Menschen in Deutschland
+ich kenne, haben mich jedoch gelehrt, dass Menschen in Deutschland
 Handlungsfreiheit haben - sie können tun, was immer sie wollen, solange dem
 nicht ein Verbot durch ein Gesetz entgegensteht. Dem Staate jedoch, so
 erklärten sie mir, ist diese Freiheit nicht gegeben: Grundlage allen
-staatlichen Handelns muß ein Gesetz sein.
+staatlichen Handelns muss ein Gesetz sein.
 
 ![](rechtsfreier_raum.png)
 
@@ -66,13 +66,13 @@ Der CCC zieht das Fazit:
 > Daten unmittelbar aus diesem Bereich der digitalen Intimsphäre erhoben
 > werden.
 
-Das heißt, daß dieses Programm mehr tun kann, als im Rahmen einer
-fragwürdigen Quellen-Telekommunikationsüberwachung erlaubt ist - und daß die
+Das heißt, dass dieses Programm mehr tun kann, als im Rahmen einer
+fragwürdigen Quellen-Telekommunikationsüberwachung erlaubt ist - und dass die
 Behörden diese weitergehenden Funktionen auch benutzt haben.
 
 Das Landgericht Landshut hat am 
 [25. Januar 2011](http://ijure.org/wp/wp-content/uploads/2011/01/LG_Landshut_4_Qs_346-101.pdf) (PDF) 
-klargestellt, daß dies rechtswidrig ist. Dennoch hat das Land Bayern im
+klargestellt, dass dies rechtswidrig ist. Dennoch hat das Land Bayern im
 vollen Wissen dieser Rechtswidrigkeit im Jahr 2011 genau diese Software 
 [in 12 weiteren Fällen eingesetzt](http://www.internet-law.de/2011/10/bayerntrojaner-behorden-setzen-sich-gezielt-uber-das-recht-hinweg.html).
 
@@ -81,7 +81,7 @@ vollen Wissen dieser Rechtswidrigkeit im Jahr 2011 genau diese Software
 Eine Bitmap mit Zeichen, nach AES-ECB Verschlüsselung 
 (Was siehst Du hier? [Erläuterungen](http://opensource.dyc.edu/random-vs-encrypted))
 
-Die Untersuchung des CCC zeigt auch, daß die eingesetzte Software nicht nur
+Die Untersuchung des CCC zeigt auch, dass die eingesetzte Software nicht nur
 rechtlich mangelhaft aufgestellt ist, sondern auch nach den Kriterien der
 Informatik schwere handwerkliche Mängel aufweist: 
 
@@ -98,8 +98,8 @@ Informatik schwere handwerkliche Mängel aufweist:
   sehr elegant und anschaulich, indem Bitmaps mit Buchstaben verschlüsselt werden - dadurch
   wird auch in der verschlüsselten Datei noch enthaltene Restinformation gut
   sichtbar gemacht.
-- Noch dazu wird jeder von dem Spionageprozeß
-  befallene Prozeß mit Privilegien ausgestattet, sodaß das ohne Paßwort
+- Noch dazu wird jeder von dem Spionageprozess
+  befallene Prozess mit Privilegien ausgestattet, sodass das ohne Passwort
   gesicherte Abhör-Einfallstor zu einer echten Gefahr für die Systemsicherheit
   wird.
 
@@ -109,7 +109,7 @@ und technisch in Deutschland im Bereich Internet-Ermittlungen führend!
 
 Die Antwort gibt die 
 [Regierungspressekonferenz vom 12. Oktober](http://www.bundesregierung.de/nn_774/Content/DE/Mitschrift/Pressekonferenzen/2011/10/2011-10-12-regpk.html): 
-Das bayrische LKA ist führend in dem Sinne, daß unter den Blinden der Einäugige König ist.
+Das bayrische LKA ist führend in dem Sinne, dass unter den Blinden der Einäugige König ist.
 
 > Die Sprecher des Finanzministeriums und des Innenministeriums mussten in
 > der Bundespressekonferenz Rede und Antwort zum Skandal um den
@@ -155,7 +155,7 @@ Das bayrische LKA ist führend in dem Sinne, daß unter den Blinden der Einäugi
 > Teschke: Ja.
 
 Mit anderen Worten: Bayern kauft da Sachen von einer Privatfirma ein, guckt
-sich das dann von außen an, und glaubt, daß diese Software, die in die
+sich das dann von außen an, und glaubt, dass diese Software, die in die
 absolute Intimsphäre eines Bürgers eindringen kann, genau das und nur das
 tut, was die Herstellerfirma behauptet, ohne im mindesten zu verstehen, was
 diese Software tut, wie sie das tut, und welche Nebenwirkungen sie hat.
@@ -172,7 +172,7 @@ Der "Bundestrojaner" und die "Quellen-Telekommunikationsüberwachung" sind
 nun trotz dieses systemweiten Versagens von Politik und Technik noch immer
 nicht am Ende. Wer 
 [die Phönix-Runde](http://www.youtube.com/watch?v=j6xuRfdzVG0) 
-zum Thema gesehen hat, der versteht, daß die einschlägig bekannten
+zum Thema gesehen hat, der versteht, dass die einschlägig bekannten
 innenpolitischen Scharfmacher dies eher als Signal zum Aufbruch sehen und
 diesmal rechtliche Nägel mit Köpfen machen wollen, und wenn sie dazu die
 Verfassung niederreißen müssen (Nichtpiratischer Lichtblick: 
@@ -199,9 +199,9 @@ braucht die Kooperation des Systemherstellers.
 Andere Bedarfsträger sind 
 [diesen Weg schon vor langer Zeit gegangen](http://en.wikipedia.org/wiki/NSAKEY)
 (inklusive Dementi!). Es wird jedoch bei einigem Nachdenken relativ schnell
-klar, daß dieses Verfahren auf verschiedene Weise nicht skaliert:
+klar, dass dieses Verfahren auf verschiedene Weise nicht skaliert:
 
-- Der Hersteller hat ein Interesse daran, daß die Verfahren zur
+- Der Hersteller hat ein Interesse daran, dass die Verfahren zur
   Herstellung von Systemsicherheit in seinem Betriebssystem funktionsfähig
   und leistungsfähig sind. Wären sie es nicht, könnte sein System nicht in
   sicherheitskritischen Umgebungen eingesetzt werden.
@@ -213,11 +213,11 @@ klar, daß dieses Verfahren auf verschiedene Weise nicht skaliert:
   kontrollierten, geheimen Systemzugang, eine Hintertür eben.
 - _Eine_ Hintertür ist aber bei weitem nicht genug, denn es wollen eine
   Menge Bedarfsträger auf das System, und sie wollen auf das System, ohne
-  daß der Hersteller oder andere Bedarfsträger im Einzelfall wissen, bei wem
+  dass der Hersteller oder andere Bedarfsträger im Einzelfall wissen, bei wem
   sie wann aus welchen Gründen auf das System wollen. Die Hintertür kann
   also nicht durch den Hersteller im Einzelfall verwaltet werden.
 - Es ist auch nicht kontrollierbar, welche Zivilperson welche nationale oder
-  regionale Version eines Systems einsetzt, daher müßten alle Hintertüren in
+  regionale Version eines Systems einsetzt, daher müssten alle Hintertüren in
   allen Versionen des Systems immer vorhanden sein. Fat Chance, haha.
 - Im Endeffekt bekäme man also etwas, das in der Sicherheit und Organisation 
   dem SSL-Signatursystem sehr vergleichbar wäre, und dessen Sicherheit für 
@@ -239,7 +239,7 @@ peinlich.
 Wie dem auch sei: Nachdem sich unsere Bundes- und Landeskriminalämter, Zoll,
 BND und Politik jetzt erst einmal global blamiert haben, fängt der
 interessante Teil der Entwicklung gerade erst an. Denn auf der einen Seite
-wollen wir, daß 'die Guten' sichere und unkompromittierbare Systeme haben.
+wollen wir, dass 'die Guten' sichere und unkompromittierbare Systeme haben.
 Auf der anderen Seite wollen ein Haufen Bedarfsträger die Systeme von 'den
 Bösen' zuverlässig und ohne viel Aufwand und Aufsehen kompromittieren
 können. Und leider sind die Definitionen von Gut und Böse je nach Standpunkt
