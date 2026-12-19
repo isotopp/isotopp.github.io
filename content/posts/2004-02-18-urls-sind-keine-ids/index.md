@@ -21,7 +21,7 @@ sich veröffentlicht. Diese Texte sind auf jeden Fall
 chronologisch sortiert und außerdem optional durch ein
 Kategoriensystem und durch eine Volltextsuche erschlossen.
 
-Zu einem Diskurs-System wird das ganze dadurch, daß man
+Zu einem Diskurs-System wird das ganze dadurch, dass man
 einerseits Kommentare zu den Texten zulässt, andererseits die
 Bezugnahme auf die Texte ermöglicht. Bezugnahme erfolgt
 traditionell durch einen Trackback-Link auf einen Artikel:
@@ -58,11 +58,11 @@ Okay, klingt uncool. Wo ist der Trick?
 
 Man stelle sich die Menge der Objekte als einen Newsspool von
 Artikeln auf einem News-Server vor - friedolin hat davon einige
-Terabyte. Wenn wir einen neuen Artikel bekommen, müßten wir
+Terabyte. Wenn wir einen neuen Artikel bekommen, müssten wir
 feststellen, ob wir diesen Artikel schon haben, bevor wir ihn
 einsortieren, denn sonst haben wir Duplikate. Ohne IDs können
 wir diese Feststellung nur treffen, indem wir den Artikel gegen
-jeden Artikel vergleichen, den wir schon haben. Wir müßten also
+jeden Artikel vergleichen, den wir schon haben. Wir müssten also
 für jeden neuen Artikel einige Terabyte Newsspool durchsuchen
 und können den Artikel akzeptieren, wenn man Ende der Suche ein
 negatives Ergebnis kommt.
@@ -138,20 +138,20 @@ NetUSE Hausmesse 2002 gewidmet.
 Genauer: Im Datenbanksinn ändern wir einen Primary Key und
 müssen alle Foreign Keys die diesen PK bezeigen mit updaten.
 "Saublöde Idee" ist das, was ein Datenbanker dazu sagen würde.
-Wir können Kristian auch heiraten lassen, so daß sich sein Name,
+Wir können Kristian auch heiraten lassen, so dass sich sein Name,
 also der cn ändert. Da Objektinformation Bestandteil des DN ist,
 ändert sich der DN, wenn sich das Objekt verändert - und wieder
 verbasteln wir einen PK. Auch das ist ein typisches LDAP-Problem
 mit seinen nicht-opaken IDs.
 
 Eine ID sollte also möglichst opak sein, und sie sollte
-möglichst so beschaffen sein, daß Objekte während ihrer
+möglichst so beschaffen sein, dass Objekte während ihrer
 Lebensdauer niemals ihren Scope wechseln.
 
 Weitere Beispiel für solche Nicht-IDs sind
 Xlink/Xpointer/Xpath-Ausdrücke, also alles, was die Form hat wie
 "der dritte DIV nach dem zweiten H2 in dem Dokument mit der URL
-....". Man kann sich leicht überlegen, daß solche Bezeichner
+....". Man kann sich leicht überlegen, dass solche Bezeichner
 abhängig sind vom Layout eines Dokumentes, von der Sortierung
 der Items auf der Seite und von vielerlei anderen Unwägbarkeiten
 und daher sehr instabil sind. Systeme, die auf solchen IDs
@@ -184,7 +184,7 @@ sie als ID funktionieren kann, muss sie mindestens die
 Lebensdauer des Objektes selber haben, so viel ist schon mal
 klar.
 
-Ist es sinnvoll, daß die ID eines Objektes länger besteht als
+Ist es sinnvoll, dass die ID eines Objektes länger besteht als
 das Objekt selber? Ja, das kann sinnvoll sein. News-Server zum
 Beispiel heben die IDs von Nachrichten noch auf, nachdem sie die
 Nachricht bereits weggeworfen haben. Auf diese Weise können sie
@@ -209,7 +209,7 @@ Wenn man jetzt ein Diskurs-System entwickeln möchte, dann muss man
 sich unbedingt darüber klar sein, was die Objekte sind, mit
 denen man arbeitet und welche Namen man für diese Objekte wählt.
 
-Der erste Schritt ist, daß man sich klar darüber wird, was die
+Der erste Schritt ist, dass man sich klar darüber wird, was die
 Objekte sind, mit denen man hier zu tun hat. Diese Objekte sind
 *nicht* Webseiten, auch wenn viele Blogger dies vielleicht
 glauben mögen. Die Objekte, um die es geht, sind Beiträge.
@@ -257,9 +257,9 @@ von Janet Jackson zeigt? Mein Artikel
 [http://koehntopp.de/kris/artikel/rating_does_not_work/](http://koehntopp.de/kris/artikel/rating_does_not_work/)
 von 1999 dekliniert diesen Gedanken durch.
 
-Man muss sich also klar darüber werden, daß man bei Blogs
+Man muss sich also klar darüber werden, dass man bei Blogs
 eigentlich mit Beiträgen - also Artikeln und Kommentaren -
-hantiert, und daß RSS-Feeds und Webseiten mit Blogs nur die
+hantiert, und dass RSS-Feeds und Webseiten mit Blogs nur die
 *Repräsentation* von Beiträgen sind. Eigentlich will man aber
 beim Datentausch über Beiträge reden, und nicht über ihre
 Repräsentation.
@@ -283,7 +283,7 @@ bietet der Dienst News intern einen Lookup-Dienst an, der eine
 Message-ID in einen Storage-Pfad umwandelt. Jeder News-Server
 hat einen solchen Lookup-Dienst und jeder News-Server liefert für
 dieselbe ID unterschiedliche Pfade (nämlich für seine Kopie des
-Artikels auf seiner Platte). NNTP kann also damit leben, daß es
+Artikels auf seiner Platte). NNTP kann also damit leben, dass es
 mehr als eine Instanz eines Objektes gibt, das macht NNTP sicher
 gegen Ausfälle und skaliert NNTP bis in planetenumspannende
 Dimensionen - NNTP kann nicht geslashdotted werden.
@@ -292,7 +292,7 @@ Versionierungen werden von NNTP korrekt getracked: Wird ein
 Artikel überarbeitet, wird eine neue ID vergeben und die
 ersetzte alte ID in einer Headerzeile "Supersedes" korrekt
 referenziert. Der neue Artikel kann an Stelle des alten Artikels
-einsortiert werden, aber zugleich ist klar erkennbar, daß die
+einsortiert werden, aber zugleich ist klar erkennbar, dass die
 Kommentare sich auf die alte Version des Artikels beziehen und
 nicht auf die neue, überarbeitete Version.
 
