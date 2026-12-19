@@ -60,7 +60,7 @@ mapped    :         1783 (  0.01 GB)
 
 Wir starten den Server mal neu, um zu sehen, ob das Problem reproduzierbar
 ist.  Ich zwinge den InnoDB Buffer Pool auch mal 10 GB kleiner, nur um
-sicherzugehen, daß wir da nichts falsch zu groß eingestellt haben.
+sicherzugehen, dass wir da nichts falsch zu groß eingestellt haben.
 
 
 ![Speichersituation](memory-problem.png)
@@ -228,7 +228,7 @@ mysql> select min(length(body)),
 ```
 
 
-Das heißt, ich vermute, daß das ständige neu Schreiben der BLOBs in InnoDB
+Das heißt, ich vermute, dass das ständige neu Schreiben der BLOBs in InnoDB
 die Storage Engine dazu bringt, vorübergehend eine große Menge BLOB-Speicher
 (neben dem eigentlichen Row-Speicher) zu allozieren.  Und der Per-Connection
 Overhead ist größer, weil InnoDB BLOBs in den SQL-Teil von MySQL dupliziert
