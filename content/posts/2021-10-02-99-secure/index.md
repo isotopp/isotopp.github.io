@@ -64,11 +64,11 @@ Nmap done: 1 IP address (1 host up) scanned in 55.71 seconds
 Wir sehen einen Server, der mehr Dienste produktiv ins Internet raushängt als ein übertrieben konfigurierter Honeypot, darunter `ftp`, `mysql` und `postgresql`.
 Das ist, wie man mir in der Kundenkommunikationsschulung beigebracht hat zu sagen, "keine empfohlene oder unterstützte Konfiguration".
 
-Wenn wir also sagen, "Sicherheit ist relativ" und "perfekte Sicherheit gibt es nicht", dann ist es doch so, daß man da differenzieren kann.
+Wenn wir also sagen, "Sicherheit ist relativ" und "perfekte Sicherheit gibt es nicht", dann ist es doch so, dass man da differenzieren kann.
 Es gibt eben besser und schlechter konfigurierte Systeme.
 
 Und es gibt sogar dokumentierte und allgemein anerkannte Best Practices, in englischer und deutscher Sprache.
-Von denen wird erwartet, daß man sie umsetzt.
+Von denen wird erwartet, dass man sie umsetzt.
 
 Das nennt die deutsche Rechtsprechung nicht ohne Grund "Grundschutz" und "Stand der Technik".
 Der Grundschutz, wie vom "Bundesamt für Sicherheit in der Informationstechnik" (BSI) veröffentlicht, hat viele Spezialhandbücher für besondere Anwendungszwecke.
@@ -103,7 +103,7 @@ Das war nicht der Fall.
 Damit ist auch die 99 %-Latte gerissen. Es geht stattdessen darum, dass überhaupt die allerersten grundlegenden Basisanforderungen nicht erfüllt werden, die man braucht, um überhaupt ernsthaft Security angehen zu können.
 
 Es ist üblicherweise nicht möglich eine Maschine in der von Rainer Sokoll dokumentierten Konfiguration produktiv zu betreiben, wenn irgendein Auditor einmal auch nur oberflächlich über eine Systemkonfiguration geguckt hat.
-Wir können damit ausschließen, daß für dieses System und seine Betreiberorganisation ein Security-Review stattgefunden hat, und es ist wahrscheinlich, daß ein Sicherheitsprozess überhaupt nicht existiert.
+Wir können damit ausschließen, dass für dieses System und seine Betreiberorganisation ein Security-Review stattgefunden hat, und es ist wahrscheinlich, dass ein Sicherheitsprozess überhaupt nicht existiert.
 
 Wie dem auch sei: Prozente sind bei Security ein schwieriges Maß.
 Ein kompromittiertes System ist ja nicht 43 % gehackt, sondern 100 % im Eimer.
@@ -112,16 +112,16 @@ Ein besseres Bild: Raising the bar.
 
 ![2021/10/this-tall.jpg](this-tall.jpg)
 
-"Raising the bar" im Security-Sinne bedeutet üblicherweise, daß man den Personenkreis möglicher Angreifer verkleinern will, indem man versucht die Anforderungen höher zu schrauben, die ein erfolgreicher Angreifer an Ausbildung, finanzieller Ausstattung und Zeitaufwand mitbringen muss.
+"Raising the bar" im Security-Sinne bedeutet üblicherweise, dass man den Personenkreis möglicher Angreifer verkleinern will, indem man versucht die Anforderungen höher zu schrauben, die ein erfolgreicher Angreifer an Ausbildung, finanzieller Ausstattung und Zeitaufwand mitbringen muss.
 
-Anders gesagt: "Unsere Systeme sind so konfiguriert, daß nicht jeder spaßorientierte Mensch auf Mate an einem langsamen Samstagabend in Quarantäne damit Karussell fahren kann." wäre schon einmal ein guter Anfang.
+Anders gesagt: "Unsere Systeme sind so konfiguriert, dass nicht jeder spaßorientierte Mensch auf Mate an einem langsamen Samstagabend in Quarantäne damit Karussell fahren kann." wäre schon einmal ein guter Anfang.
 
-"99 % Sicherheit" würde in dieser Interpretation also bedeuten, daß 99 % der Population nicht in der Lage sind, die Installation im Vorübergehen mit dem Arsch einzureißen.
+"99 % Sicherheit" würde in dieser Interpretation also bedeuten, dass 99 % der Population nicht in der Lage sind, die Installation im Vorübergehen mit dem Arsch einzureißen.
 Aber wenn einer vom 1 % das tut, liegt das System dennoch 100 % am Boden. Das ist eine wichtige Beobachtung, über die wir weiter unten noch einmal reden müssen.
 
 So eine Konfiguration in der Produktion im öffentlichen Internet sagt aber auch etwas über die allgemeine Prozessreife in einer Organisation. Es ist statistisch eher ungewöhnlich, dass so konfigurierte Server mit sauberer und geplanter Software-Entwicklung von sicherheitskritischer Software korrelieren.
 
-Bei Software, die sagen wir einmal Führerscheindaten verwaltet, wäre es aber schon wichtig zu wissen, daß ihr Entwicklungsprozess Anforderungen genügt, die es erlauben, Aussagen über die Software bezüglich Verhalten, Sicherheit und dergleichen zu machen. Man will mindestens erst einmal nachvollziehen können, was da an Komponenten drin ist, und wer da wann warum welche Änderungen mit welchem Ziel vorgenommen hat, um dann an Tests zu sehen, daß das funktioniert hat.
+Bei Software, die sagen wir einmal Führerscheindaten verwaltet, wäre es aber schon wichtig zu wissen, dass ihr Entwicklungsprozess Anforderungen genügt, die es erlauben, Aussagen über die Software bezüglich Verhalten, Sicherheit und dergleichen zu machen. Man will mindestens erst einmal nachvollziehen können, was da an Komponenten drin ist, und wer da wann warum welche Änderungen mit welchem Ziel vorgenommen hat, um dann an Tests zu sehen, dass das funktioniert hat.
 
 # Der CCC ist mein Sicherheitscheck
 
@@ -132,9 +132,9 @@ Als ich zuletzt nachgesehen habe war der CCC eine Vereinigung von Leuten mit dem
 Auf keinen Fall ersetzt das ein Sicherheitskonzept. Ein Sicherheitskonzept würde
 
 - ein organisatorisches und inhaltliches Konzept für die Anwendung haben,
-- und dann einen Prozess, der dies in der Entwicklung umsetzt und dokumentiert, daß die Anforderungen erfüllt werden.
+- und dann einen Prozess, der dies in der Entwicklung umsetzt und dokumentiert, dass die Anforderungen erfüllt werden.
 - Dann hätte man ein ebensolches Konzept für den Betrieb
-- und einen Prozess, der dies im Betrieb umsetzt und dokumentiert, daß die Anforderungen erfüllt werden.
+- und einen Prozess, der dies im Betrieb umsetzt und dokumentiert, dass die Anforderungen erfüllt werden.
 
 Und ganz wichtig:
 
@@ -183,7 +183,7 @@ Sie werden jedes Mal einen grundlegenden Überblick haben wollen und jedes Jahr 
 
 Damit hat man auch den von mir oben geforderten Test mit Audit als Teil der Versicherungsauflagen.
 Meiner persönlichen Erfahrung mit solchen Auditoren nach finden sie solche verscharchten Setups wie das ganz oben in weniger als 15 Sekunden.
-Das deutet darauf hin, daß auch eine HTCCV für dieses Projekt eher nicht bestand.
+Das deutet darauf hin, dass auch eine HTCCV für dieses Projekt eher nicht bestand.
 
 # Wir werden sowieso gehackt, Aufgeben ist eine Option.
 
