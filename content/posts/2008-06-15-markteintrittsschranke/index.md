@@ -28,14 +28,14 @@ Oder wie in dem verlinkten Telepolis-Artikel aus den nationalen Unterschieden un
 
 Aber das alles ist meiner Ansicht nach gar nicht der wesentliche Punkt. 
 Wikipedia ist für Lexika wie Linux für Betriebssysteme in gewisser Weise definitiv.
-Nicht definitiv in dem Sinne, daß es der Weisheit letzter Schluss ist, sondern definitiv in dem Sinne, daß es für einen bestimmten Markt das untere Ende der Messlatte festlegt.
-Jedes kommerzielle Produkt muss sich an seiner frei verfügbaren Variante messen lassen und die positiven Eigenschaften des frei verfügbaren Produktes nicht nur erreichen, sondern auch noch so viele weitere Eigenschaften haben, daß es dem Kunden das Ausgeben von Geld wert ist.
+Nicht definitiv in dem Sinne, dass es der Weisheit letzter Schluss ist, sondern definitiv in dem Sinne, dass es für einen bestimmten Markt das untere Ende der Messlatte festlegt.
+Jedes kommerzielle Produkt muss sich an seiner frei verfügbaren Variante messen lassen und die positiven Eigenschaften des frei verfügbaren Produktes nicht nur erreichen, sondern auch noch so viele weitere Eigenschaften haben, dass es dem Kunden das Ausgeben von Geld wert ist.
 
-Das ist spannend, denn es kann dazu kommen, daß das freie Produkt den Markt komplett verschließt - es gibt keine essenziellen Probleme mehr, die von einem kommerziellen Produkt gelöst werden, aber vom frei verfügbaren Produkt nicht.
+Das ist spannend, denn es kann dazu kommen, dass das freie Produkt den Markt komplett verschließt - es gibt keine essenziellen Probleme mehr, die von einem kommerziellen Produkt gelöst werden, aber vom frei verfügbaren Produkt nicht.
 Ein kommerzielles Produkt, das nur Nice-To-Have Eigenschaften liefert, aber nichts Essenzielles, hat enorme Schwierigkeiten am Markt seinen Preis zu rechtfertigen.
 Aber siehe das Apple-Korollar: Design und Usability sind essenzielle Eigenschaften!
 
-Es ist auch spannend, weil ein freies Produkt den Markt so dominieren kann, daß es nicht mehr ausreichend ist, die Eigenschaften des freien Produktes mit dem eigenen Produkt nachzubauen.
+Es ist auch spannend, weil ein freies Produkt den Markt so dominieren kann, dass es nicht mehr ausreichend ist, die Eigenschaften des freien Produktes mit dem eigenen Produkt nachzubauen.
 Stattdessen muss plötzlich Kompatibilität hergestellt werden.
 Ein Beispiel hierfür ist Linux - sowohl AIX als auch Solaris haben Umgebungen, in denen sie Linux-API und Linux-Dateisystemlayout simulieren, damit Linux-Anwendungen auch in deren Umgebungen ausführbar werden.
 
