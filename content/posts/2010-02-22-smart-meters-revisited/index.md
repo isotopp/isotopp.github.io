@@ -39,7 +39,7 @@ hat dann mehr Detail:
 > Davis' research revealed that common attack techniques including buffer overflows, persistent, and non-persistent root kits could be assembled into self-propagating malicious software used to attack smart meters. 
 > These vulnerabilities could result in attacks against the Smart Grid, causing utilities to briefly lose system control of their AMI meters and expose them to fraud, extortion attempts, or widespread system interruption.
 
-Nur daß wir hier nicht von ein paar hunderttausend unkritischen PCs reden, sondern von den Geräten, die die Stromzufuhr unserer Haushalte kontrollieren.
+Nur dass wir hier nicht von ein paar hunderttausend unkritischen PCs reden, sondern von den Geräten, die die Stromzufuhr unserer Haushalte kontrollieren.
 
 Dazu dann vom Januar diesen Jahres mehr wieder bei Nate Lawson: 
 [Smart meter crypto flaw worse than thought](http://rdist.root.org/2010/01/11/smart-meter-crypto-flaw-worse-than-thought/).
