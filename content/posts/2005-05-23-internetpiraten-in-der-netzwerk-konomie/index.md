@@ -16,7 +16,7 @@ Nachdem
 [Internetpiraten in der Netzwerk-Ökonomie](http://www.heise.de/tp/r4/artikel/19/19679/1.html) seit
 mehr als zwei Monaten bei mir auf Wiedervorlage liegt, weil ich noch was
 längeres dazu schreiben wollte, aber partout nicht dazu komme, blogge ich
-das einfach mal so weg. Man kann nämlich auch rechnerisch zeigen, daß das
+das einfach mal so weg. Man kann nämlich auch rechnerisch zeigen, dass das
 mit dem Kopieren alles viel komplizierter ist, als gewisse
 Interessenverbände uns weismachen wollen.
 
