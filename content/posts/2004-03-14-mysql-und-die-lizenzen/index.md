@@ -18,8 +18,8 @@ Server stand unter der
 [GPL](http://www.gnu.org/licenses/licenses.html#GPL), während der MySQL
 Client unter der
 [LGPL](http://www.gnu.org/licenses/licenses.html#LGPL) stand und alles war
-gut. So gut, daß zum Beispiel das PHP Projekt den MySQL Client den
-PHP-Sourcen beigelegt hatte und daß man deswegen Mühe hatte, ein PHP zu
+gut. So gut, dass zum Beispiel das PHP Projekt den MySQL Client den
+PHP-Sourcen beigelegt hatte und dass man deswegen Mühe hatte, ein PHP zu
 finden, das nicht mit einer MySQL-Datenbank reden konnte. Dieses Bundling
 ist es unter anderem gewesen, das den Siegeszug der
 [LAMP](http://www.onlamp.com/pub/a/onlamp/2001/01/25/lamp.html) Plattform
@@ -68,7 +68,7 @@ sprechen eine deutliche Sprache.
 
 Der Markt hat jedoch anders reagiert, denn die Situation ist ein wenig
 komplizierter als in der verklärten "Früher war alles besser"-Darstellung
-von oben. Das Unheil begann damit, daß es im Grunde drei Klassen von
+von oben. Das Unheil begann damit, dass es im Grunde drei Klassen von
 Lizenzen gab oder jedenfalls seit der
 
 [Mozilla Public License](http://www.mozilla.org/MPL/) gibt. Da ist zum einen
@@ -121,7 +121,7 @@ der nächsten drei bis fünf Jahre Return sehen.
 MySQL muss also mehr kommerzielle MySQL-Lizenzen verkaufen. Das genau ist bei
 einem Produkt wie MySQL jedoch ein wenig schwierig: Der MySQL Server ist
 GPL. Man kann ihn also problemlos irgendwo hinstellen und in Betrieb nehmen,
-ohne daß man eine Lizenz kaufen müsste. Man kann, wenn man möchte, bei MySQL
+ohne dass man eine Lizenz kaufen müsste. Man kann, wenn man möchte, bei MySQL
 kommerziellen Support kaufen, guten Support sogar, für relativ kleines Geld.
 Dummerweise ist nur MySQL als Produkt viel zu gut, man kommt gut ohne
 Support hin. Dummerweise ist der MySQL-Server GPL, und liegt deswegen im
@@ -130,7 +130,7 @@ sich auch leicht selber supporten.
 
 Der MySQL Client war LGPL. LGPL ist eine GPL ohne Zähne: Man kann
 LGPL-Funktionsbibliotheken wie den MySQL Client in sein Programm einbauen,
-ohne daß dieses Programm dann GPL oder LGPL sein müsste - es kann nahezu jede
+ohne dass dieses Programm dann GPL oder LGPL sein müsste - es kann nahezu jede
 beliebige Lizenz haben.
 
 ![](20040314_kunden.jpg)
@@ -171,7 +171,7 @@ zu interpretieren:
 
 [Sterling Hughes](http://edwardbear.org/serendipity/archives/1193_My_Beef_with_MySQLs_License.html)
 geht hier ausführlich in englischer Sprache darauf ein. MySQL argumentiert,
-daß auch jede Reimplementation von deren Protokoll MySQLs geistiges Eigentum
+dass auch jede Reimplementation von deren Protokoll MySQLs geistiges Eigentum
 wäre, weil es sich um ein abgeleitetes Werk handelt. Also ganz genau
 die SCO Argumentation.
 
@@ -201,9 +201,9 @@ Problem der GPL-inkompatiblen freien Softwarelizenzen zu regeln. Leider mit
 einer statischen Liste statt mit einer Regel wie "Besorgt Euch eine
 DFSG-Evaluation und dann ist alles gut".
 
-Der meiner Meinung nach unhaltbare Standpunkt, daß unabhängige
+Der meiner Meinung nach unhaltbare Standpunkt, dass unabhängige
 Reimplementierungen des Protokolls auch abgeleitete Werke sind, wird von
-MySQL weiter aufrecht erhalten. Das lässt darauf schließen, daß MySQL auch
+MySQL weiter aufrecht erhalten. Das lässt darauf schließen, dass MySQL auch
 lizenzrechtliche Bedenken gegen Middlewares wie
 [SQLRelay](http://sqlrelay.sourceforge.net/) hat.
 
@@ -212,7 +212,7 @@ von z.B. MySQL Datenbankverbindungen an und spricht mit der MySQL-Datenbank.
 Das ist lizenztechnisch unproblematisch. Auf der anderen Seite exponiert
 SQLRelay eine eigene, von der MySQL-API verschiedene
 Programmierschnittstelle. Da SQLRelay nicht wie MySQL den Standpunkt
-vertritt, daß die GPL auch über TCP/IP "ansteckend" sei, kann also eine
+vertritt, dass die GPL auch über TCP/IP "ansteckend" sei, kann also eine
 kommerzielle Anwendung ohne MySQL-Lizenz mit SQLRelay reden. Zak Greant von
 MySQL war gestern Abend im Chat zu diesem Thema nur der MySQL-Standardsatz
 zu entlocken: "If you use us with closed source software, we recommend using
@@ -247,7 +247,7 @@ eine Diskussion über den originalen
 Slashdot angezettelt habe, hatte ich binnen einer halben Stunde Zak Greant
 am Rohr und wir haben den ganzen Kram inklusive SQLRelay versucht einmal
 durchzudeklinieren. Auch wenn wir nicht in allen Punkten zu einem Abschluss
-gekommen sind, bleibt doch der Eindruck, daß MySQL sich bewegt.
+gekommen sind, bleibt doch der Eindruck, dass MySQL sich bewegt.
 
 Anderseits bewegt sich MySQL unglaublich langsam - das alles war ja schon
 Thema auf dem Linuxtag 2003, wo sich die PHP- und MySQL-Spitzenleute
@@ -271,7 +271,7 @@ mit weniger restriktiven Lizenzen vorhanden sind.
 Die FSF und das GNU-Projekt sind seltsam still in dieser Sache: Während sie
 sonst immer schnell dabei sind, die Überlegenheit der GPL gegenüber der LGPL
 zu verargumentieren, wird die FSF allgemein eher dem Gnome (LGPL) denn dem
-KDE/Qt (GPL)-Lager zugerechnet. Seltsam auch, daß die Projekte mit
+KDE/Qt (GPL)-Lager zugerechnet. Seltsam auch, dass die Projekte mit
 kommerziellem Backing (KDE/Qt - Troll, MySQL Database - MySQL AB) genau die
 GPL verfechen, während die Projekte mit nicht kommerziellem Hintergrund
 (Gnome, Postgresql) weniger "pure" Lizenzmodelle (auf der RMS-Skala)
