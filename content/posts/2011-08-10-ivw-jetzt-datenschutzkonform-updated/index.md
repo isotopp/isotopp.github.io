@@ -46,7 +46,7 @@ haben, aber mehr als eine Person repräsentieren. Andererseits gibt es
 Benutzer, deren IP-Nummer auf zwei aufeinander folgenden Zugriffen wechselt
 (etwa Benutzer sehr großer Proxies, oder DSL-Benutzer nach einer
 Zwangstrennung), und die IVW will solche Benutzer auch nach einem solchen
-Adreßwechsel weiter als dieselbe Person tracken können.
+Adresswechsel weiter als dieselbe Person tracken können.
 
 *Der deutsche Datenschutz versteift sich auf die IP-Adresse als personenbezogenes Datum*,
 aber die ist in Bezug auf Tracking eigentlich eher witzlos - Cookies und 
@@ -72,7 +72,7 @@ notwendig sind:
   Beispiel bekommen beide dieselbe Kennung für denselben Browser/User zu
   sehen.
 - Das Opt-Out setzt ein Cookie. Es ist also an einen Browser gebunden - man
-  muß für jeden seiner Browser neu opt-outen, und das Opt-Out erlischt,
+  muss für jeden seiner Browser neu opt-outen, und das Opt-Out erlischt,
   sollte man jemals seine Cookies verlieren oder löschen.
 - Genau genommen wird gar kein Opt-Out implementiert, sondern die o.a.
   opt-out Site setzt den i00-Cookie für *.ivwbox.de auf einen festen Wert,
@@ -86,10 +86,10 @@ notwendig sind:
   METHOD='GET' Formulars ist, dann werden alle diese möglicherweise
   personenbeziehbaren Daten über den Referer auch an die IVW geleaked.
 
-Zusammenfassend kann man sagen, daß die Maßnahmen von Caspar so wie sie vom
+Zusammenfassend kann man sagen, dass die Maßnahmen von Caspar so wie sie vom
 Heise Newsticker berichtet werden, das Problem genau gar nicht adressieren
-und die Situation keinen Fatz verbessern: Noch immer erfaßt IVW Daten, die
-für den Zweck der Ermittlung von PI nicht benötigt werden und daß über
+und die Situation keinen Fatz verbessern: Noch immer erfasst IVW Daten, die
+für den Zweck der Ermittlung von PI nicht benötigt werden und dass über
 Kunden-Domaingrenzen hinweg (Cookie für *.ivwbox.de).
 
 ![](datenschutz-ghostery.png)
@@ -97,7 +97,7 @@ Kunden-Domaingrenzen hinweg (Cookie für *.ivwbox.de).
 
 Man fragt sich, ob es beim Hamburgischen Datenschutzbeauftragten nur noch
 Juristen und keine Techniker mehr gibt, und ob er nicht vielleicht mal bei
-seinen Nachbarn im Norden nachfragen will, von denen ich weiß, daß sie
+seinen Nachbarn im Norden nachfragen will, von denen ich weiß, dass sie
 solche Sachen besser im Griff haben.
 
 **Update:** Bei Herrn Stadler greift man diesen Artikel auf: 
