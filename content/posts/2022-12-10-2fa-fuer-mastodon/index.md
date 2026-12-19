@@ -74,7 +74,7 @@ Sie ist aber oft ein wenig länger gültig: Viele Implementierungen nehmen die v
 
 ![2022/12/2fa-06.png](2fa-06.png)
 *Nach dem Abspeichern des Seeds in Bitwarden wird eine laufend wechselnde Zahl angezeigt.
-Diese kann man in das Testfeld "Two-factor code" übertragen und beweist so, daß das Setup korrekt ist.
+Diese kann man in das Testfeld "Two-factor code" übertragen und beweist so, dass das Setup korrekt ist.
 Erst nach dem Klicken auf den großen "Enable"-Knopf wird 2FA aktiviert. Hier kann man also noch abbrechen.* 
 
 Die Zahl basiert auf einem Pseudo-Zufallszahlengenerator:
@@ -83,7 +83,7 @@ Der Code ist immer derselbe, vorausgesetzt man kennt den Seed und hat eine genau
 Sowohl der Mastodon-Server als auch die Authenticator-Anwendung kennen diese Daten und generieren den Code, und zwar bei übereinstimmenden Werten denselben Code.
 
 Zur Aktivierung muss man den aktuellen Zahlencode in das Feld unter dem QR-Code eintragen.
-Dies beweist, daß man eine Authenticator-App hat und sie korrekt konfiguriert ist.
+Dies beweist, dass man eine Authenticator-App hat und sie korrekt konfiguriert ist.
 Erst dann wird 2FA wirklich aktiviert.
 
 Dies ist der "Point of no Return" (stimmt nicht: Man kann 2FA auch wieder deaktivieren).
