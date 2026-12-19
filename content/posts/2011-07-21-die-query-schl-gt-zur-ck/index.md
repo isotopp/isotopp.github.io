@@ -43,7 +43,7 @@ die ihr habt, ihr benutzt sie nicht. Darum geht ihr mir auf den Geist.
 
 > Ich glaube schon, dass das die Zukunft ist, egal, was Datenschützer sagen.
 
-Ich bin mir ziemlich sicher, daß der Zukunft egal ist, was die Datenschützer
+Ich bin mir ziemlich sicher, dass der Zukunft egal ist, was die Datenschützer
 über sie sagen.
 
 Das gilt ganz besonders für die von Seemann vorhergesagte 4chan-Oper.
