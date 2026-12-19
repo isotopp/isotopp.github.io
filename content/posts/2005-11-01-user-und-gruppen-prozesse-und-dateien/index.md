@@ -87,7 +87,7 @@ User und Gruppen sind nur dann von Bedeutung, wenn sie auch vom
 Systemteilen verwendet werden. Systemteile sind Subjekte, also
 Prozesse, und Objekte, also Dateien.
 
-Ein Prozeß in Unix hat eine effektive User-ID und eine effektive
+Ein Prozess in Unix hat eine effektive User-ID und eine effektive
 primäre Gruppen-ID. Er kann außerdem eine Reihe von weiteren
 sekundären Gruppen-IDs enthalten.
 
@@ -102,7 +102,7 @@ Der Benutzer kris hat also die User-ID 1000 und die primäre
 Gruppen-ID 100. Er gehört außerdem den Gruppen 16 (dialout) und
 33 (video) an.
 
-Wenn dieser Prozeß eine Datei erzeugt, dann gehört diese Datei
+Wenn dieser Prozess eine Datei erzeugt, dann gehört diese Datei
 ebenfalls dem Benutzer 1000 (kris) und sie wird standardmäßig
 ("System V Semantik") der Gruppe 100 (users) angehören, denn
 dies sind die primäre User- und Gruppen-ID dieses Prozesses.
@@ -195,10 +195,10 @@ Verzeichnisses, selbst dann, wenn der Benutzer, der die Datei
 anlegt, nicht dieser Gruppe angehört - hier kann dann ein
 fremder Benutzer die Quota einer Gruppe belasten, der er nicht
 angehört. Es ist also Aufgabe einer Gruppe, die Zugriffsrechte
-an ihren Verzeichnissen so zu setzen, daß dort nicht fremde
+an ihren Verzeichnissen so zu setzen, dass dort nicht fremde
 Leute Daten ablegen können und so die Quota der Gruppe belasten.
 
-Es ist außerdem möglich (wenn auch unwahrscheinlich), daß ein
+Es ist außerdem möglich (wenn auch unwahrscheinlich), dass ein
 Benutzer so eine Datei anlegen kann, die er später nicht mehr
 lesen darf.
 
@@ -241,14 +241,14 @@ Wir merken uns:
 
 ## Zugriffsrechte an Dateien 
 
-In den letzten 30 Jahren war es in Unix immer so, daß eine Datei
+In den letzten 30 Jahren war es in Unix immer so, dass eine Datei
 einen Eigentümer und eine Eigentümer-Gruppe hatte. Rechte wurden
 für den Eigentümer und die Eigentümer-Gruppe vergeben. Prozesse
 hatten ebenfalls einen Eigentümer und eine Gruppe, und Unix hat
 stur den folgenden simplen Test durchgeführt, um zu bestimmen,
 welche Rechte für eine Datei gelten:
 
-1. Stimmen der Datei-Eigentümer und der Prozeß-Eigentümer
+1. Stimmen der Datei-Eigentümer und der Prozess-Eigentümer
 überein? Wenn ja, dann gelten die User-Rechte, also das erste
 rwx-Tripel. Das ist selbst dann der Fall, wenn in einem anderen
 Tripel bessere Rechte definiert sind.
@@ -267,7 +267,7 @@ viele Benutzer- und Gruppenrechte kleben.
 
 Zum Glück nicht per Default.
 
-Damit die Lage kompliziert wird, muß man das betreffende
+Damit die Lage kompliziert wird, muss man das betreffende
 Dateisystem mit der Option `acl` mounten. Im Beispiel erzeugen
 wir zur Abwechslung mal ein reiserfs und mounten dies mit der
 passenden Option. Mit den Kommandos `getfacl` und `setfacl` ("get
