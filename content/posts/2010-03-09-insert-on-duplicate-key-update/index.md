@@ -56,8 +56,8 @@ root@localhost [kris]> select * from a;
 3 rows in set (0.00 sec)
 ```
 
-Man kann sehen, daß der INSERT-Zweig genommen wurde - unter anderem daran,
-daß dort nach dem Statement '1 row affected' angezeigt wird.
+Man kann sehen, dass der INSERT-Zweig genommen wurde - unter anderem daran,
+dass dort nach dem Statement '1 row affected' angezeigt wird.
 
 Wenn beim INSERT ein Duplicate Key Error auftritt, dann schaltet das
 Statement auf die UPDATE-Clause um und führt die Anweisungen dort aus. Dabei
@@ -141,7 +141,7 @@ ERROR 1264 (22003): Out of range value for column 'e' at row 1
 
 
 Soweit so gut. Was ist nun, wenn wir einen Duplicate Key Error provoziere,
-sodaß INSERT ON DUPLICATE KEY das Update ausführen sollte, zugleich in der
+sodass INSERT ON DUPLICATE KEY das Update ausführen sollte, zugleich in der
 INSERT-Phase aber auch einen Out Of Range-Error haben?
 
 ```sql
@@ -160,8 +160,8 @@ root@localhost [kris]> select * from a;
 ```
 
 Eigentlich hätte unser Statement funktionieren können: Wenn MySQL erst die
-Duplicate Key-Violation prüfen würde, um dann zu entscheiden, daß es in den
-UPDATE-Fall des Statements gehen müßte, dann wäre unser Statement
+Duplicate Key-Violation prüfen würde, um dann zu entscheiden, dass es in den
+UPDATE-Fall des Statements gehen müsste, dann wäre unser Statement
 durchgekommen und id=7 hätte nun e=197. Das e=300 im INSERT-Zweig hätten wir
 nie gesehen - kein Fehler.
 
@@ -214,7 +214,7 @@ root@localhost [kris]> select * from a;
 ```
 
 Das kann man nun sehr elegant explodieren lassen, indem man einmal den
-UPDATE-Zweig eines INSERT ON DUPLICATE KEY-Update ausführen läßt. Man
+UPDATE-Zweig eines INSERT ON DUPLICATE KEY-Update ausführen lässt. Man
 bekommt dies:
 
 ```sql
@@ -253,7 +253,7 @@ haben zwei verschiedene Before-Trigger aktiviert.
 Hat man Code mit relativen Updates, etwa der Form 'update konto set geld =
 geld - old.betrag' in einem 'before insert' und einem 'before
 update'-Trigger, dann hat man also zweimal abgebucht, aber nur einmal
-aufgebucht. Die Zähler geraten durcheinander. Man muß bei der Konstruktion
+aufgebucht. Die Zähler geraten durcheinander. Man muss bei der Konstruktion
 von Triggern also besondere Vorsicht walten lassen und diesen Fall
 berücksichtigen.
 
