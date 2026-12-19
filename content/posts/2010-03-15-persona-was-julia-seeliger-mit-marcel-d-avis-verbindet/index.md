@@ -17,20 +17,20 @@ das Tag 'privacy' oder in eine andere Klassifizierung passen.
 
 Was ich mit meinem Blog und allen meinen anderen Veröffentlichungen mache,
 ist eine Marke '[Kristian Köhntopp](http://www.google.de/search?q=Kristian+Köhntopp)' zu
-bauen. Es ist unvermeidlich, daß ich unter meinem Namen eine Datenspur in
+bauen. Es ist unvermeidlich, dass ich unter meinem Namen eine Datenspur in
 dieser Welt hinterlasse - ich brauche nicht anzutreten um zu versuchen,
 diese zu verstecken.
 
 Was ich aber tun kann ist zu versuchen, diese Spur zu ownen, also die
 Inhalte die eine Suche nach meinem Namen zu Tage fördert mehr oder weniger
-zu kontrollieren und das Image zu bestimmen, daß durch die Suche nach meinem
+zu kontrollieren und das Image zu bestimmen, dass durch die Suche nach meinem
 Namen produziert wird. Das ist natürlich nichts anderes als klassisches
 Marketing auf mich als Privatperson und meinen Datenschatten übertragen.
 Damit wird natürlich jede Aktion von mir im Netz zu einer Publikation, die
 auf mein Image und meine Marke wirkt und sie entweder aufbaut, beschädigt
 oder verändert.
 
-Ich denke auch, daß ist den Digital Natives unter uns klar und das ist ein
+Ich denke auch, dass ist den Digital Natives unter uns klar und das ist ein
 gutes Teil dessen, was uns von den Digital Immigrants unterscheidet: Wir
 wissen das, wir haben das akzeptiert und wir leben das. Wir sind im netz zu
 gleichen Teilen Person, Projektion und Publikation - ein authentisches
@@ -51,7 +51,7 @@ Arbeit in Wunden bei den Piraten, und das ist auch notwendig und gut so,
 denn es erzeugt den notwendigen Druck, den die Piratenpartei braucht, um
 erwachsen zu werden.
 
-Dabei sind jedoch ein paar Sachen passiert und ich muß ein wenig ausholen,
+Dabei sind jedoch ein paar Sachen passiert und ich muss ein wenig ausholen,
 damit verständlich wird, was ich meine.
 
 Da ist einmal der Aspekt der Marke: Die taz ist eine, aber sie hat kein
@@ -60,7 +60,7 @@ bekannte Person, und durch ihren Wechsel zur taz hat sie offenbar
 unabsichtlich und ungewollt bei einer ganzen Reihe von Leuten der taz ein
 Gesicht gegeben. Sie identifizieren die Inhalte der taz mit ihrer Person
 oder projezieren Einstellungen der Person auf die politische Ausrichtung des
-Blattes. Julia Seeliger ist das bewußt, sie will das nicht und sie
+Blattes. Julia Seeliger ist das bewusst, sie will das nicht und sie
 formuliert das so:
 
 > Ihr bescheuerten Pisser (und Wichserinnen), die mich ständig auf Twitter
@@ -92,9 +92,9 @@ limitieren oder seine Reichweite zu begrenzen. Alle diese Methoden, die in
 Walled Gardens reichlich zur Verfügung stehen, sind im offenen Netz nicht
 vorhanden.
 
-Das heißt nicht, daß man eine Community im offenen Netz nicht führen oder
+Das heißt nicht, dass man eine Community im offenen Netz nicht führen oder
 nicht beeinflussen kann. Man kann es nur nicht mit negativem Feedback tun.
-Stattdessen muß man es fest, unbeirrbar, freundlich und mit positivem
+Stattdessen muss man es fest, unbeirrbar, freundlich und mit positivem
 Feedback aufziehen.
 
 Die funktionierende Methode nimmt Kritiker und Kritik ernst, egal wie
@@ -106,21 +106,21 @@ einmal aufgeschrieben, aber die Grundsätze der Kommunikation sind im offenen
 Netz immer dieselben, egal ob es sich um Internet oder USENET oder um eine
 FAQ, eine Privatperson oder eine Firma handelt.
 
-Wenn man sich klar macht, daß jede Flame immer eingescheiterter
+Wenn man sich klar macht, dass jede Flame immer eingescheiterter
 Kommunikationsversuch ist, dem Flamer also Kontext oder Ausbildung fehlt,
 dann ist fällt es leichter sich korrekt zu verhalten. Es ist dann nicht
-schwer, sich selbst so zu disziplinieren, daß man nicht zurück ätzt, sondern
+schwer, sich selbst so zu disziplinieren, dass man nicht zurück ätzt, sondern
 einfach versucht, den Kommunikationspartner nach oben zu ziehen. Man landet
 dann zwangsläufig bei einer Kommunikationsform, die nur noch positives
 Feedback verwendet.
 
-Wenn man sich außerdem klar macht, daß alle diese Kommunikation im offenen
+Wenn man sich außerdem klar macht, dass alle diese Kommunikation im offenen
 Netz immer öffentlich ist, man also immer auch für Dritte etwas aufführt,
-dann wird auch klar, daß diese Art der Interaktion zwingend ist, weil man
+dann wird auch klar, dass diese Art der Interaktion zwingend ist, weil man
 selbst so nicht nur mit einer zweiten Partei einen Kommunikationsblock
 abbaut, sondern weil man vor allen Dingen auch gegenüber Dritten eine
 Persona aufbaut, Professionalität im Angesicht von Widrigkeiten ausstrahlt
-und generell Überlegenheit und Authentizität produziert. Man überläßt es
+und generell Überlegenheit und Authentizität produziert. Man überlässt es
 also dem Flamer, sich selbst zu disziplinieren. Das alles ist wichtiges
 Kapital für zukünftige Kommunikation.
 
@@ -130,29 +130,29 @@ Markenpersonalisierung und Kommunikation im offenen Netz erfolgreich
 miteinander verbunden hat. Und das ist genau 1&1 mit der Kampagne um
 [den Kundenzufriedenheitsbeauftragten Marcel D'Avis](http://blog.1und1.de/tag/marcell-davis/) - 
 eine der spannendsten
-Marketing-Operationen der letzten 12 Monate, weil sie zeigt, daß erstmal
+Marketing-Operationen der letzten 12 Monate, weil sie zeigt, dass erstmal
 eine deutsche Firma den Umgang mit der Kommunikation im offenen Netz
 erfolgreich gemeistert hat. Mein allerhöchster Respekt an die Leute, die  es
 geplant und an die, die es umgesetzt haben!
 
-1&1 hat verstanden, daß sie als Firma im Internet eine Person als
-Ansprechpartner brauchen und daß das nicht ein Model a la
+1&1 hat verstanden, dass sie als Firma im Internet eine Person als
+Ansprechpartner brauchen und dass das nicht ein Model a la
 [Vanessa Hessler](http://www.inside-digital.de/bildergalerie/alice-model-vanessa-hessler/120/1/)
-sein kann, sondern ein handfester Ansprechpartner sein muß. Und anders als
-Xing hat 1&1 auch ab dem Start begriffen, daß der Ansprechpartner
-[authentisch sein muß](http://off-the-record.de/2010/02/24/es-hat-xing-gemacht-und-der-spiesser-lacht/).
+sein kann, sondern ein handfester Ansprechpartner sein muss. Und anders als
+Xing hat 1&1 auch ab dem Start begriffen, dass der Ansprechpartner
+[authentisch sein muss](http://off-the-record.de/2010/02/24/es-hat-xing-gemacht-und-der-spiesser-lacht/).
 Also hat man dort eine Kampagne um den echten Teamleiter Kundenzufriedenheit
 herum gebaut und ihn mit Gesicht und Namen proaktiv positioniert.
 
 Anders als bei der taz ist das nicht aus Versehen und gegen den Willen der
-Person geschehen, mit dem Effekt, daß nach einiger Skepsis und einer ersten
+Person geschehen, mit dem Effekt, dass nach einiger Skepsis und einer ersten
 kurzen Welle Häme und Zweifeln die ganze Aktion ein echter Erfolg gewesen
 ist - wegen Authentizität, wegen Ernstnehmens der Kritiker, wegen strikter
-Freundlichkeit im Angesicht mißtrauisch-feindlicher Kommunikation.
+Freundlichkeit im Angesicht misstrauisch-feindlicher Kommunikation.
 
 **Nachtrag:** Oh, und 'die Piratenpartei' hat mit ihrer offenen
 Kommunikation auch ein Markenproblem. Weil es halt für den unbeteiligten
-Dritten schlicht nicht kommunizierbar ist, daß es einen Unterschied gibt
+Dritten schlicht nicht kommunizierbar ist, dass es einen Unterschied gibt
 zwischen anonymen Kommentaren unbekannter Identität, Statements von
 einfachen Parteimitläufern wie mir und offiziellen Standpunkten der Partei.
 Der Unterschied zwischen dem Piratenforum und etwa
