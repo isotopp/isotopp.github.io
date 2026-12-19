@@ -24,7 +24,7 @@ Platten wurden dann schnell kompliziert.
 Der Radius einer Spur auf einer drehenden Platte wächst, wenn man die Köpfe nach draußen schiebt. 
 Also passen draußen mehr Sektoren darauf.
 
-Das bedeutet aber, daß das ganze CHS-System so nicht mehr funktioniert, 
+Das bedeutet aber, dass das ganze CHS-System so nicht mehr funktioniert, 
 außer das OS kennt die spezielle und variable Geometrie der Platte.
 Stattdessen hat die Platte einen eigenen Computer, den Controller, die Elektronik an der Unterseite der Platte.
 Der kennt die Geometrie. 
@@ -106,7 +106,7 @@ Er kann noch mehr:
 - Es ist möglich, die Blöcke aus zwei PE auf unterschiedlichen PVs zu nehmen und blockweise abwechselnd zu benutzen. Dann hat man ein RAID 0.
 - Mithilfe der Device Mapper Layer, die unterhalb von LVM Dienst tut, kann man so jede Menge absurde Storage Artistik abziehen.
 
-Für uns ist wichtig zu verstehen, daß Partitionen in LVM – wegen LVM! – nicht mehr zusammenhängend sein müssen.
+Für uns ist wichtig zu verstehen, dass Partitionen in LVM – wegen LVM! – nicht mehr zusammenhängend sein müssen.
 
 Es ist 2023.
 Die Leute benutzen noch Devices, Partitionen und LVM, aber niemand benutzt noch Festplatten.
@@ -126,18 +126,18 @@ Flash beschreibt "gelöschte" Blöcke in Sektoren von 512 Byte oder – neuerdin
 Flash kann solche Sektoren aber nicht löschen, nur als "gelöscht" markieren.
 Die eigentliche Löschung dauert recht lange und passiert in recht großen Erase Segmenten, die viele Sektoren enthalten.
 
-Daher gibt es einen Hintergrundprozeß, der auf dem Controller läuft und guckt, ob valide Daten umsortiert werden können, sodaß ganze Erase Segmente frei werden.
+Daher gibt es einen Hintergrundprozess, der auf dem Controller läuft und guckt, ob valide Daten umsortiert werden können, sodass ganze Erase Segmente frei werden.
 
 ![2023/08/disk-07.png](disk-07.png)
 
-Dieser Hintergrundprozeß ist die Flash Translation Layer (FTL).
+Dieser Hintergrundprozess ist die Flash Translation Layer (FTL).
 
 Sie hat eine große Zuordnungstabelle, die die eingehende LBA vom Computer auf eine physikalische Blockadresse im Flash mapped. 
-Und die FTL kann im Hintergrund Blöcke verschieben, umsortieren oder reorganisieren, ohne daß das vorne an der LBA sichtbar wäre.
+Und die FTL kann im Hintergrund Blöcke verschieben, umsortieren oder reorganisieren, ohne dass das vorne an der LBA sichtbar wäre.
 Das hat eine Reihe von Konsequenzen. 
-Eine ist, daß man eine SSD nicht zum Löschen überschreiben kann – 
+Eine ist, dass man eine SSD nicht zum Löschen überschreiben kann – 
 die FTL sortiert hinten lustig Kram hin und her und es ist nicht gesagt, 
-dass ein Durchschreiben von LBA 0 nach LBA n alle Daten auf der SSD überschreibt, oder daß Allgemein nichts Lesbares mehr auf der SSD steht.
+dass ein Durchschreiben von LBA 0 nach LBA n alle Daten auf der SSD überschreibt, oder dass Allgemein nichts Lesbares mehr auf der SSD steht.
 
 Daher gibt es bei vielen SSD eine Hardware Drive Encryption, 
 und zum Löschen des Laufwerkes geben wir der Disk einfach das Kommando, den Key zu vergessen.
@@ -155,7 +155,7 @@ Disks schaffen so um die 200 Disk Seeks pro Sekunde, und die tatsächlichen Zeit
 Bei SATA/SAS SSD haben wir circa 20.000 Seeks pro Sekunde und bei NVME bis zu 800.000 davon (weniger, je mehr Bits pro Flash-Zelle).
 
 Wenn Ihr bei der FTL aufgepasst habt, 
-dann wißt ihr, dass aufeinanderfolgende LBA eventuell gar keine aufeinanderfolgenden PBA sind,
+dann wisst ihr, dass aufeinanderfolgende LBA eventuell gar keine aufeinanderfolgenden PBA sind,
 also im Flash nicht nebeneinander liegen müssen.
 Das merkt niemand, weil die Seek Zeiten bei Flash uniform sind.
 Aber Moment mal ...
@@ -173,10 +173,10 @@ NVME Namespaces sind also so eine Art Hardware LVM mit einer limitierten Anzahl 
 Wie Hardware ist mein Hardware LVM denn?
 Nun. 
 Mit SR-IOV bekommt jede einer Hardware-Nichtpartitionen auch ein Haufen Fake-PCI-Register,
-die ich in den Adressraum etwa einer VM mappen könnte, sodaß effektiv jede VM eine "Partition" meiner NVME als fast echtes PCIe Busdevice sehen kann.
+die ich in den Adressraum etwa einer VM mappen könnte, sodass effektiv jede VM eine "Partition" meiner NVME als fast echtes PCIe Busdevice sehen kann.
 
 Leider gerät an dieser Stelle die Implementierung ins Zielfeld,
-und teilt uns mit, daß das zwar schnell ist, aber leider nicht dicht,
+und teilt uns mit, dass das zwar schnell ist, aber leider nicht dicht,
 und man darauf also nicht unbedingt vertrauen sollte.
 Aber schön wäre es gewesen!
 
@@ -195,7 +195,7 @@ Und redet dann mit den Flash-Chips neben der CPU.
 Die sind eh nur neben dem Die mit der CPU, weil sie dort noch nicht hineinpassen.
 
 Und dann kann man diese Ebenen zumindest teilweise integrieren, einige Indirektionen sparen und generell schneller sein.
-Das setzt aber natürlich voraus, daß man seine Hardware komplett kontrolliert, sodaß die Komponenten aufeinander abgestimmt werden können.
+Das setzt aber natürlich voraus, dass man seine Hardware komplett kontrolliert, sodass die Komponenten aufeinander abgestimmt werden können.
 
 Außer Apple können das nur zwei Hände voll andere Firmen auf diesem Planeten, 
 und die anderen sind alle Cloudbetreiber, die ihre Hardware oder gar – wie Amazon-Annapurna-ARM – ihre CPUs selbst fertigen können.
