@@ -31,7 +31,7 @@ Heute ist Samba ein relativ ausgereiftes, standardkonformes und vor allen Dingen
 Samba konkurriert hier mit dem von SUN definierten Network File System (NFS).
 
 Für den Systemadministrator in einem heterogenen Netzwerk von UNIX-Servern und Client-PCs ist Samba dabei wahrscheinlich attraktiver als NFS, denn in den meisten Fällen stehen wenigen UNIX-Servern viele Client-PCs gegenüber. 
-Beim Einsatz von NFS könnte zwar das mit den meisten UNIX-Versionen mitgelieferte Serverpaket verwendet werden, aber für die Clients müßten nicht nur viele Client-Lizenzen von PC-NFS oder etwas vergleichbarem angeschafft werden, sondern diese Software müßte auch netzwerkweit installiert und gewartet werden. 
+Beim Einsatz von NFS könnte zwar das mit den meisten UNIX-Versionen mitgelieferte Serverpaket verwendet werden, aber für die Clients müssten nicht nur viele Client-Lizenzen von PC-NFS oder etwas vergleichbarem angeschafft werden, sondern diese Software müsste auch netzwerkweit installiert und gewartet werden. 
 Windows für Workgroups, Windows 95, Windows NT und OS/2 sprechen aber schon von Haus aus das Lan Manager Protokoll und so ist es effizienter, den wenigen Servern dieses Protokoll beizubringen und auf den Clients mitgelieferte Software zu verwenden. 
 Diesen Weg geht Samba.
 
@@ -40,11 +40,11 @@ Auf diese Weise entsteht eine Protokollbrücke von NFS nach SMB.
 Dabei ist natürlich der Performanceverlust durch doppelten Netzzugriff in Kauf zu nehmen.
 Auf der anderen Seite ist Samba unter der GNU GPL frei zur Verfügung stehende Software und so steht der Installation des Samba-Servers auf allen Servermaschinen nichts im Weg.
 
-Es soll jedoch nicht verschwiegen werden, daß Samba aus der Sicht eines UNIX-Systemverwalters schwerwiegende Nachteile hat.
+Es soll jedoch nicht verschwiegen werden, dass Samba aus der Sicht eines UNIX-Systemverwalters schwerwiegende Nachteile hat.
 Als Protokoll, das in der PC-Welt entstanden ist, kennt Samba kein Konzept eines Dateieigentümers. 
-Die Zugriffe auf Ressourcen erfolgen oft mit unklaren Userrechten oder scheinbar willkürlich gewählten Paßworten.
+Die Zugriffe auf Ressourcen erfolgen oft mit unklaren Userrechten oder scheinbar willkürlich gewählten Passworten.
 Betriebssysteme wie Windows für Workgroups und Windows'95, die dem Benutzer zwar einen Namen geben, dann aber Netzwerkzugriffe ohne oder unter anderen Namen erzeugen, machen die Sache nicht leichter.
-Dazu kommt, daß die Familie der Windows-Betriebssysteme die Groß-/Kleinschreibung von Paßworten in einigen Kombinationen von Betriebssystem/Paßwort verändern.
+Dazu kommt, dass die Familie der Windows-Betriebssysteme die Groß-/Kleinschreibung von Passworten in einigen Kombinationen von Betriebssystem/Passwort verändern.
 Samba hat eine ganze Reihe Mechanismen, um diesem Problem abzuhelfen, aber der Verwaltungsaufwand ist anfangs trotzdem höher als bei einer typischen NFS-Installation.<p>
 
 ![1996/01/SuperNOS.gif](SuperNOS.gif)
@@ -75,7 +75,7 @@ smbd:
 : Der eigentliche Fileserver.
 
 smbpasswd:
-: Ein Hilfsprogramm des `smbd`, mit dem Benutzer vom Client aus ihr Paßwort ändern können sollen. Es hat nur dann Funktion, wenn Samba mit der `libdes` und verschlüsselten Paßworten (siehe **Samba im Internet**) übersetzt wurde.
+: Ein Hilfsprogramm des `smbd`, mit dem Benutzer vom Client aus ihr Passwort ändern können sollen. Es hat nur dann Funktion, wenn Samba mit der `libdes` und verschlüsselten Passworten (siehe **Samba im Internet**) übersetzt wurde.
 
 smbrun:
 : Ein Hilfsprogramm des `smbd`, mit dem Samba zu Beginn und Ende einer Serverconnection Logbucheinträge erzeugt.
@@ -120,7 +120,7 @@ netbios-ssn stream tcp  nowait  root    /usr/local/samba/bin/smbd smbd
 netbios-ns  dgram  udp  wait    root    /usr/local/samba/bin/nmbd nmbd -H /usr/local/samba/lib/lmhosts
 ```
 in der `/etc/inetd.conf`. 
-Der `inetd` muß nach einer Änderung in seiner Konfigurationsdatei durch ein `SIGHUP` geweckt werden, damit er die Datei neu einliest.
+Der `inetd` muss nach einer Änderung in seiner Konfigurationsdatei durch ein `SIGHUP` geweckt werden, damit er die Datei neu einliest.
 
 ## Tests mit einer einfachen Konfiguration
 
@@ -134,12 +134,12 @@ Das Flag `S` kennzeichnet die Namen und Broadcastadressen weiterer Arbeitsgruppe
 Und das Flag `M` schließlich kennzeichnet diesen Eintrag als den defaultmäßigen Netbios-Namen dieser Maschine.
 
 Der nächste Schritt ist die Erzeugung der zentralen Konfigurationsdatei.
-Wenn Samba im Defaultverzeichnis `/usr/local/samba` installiert worden ist, muß diese Datei in `/usr/local/samba/lib/smb.conf` angelegt werden.
+Wenn Samba im Defaultverzeichnis `/usr/local/samba` installiert worden ist, muss diese Datei in `/usr/local/samba/lib/smb.conf` angelegt werden.
 Ihr Aufbau gleicht syntaktisch dem einer WIN.INI-Datei von MS-Windows:
 Sie besteht aus Abschnitten, die jeweils durch einen Namen in eckigen Klammern eingeleitet wird. 
 Jeder Abschnitt enthält dann eine Reihe von Zuweisungen der Form `Parameter = Wert`.
 Parameter dürfen genau wie Abschnittnamen Leerzeichen enthalten, die Samba ignoriert.
-Ebenso spielt Gross- und Kleinschreibung keine Rolle.
+Ebenso spielt Groß- und Kleinschreibung keine Rolle.
 
 Jeder Abschnitt der `smb.conf` definiert einen Service, der von Samba exportiert wird.
 Ein Service kann dabei ein Drucker oder - häufiger - ein Verzeichnis sein.
@@ -155,7 +155,7 @@ Samba kennt drei Abschnitte, die besondere Bedeutung haben:
 : In diesem Abschnitt kann man alle Homeverzeichnisse des Servers exportieren.
 
 Samba bietet nun buchstäblich Dutzende von Parametern, mit denen man den Server seinen Bedürfnissen anpassen kann.
-Zum Glück sind die Defaults jedoch so eingestellt, daß man nur wenige dieser Parameter wirklich anpassen muß.
+Zum Glück sind die Defaults jedoch so eingestellt, dass man nur wenige dieser Parameter wirklich anpassen muss.
 
 Zum Testen sollte man eine minimale `smb.conf anlegen.`Sie könnte zum Beispiel so aussehen:
 
@@ -208,10 +208,10 @@ This machine has a browse list:
         MAHAKI               
 ```
 
-Die Meldung "bad password" an dieser Stelle würde anzeigen, daß der Gastaccount von Samba nicht richtig gesetzt ist oder nicht verwendet werden kann.
+Die Meldung "bad password" an dieser Stelle würde anzeigen, dass der Gastaccount von Samba nicht richtig gesetzt ist oder nicht verwendet werden kann.
 Auch "hosts allow" und "hosts deny"-Einträge, die unseren eigenen Rechner ausschließen, oder "valid users" und "invalid users", die zu strikt gesetzt sind, können zu der Fehlermeldung führen.
 
-Die Meldung "connection refused" deutet dagegen darauf hin, daß auf den Samba-Sockets kein Dämon zuhört.
+Die Meldung "connection refused" deutet dagegen darauf hin, dass auf den Samba-Sockets kein Dämon zuhört.
 Ein häufiger Fehler ist es, den inetd nach Änderungen an der Konfigurationsdatei nicht mit `SIGHUP` zu wecken.
 `netstat -a` zeigt an, ob jemand auf dem Port `netbios-ssn` zuhört.
 
@@ -249,7 +249,7 @@ Got a positive name query response from 193.102.57.4 (193.102.57.4)
 alle Teilnehmer des lokalen Netzes melden, falls sie schnell genug sind.
 Falls Server und Client nicht auf demselben Subnetz sind, ist es notwendig, die korrekte Broadcast-Adresse des entfernten Subnetzes mit der Option -B anzugeben.
 
-Wenn man so sichergestellt hat, daß sich alle Rechner untereinander kennen und einander erreichen können, kann man versuchen, erst einmal lokal auf die exportierten Ressourcen
+Wenn man so sichergestellt hat, dass sich alle Rechner untereinander kennen und einander erreichen können, kann man versuchen, erst einmal lokal auf die exportierten Ressourcen
 zuzugreifen:
 
 ```console
@@ -267,7 +267,7 @@ Der Name der verwendeten Ressource wird DOS-Konform mit `\\rechner\ressource` be
 Die verwendete Shell macht es jedoch notwendig, Backslashes als `\\` zu escapen.
 Die Schreibweise des Kommandos erscheint so etwas merkwürdig.
 Samba versucht sich unter dem normalen Usernamen anzumelden. 
-Das verlangte Paßwort ist also das normale Paßwort des Accounts. 
+Das verlangte Passwort ist also das normale Passwort des Accounts. 
 Möchte man unter einem anderen Benutzernamen testen, ist die Option `-U username` hinter dem Namen der Ressource anzugeben.
 
 `smbclient` arbeitet ähnlich wie `ftp` und versteht Kommandos wie "help", "get", "put" und "quit".
@@ -308,7 +308,7 @@ kann man sich dann beim Server anmelden.
 Programme, die erweiterte Pfadnamen mit `\\rechnername` verstehen, können jetzt schon auf das Laufwerk zugreifen. 
 Der Samba-Server sollte nun auch im Dateimanager unter "Datenträger", "Netzwerklaufwerk verbinden" sichtbar sein.
 
-Die Bemerkung "Das Kennwort für ... ist ungültig" des Windows NT-Servers aus dem Beispiel tritt übrigens auf, weil der Samba Server ohne verschlüsselte Paßworte  übersetzt wurde.
+Die Bemerkung "Das Kennwort für ... ist ungültig" des Windows NT-Servers aus dem Beispiel tritt übrigens auf, weil der Samba Server ohne verschlüsselte Passworte  übersetzt wurde.
 Wir der Server mit der `libdes` und der Option `encrypted passswords = yes` in der `smb.conf` installiert, erfolgt das Login ohne Rückfrage.
 
 ## Geschwindigkeit
@@ -317,8 +317,8 @@ Samba verwendet ein verbindungsorientiertes und asynchrones Protokoll und unterl
 Auf der anderen Seite ist der Samba-Server so natürlich nicht so datensicher wie ein NFS-Server.
 In der Praxis sollte das wenig ausmachen, da die Clients PCs sind und so vermutlich häufiger abstürzen...
 
-Geschwindigkeitsprobleme kann es beim Einloggen geben, wenn der Client ein Windows für Workgroups ist und Samba das Loginpaßwort raten muß (siehe Kasten "Eine Standardkonfiguration").
-Falls das richtige Paßwort mehrere Großbuchstaben enthält und die `crypt()`-Routine des Servers hinreichend langsam ist, können so einige Sekunden vergehen.
+Geschwindigkeitsprobleme kann es beim Einloggen geben, wenn der Client ein Windows für Workgroups ist und Samba das Loginpasswort raten muss (siehe Kasten "Eine Standardkonfiguration").
+Falls das richtige Passwort mehrere Großbuchstaben enthält und die `crypt()`-Routine des Servers hinreichend langsam ist, können so einige Sekunden vergehen.
 
 Der Text `SPEED.txt` aus der Samba-Dokumentation enthält außerdem einige weitere Tips, mit der man die Geschwindigkeit des Servers unter Umständen weiter verbessern kann:
 Niedrige Debug-Level, große Puffer und überlappende Zugriffe auf Platte und Netzwerk können die Serverperformance weiter steigern.
@@ -345,8 +345,8 @@ Diese Versionen hinken jedoch, wie üblich, um einige Minor-Releases hinterher.
 Nicht alle Mirrors archivieren 
 [ftp://nimbus.anu.edu.au/pub/tridge/libdes/libdes.tar.92-10-13.gz](ftp://nimbus.anu.edu.au/pub/tridge/libdes/libdes.tar.92-10-13.gz),
 weil dies administrative Probleme beim FTP-Verkehr von und nach USA machen würde.
-Diese Bibliothek ist notwendig, wenn man mit verschlüsselten Paßworten auf dem Netz arbeiten möchte.
-Clients und Server unter Windows NT verhalten sich ohne verschlüsselte Paßworte jedoch eigenartig.
+Diese Bibliothek ist notwendig, wenn man mit verschlüsselten Passworten auf dem Netz arbeiten möchte.
+Clients und Server unter Windows NT verhalten sich ohne verschlüsselte Passworte jedoch eigenartig.
 
 Samba hat eine eigene Newsgroup im USENET, `comp.protocols.smb`,
 die glücklicherweise nicht sehr überlaufen ist. 
@@ -429,9 +429,9 @@ Beide Abschnitte sind nicht als Browseable gekennzeichnet.
 Dadurch erscheint nur das Home-Verzeichnis des auf dem Windows-Rechner angemeldeten Benutzers in der Browse-List des Dateimanagers.
 Ebenso wird nicht `[printers]` selbst im Druckmanager angezeigt, sondern die Drucker der `/etc/printcap` werden durch das `load printers` einzeln angezeigt.
 
-Dadurch, daß das NT1-Protkoll verwendet wird, ist es möglich, auch lange Dateinamen mit Groß-/Kleinschreibung zu verwenden.
+Dadurch, dass das NT1-Protkoll verwendet wird, ist es möglich, auch lange Dateinamen mit Groß-/Kleinschreibung zu verwenden.
 Auch das LANMAN2-Protokoll kann dies.
-Windows für Workgroups wandelt alle Paßworte in reine Großschrift um, wenn ein höheres Protokoll als COREPLUS verwendet wird.
-In diesem Fall versucht Samba, das Paßwort zu raten, indem das übermittelte Paßwort in Groß- und Kleinschrift ausprobiert wird.
+Windows für Workgroups wandelt alle Passworte in reine Großschrift um, wenn ein höheres Protokoll als COREPLUS verwendet wird.
+In diesem Fall versucht Samba, das Passwort zu raten, indem das übermittelte Passwort in Groß- und Kleinschrift ausprobiert wird.
 Mit der Option `password level = zahl` kann man Samba dazu bewegen, auch Kombinationen von Groß- und Kleinbuchstaben zu testen.
-Die Zahl bestimmt dabei die maximale Anzahl von Großbuchstaben im Paßwort.
+Die Zahl bestimmt dabei die maximale Anzahl von Großbuchstaben im Passwort.
