@@ -31,7 +31,7 @@ und Überlegungen verstehen können, die andererseits uns fremd genug sind,
 dass sie uns zum weiter denken inspirieren und uns mit neuen Ideen
 konfrontieren.
 
-Soziale Netzwerke im Internet sind dabei ein verhältnismässig neues
+Soziale Netzwerke im Internet sind dabei ein verhältnismäßig neues
 Instrument, aber keineswegs eine komplette Neuentwicklung.  Vor der
 Etablierung des Internets im Alltag spielten - neben der Familie - lokal
 ausgerichtete Gruppen wie Vereine, Interessensverbände oder sich lose über
@@ -47,7 +47,7 @@ Kommunikationspartner sind die ganze (Zugang zum Netz habende) Menschheit.
 Das gruppierende Element ist nicht länger die Region oder das Land, es ist
 das Thema.
 
-Eine solche Gruppe kann dabei thematisch eng gefaßt aufgestellt sein
+Eine solche Gruppe kann dabei thematisch eng gefasst aufgestellt sein
 ("Benutzer des Binford 6000"), ein großes und komplexes Anliegen haben
 ("S21") oder gar bis an eine Subkultur heranreichen ("Piratenpartei").  Wie
 sich allerdings zeigt sind die Gruppen, die sich über soziale Netzwerke
@@ -55,7 +55,7 @@ konstituieren nicht "fertig", nicht "abgeschlossen", sondern tendieren ganz
 klar dazu, größer werden zu wollen, mehr "Anhänger" zu finden und dadurch
 auch mehr themenbezogene Impulse für alle Gruppenangehörigen zu generieren.
 
-Doch damit das gesamte System funktionieren kann, muß das einzelne
+Doch damit das gesamte System funktionieren kann, muss das einzelne
 Individuum dem Netz Informationen über sich bereitstellen.  Neben simplen
 Fakten wie "Ich bin Binford 6000 User", ein "S21 Gegner/Unterstützer", ein
 "Pirat", die zusammengesetzt natürlich ein gewisses Bild einer Person
