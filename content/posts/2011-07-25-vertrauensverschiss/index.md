@@ -6,7 +6,7 @@ tags:
   - privacy
   - politik
   - lang_de
-title: Vertrauensverschiß
+title: Vertrauensverschiss
 aliases:
   - /2011/07/25/vertrauensverschiss.html
 ---
