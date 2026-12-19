@@ -86,8 +86,8 @@ Die Einheiten sind sehr amerikanisch:
 Quads (Quadrillion BTU, [3412 BTUs entsprechen 1 kWh](https://www.rapidtables.com/convert/energy/BTU_to_kWh.html)).
 Dies sind [Short Scale Quads](https://en.wikipedia.org/wiki/Names_of_large_numbers), also 1E15, deutsche Billiarden.*
 
-Man sieht, daß die Effizienz von 1/3, die wir bei Verbrennungsmotoren haben, und die wir auch als Jahresarbeitszahl bei Wärmepumpen annehmen, 
+Man sieht, dass die Effizienz von 1/3, die wir bei Verbrennungsmotoren haben, und die wir auch als Jahresarbeitszahl bei Wärmepumpen annehmen, 
 auch für den gesamten Primärenergiebedarf gilt.
-Wir können also annehmen, daß wir durch eine Elektrifizierung von allem den Primärenergiebedarf dritteln,
+Wir können also annehmen, dass wir durch eine Elektrifizierung von allem den Primärenergiebedarf dritteln,
 oder, wenn wir dennoch gewisse Verluste zugestehen, halbieren.
 Das ist das Ausbauziel in zu deckendem Primärenergiebedarf für eine nachhaltige Energieversorgung. 
