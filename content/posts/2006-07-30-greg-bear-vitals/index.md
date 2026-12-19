@@ -18,4 +18,4 @@ aliases:
 
 In der Anlage der Story folgt Greg Bear den Ideen von Philipp K. Dick: Er beschreibt die Realität aus der Sicht seiner Helden, und wie sich diese Realität unter der Beeinflussung verändert, er beschreibt der Verlust von Fixpunkten, und sich daraus ergebende Orientierungslosigkeit. Wie bei PKD gibt es kein Happy End, sondern am Ende einen vollständigen Verlust des Kontaktes mit der Wirklichkeit, und die Frage, ob es so etwas wie Wirklichkeit überhaupt gibt.
 
-Nur daß Greg Bear zwar recht gut, aber kein PKD und Vitals nicht sein bestes Buch ist. Und so bleibt am Ende der Wunsch nach kleineren Plotholes, und einem schlüssigeren Ende.
+Nur dass Greg Bear zwar recht gut, aber kein PKD und Vitals nicht sein bestes Buch ist. Und so bleibt am Ende der Wunsch nach kleineren Plotholes, und einem schlüssigeren Ende.
