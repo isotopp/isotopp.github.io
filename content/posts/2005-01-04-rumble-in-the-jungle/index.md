@@ -51,12 +51,12 @@ Außerdem sind da noch Leute, die Artikel über das IzyNews Webinterface lesen. 
 
 Diese Requests sind also nur am Referer sauber zu identifizieren, denn der User-Agent ist der Name des Browsers, mit dem der IzyNews-Kunde die Site von IzyNews liest, und die IP ist die des Kunden, nicht die von IzyNews. 
 
-Man sieht bei weiterem Lesen des Logs, daß das HTML selber niemals requested wird, denn das hat IzyNews ja per RSS abgezogen und hosted es auf "aktuelles.izynews.de". Die Bilder dagegen werden aber vom Originalserver referenziert. Dieselben Schutzmaßnahmen wie gegen Bilderklau helfen hier also auch. 
+Man sieht bei weiterem Lesen des Logs, dass das HTML selber niemals requested wird, denn das hat IzyNews ja per RSS abgezogen und hosted es auf "aktuelles.izynews.de". Die Bilder dagegen werden aber vom Originalserver referenziert. Dieselben Schutzmaßnahmen wie gegen Bilderklau helfen hier also auch. 
 
 In der .htaccess zu den Zeilen oben hinzufügen:
 
 <tt>SetEnvIfNoCase Referer izynews.de leecher=yes</tt>
 
-Jetzt werden auch alle Zugriffe geblockt, bei denen der Referer auf izynews.de paßt. Damit erledigt sich auch das.
+Jetzt werden auch alle Zugriffe geblockt, bei denen der Referer auf izynews.de passt. Damit erledigt sich auch das.
 
 Juristische Gegenmaßnahmen bleiben von solchen Technikspielereien natürlich unberührt und können unabhängig eingeleitet werden.
