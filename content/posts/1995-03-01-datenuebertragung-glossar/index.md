@@ -132,7 +132,7 @@ DÜE:
 
 Echo-Cancelling:
 : beide Modems senden gleichzeitig auf derselben Frequenz. 
-    Da aber jedes Modem weiss, was es gerade gesendet hat, kann es aus
+    Da aber jedes Modem weiß, was es gerade gesendet hat, kann es aus
     dem Frequenzgemisch seine Signale unterdrücken und so die Daten der
     Gegenstelle herausfiltern. Wird z.B. bei V.32 verwendet.
 
@@ -175,7 +175,7 @@ Hayes-Befehlssatz:
 : Kommandosprache zur Modemansteuerung. Ursprünglich 
     Entwicklung der Firma Hayes. Inzwischen der De-Facto-Standard, von dem
     aber nahezu jeder Modemhersteller mehr oder weniger abweicht.
-      Alle Befehle beginnen mit AT, daher heisst er auch AT-Befehlssatz.
+      Alle Befehle beginnen mit AT, daher heißt er auch AT-Befehlssatz.
     Ist so weit verbreitet, dass sich der genormte V.25-Standard kaum
     durchsetzt.
 
@@ -376,13 +376,13 @@ Trellis-Modulation:
 : Verfahren zur Übermittlung von Daten; diese 
     werden meist in Blöcke zerlegt und um Prüfsummen (CRC o.ä.)
     ergänzt. Fehlerhafte Blöcke werden automatisch neu übertragen, ohne
-    daß der Benutzer (oberhalb der Protokollebene) etwas davon merkt. Bei
+    dass der Benutzer (oberhalb der Protokollebene) etwas davon merkt. Bei
     hoher Fehlerhäufigkeit wird meistens die Blockgrösse verkleinert.
 
 Upload:
 : Das "Hinaufladen" einer Datei vom eigenen Rechner auf den fernen 
     Rechner mit einem Übertragungsprotokoll. Die Umkehrung dieses
-    Vorganges heisst Download.
+    Vorganges heißt Download.
 
 # V 
 vollduplex:
@@ -412,7 +412,7 @@ XOFF:
 
 # Y 
 Ymodem:
-: Übertragungsprotokoll, faßt die diversen Xmodem-Erweiterungen 
+: Übertragungsprotokoll, fasst die diversen Xmodem-Erweiterungen 
     zusammen und ergänzt sie um eine Übertragung von Dateinamen und
     Dateigröße und um Batch-Übertragungen.
 
@@ -420,8 +420,8 @@ Ymodem:
 Zmodem:
 : Übertragungsprotokoll, völlig neues Protokoll, versteht sich 
     aber als Nachfolger von Ymodem. Auf positive Rückmeldungen wird
-    verzichtet, sofern die Leitungsqualität das zuläßt. Die Blockgröße
-    wird während der Übertragung der Leitungsgüte angepaßt. Die maximale
+    verzichtet, sofern die Leitungsqualität das zulässt. Die Blockgröße
+    wird während der Übertragung der Leitungsgüte angepasst. Die maximale
     Blockgröße ist auf 1K (einige Versionen: 8 KB) erhöht.
 
 <br>
