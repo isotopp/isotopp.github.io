@@ -136,7 +136,7 @@ Sobald wir Abläufe haben, die wiederholt funktionieren, können wir anfangen, s
 Was lässt sich ändern? Wo wird es billiger oder schneller? Was hält auch beim nächsten Projekt?
 Das ist Engineering, und damit sind wir für diese Aufgaben in *Complex*.
 In *Complicsted* und *Clear* kann man schließlich ein erprobtes Verfahren nachschlagen und anwenden, 
-in *Clear* sogar mit einem quantitativen kontinuierlichen Verbesserungsprozeß.
+in *Clear* sogar mit einem quantitativen kontinuierlichen Verbesserungsprozess.
 
 In der Softwareentwicklung sehe ich seit dem Frühjahr Teile dieser Bewegung.
 Ein Agentic Harness wie OpenCode, Pi, Codex oder Claude Code gibt dem Modell Werkzeuge und einen Rahmen,
