@@ -32,13 +32,13 @@ Bis jetzt haben wir aber mit jedem dieser Schneebesen noch alles geschneebest be
 J. hat auch Schneebesen. 
 Sieben Stück, in unterschiedlichen Größen und Formen, aber natürlich alle passend aus derselben Serie und wahrscheinlich von WMF, no less.
 
-Gerade will ich eine Bemerkung darüber machen, als sie mir freudestrahlend erzählt, daß immerhin die Geschirrschränke schon eingeräumt sind.
+Gerade will ich eine Bemerkung darüber machen, als sie mir freudestrahlend erzählt, dass immerhin die Geschirrschränke schon eingeräumt sind.
 Sie gestikuliert zu den Schränken hinter mir, und dort stehen in der Tat vier deckenhohe Schränke mit halb durchsichtigen Türen, die bis in die obersten Regale voll geräumt sind mit Porzellan und Glas. 
 
 ![](gemueseloeffel.jpg)
 
 
-B. wirft unterdessen ein, daß er beim Einräumen schier verzweifelt sei und merkt an, was für eine Heidenarbeit das gewesen sei, und daß er den halbjährigen Kurs "Welches Porzellan zu welchem Anlass" noch nicht bekommen habe. 
+B. wirft unterdessen ein, dass er beim Einräumen schier verzweifelt sei und merkt an, was für eine Heidenarbeit das gewesen sei, und dass er den halbjährigen Kurs "Welches Porzellan zu welchem Anlass" noch nicht bekommen habe. 
 B. ist übrigens ein Analytiker mit einem sehr pessimistischen und leicht depressiven Ansatz - ich habe es immer sehr geschätzt, wenn er meine Konzepte vor einer Präsentation auf Schwachstellen und mögliche Fehler untersucht hat und mir die Formen, Farben und Größen der Atompilze, die mein Code generieren wird, schillernd ausgemalt hat. 
 Seine Schilderung des Umzuges folgt demselben System, und wirkt so leicht apokalyptisch.
 Seine Frau wird an dieser Art in einigen Jahrzehnten sicherlich verzweifeln.
@@ -55,7 +55,7 @@ Ich fühle mich wie in der Eröffnungssequenz von "Fight Club" und ich warte ges
 
 ![](lasagneheber.jpg)
 
-J. bemerkt, daß ich mich für ihren Hausstand interessiere, und schildert unterdessen, wie sie die Küche hier in den Raum eingepasst haben, und daß der Besteckschrank in den Flur rausgeräumt werden musste. 
+J. bemerkt, dass ich mich für ihren Hausstand interessiere, und schildert unterdessen, wie sie die Küche hier in den Raum eingepasst haben, und dass der Besteckschrank in den Flur rausgeräumt werden musste. 
 Ich folge ihr, und blicke auf eine Art WMF-Ausstellung: Lasagneheber, Fischvorlegebesteck, Suppentassenlöffel, Spargelzange, Pellkartoffelbesteck und whatnot.
 Und ich Bauer habe meine Lasagne bisher mit einem Pfannenwender serviert!
 
