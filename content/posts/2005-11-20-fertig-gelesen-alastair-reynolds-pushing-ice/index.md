@@ -39,5 +39,5 @@ Letztendlich erzählt Reynolds hier in beiden Teilen die Geschichte von Anpassun
 Am Ende lässt einen "Pushing Ice" jedoch ein wenig unerfüllt zurück. 
 Zwar packt Reynolds die Geschichte in einen geschlossenen Handlungsbogen, doch zugleich macht das Buch den Eindruck, nur der Starter für weitere, noch weiter hinaus reichende Geschichten zu sein. 
 
-Das Setting im Mittelteil, das in diesem Buch gegeben wird und bespielbar wäre, ist jedoch für meinen Geschmack zu beschränkt und vor allen Dingen zu kalt und feindselig als daß ich dort Geschichten ansiedeln würde. 
-Während "Pushing Ice" also ein guter Roman ist, der möglicherweise den Grundstein zu weiteren Geschichten legt, ist er als Sourcebook fürs Spielen für mich ohne weitgehende Änderungen nicht verwendbar - er enthält außerdem zu wenig Hintergrund, als daß er als Sourcebook für andere, von der Story abweichende Geschichten tauglich wäre.
+Das Setting im Mittelteil, das in diesem Buch gegeben wird und bespielbar wäre, ist jedoch für meinen Geschmack zu beschränkt und vor allen Dingen zu kalt und feindselig als dass ich dort Geschichten ansiedeln würde. 
+Während "Pushing Ice" also ein guter Roman ist, der möglicherweise den Grundstein zu weiteren Geschichten legt, ist er als Sourcebook fürs Spielen für mich ohne weitgehende Änderungen nicht verwendbar - er enthält außerdem zu wenig Hintergrund, als dass er als Sourcebook für andere, von der Story abweichende Geschichten tauglich wäre.
