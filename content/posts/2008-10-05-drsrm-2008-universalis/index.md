@@ -29,7 +29,7 @@ auch funktionieren, wenn man kompetetiv zusammen sitzt und sich mit den
 Mitteln von Universalis um den Plot streitet.
 
 Dazu verwendet Universalis eine Menge von Coins (z.B. Pokerchips) und jede
-Menge W10. Man beginnt damit, daß die Mitglieder der Gruppe am Tisch reihum
+Menge W10. Man beginnt damit, dass die Mitglieder der Gruppe am Tisch reihum
 Dogmen kaufen. Dogmen können Content der Geschichte festlegen ("Es gibt
 interstellare Reisen") oder verhindern ("Keine Jedi"). Sie können auch
 Spielregeln definieren ("Lebende Spielfiguren haben Lebenspunkte als
@@ -44,16 +44,16 @@ so wie Du sagst."). Die gesetzten Coins gehen an die Bank.
 
 Nachdem die Liste der Dogmen komplett erscheint, werden Szenen verhandelt.
 
-Dabei muß für jedes Objekt und jedes seiner Attribute ein Coin bezahlt
+Dabei muss für jedes Objekt und jedes seiner Attribute ein Coin bezahlt
 werden: "Eine 25km lange Waffenplattform (1 Coin) mit Sprungkapazität (1
 Coin) und dem Namen (1 Coin) 'Schwert des Imperiums' materialisiert sich
 über dem Planeten." 
 
-Dabei kann es zum Konflikt kommen: Es mag sein, daß andere Spieler das nicht
+Dabei kann es zum Konflikt kommen: Es mag sein, dass andere Spieler das nicht
 so wollen, wie der aktuelle Erzähler die Situation schildert. In dem Fall
 kämpfen zwei Objekte gegeneinander: Die Eigenschaften der Objekte und jeder
 zusätzlich gesetzte Coin geben einen W10. Diese Würfel werden geworfen - 1-5
-Augen sind ein Erfolg, 6-10 Augen ein Mißerfolg. Die Seite mit mehr Erfolgen
+Augen sind ein Erfolg, 6-10 Augen ein Misserfolg. Die Seite mit mehr Erfolgen
 gewinnt den Konflikt, die Summe ihrer Augen wird in Coins von der Bank
 bezahlt. Die unterlegene Seite erhält ihren Einsatz zurück.
 
@@ -83,17 +83,17 @@ Unsterblichkeit gibt es für biologische Körper nicht.
 Der Konflikt, vor dem alles andere sich abspielten sollte, entstand dabei
 quasi von selbst: 
 
-Unsere Dogmen bewirkten, daß alles biologische Leben sterblich ist und daß
+Unsere Dogmen bewirkten, dass alles biologische Leben sterblich ist und dass
 alles maschinelle Leben sich von den Menschen schnell entfremdet. Das 5000
 Sterne umfassende Sternenreich, in dessen Nachfahren wir spielen wollten,
 ist deswegen zerfallen: Uploads, digitalisierte Menschen, entfremden sich
 von den lebenden Menschen nach einer gewissen Zeit, und die Upload-Kriege
 waren für den Untergang des Imperiums verantwortlich.
 
-Aber in unserer Spielwelt ist es unmöglich, Körper ohne Bewußtsein
-herzustellen, sodaß ein Upload entweder nach 30 Jahren enden muß, bei seinem
-Download in einen neuen biologischen Körper das darin enthaltene Bewußtsein
-auslöschen muß oder zu einer unmenschlichen, nach menschlichen Maßstäben
+Aber in unserer Spielwelt ist es unmöglich, Körper ohne Bewusstsein
+herzustellen, sodass ein Upload entweder nach 30 Jahren enden muss, bei seinem
+Download in einen neuen biologischen Körper das darin enthaltene Bewusstsein
+auslöschen muss oder zu einer unmenschlichen, nach menschlichen Maßstäben
 wahnsinnigen Existenz wird.
 
 Vor diesem "epischen" Hintergrund finden dann noch kleinere, lokale
@@ -106,7 +106,7 @@ ich kann mir Universalis als eine Formalisierung der
 [Plot-Vorphase eines PtA]({{< relref "2008-10-05-drsrm-2008-primetime-adventures.md" >}})
 gut vorstellen. 
 
-Besonders hat mich beeindruckt, daß das ganze in dem PDF geschilderte
+Besonders hat mich beeindruckt, dass das ganze in dem PDF geschilderte
 Universum als emergente Leistung der Gruppe entstanden ist - niemand ist mit
 dieser Idee oder etwas, das dieser Idee auch nur entfernt nahe kommt in die
 Runde hinein gegangen.
