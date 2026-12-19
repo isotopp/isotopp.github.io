@@ -59,10 +59,10 @@ Auch Söder haut in dieselbe Kerbe:
 > So sollte das Angebot zu Schulgebeten erhöht werden, sagte der CSU-Politiker.
  
 Nur: Wenn dies Deutschland ist, wie es in den Köpfen unserer Politiker existiert, dann will ich hier dringend weg.
-Söder kommuniziert hier das vereinfachte Weltbild für Anfänger, und das ist so herzerweichend naiv, hoffnungslos unzureichend und hilflos, daß es mich zugleich erschreckt und Mitleid in mir erregt. 
+Söder kommuniziert hier das vereinfachte Weltbild für Anfänger, und das ist so herzerweichend naiv, hoffnungslos unzureichend und hilflos, dass es mich zugleich erschreckt und Mitleid in mir erregt. 
 Wenn man es nicht als Konzept für "Deutschland" nimmt, sondern als die beste Definition von "Deutschland" interpretiert, über die ein öffentlicher Diskurs möglich ist, dann ist "Deutschland" als Konzept schon am Ende.
 
-Insofern ist der Spiegel-Artikel eine gute Sache, weil er zeigt, daß offenbar dringend ein Bedarf nach Diskussion darüber besteht, was eine Gesellschaft, einen Staat im 21. Jahrhundert überhaupt ausmacht. 
+Insofern ist der Spiegel-Artikel eine gute Sache, weil er zeigt, dass offenbar dringend ein Bedarf nach Diskussion darüber besteht, was eine Gesellschaft, einen Staat im 21. Jahrhundert überhaupt ausmacht. 
 Und ob "Deutschland" überhaupt noch ein tragfähiges Konzept in dieser Zeit ist. 
 Und falls ja, wie man "Deutschland" dann wohl definiert. 
 
