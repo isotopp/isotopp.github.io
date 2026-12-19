@@ -19,7 +19,7 @@ aliases:
 
 Das Buch ist eine wirre Parodie auf "Wähle Dein eigenes Abenteuer"-Heftchen und Bücher wie sie populär waren als ich circa 8 Jahre alt war.
 
-Ich fand eine Referenz auf das Buch vor vielen Jahren in einem Kapitel-Anriß-Zitat in einem Commdore ROM-Buch von Ralph Babel und Andreas Dripke und habe dann einfach mal die Quelle gesucht und gekauft. Man findet eine ganze Menge lustige Ideen und Zitate drin, aber es ist halt eine sinnlose Parodie.
+Ich fand eine Referenz auf das Buch vor vielen Jahren in einem Kapitel-Anriss-Zitat in einem Commdore ROM-Buch von Ralph Babel und Andreas Dripke und habe dann einfach mal die Quelle gesucht und gekauft. Man findet eine ganze Menge lustige Ideen und Zitate drin, aber es ist halt eine sinnlose Parodie.
 
 Aber gerade heute vom Titel her so passend aktuell. Ich mag nur die Visage von der Storch nicht in meinem Stream haben.
 
