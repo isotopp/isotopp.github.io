@@ -54,23 +54,23 @@ Shadowrun-Setting: Im Western werden die Guten halt nur am Arm getroffen,
 können dafür aber die alleinstehende Farmersfrau nicht alleine im Stich
 lassen und vor der Übermacht der Bösen fliehen. 
 
-In Shadowrun kann der "Gute" halt ohne Probleme in der Gosse mit einem Schuß
+In Shadowrun kann der "Gute" halt ohne Probleme in der Gosse mit einem Schuss
 in den Unterleib verrecken, sogar, wenn es sich um ein sinnloses Drive-by
 Shooting handelt, das mit der Handlung nix zu tun hat, dafür würden
 Shadowrun-Spieler aber auch ohne Probleme die alleinerziehende Orkmutter im
-Erdgeschoß ausrauben, bevor sie ihr den toten Wachmann im Flur anhängen und
+Erdgeschoss ausrauben, bevor sie ihr den toten Wachmann im Flur anhängen und
 sich verpieseln.
 
 Und man sollte sich vor dem Spiel dringend vergewissern, ob man jetzt einen
-US- oder einen Italo-Western spielt, sonst könnte es Mißverständnisse geben!
+US- oder einen Italo-Western spielt, sonst könnte es Missverständnisse geben!
 
 Zu so einer Übereinkunft gehören aber auch Ideen dazu, warum die einzelnen
 Spieler am Tisch sitzen, was sie also von so einem Abend erwarten.
 [Robin Laws](http://www.amazon.de/exec/obidos/ASIN/1556346298) hat dem Thema
 "Spielermotivationen und -erwartungen" ein ganzes Kapitel in seinen "Laws of
-good gaming" gewidmet. Wenn man sicherstellt, daß für jeden Spieler während
+good gaming" gewidmet. Wenn man sicherstellt, dass für jeden Spieler während
 eines Abends etwas von "seinen" Sachen dabei ist, kann man relativ sicher
-sein, daß die beim nächsten Mal auch wieder mit dabei sind.
+sein, dass die beim nächsten Mal auch wieder mit dabei sind.
 
 Spiele wie 
 [Primetime Adventures](http://www.dog-eared-designs.com/pta-play.html) (PTA)
@@ -82,7 +82,7 @@ Spiels. Sie berücksichtigen sogar Konzepte wie
 bei der Planung einer Kampagne - es wird zu einem Teil des Spiels, die
 Kampagne wie eine Fernsehserie zu planen und wie z.B. im
 [Lost Episode Guide](http://www.lost-media.com/modules.php?name=Content&pa=list_pages_categories&cid=1)
-festzulegen, daß dies im A-Plot eine "Kate" oder "Locke"-Episode wird,
+festzulegen, dass dies im A-Plot eine "Kate" oder "Locke"-Episode wird,
 während im B-Plot dieses oder jenes näher beleuchtet wird. 
 
 Eine Kampagne oder Spielsession [wie eine Fernsehserie zu
@@ -92,7 +92,7 @@ Krise, ...) vertraut zu machen und sie darauf vorzubereiten, bestimmte
 Charactereigenschaften vorab besser auszuarbeiten oder betont auszuspielen.
 
 Im Grunde das viel interessantere Konzept - "regelloses Rollenspiel" heißt
-ja nicht, daß alles möglich ist, sondern vielmehr, daß die Regeln sich nicht
+ja nicht, dass alles möglich ist, sondern vielmehr, dass die Regeln sich nicht
 arbiträr aus irgendwelchen Regelbüchern ergeben, sondern aus dem gemeinsamen
 Verständnis davon, was aus dem Genre im allgemeinen und der Session im
 speziellen und der Situation _gerade jetzt_ möglich ist.
