@@ -21,7 +21,7 @@ Die Stadtwerke sind die ganze Nacht dabei gewesen,
 für Ersatz zu sorgen, aber bisher ist immer noch kein Saft da - 
 selbst die Turmuhr steht noch immer. 
 Daheim gehen Kabelfernsehen und QSC nicht. 
-In der Firma gibt es seit gestern abend handgepreßten Dieselstrom. 
+In der Firma gibt es seit gestern abend handgepressten Dieselstrom. 
 Beide Schiffsdiesel sind gut dabei und produzieren wie geplant Notstrom ohne Ende. 
 Alle Systeme sind online und funktionieren normal, 
 lediglich die internen Arbeitsplätze sind vorübergehend eingeschränkt. 
