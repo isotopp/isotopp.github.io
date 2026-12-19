@@ -22,9 +22,9 @@ ONLY_FULL_GROUP_BY,
 NO_AUTO_VALUE_ON_ZERO
 ```
 
-ins Auge gefaßt.
+ins Auge gefasst.
 
-`SQL_MODE` ist eine Einstellung in MySQL, mit der das Verhalten des Servers beeinflußt werden kann. Die Variable ist eine Bitmaske von benannten Bits - jedes Bit hat eine im Handbuch definierte Bedeutung. Außerdem haben bestimmte Kombinationen von Bits einen Sammelnamen.
+`SQL_MODE` ist eine Einstellung in MySQL, mit der das Verhalten des Servers beeinflusst werden kann. Die Variable ist eine Bitmaske von benannten Bits - jedes Bit hat eine im Handbuch definierte Bedeutung. Außerdem haben bestimmte Kombinationen von Bits einen Sammelnamen.
 
 So steht der Name `TRADITIONAL` in Wirklichkeit für die Kombination der Bits
 
@@ -51,7 +51,7 @@ dazu genommen haben.
 
 Die Kombination `STRICT_ALL_TABLES,STRICT_TRANS_TABLES` schaltet dabei den strict mode ein. Ohne diese Einstellung akzeptiert und rundet MySQL eine Reihe von Werten, die in den Zielspalten gar nicht darstellbar sind.
 
-Am leichtesten läßt sich das mit ein wenig Code demonstrieren: 
+Am leichtesten lässt sich das mit ein wenig Code demonstrieren: 
 
 
 ```sql
@@ -200,7 +200,7 @@ root@localhost > insert into t values ('2009-10-00');
 ERROR 1292 (22007): Incorrect date value: '2009-10-00' for column 'd' at row 1
 ```
 
-Man beachte, daß es die Kombination von `STRICT_ALL_TABLES` und den `NO_ZERO*DATE` Modi braucht, um hier einen Fehler zu erzeugen. Ohne den strict mode bekommt man nur eine Warnung.
+Man beachte, dass es die Kombination von `STRICT_ALL_TABLES` und den `NO_ZERO*DATE` Modi braucht, um hier einen Fehler zu erzeugen. Ohne den strict mode bekommt man nur eine Warnung.
 
 ### ERROR_FOR_DIVISION_BY_ZERO - schön wärs
 
@@ -268,7 +268,7 @@ root@localhost > show warnings;
 
 ### NO_AUTO_CREATE_USER - auch zu schön um wahr zu sein
 
-Ebenfalls nicht das, was man will tut `NO_AUTO_CREATE_USER`: Es verhindert das versehentliche Anlegen eines Users ohne Paßwort durch ein `GRANT`-Statement ohne `IDENTIFIED BY`-Clause, aber es erzwingt nicht das Verwenden von `CREATE USER` zum Anlegen von Usern: Ein `GRANT`-Statement mit `IDENTIFIED BY` kann noch immer nebenbei einen User anlegen.
+Ebenfalls nicht das, was man will tut `NO_AUTO_CREATE_USER`: Es verhindert das versehentliche Anlegen eines Users ohne Passwort durch ein `GRANT`-Statement ohne `IDENTIFIED BY`-Clause, aber es erzwingt nicht das Verwenden von `CREATE USER` zum Anlegen von Usern: Ein `GRANT`-Statement mit `IDENTIFIED BY` kann noch immer nebenbei einen User anlegen.
 
 ### ONLY_FULL_GROUP_BY
 
@@ -310,7 +310,7 @@ root@localhost > select i,j,group_concat(j) from t group by i;
 ERROR 1055 (42000): 'koehntopp.t.j' isn't in GROUP BY
 ```
 
-Leider gibt es kein `ANY()` in MySQL, sodaß man sich mit `MIN()` oder `MAX()` behelfen muß, um deterministisch ein Element der Äquivalenzklasse zu bestimmen.
+Leider gibt es kein `ANY()` in MySQL, sodass man sich mit `MIN()` oder `MAX()` behelfen muss, um deterministisch ein Element der Äquivalenzklasse zu bestimmen.
 
 Um Entwicklern zu helfen beim Anlegen von Tabellen Fehler mit der Storage Engine zu machen, haben wir `NO_ENGINE_SUBSTITUTION` eingeschaltet - MySQL ersetzt dann beim Fehlen einer Engine diese nicht stillschweigend durch MyISAM (oder default_storage_engine), sondern mault sichtbar mit einem Fehler.
 
@@ -344,7 +344,7 @@ root@localhost > select * from t;
 2 rows in set (0.00 sec)
 ```
 
-MySQL weist also neue auto_increment-Werte nicht nur bei NULL zu, sondern auch bei 0. Das ist sehr störend, denn es verhindert, daß bestimmte Fehler gefunden werden.
+MySQL weist also neue auto_increment-Werte nicht nur bei NULL zu, sondern auch bei 0. Das ist sehr störend, denn es verhindert, dass bestimmte Fehler gefunden werden.
 
 Was `NO_AUTO_VALUE_ON_ZERO` macht ist jedoch auch erst beim 2. Versuch hilfreich: 
 
@@ -383,7 +383,7 @@ root@localhost > select * from t;
 4 rows in set (0.00 sec)
 ```
 
-Wie man sieht erzeugt die erste Zuweisung keinen auto_increment-Wert, sondern den Primärschlüssel 0, was man in den meisten Fällen auch nicht will. Immerhin explodiert dann die 2. Zuweisung mit einem Duplicate Key Error, sodaß man den fehlerhaften SQL-Code dann zu sehen bekommt.
+Wie man sieht erzeugt die erste Zuweisung keinen auto_increment-Wert, sondern den Primärschlüssel 0, was man in den meisten Fällen auch nicht will. Immerhin explodiert dann die 2. Zuweisung mit einem Duplicate Key Error, sodass man den fehlerhaften SQL-Code dann zu sehen bekommt.
 
 So weit die Theorie.
 
@@ -435,7 +435,7 @@ FROM Objects
   AND longitude IS NOT NULL group by 1=1;
 ```
 
-Beachte, daß man `GROUP BY 1=1` schreiben muß und nicht einfach `GROUP BY 1` machen kann. Letzteres ist eine (obsolete und nicht empfohlene) Schreibweise um nach Spalte 1 zu gruppieren (oder, mit `ORDER BY`, zu sortieren).
+Beachte, dass man `GROUP BY 1=1` schreiben muss und nicht einfach `GROUP BY 1` machen kann. Letzteres ist eine (obsolete und nicht empfohlene) Schreibweise um nach Spalte 1 zu gruppieren (oder, mit `ORDER BY`, zu sortieren).
 
 ```sql
 
@@ -518,7 +518,7 @@ Oder man sieht von so komplexen Statements wie `INSERT ON DUPLICATE KEY UPDATE` 
 
 ### Extended INSERT und ON DUPLICATE KEY Breakage II
 
-Dann muß man jedoch auch auf Extended `INSERT`-Syntax verzichten. Denn: 
+Dann muss man jedoch auch auf Extended `INSERT`-Syntax verzichten. Denn: 
 
 ```sql
 root@localhost > set sql_mode = 'TRADITIONAL';
@@ -543,13 +543,13 @@ ERROR 1264 (22003): Out of range value for column 'value' at row 2
 // *BREAKS REPLICATION*
 ```
 
-Das ist das Resultat auf dem Master: Ein halb ausgeführtes Statement. Das Statement hat im letzten Fall jedoch Daten modifiziert und gelangt so in das Binlog zum Slave, jedoch mit der Information, daß es auf dem Master auf halber Strecke abgebrochen wurde. Also bleibt die Replikation zum Slave nun stehen, um Inkonsistenzen zu vermeiden.
+Das ist das Resultat auf dem Master: Ein halb ausgeführtes Statement. Das Statement hat im letzten Fall jedoch Daten modifiziert und gelangt so in das Binlog zum Slave, jedoch mit der Information, dass es auf dem Master auf halber Strecke abgebrochen wurde. Also bleibt die Replikation zum Slave nun stehen, um Inkonsistenzen zu vermeiden.
 
 Das wiederum - ein Stehenbleiben der Replikation - können wir uns unter gar keinen Umständen erlauben. Während wir vorher also gemosert und unseren Code gefixt haben, haben wir nun diesen Change komplett zurück gerollt und schauen einmal, wie wir das später ausgerollt bekommen.
 
 ## Zusammenfassung
 
-Es ist  recht offensichtlich, daß nicht viele Leute MySQL mit `SQL_MODE` fahren und daß eine ganze Menge Fehler oder Ungereimtheiten in `SQL_MODE` stecken. Das ist sehr schade, denn es ist so leider nicht möglich, MySQL auf eine Weise zu betreiben, mit der man illegale Daten beim Einfügen in die Datenbank in allen Fällen erkennen und verhindern kann.
+Es ist  recht offensichtlich, dass nicht viele Leute MySQL mit `SQL_MODE` fahren und dass eine ganze Menge Fehler oder Ungereimtheiten in `SQL_MODE` stecken. Das ist sehr schade, denn es ist so leider nicht möglich, MySQL auf eine Weise zu betreiben, mit der man illegale Daten beim Einfügen in die Datenbank in allen Fällen erkennen und verhindern kann.
 
 Was ist auf der guten Seite geblieben?
 
@@ -598,6 +598,6 @@ root@localhost > select * from t;
 
 Durch das `NO_ZERO_DATE` haben wir die exzessive Verwendung von `DATE NOT NULL DEFAULT '0000-00-00'` als Überrest einer Migration von einer älteren Version von MySQL zur Disposition gestellt. Viele Entwickler fragen sich nun, was `SELECT * FROM t WHERE somedate = "0000-00-00"` wohl für eine Bedeutung haben mag, also was die dort gezeigten Zeilen wohl bedeuten mögen und gehen sorgfältiger mit Default-Werten um. Das hat ebenfalls eine Reihe von Bugs gekillt.
 
-Alles in allem wär es schön, wenn `SQL_MODE` von MySQL selbst mehr promoted würde oder gar in neueren Versionen von MySQL ein Default-`SQL_MODE` wie der oben vorgestellte voreingestellt wäre. Andererseits ist absehbar, daß in der MySQL-Welt dann genau gar kein existierendes SQL mehr laufen würde.
+Alles in allem wär es schön, wenn `SQL_MODE` von MySQL selbst mehr promoted würde oder gar in neueren Versionen von MySQL ein Default-`SQL_MODE` wie der oben vorgestellte voreingestellt wäre. Andererseits ist absehbar, dass in der MySQL-Welt dann genau gar kein existierendes SQL mehr laufen würde.
 
 Und so wird es wohl bei dem Wunsch bleiben.
