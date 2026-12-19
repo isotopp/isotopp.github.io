@@ -19,17 +19,17 @@ Der Grund dafür ist aus der Sicht der Betreiber der Dienste recht
 offensichtlich: Die Währungen für Werbung sind Anzahl der Unique User pro
 Tag und die Anzahl der Minuten pro Tag pro User auf der Site. Facebook hat
 dort unglaublich astronomische Werte, weil die Site konsequent so angelegt
-ist, daß die User sich regelmäßig einloggen und dann auch dort bleiben.
-Haupt-Treiber sind Spiele und Chat: Die Spiele sorgen dafür, daß die
+ist, dass die User sich regelmäßig einloggen und dann auch dort bleiben.
+Haupt-Treiber sind Spiele und Chat: Die Spiele sorgen dafür, dass die
 Benutzer laufend wieder zurückkommen und
 [ihre Kuh klicken](http://www.bogost.com/blog/cow_clicker_1.shtml).
-Und der Chat sorgt dafür, daß die User laufend eine Facebook-Seite offen
+Und der Chat sorgt dafür, dass die User laufend eine Facebook-Seite offen
 haben, auf der sie im Chat erreichbar sind.
 
 Sites, deren Fokus auf Bewerbungen und Lebensläufen liegt, haben da keinen
 Stich: So oft wechseln die meisten Leute ihren Job halt nicht. Das macht
 sich dann in den Minutenstatistiken der Werbeverkäufer nicht so gut - aber
-man sollte sich trösten: Es ist es nicht so, daß ich oder sonst irgendjemand
+man sollte sich trösten: Es ist es nicht so, dass ich oder sonst irgendjemand
 auf Facebook irgendwas machen würde, was wichtig ist oder Geld bedeutet. Das
 passiert anderswo. Klar bin ich bei weitem kein Standardnutzer (0 Facebooks
 Apps, tendenz sinkend), aber ich nutze die verschiedenen Netzwerke zu
@@ -37,7 +37,7 @@ unterschiedlichen Zwecken und ich bin immer leicht genervt, wenn wieder
 irgendein Social Network CEO in Panik meint, er müsse seinen Laden in
 Facebook verwandeln.
 
-Andererseits ist es so, daß diese anderen Social Networks wegen ihrer
+Andererseits ist es so, dass diese anderen Social Networks wegen ihrer
 Facebook-Fixation den Wert ihrer Daten und den wahren Zweck ihres Daseins
 nicht erkennen können und daher verzweifelt auf ihren Daten sitzen, anstatt
 damit etwas Sinnvolles zu tun.
@@ -54,7 +54,7 @@ mit einem eigenen, inkompatiblen User-Interface.
 
 Mit den Lebensläufen in Xing kann man genau gar nichts anfangen: Xing
 propagiert kein standardisiertes Austauschformat für Lebensläufe und es ist
-nicht so, daß man als Xing-User etwa eine digitale Bewerbung an die
+nicht so, dass man als Xing-User etwa eine digitale Bewerbung an die
 Personalabteilung einer Firma schießen könnte, die ein Xing-Profil hat. Die
 Funktion für Empfehlungsschreiben/Referenzen war als externe Anwendung
 realisiert, hatte die Daten des Lebenslaufes einmal aus Xing importiert und
@@ -65,7 +65,7 @@ Xing-Connect ist ein U-Boot Projekt und wird auch jetzt immer noch nicht von
 Xing richtig unterstützt (Und web.de versucht nicht mal, Login-Anbieter zu
 sein).
 
-Daß die meisten Xing-Anwender mit der Freigabe von Kontaktdaten in Xing ein
+Dass die meisten Xing-Anwender mit der Freigabe von Kontaktdaten in Xing ein
 wenig sparsam sind, kann man dem Betreiber nicht wirklich anlasten.
 Deutschland leidet da unter dem Streetview-Effekt: Größter
 <strike>Spanner</strike>Nutzer in Streetview sind die Deutschen, und die
@@ -104,7 +104,7 @@ managen, um dann virtuelle Vergleiche imaginärer Schwänze durchzuführen.
 
 Vielleicht sollten einige der Betreiber dieser Netzwerkdinger einmal
 anhalten, sich überlegen, was der von ihnen angestrebte Mehrwert ist und
-dann ihren Mist dahin gehend optimieren, daß sie diesen Mehrwert auch
+dann ihren Mist dahin gehend optimieren, dass sie diesen Mehrwert auch
 wirklich abliefern - und auf der Site klar ansagen, was sie sein wollen und
 was nicht.
 
