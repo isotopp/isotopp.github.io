@@ -41,10 +41,10 @@ root@localhost [kris]> select id, e, hex(e), e+0 from t;
 2 rows in set (0.00 sec)
 ```
  
-Obwohl t.e ein ENUM ist, das per Definition keinen Wert '' zuläßt, hat MySQL
+Obwohl t.e ein ENUM ist, das per Definition keinen Wert '' zulässt, hat MySQL
 den Wert '' abspeichern können, wenn auch mit einer Warnung.
 
-Bei der Kontrollausgabe sieht man bei der Konvertierung nach INTEGER, daß
+Bei der Kontrollausgabe sieht man bei der Konvertierung nach INTEGER, dass
 ein ENUM intern Zahl gespeichert wird, wobei dem ersten Wert die Zahl 1, dem
 nächsten die Zahl 2 und so weiter zugeordnet wird. Der Wert '', intern als 0
 repräsentiert (und von NULL verschieden) wird immer zugelassen und
@@ -63,7 +63,7 @@ root@localhost [kris]> insert into t values (3, '');
 ERROR 1265 (01000): Data truncated for column 'e' at row 1
 ```
 
-Die 'data truncation warning' wird dann zum Error und läßt den INSERT
+Die 'data truncation warning' wird dann zum Error und lässt den INSERT
 scheitern. Das bringt andere Probleme mit sich, aber das ist eine andere
 Geschichte, die ein anderes Mal erzählt werden soll.
 
@@ -78,7 +78,7 @@ Das Problem lag in der Vergangenheit eher bei der Kombination von
 Tabellengröße und Änderungshäufigkeit der Definition.
 
 Eine Änderung der Wertemenge ist halt ein DDL-Statement, also ein ALTER
-TABLE und MySQL mußte bisher für das Ändern der ENUM-Definition die Tabelle
+TABLE und MySQL musste bisher für das Ändern der ENUM-Definition die Tabelle
 umkopieren. Wird die Tabelle größer, kann das unangenehm lange dauern, da
 die Tabelle während des Umkopieren ein Lock hat, also nicht geschrieben
 werden kann.
@@ -98,5 +98,5 @@ In MySQL 5.1 und höher gilt jedoch
 
 Die alten Bedenken gegen die Erweiterung eines ENUM- oder SET-Typen wegen
 lange dauernder ALTER TABLE-Statements gelten also NICHT mehr, vorausgesetzt
-es ist akzeptabel, daß neue Werte für den ENUM am Ende der ENUM-Liste
+es ist akzeptabel, dass neue Werte für den ENUM am Ende der ENUM-Liste
 angehängt werden können, also keine interne Umnummerierung notwendig ist.
