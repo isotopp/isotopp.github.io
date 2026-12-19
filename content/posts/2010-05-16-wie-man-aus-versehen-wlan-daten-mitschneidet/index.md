@@ -37,7 +37,7 @@ aliases:
     unzusammenhängende 1/5 Sekunden-Fragmente von solchen ungeschützter
     Kommunikation aus diesen Netzen aufgefangen als das Auto vorbeigefahren
     ist. Das ist kein gezielter Lauschangriff, sondern eine Panne. 
-  - Es ist Google hoch anzurechnen, daß sie den Fall ehrlicherweise
+  - Es ist Google hoch anzurechnen, dass sie den Fall ehrlicherweise
     öffentlich gemacht haben, anstatt unter den Teppich zu kehren, wie es
     sonst [allgemein üblich]({{< relref "2010-05-18-incident-management-und-transparenz.md" >}}) ist.
 
@@ -101,7 +101,7 @@ einem Ethernet sind es Ethernet-Frames, auf einem WLAN-Netz sind es die IEEE
 802.11 Payload Frames.
 
 Nun ist ein WLAN besonders, es unterscheidet sich von einem Kabelnetzwerk in
-dem Sinne, daß viele der Annahmen nicht gelten, die man in Kabelnetzen
+dem Sinne, dass viele der Annahmen nicht gelten, die man in Kabelnetzen
 machen darf. Im Standard selbst findet man:
 
 > The PHYs used in IEEE Std 802.11 are fundamentally different from wired
@@ -134,9 +134,9 @@ Ebenso kann das Medium durch andere Dinge, die nichts mit Netzteilnehmern zu
 tun haben, gestört werden oder es kann sich mit anderen Netzen nach
 demselben Standard überlappen, und ist daher schon konstruktionsbedingt
 weniger zuverlässig als ein kabelgebundenes Netz ist. Die Netzwerktopologie
-ist dynamisch in dem Sinne, daß der Standard explizit transportable
+ist dynamisch in dem Sinne, dass der Standard explizit transportable
 (abgeschaltet bewegte) und mobile (angeschaltet bewegte) Stationen
-unterstützen muss und daß Netzteilnehmer nach Belieben im
+unterstützen muss und dass Netzteilnehmer nach Belieben im
 Sichtbarkeitsbereich einer Antenne erscheinen und verschwinden können -
 durch Bewegung, Störungen, Änderung der Ausbreitungsbedingungen oder durch
 An- und Abschalten.
@@ -253,7 +253,7 @@ Weil der Prozess weitgehend automatisiert ist und niemand die Rohdaten
 angesehen hat, sondern alle Menschen mit den Daten beschäftigt waren, die
 aus der Verarbeitungs-Pipeline herausfallen, nachdem die Daten aus den
 Streetview-Cards aufbereitet worden sind. Erst die Nachfrage des Hamburger
-Datenschutzbeauftragten hat bewirkt, daß sich jemand einmal die gesamte
+Datenschutzbeauftragten hat bewirkt, dass sich jemand einmal die gesamte
 Pipeline von vorne bis hinten angesehen hat und katalogisiert hat, was für
 Daten da eigentlich anfallen.
 
