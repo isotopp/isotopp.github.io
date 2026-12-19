@@ -19,7 +19,7 @@ Ich hatte es ja schon mal angesprochen:
 für Ermittler. Dabei galten in der Anfangszeit zwei Annahmen: 
 
 1. Eine Internet-Adresse kann einem Benutzer zugeordnet werden, jedenfalls
-   wenn es sich um einen DSL-Hausanschluß handelt und 
+   wenn es sich um einen DSL-Hausanschluss handelt und 
 2. die ermittelte oder angezeigte Adresse hat etwas zu bedeuten.
 
 Die erste Annahme ist im Kern schon aufgeweicht. Nicht nur die NAT-Adressen
@@ -29,15 +29,15 @@ können sich mehrere Rechner eines Haushaltes verbergen, oder gar via offene
 oder geknackte WLANs eine unbekannte Anzahl unbekannter Benutzer.
 
 Auch die zweite Annahme fällt mehr und mehr: Selbst wenn ein Rechner als
-Tatausgangsrechner ermittelt wird, kann es sein, daß der Betreiber dieses
-Rechners diese Tat nicht veranlaßt hat, etwa wenn der Rechner infiziert
+Tatausgangsrechner ermittelt wird, kann es sein, dass der Betreiber dieses
+Rechners diese Tat nicht veranlasst hat, etwa wenn der Rechner infiziert
 wurde und als Bestanteil eines Botnetzes fremdgesteuert wird.
 
 Inzwischen ist die Situation wohl noch komplizierter. Die 
 [BBC](http://news.bbc.co.uk/2/hi/technology/7697898.stm) berichtet von einem
 älteren schottischen Ehepaar, das angeblich ein Spiel der Firma Atari im
-Filesharing angeboten hat - nur daß die Beklagten nichts von Filesharing,
-P2P oder Computerspielen wußten.
+Filesharing angeboten hat - nur dass die Beklagten nichts von Filesharing,
+P2P oder Computerspielen wussten.
 
 Das ist wohl zunehmend der Fall:
 
@@ -95,9 +95,9 @@ und in einem anderen Beispiel
 Dies sind natürlich nur Einzelbeispiele - idealerweise im Sinne der
 Ermittler meldet sich jeder Benutzer mit seinem Personalausweis "am
 Internet" an. Das ordnet seine Aktivitäten im
-Vorratsdatenspeicherungs-Logbuch zweifelsfrei seiner Identität zu, sodaß
+Vorratsdatenspeicherungs-Logbuch zweifelsfrei seiner Identität zu, sodass
 auch im Nachhinein für jede Aktivität eine Person als Verantwortlicher
-ermittelt werden kann. Außerdem aktiviert es den für den Anschlußinhaber
+ermittelt werden kann. Außerdem aktiviert es den für den Anschlussinhaber
 passenden Zugriffsfilter - dadurch sind allen Deutschen nach deutschem Recht
 illegale Inhalte nicht mehr zugänglich und für Kinder und Jugendliche wird
 zusätzlich der für die Altersstufe passende Filter dazugeschaltet. Dadurch
