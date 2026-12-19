@@ -26,7 +26,7 @@ Schächten, Spalten, Kellern, Schmelzflüssen und Querverbindungen abseits der
 Ladezonen zu erforschen beginnen.
 
 Eine unwirtliche Gegend, und eine, die dem Equipment schnell zusetzt.  Und
-dann, neun Kilometer unter dem Eis, stellt die Forschungsgruppe fest, daß
+dann, neun Kilometer unter dem Eis, stellt die Forschungsgruppe fest, dass
 sie nicht die Ersten hier unten sind.  Europa trägt eingeborenes Leben, und
 es kommt zum Kontakt.
 
