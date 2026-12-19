@@ -26,6 +26,6 @@ Unterdessen verschlägt es das in Wormhole gestartete Kasari-Schiff mit Jennifer
 
 Phillipps bürstet hier haarscharf an Military Scifi vorbei, trifft beinahe meine Allergie gegen das Genre, und schafft es gerade so, durch die Characterisierung seiner Figuren und ihre Entwicklung mich bei der Stange zu halten. 
 
-Langsameres Pacing als die Jack Gregory-Geschichten, und halt deutliche Spuren von Military Scifi, ansonsten ganz gut. Gut, daß es im Kindle unlimited verfügbar war.
+Langsameres Pacing als die Jack Gregory-Geschichten, und halt deutliche Spuren von Military Scifi, ansonsten ganz gut. Gut, dass es im Kindle unlimited verfügbar war.
 
 "[The Kasari Nexus](https://www.amazon.de/dp/B016A326X4)", Richard Phillips, EUR 9.99
