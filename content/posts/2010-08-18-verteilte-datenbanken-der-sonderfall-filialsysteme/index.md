@@ -67,15 +67,15 @@ Replikation ausführen, die seine eigene Server-ID enthalten.
 
 ### REPLICATION SLAVE Privilege
 
-Replikation besteht für den Master darin, daß sich ein Slave auf dem Master
+Replikation besteht für den Master darin, dass sich ein Slave auf dem Master
 einloggt und das Kommando SHOW MASTER LOGS sowie das binäre Äquivalent von
-SHOW BINLOG EVENTS ausführt. Damit er das kann, muß der Slave einen Account
+SHOW BINLOG EVENTS ausführt. Damit er das kann, muss der Slave einen Account
 auf dem Master haben, der das Privileg REPLICATION SLAVE hat.
 
 ### Slave Side
 
 Auf dem Slave besteht Replikation aus zwei Teilen: Der `IO_THREAD` nimmt die
-vier Login-Informationen (Host, Port, User und Paßwort) aus dem `CHANGE
+vier Login-Informationen (Host, Port, User und Passwort) aus dem `CHANGE
 MASTER` Statement und loggt sich auf dem Master ein. Er nimmt dann die zwei
 Binlog-Positionsdaten (Binlog Name und Binlog Position), und lädt das Binlog
 ab dieser Position beginnend so schnell als möglich runter. Er schreibt
@@ -97,7 +97,7 @@ es nicht möglich, die gesamte Datenbank in die Zentrale zu übertragen.
 Stattdessen will man täglich einmal das Delta transportieren.
 
 Der Ansatz dazu ist ein einfacher Sharding Ansatz, bei dem wir den
-Vorderteil der Replikation mißbrauchen - also den Teil auf dem Master, der
+Vorderteil der Replikation missbrauchen - also den Teil auf dem Master, der
 das Binlog schreibt. Das Hinterteil in der Zentrale bauen wir selber, mit
 mysqlbinlog und ein paar Scripten.
 
@@ -139,7 +139,7 @@ Zentrale `db_agg` aktualisiert werden und die Daten aus allen Filialen
 integrieren.
 
 Ein Sharding (Shard = Splitter) ist ein Sonderfall einer Partition. Eine
-Partition ist eine Aufteilung einer Menge derart, daß die Teile die
+Partition ist eine Aufteilung einer Menge derart, dass die Teile die
 Gesamtmenge komplett überdecken und sich zwei Teilmengen nicht überdecken.
 Bildlich kann man sich das Zerschneiden einer Torte in Stücke nicht
 notwendig gleicher Größe vorstellen. Bei einer Partition liegen die
