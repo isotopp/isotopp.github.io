@@ -18,13 +18,13 @@ Der folgende Vortrag stammt einem "Dienstags-Vortrag" in Karlsruhe-Durlach, und 
 
 ![](img0.jpg)
 
-Der Vortrag will erklären, was "Security Management" ist und erreichen will, was die Aufgaben des Security Managementprozesses sind (also was Security, Management und Prozeß sind), welche Schnittstellen der Prozeß hat und wie man eventuell versuchen kann, Security zu messen.
+Der Vortrag will erklären, was "Security Management" ist und erreichen will, was die Aufgaben des Security Managementprozesses sind (also was Security, Management und Prozess sind), welche Schnittstellen der Prozess hat und wie man eventuell versuchen kann, Security zu messen.
 
 ## Risk and Compliance
 
 ![](img1.jpg)
 
-Klar ist, daß Security kein unmittelbares Geschäftsziel ist: Der Erfolg einer Firma mißt sich nicht an ihrer Performance im Bereich "Security".
+Klar ist, dass Security kein unmittelbares Geschäftsziel ist: Der Erfolg einer Firma misst sich nicht an ihrer Performance im Bereich "Security".
 Stattdessen ist Security aber ein Non-Functional Requirement, das auf mehr als einem Weg in die Firma hineingetragen wird.
 Das heißt, eine Reihe von externen Einflüssen wirken auf die Firma ein und machen es erforderlich auf mehr als eine Weise sich mit Security zu beschäftigen:
 
@@ -44,7 +44,7 @@ Externe Risiken sind "die Erfüllung von gesetzlichen und vertraglichen Regelung
 Dieser Teil wird meist unter der Überschrift "Compliance" abgehandelt.
 
 Erstaunlicherweise gehen viele Firmen sehr locker mit dem Todeswunsch (also tatsächlicher Security) um, und nehmen Compliance ernster als tatsächliche Security, die sich mit realen und unmittelbaren Bedrohungen beschäftigt.
-Das hat allerdings auch damit zu tun, daß dieses Thema leichter zu greifen und zu quantifizieren ist.
+Das hat allerdings auch damit zu tun, dass dieses Thema leichter zu greifen und zu quantifizieren ist.
 "Wir suchen da, wo Licht ist, nicht da, wo wir was finden könnten."
 
 ## Risiken und Maßnahmen: ssh Host Keys
@@ -120,7 +120,7 @@ Und danach in einer Schleife von vorn.
 Diese Schleife ist das Kennzeichen eines Prozesses im Gegensatz zu einem Projekt:
 Security ist kein einmaliger Vorgang mit einer Deadline und einem Deliverable, sondern eine laufend wiederholte Identifikation, Bestimmung und Abmilderung von Risiken.
 
-Wie jede Schleife muß auch diese Abbruchbedingungen haben:
+Wie jede Schleife muss auch diese Abbruchbedingungen haben:
 Bestimmte Maßnahmen sind nicht akzeptabel. "Abziehen des Netzwerkkabels" hilft perfekt gegen "Script Kiddie r00tet den Server", ist aber wegen der geschäftlichen Notwendigkeiten nicht akzeptabel.
 
 Wir können auch Kosten und Nutzen gegeneinander abwägen.
@@ -135,15 +135,15 @@ Und damit bekommen wir den Risikomanagementzyklus, die grafische Darstellung die
 
 Das *Risikomanagement* identifiziert und bewertet allgemeine Risiken für den Geschäftsbetrieb.
 Definiert Maßnahmen (konkrete Projekte) zur Risikobehandlung und kontrollieren deren Wirksamkeit.
-Wie jeder Prozeß hat auch dieser Retroperspektiven, die regelmäßig durchgeführt werden und mit denen sich der Prozeß reguliert und optimiert.
+Wie jeder Prozess hat auch dieser Retroperspektiven, die regelmäßig durchgeführt werden und mit denen sich der Prozess reguliert und optimiert.
 Das ist der Management-Aspekt an der Sache.
 
 ![](img11.jpg)
 
 Es gibt viele verschiedene Managementmodelle, aber alle versuchen, die Durchführungsphase eines Prozesses ("Do") von der Planungsphase und der Retroperspektive zu trennen.
-Dadurch wird die Durchführungsebene von der Metaebene getrennt und der Prozeß selbst diskutierbar.
+Dadurch wird die Durchführungsebene von der Metaebene getrennt und der Prozess selbst diskutierbar.
 
-Ein häufiger Prozeßzyklus folgt dem PCDA-Modell.
+Ein häufiger Prozesszyklus folgt dem PCDA-Modell.
 
 ## ISMS
 
@@ -269,7 +269,7 @@ BS 7799 definiert foilgende Tätigkeitfelder:
 - Personnel Security
   - Job Definitionen und Profile
   - Ausbildung
-  - Mißbrauch und Kommunikationskanäle
+  - Missbrauch und Kommunikationskanäle
 - Physical und Environmental Security
   - Sicherheitsbereiche
   - Diebstahlschutz, Infrastrukturschutz
