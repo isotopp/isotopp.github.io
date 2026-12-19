@@ -24,7 +24,7 @@ Zeitungsberichten oft falsch oder gar verzerrt dargestellt. Daran ist die
 Piratenpartei sicher nicht ganz unschuldig, weil die Positionen der Partei
 in ihren eigenen Texten ideologisch nicht ganz klar formuliert sind.
 
-Aber der Hauptgrund ist tatsächlich, daß in den Medien das Vokabular und die
+Aber der Hauptgrund ist tatsächlich, dass in den Medien das Vokabular und die
 Ideen komplett fehlen, die notwendig sind, um eine der wichtigsten
 Bewegungen der letzten 40 Jahre korrekt zu erfassen - denn was im Bereich
 der Software-Entwicklung unter de Namen 'Freie Software' subsumiert wird,
@@ -32,7 +32,7 @@ existiert auch außerhalb dieses Bereiches, aber nicht unter einem
 einheitlichen Namen. Wir kennen es unter Begriffen wie freie Musik, Creative
 Commons, Social Media, Blogosphäre und vielen anderen Begriffen mehr. Es
 steht für eine neue, andere Art von Kulturschaffen, eine, die von der
-Politik und den traditionellen Kreativen nicht oder nicht vollständig erfaßt
+Politik und den traditionellen Kreativen nicht oder nicht vollständig erfasst
 wird.
 
 Was genau ist anders?
@@ -83,10 +83,10 @@ auf Teilen von meinen Ideen und Werken auf.
 Das funktioniert, weil mehrere Dinge zusammentreffen.
 
 Einmal: In dem New Yorker-Artikel über die Logik des Kostenlosen wird
-gezeigt, daß sich die Dinge verändern, wenn der Preis einer Sache als Null
+gezeigt, dass sich die Dinge verändern, wenn der Preis einer Sache als Null
 wahrgenommen wird.
 
-Es wird auch gezeigt, daß der Preis einer solchen Sache womöglich nicht
+Es wird auch gezeigt, dass der Preis einer solchen Sache womöglich nicht
 wirklich Null ist - er wird nur so wahrgenommen, weil wir feste
 Infrastrukturkosten mental nicht auf eine einzelne Transaktion umrechnen,
 sondern als bloße Kosten unserer Existenz pauschal abschreiben - zwar sieht
@@ -102,12 +102,12 @@ den Transaktionskosten der Flickr-, Blog- oder sonstwie-Teilnahme ab. Man
 oder 'sowieso grad einen Text fertig geschrieben'. Dann kann man den auch
 noch mal schnell ins Netz stellen, aufarbeiten, oder sonstwie verfügbar
 machen. Solange die Kosten für diese _individuelle_ Transaktion so klein
-sind, daß sie als nicht existent wahrgenommen werden greift die Logik des
+sind, dass sie als nicht existent wahrgenommen werden greift die Logik des
 Kostenlosen - ich will das einmal als _subjektive Kostenlosigkeit_ oder
 _marginale Transaktionskosten_ bezeichnen.
 
 Zum anderen: Die Vorbedingungslosigkeit des Teilens der Ergebnisse meiner
-Arbeit heißt nicht, daß das Teilen tatsächlich bedingungslos ist. Lizenzen
+Arbeit heißt nicht, dass das Teilen tatsächlich bedingungslos ist. Lizenzen
 wie Creative Commons (insbesondere in der BY-SA-Variante) oder Konstrukte
 wie die GNU General Public License wären sonst unnötig. Tatsächlich gibt es
 eine _Nachbedingung_, und diese ist _Fairness_. So wie ich die Ergebnisse
@@ -118,10 +118,10 @@ Diese Nachbedingung vermeidet die
 
 Diese beiden Eckpunkte - subjektive Kostenlosigkeit und Fairness - erzeugen
 etwas, das in der Welt außerhalb des Netzes weithin unbekannt ist und sehr
-selten gesehen wird: Sie erzeugen Überfluß und aus dem Überfluß Kooperation,
-und dadurch noch mehr Überfluß: Wenn ich (erstens) von was auch immer genug
+selten gesehen wird: Sie erzeugen Überfluss und aus dem Überfluss Kooperation,
+und dadurch noch mehr Überfluss: Wenn ich (erstens) von was auch immer genug
 für mich habe und ich (zweitens) durch das Teilen keinen Aufwand habe und
-ich (drittens) bemerke, daß ein anderer mein Teilen nicht zur persönlichen
+ich (drittens) bemerke, dass ein anderer mein Teilen nicht zur persönlichen
 Bereicherung verwendet, dann greift ein Teil der menschlichen Natur, dem das
 Teilen eine Freude ist und es entsteht eine kooperative Kultur.
 
@@ -132,7 +132,7 @@ als Piraterie und 'Diebstahl' ideologisiert wird, das ist in den Begriffen
 des Netzes in Wirklichkeit etwas anderes: Es ist Kooperation.
 
 Es ist dieselbe Kooperation, die mich meine Texte kostenlos ins Netz stellen
-läßt, die Menschen bewegt, alle Charthits der letzten 50 Jahre zu sammeln,
+lässt, die Menschen bewegt, alle Charthits der letzten 50 Jahre zu sammeln,
 zu digitalisieren, korrekt zu taggen und dann über Monate hinweg als Torrent
 zu seeden. Wir beide bringen eine Dienstleistung für alle anderen Teilnehmer
 im Netz, wir stellen eine Ressource bereit, die kopiert werden kann, die
@@ -153,10 +153,10 @@ eines Stücks Kultur. Es **schafft** Kultur.
 
 Diese Sichtweise und dieses Denken ist Rechteverwertern vollkommen fremd.
 Ihre Aufgabe, die Grundlage ihrer Existenz, ist es ja genau Knappheit zu
-schaffen, Bedarf zu fördern und Verfügbarkeit so gering zu halten, daß aus
+schaffen, Bedarf zu fördern und Verfügbarkeit so gering zu halten, dass aus
 dieser Differenz Gewinne abgeschöpft werden können.
 
-Das - dieser fundamentale Unterschied im Denken - ist der Riß, der durch
+Das - dieser fundamentale Unterschied im Denken - ist der Riss, der durch
 unsere Gesellschaft geht, wenn wir über die Urheberrechtsfrage diskutieren.
 
 Wir haben zwei Universen, das des kooperativen und das des kompetitiven
@@ -188,4 +188,4 @@ etwa das:
  Das bringt die Piratenpartei so derzeit nicht klar rüber. Weil ihr die
 Worte fehlen - die Gesellschaft außerhalb des Netzes kennt die Konzepte
 nicht und hat keine Worte dafür, und den Piraten ist es wie den meisten
-Netzbewohnern so selbstverständlich, daß sie keine Worte dafür brauchen.
+Netzbewohnern so selbstverständlich, dass sie keine Worte dafür brauchen.
