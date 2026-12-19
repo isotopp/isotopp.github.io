@@ -13,9 +13,9 @@ aliases:
 ---
 AMQP, das Queueing-Protokoll, ist der zentrale Kommunikationsbus im verteilt arbeitenden Openstack-System: API-Server nehmen Arbeitsaufträge via Web-Interface oder REST-API entgegen, verwandeln sie in AMQP-Messages und die irgendwo im System laufenden Consumer arbeiten die Aufträge ab und geben Resultate zurück.
 
-Natürlich will man das ganze System betreiben ohne sich irgendwo ein ekeliges Erlang einzutreten, stellt dann aber schnell fest, daß QPid ein blöder Scheiß ist, der beim leisesten Windhauch umfällt. Rabbit dagegen läuft durch. Ok, was tun?
+Natürlich will man das ganze System betreiben ohne sich irgendwo ein ekeliges Erlang einzutreten, stellt dann aber schnell fest, dass QPid ein blöder Scheiß ist, der beim leisesten Windhauch umfällt. Rabbit dagegen läuft durch. Ok, was tun?
 
-Das Buch hier gibt einem ein solides Handle, um einen Rabbit sinnvoll betreiben, administrieren und debuggen zu können und diskutiert auch die wichtigsten Programmier-Paradigmen, mit denen man zu tun hat. Das ist gut, weil man mit Sicherheit auch im Code rumwühlen muß, wenn man ein Openstack am Hacken hat, denn fertig ist das noch lange nicht.
+Das Buch hier gibt einem ein solides Handle, um einen Rabbit sinnvoll betreiben, administrieren und debuggen zu können und diskutiert auch die wichtigsten Programmier-Paradigmen, mit denen man zu tun hat. Das ist gut, weil man mit Sicherheit auch im Code rumwühlen muss, wenn man ein Openstack am Hacken hat, denn fertig ist das noch lange nicht.
 
 Ekeliges Thema, notwendiges Buch.
 
