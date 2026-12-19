@@ -20,4 +20,4 @@ Wenn Sie eine Webseite von der Domain web.de anfordern, sind darauf Verweise auf
 
 Ihre Firewall ist übersensibel und interpretiert diese Verbindungsaufbauten wegen der aufeinanderfolgenden Portnummern als Portscan. Es handelt sich jedoch nicht um einen Angriffsversuch von img.web.de, ja noch nicht einmal um von unserem Rechner ausgehende Verbindungen. Stattdessen interpretiert Ihre Firewall Aktionen genau des Rechners, den sie schützen soll als Angriff auf diesen Rechner.
 
-Bitte konfigurieren Sie Ihre Firewall so, daß sie keine Falschmeldungen mehr erzeugt oder ignorieren Sie die Meldungen.
+Bitte konfigurieren Sie Ihre Firewall so, dass sie keine Falschmeldungen mehr erzeugt oder ignorieren Sie die Meldungen.
