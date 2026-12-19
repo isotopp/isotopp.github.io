@@ -11,7 +11,7 @@ aliases:
 ---
 
 Mit dem Ende dieser Woche [endet nicht nur die MySQL Deutschland GmbH]({{< relref "2008-01-16-sunw-aeh-java.md" >}})</a>, sondern auch meine Tätigkeit bei MySQL. 
-Den neuen Vertrag bei Sun habe ich, anders als zunächst geplant, nicht unterschrieben - mir ist relativ schnell klar geworden, daß ich mich in einer Firma dieser Größe nicht wohlfühlen werde.
+Den neuen Vertrag bei Sun habe ich, anders als zunächst geplant, nicht unterschrieben - mir ist relativ schnell klar geworden, dass ich mich in einer Firma dieser Größe nicht wohlfühlen werde.
 
 Für MySQL bin ich seit Ende des Jahres 2005 unterwegs gewesen - bis zu 180 Tage im Jahr.
 Neben einigen größeren Projekten habe ich sehr viel kleineres Consulting gemacht - "Pivot-Consulting", bei dem es nicht darum geht ein Projekt umzusetzen, sondern den Kunden dazu zu befähigen, das Projekt selber zu schaukeln.
@@ -20,7 +20,7 @@ Ich habe außerdem durchschnittlich 60 Arbeitsstunden pro Woche inklusive Reisez
 
 Spannend war's und einigermaßen einträglich auch.
 Aber der Verkauf an Sun und der Betriebsübergang machen es notwendig, dass ich mich frage, wovon ich da Teil werde und ob ich das will.
-Und daß ich mich frage, was ich die nächsten Jahre tun möchte - ob ich noch immer so viel Reisen möchte oder ob ich mal wieder eine Phase mit mehr Stabilität brauche. 
+Und dass ich mich frage, was ich die nächsten Jahre tun möchte - ob ich noch immer so viel Reisen möchte oder ob ich mal wieder eine Phase mit mehr Stabilität brauche. 
 Mein Körper hat mir in den vergangenen Monaten recht deutlich gemacht, wo seine Präferenzen liegen. 
 Das dazu.
 
@@ -57,11 +57,11 @@ Dies ist in vielen Fällen aufwendiger und schwerer zu kontrollieren als ein tra
 [indem man einfach mehr Boxen hin stellt](http://www.allthingsdistributed.com/2006/03/a_word_on_scalability.html).
 
 Im Job führt das oft zu Konflikten, wenn man auf einen traditionellen DBA oder Architekten trifft. 
-Dann ist es die Aufgabe des Consultants klarzumachen, daß dies eine valide Architektur ist, die sich oft bewiesen hat, ja daß es sogar die einzige Architektur ist, die sich auf globaler Skala unter allen wirklich großen Systemen durchgesetzt hat.
+Dann ist es die Aufgabe des Consultants klarzumachen, dass dies eine valide Architektur ist, die sich oft bewiesen hat, ja dass es sogar die einzige Architektur ist, die sich auf globaler Skala unter allen wirklich großen Systemen durchgesetzt hat.
 Das, was traditionelle Architekturen tun ist gut und richtig - wenn man Time To Market minimieren möchte und ein möglichst simpel erstellbares und debugbares System haben möchte.
 Wenn man aber die Größenordnung verlässt, in der man dieses Problem auf einer einzelnen Maschine abhandeln kann, dann setzen [physikalische Effekte ein]({{< relref "2007-08-11-zehn-zentimeter.md" >}}), die es zwingend machen, diese einfache und leicht zu kontrollierbare Welt zu verlassen.
 
-Diesen Übergang zu lehren und Kunden durch diesen Übergang zu begleiten ohne daß die Kundensysteme dabei offline gehen mussten war oft genug meine Aufgabe und die meiner Kollegen.
+Diesen Übergang zu lehren und Kunden durch diesen Übergang zu begleiten ohne dass die Kundensysteme dabei offline gehen mussten war oft genug meine Aufgabe und die meiner Kollegen.
 
 Auch Sun hat diese Lehre gut verinnerlicht - um 2001 herum war ich bei einem Sun Kunden tätig, der nicht weniger als zwölf Enterprise 10000 Maschinen in seinen Rechenzentren im Einsatz hatte.
 Diese Maschinen sind das Denkmal traditioneller synchroner Architekturen, 64 Prozessoren (72 bei den Nachfolgern) und 64 GB RAM (bis zu 576 GB RAM bei den Nachfolgemodellen), 24 Ebenen Multilayer auf der Backplane, Switches statt Busse zur Rechner-internen Kommunikation zwischen Karten und CPUs. 
