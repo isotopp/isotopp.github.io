@@ -42,7 +42,7 @@ Die
 bildet Verantwortliche aus, um sie zur Umsetzung von Datenschutzkonzepten zu befähigen.
 Die Schaffung des 
 [Datenschutzaudits](http://www.datenschutzzentrum.de/faq/audit.htm) 
-nach Landesdatenschutzgesetz erlaubt es öffentlichen Stellen, ihre technischen und organisatorischen Prozesse nach den Kriterien des Datenschutzaudits untersuchen zu lassen und sich am Ende mit einem Gütesiegel zertifizieren zu lassen, um so nachzuweisen, daß diese Umsetzung gelungen ist.
+nach Landesdatenschutzgesetz erlaubt es öffentlichen Stellen, ihre technischen und organisatorischen Prozesse nach den Kriterien des Datenschutzaudits untersuchen zu lassen und sich am Ende mit einem Gütesiegel zertifizieren zu lassen, um so nachzuweisen, dass diese Umsetzung gelungen ist.
 
 Das Gegenstück zum Audit für öffentliche Stellen ist das 
 [Gütesiegel 'Vom Datenschutz empfohlen'](http://www.datenschutzzentrum.de/faq/guetesiegel.htm)
@@ -68,7 +68,7 @@ Der dadurch entstehende gute Ruf des ULD macht die Einwerbung von Folgeprojekten
 Im Grunde ist das Vorgehen des ULD extrem listig:
 Statt sich in stupider Kontrolle und dem Bejammern von Fakten zu erschöpfen, nutzt man die durch den Haushalt des Landes bereitgestellten Mittel, um als Katalysator zu agieren und sich selbst tragende Projekte wie die Datenschutzakademie oder die Projektarbeit zu schaffen, oder gar Märkte neu zu schaffen, wie den Markt für Audit und Gütesiegel.
 
-Vollkommen logisch, daß man all dies nicht leisten kann, wenn man nur auf Landesebene agiert.
+Vollkommen logisch, dass man all dies nicht leisten kann, wenn man nur auf Landesebene agiert.
 Projekte wie 
 [Datenschutz.DE](http://www.datenschutz.de)
 haben ihren Ursprung zwar in Kiel, vereinen aber Mittel von 
