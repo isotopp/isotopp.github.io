@@ -18,7 +18,7 @@ aliases:
 
 ![](lauf_der_dinge.jpg)
 
-Leider ist das Video sehr alt (1987) und wurde ohne Budget mit Consumer-Equipment gedreht, sodass der Film an einigen Stellen mit Schärfe und Weißabgleich kämpft, aber dennoch ist das ganze Konzept so genial, daß man sich diese 30 Minuten einfach gönnen muss.
+Leider ist das Video sehr alt (1987) und wurde ohne Budget mit Consumer-Equipment gedreht, sodass der Film an einigen Stellen mit Schärfe und Weißabgleich kämpft, aber dennoch ist das ganze Konzept so genial, dass man sich diese 30 Minuten einfach gönnen muss.
 Was ich dann in Form der DVD getan habe.
 
 (Bestellt als Gebraucht-CD über Amazon France, geliefert von einer US-Firma über UK. Was für eine Odyssee)
