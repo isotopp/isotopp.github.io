@@ -19,11 +19,11 @@ ernsthaft für viel Geld verkauft. Jemand hat gleich zwei dieser Lücken
 verbrannt, um diesem Virus das Eindringen in bestimmte Systeme zu
 ermöglichen. Jemand hat außerdem zwei taiwanischen Treiberfirmen ihre
 Zertifikate geklaut, um signierten Gerätetreiber-Code in diese Rechner
-einschmuggeln zu können, ohne daß dabei die Sicherheitswarnleuchten angehen.
+einschmuggeln zu können, ohne dass dabei die Sicherheitswarnleuchten angehen.
 
 Stuxnet macht nicht viel, solange er nicht auf einer bestimmten Sorte
 Rechner ist, nämlich einem Rechner, an dem eine bestimmte Art von Siemens
-Prozeßrechner mit einer bestimmten Konfiguration von Spezialhardware
+Prozessrechner mit einer bestimmten Konfiguration von Spezialhardware
 angeschlossen ist, die mit bestimmten Parametern betrieben wird. Die
 bekannten Daten passen recht genau auf eine Anlage, wie sie im Iran zur
 Anreicherung von spaltbarem Material für Atombomben gebraucht wird.
@@ -41,10 +41,10 @@ könnten, wenn sie aus den Händen von Regierungen in die Hände von
 Nichtregierungen gelangen. Äh, ja.
 
 Das wird mit Sicherheit passieren. Aber genau genommen ist das gar nicht
-notwendig. In ganz vielen Fällen ist ausreichend, daß die Machbarkeit einer
+notwendig. In ganz vielen Fällen ist ausreichend, dass die Machbarkeit einer
 Sache bewiesen wird und das Konzept grob beschrieben wird, um viele Stellen
 zu ermutigen, auf diesem Gebiet eigene Forschungen und Entwicklungen zu
-betreiben. Wir können davon ausgehen, daß die organisierte Kriminalität in
+betreiben. Wir können davon ausgehen, dass die organisierte Kriminalität in
 Regierungs- und Nichtregierungsorganistionen in diesem Moment große
 Forschungsbudgets in diese Richtungen mobilisiert - ein digitales Wettrüsten
 hat begonnen.
