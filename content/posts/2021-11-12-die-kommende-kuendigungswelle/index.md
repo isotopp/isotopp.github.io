@@ -53,12 +53,12 @@ Einige Firmen haben sich anpassen können.
 Von denen hat keine ein Problem mit Churn oder Hiring, also damit, Personal halten zu können und neues anzuwerben.
 
 Es sind die Läden, die die Realität der vergangenen 2 Jahre negieren, die jetzt bluten, und zwar vom Kopfe her.
-Und Mitarbeiter, die seit 2 Jahren bewiesen haben, daß sie sehr gut und erfolgreich arbeiten können,
+Und Mitarbeiter, die seit 2 Jahren bewiesen haben, dass sie sehr gut und erfolgreich arbeiten können,
 
-- ohne daß sie jeden Tag 2 Stunden im Berufsverkehr verschwenden,
-- ohne daß das Kind als Schlüsselkind nach Hause kommen muss,
-- ohne daß ihnen das Management auf die Bildschirme glotzt, 
-- und ohne daß sie 3 von 8 Stunden pro Tag in Meetings zu bringen, von denen für sie maximal 20 Minuten relevant sind,
+- ohne dass sie jeden Tag 2 Stunden im Berufsverkehr verschwenden,
+- ohne dass das Kind als Schlüsselkind nach Hause kommen muss,
+- ohne dass ihnen das Management auf die Bildschirme glotzt, 
+- und ohne dass sie 3 von 8 Stunden pro Tag in Meetings zu bringen, von denen für sie maximal 20 Minuten relevant sind,
 
 solche Leute brechen jetzt auf - in Firmen, die anders arbeiten, in Berufe, die das nicht notwendig machen oder in ein Umfeld, das weniger dem späten 19. Jahrhundert verhaftet ist. Die Zukunft der Arbeit ist gerade angekommen, und die Leute ziehen um.
 
@@ -70,9 +70,9 @@ Kann man machen. Nicht schlau. So gar nicht.
 
 **Edit:** Nachtrag.
 
-Jemand schickt mir diesen [paywalled link zur SZ](https://www.sueddeutsche.de/wirtschaft/overemployed-home-office-usa-1.5461910), von dem eh nur der Anreißer interessant ist. Der Artikel beschreibt unter dem Begriff "Overemployed" Personen, die im Homeoffice so effizient sind, daß sie zwei bezahlte Vollzeitstellen besetzen, ohne Wissen der jeweiligen Arbeitgeber.
+Jemand schickt mir diesen [paywalled link zur SZ](https://www.sueddeutsche.de/wirtschaft/overemployed-home-office-usa-1.5461910), von dem eh nur der Anreißer interessant ist. Der Artikel beschreibt unter dem Begriff "Overemployed" Personen, die im Homeoffice so effizient sind, dass sie zwei bezahlte Vollzeitstellen besetzen, ohne Wissen der jeweiligen Arbeitgeber.
 
-Das geht natürlich nur mit [David Graeber's Bullshit Jobs](https://en.wikipedia.org/wiki/Bullshit_Jobs), aber es ist natürlich auch ein Zeichen dafür, daß die Arbeit, die diese Personen ausführen weder produktiv, noch notwendig noch sinnstiftend ist.
+Das geht natürlich nur mit [David Graeber's Bullshit Jobs](https://en.wikipedia.org/wiki/Bullshit_Jobs), aber es ist natürlich auch ein Zeichen dafür, dass die Arbeit, die diese Personen ausführen weder produktiv, noch notwendig noch sinnstiftend ist.
 
 Ich antwortete mit
 
@@ -87,7 +87,7 @@ Die Antwort war:
 
 **Edit:** Nachtrag.
 
-Einige Arbeitgeber insistieren dringend, daß "Mitarbeiter wenigstens einen Tag in der Woche im Büro sind", ohne das näher zu begründen.
+Einige Arbeitgeber insistieren dringend, dass "Mitarbeiter wenigstens einen Tag in der Woche im Büro sind", ohne das näher zu begründen.
 
 Bohrt man unauffällig und inoffiziell nach, heißt es "Wir haben sehr viele Expats, und wenn die statt von hier von ihrem Heimatland aus arbeiten, dann kommen wir von der Unternehmenssteuer her in Teufels Küche."
 
