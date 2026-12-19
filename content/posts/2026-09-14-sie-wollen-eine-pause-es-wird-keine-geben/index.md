@@ -57,7 +57,7 @@ ist wenn Unternehmen AIaaS kaufen und Token abnehmen.
 Und es sieht zunehmen so aus, als müssten sie das nicht tun.
 
 Die Finanzierungen sind zum Teil überzeichnet.
-Das klingt gesund, bedeutet aber nur, daß mehr Investoren eine hoch verzinste und gut besicherte Forderung kaufen wollen,
+Das klingt gesund, bedeutet aber nur, dass mehr Investoren eine hoch verzinste und gut besicherte Forderung kaufen wollen,
 als die Emission groß ist.
 CoreWeave konnte im Mai 2026 eine überzeichnete Finanzierung
 während der Syndizierung sogar um 50 Basispunkte billiger bekommen.
@@ -69,9 +69,9 @@ Deswegen wandert die Finanzierung in besicherte Kredite,
 GPU-backed Loans, Project Finance, Sale-and-Leaseback,
 Private Credit, ausländische Anleihemärkte und Staatsfonds.
 Die [OECD erwartet](https://www.oecd.org/content/dam/oecd/en/publications/reports/2026/03/global-debt-report-2026_59d2d627/e9d80efd-en.pdf),
-daß Private Credit in vier Jahren ungefähr 800 Milliarden USD zur AI-Expansion beitragen soll.
+dass Private Credit in vier Jahren ungefähr 800 Milliarden USD zur AI-Expansion beitragen soll.
 Sie schreibt im selben Bericht,
-daß selbst das für den geplanten Ausbau nicht reicht.
+dass selbst das für den geplanten Ausbau nicht reicht.
 
 # CoreWeave
 
@@ -88,12 +88,12 @@ Der Nettozinsaufwand in der Ergebnisrechnung betrug 1,18 Milliarden USD.
 CoreWeave machte im selben Zeitraum 4,7 Milliarden USD Umsatz
 und 1,37 Milliarden USD Verlust.
 
-Das Unternehmen muß weiter investieren,
+Das Unternehmen muss weiter investieren,
 um die bereits abgeschlossenen Kundenverträge bedienen zu können.
-Es muß zugleich alte Finanzierungen tilgen,
+Es muss zugleich alte Finanzierungen tilgen,
 während es neue aufnimmt.
 Seine eigene Risikobeschreibung sagt ausdrücklich,
-daß ungünstigere Kreditbedingungen die Erfüllung von Kundenverträgen verhindern können.
+dass ungünstigere Kreditbedingungen die Erfüllung von Kundenverträgen verhindern können.
 
 Das ist kein Softwareunternehmen mit etwas Fremdkapital.
 Das ist eine gehebelte Wette auf drei Annahmen:
@@ -208,7 +208,7 @@ Sie wollen nicht vergleichbar sein.
 
 xAI zeigt inzwischen unfreiwillig, warum.
 Vor der Verschmelzung mit SpaceX war die Firma eine schwarze Kiste.
-Nach dem SpaceX-Börsengang muß sie als Teil des AI-Segments berichtet werden.
+Nach dem SpaceX-Börsengang muss sie als Teil des AI-Segments berichtet werden.
 
 Das [AI-Segment von SpaceX](https://www.sec.gov/Archives/edgar/data/1181412/000162828026052535/spcx-20260630.htm)
 verlor im zweiten Quartal 2026 operativ 1,26 Milliarden USD,
@@ -230,16 +230,16 @@ Stromanschlüsse, Hallen und Leitungen können so lange halten.
 Beschleuniger tun es nicht.
 
 Microsoft sagt selbst,
-daß ungefähr zwei Drittel seines aktuellen Capex in kurzlebige Assets gehen,
+dass ungefähr zwei Drittel seines aktuellen Capex in kurzlebige Assets gehen,
 hauptsächlich GPUs und CPUs.
 Die Hardware altert in wenigen Jahren.
 Die Modelle und Inferenzverfahren altern in Monaten.
 
 Auf der Einnahmeseite sind die Laufzeiten teilweise viel kürzer.
 SpaceX schreibt zum Beispiel,
-daß seine AI-Cloud-Verträge nach der Anlaufphase mit 90 Tagen Frist gekündigt werden können.
+dass seine AI-Cloud-Verträge nach der Anlaufphase mit 90 Tagen Frist gekündigt werden können.
 In demselben Risikokapitel steht,
-daß effizientere Modelle und alternative Architekturen die Nachfrage nach Infrastruktur reduzieren können.
+dass effizientere Modelle und alternative Architekturen die Nachfrage nach Infrastruktur reduzieren können.
 
 Das ist der Kern des Problems:
 
@@ -250,7 +250,7 @@ Ein Rechenzentrum kann ausgelastet sein und trotzdem eine schlechte Investition 
 Wenn der Marktpreis für dieselbe Aufgabe schneller fällt als Strom,
 Zins und Abschreibung, erzeugt mehr Nutzung keine gute Marge.
 
-Wir haben dadurch die Situation, daß zugleich die AI-Nutzung explodieren kann,
+Wir haben dadurch die Situation, dass zugleich die AI-Nutzung explodieren kann,
 aber AIaaS als Modell nicht ertragreich realisiert werden kann,
 weil es die erwarteten fantastischen Margen nicht liefern kann.
 Es generiert höchstens gewöhnliches Hosting mit gewöhnlichen Cloud-Margen.
@@ -259,14 +259,14 @@ Es generiert höchstens gewöhnliches Hosting mit gewöhnlichen Cloud-Margen.
 
 Es gibt kein [Moore's Law für Inferenz]({{< relref "2026-07-22-moores-law-und-die-ai-blase" >}}).
 Es gibt keine Industrie-Roadmap,
-die alle zwei Jahre verläßlich doppelt so viele brauchbare Transistoren zum selben Preis garantiert.
+die alle zwei Jahre verlässlich doppelt so viele brauchbare Transistoren zum selben Preis garantiert.
 
 Es gibt aber gerade eine Entwicklung mit derselben wirtschaftlichen Wirkung,
-die sich vielleicht bis zu einem gewissen Punkt stabilsieren läßt.
+die sich vielleicht bis zu einem gewissen Punkt stabilsieren lässt.
 
 Denn alle paar Monate werden Modelle besser, während der Aufwand pro Token sinkt.
 Der genaue Faktor ist nicht wichtig.
-Wichtig ist, daß die Faktoren multipliziert werden.
+Wichtig ist, dass die Faktoren multipliziert werden.
 
 Die Fortschritte kommen aus vielen Richtungen gleichzeitig:
 
@@ -364,7 +364,7 @@ aber lokal, privat und ohne Preis pro Token.
 # Bessere Modelle erhöhen den Druck
 
 Man könnte annehmen,
-daß ein neues stärkeres Frontier-Modell den zentralen Anbietern wieder Abstand verschafft.
+dass ein neues stärkeres Frontier-Modell den zentralen Anbietern wieder Abstand verschafft.
 Vielleicht ist das auch so, für manche Anwendungen.
 Für "SWE" (Software Engineering) ist was wir haben aber in der Regel ausreichend.
 
@@ -395,7 +395,7 @@ die Lebensdauer der vorhandenen Modelle verlängern
 und die Preise länger oben halten.
 
 Das ist ein klassisches Abrüstungsproblem.
-Jeder einzelne Anbieter muß weiter investieren,
+Jeder einzelne Anbieter muss weiter investieren,
 weil ein anderer sonst die Capability Leadership übernimmt.
 Gemeinsam wären sie finanziell besser gestellt,
 wenn alle weniger investierten.
@@ -414,7 +414,7 @@ Selbst wenn morgen alle westlichen Labs stillstehen,
 arbeitet die bereits veröffentlichte Technik weiter.
 
 Trump hat eine Pause zunächst mit dem korrekten Argument abgelehnt,
-daß die USA damit den Vorsprung an China abgeben würden.
+dass die USA damit den Vorsprung an China abgeben würden.
 Die Pause wird die amerikanische Dominanz schwächen:
 mehr nicht-amerikanische und nicht-kontrollierte AI.
 
@@ -436,7 +436,7 @@ Die Werkzeuge dafür existieren:
 - Versicherungspflichten,
 - Cloud-KYC und Herkunftsnachweise für Modelle,
 - Procurement-Regeln für Staat und regulierte Branchen,
-- Ausschluß nicht zertifizierter Open Weights,
+- Ausschluss nicht zertifizierter Open Weights,
 - Exportkontrollen auf Beschleuniger, Speicher und Model Weights,
 - Einschränkungen gegen chinesische Modelle aus Gründen der Nationalen Sicherheit.
 
