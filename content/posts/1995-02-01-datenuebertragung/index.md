@@ -22,7 +22,7 @@ Informationen von einem Gerät zu einem anderen zu übertragen. Diese
 Formulierung ist mit Absicht genauso allgemein gewählt, wie sich das 
 Problem in der Wirklichkeit darstellen kann. Bei dem zu lösenden 
 Problem kann es sich um die einfache Übermittlung einer Grafikdateien 
-vom Rechner zum Drucker handeln, aber genausogut kann es sein, daß die 
+vom Rechner zum Drucker handeln, aber genausogut kann es sein, dass die 
 kompletten Konstruktionspläne eines Containerfrachters vom 
 koreanischen Konstruktionsbüro an eine Werft in Bremen oder Kiel 
 übermittelt werden müssen. Entsprechend vielfältig sind die Lösungen, 
@@ -55,11 +55,11 @@ man auch gelegentlich von einem Stapel oder *protocol stack*. Man
 kann nicht immer ein Protokoll oder eine Funktion in der realen Welt 
 genau auf eine Schicht im OSI-Referenzmodell abbilden. Das ist auch nicht
 notwendig, denn das Modell stellt nur eine Strukturierungshilfe dar und
-repräsentiert keine Gesetzmäßigkeit, nach der ein Protokoll zwangsläufig aufgebaut sein muß.
+repräsentiert keine Gesetzmäßigkeit, nach der ein Protokoll zwangsläufig aufgebaut sein muss.
 
 ## Von Punkt zu Punkt
 
-Um Daten übertragen zu können, muß zunächst
+Um Daten übertragen zu können, muss zunächst
 einmal eine Verbindung zwischen den beteiligten Geräten
 hergestellt werden. Genau damit beschäftigt sich die
 unterste Schicht des OSI-Protokollturmes, die
@@ -76,30 +76,30 @@ elektrischen Parameter einer seriellen Schnittstelle eines PC
 fest, während die parallele Schnittstelle durch eine
 Herstellernorm des Druckerherstellers **Centronics*
 beschrieben wird.  Andere Normen beschreiben die Hardware zum
-Anschluß an ein Ethernet, ein Token-Ring Netzwerk oder an
+Anschluss an ein Ethernet, ein Token-Ring Netzwerk oder an
 einen FDDI-Glasfaserring.
 
 Danach kann man sich Gedanken über ein *Übertragungsprotokoll*
 machen. Das Protokoll legt eine Verfahrensvorschrift fest, nach der 
 sich alle an der Übertragung beteiligten Geräte Zeichen auf dem 
-Übertragungsmedium signalisieren dürfen. Dabei muß nicht nur das wie 
+Übertragungsmedium signalisieren dürfen. Dabei muss nicht nur das wie 
 der Zeichenübertragung geregelt werden, sondern auch das wann. Das 
-bedeutet: Man muß nicht nur festlegen, wie und mit welcher 
+bedeutet: Man muss nicht nur festlegen, wie und mit welcher 
 Geschwindigkeit die einzelnen Bits eines Datenbytes codiert werden, 
-sondern man muß auch festlegen, wie ein Gerät seine Übertragung 
-anmelden muß. Einerseits verhindert man damit, daß mehrere Sender 
+sondern man muss auch festlegen, wie ein Gerät seine Übertragung 
+anmelden muss. Einerseits verhindert man damit, dass mehrere Sender 
 gleichzeitig versuchen, einem Empfänger eine Nachricht zu senden und 
 sich gegenseitig blockieren. 
 Diesen Teil eines Protokolles nennt man *media access layer*, weil er den Zugriff auf das Datenübertragungsmedium - sprich: das Kabel - regelt.
-Andererseits muß der Empfänger die Möglichkeit haben, eine Datenübertragung abzulehnen, weil er z.B. intern noch mit der Verarbeitung einer vorhergehenden Nachricht beschäftigt ist oder weil seine Puffer voll sind und die Daten deswegen nicht entgegen nehmen kann. 
-Diesen Teil eines Protokolles nennt man *flow control* (Datenflußkontrolle).
+Andererseits muss der Empfänger die Möglichkeit haben, eine Datenübertragung abzulehnen, weil er z.B. intern noch mit der Verarbeitung einer vorhergehenden Nachricht beschäftigt ist oder weil seine Puffer voll sind und die Daten deswegen nicht entgegen nehmen kann. 
+Diesen Teil eines Protokolles nennt man *flow control* (Datenflusskontrolle).
 
 ## Bitte nicht stören
 
 Jede Datenübertragung in der wirklichen Welt hat mit dem Problem 
 mehr oder minder starker Störungen zu kämpfen. Nachdem man das Problem 
 der Datenübertragung erst einmal grundsätzlich gelöst hat, kann man 
-sich daran machen, das Übertragungsprotokoll so zu verbessern, daß 
+sich daran machen, das Übertragungsprotokoll so zu verbessern, dass 
 solche Übertragungsfehler erkannt und korrigiert werden können. 
 Derartige Spezifikationen werden im OSI-Modell in die zweite Schicht, 
 die *data link layer*, eingeordnet. Die Korrektur von 
@@ -110,7 +110,7 @@ das ursprüngliche Zeichen zurückzuberechnen. Zum anderen könnte man
 sich darauf beschränken, Fehler nur zu erkennen und dem Sender zu 
 signalisieren, die beschädigten Daten ein weiteres Mal zu übertragen. 
 
-Dies ist das gebräuchlichere Verfahren, aber es setzt voraus, daß es 
+Dies ist das gebräuchlichere Verfahren, aber es setzt voraus, dass es 
 Rückkanal existiert, über den der Empfänger den Sender darüber 
 informieren kann, ob und wie gut die Übertragung funktioniert hat. 
 Wenn man sowieso schon dabei ist, mit verschiedenen Codierungen zu 
@@ -141,9 +141,9 @@ den Zielrechner endlich erreicht.
 
 *Bild 2: Ein Router nimmt ein Paket und leitet es an einen näher am Ziel gelegenen Rechner weiter. Auf diese Weise entstehen indirekte Verbindungen.*
 
-Um aus einem Netz von Punkt-zu-Punkt Verbindungen also ein echtes Rechnernetz zu machen, muß 
+Um aus einem Netz von Punkt-zu-Punkt Verbindungen also ein echtes Rechnernetz zu machen, muss 
 man eine Route oder einen Pfad festlegen können, auf dem Informationen 
-übermittelt werden sollen. Dementsprechend muß man seinen Rechnern 
+übermittelt werden sollen. Dementsprechend muss man seinen Rechnern 
 *routing* beibringen. In einem gut ausgebauten Rechnernetz kann es 
 mehr als eine Route geben, auf der man von einem Rechner zu einem 
 anderen gelangt. Dementsprechend wird ein guter Router nicht einfach 
@@ -152,23 +152,23 @@ oder möglichst billige Route zum Ziel zu finden. Routingprotokolle
 werden im OSI-Modell in die dritte Schicht eingeordnet, die 
 dementsprechend *network layer* heißt.
 
-Wenn man routet, kann es nicht nur vorkommen, daß eine Nachricht 
-über mehr als eine Leitung übertragen werden muß, bis sie am Ziel ist, 
+Wenn man routet, kann es nicht nur vorkommen, dass eine Nachricht 
+über mehr als eine Leitung übertragen werden muss, bis sie am Ziel ist, 
 sondern es müssen auch Nachrichten von verschiedenen Systemen über 
-eine Leitung übertragen werden. Die Leitung muß also zwischen 
+eine Leitung übertragen werden. Die Leitung muss also zwischen 
 verschiedenen Benutzern aufgeteilt werden. Dies erreicht man durch 
 *Multiplexen* der Verbindung. Dabei werden die verschiedenen 
 Datenpakete unterschiedlicher Benutzer entweder nacheinander 
 übertragen (serielles Multiplexen) oder gleichzeitig, aber in 
 verschiedenen Frequenzbereichen, übermittelt (paralleles Multiplexen). 
-Außerdem kann es vorkommen, daß Routen zusammenbrechen, weil ein 
+Außerdem kann es vorkommen, dass Routen zusammenbrechen, weil ein 
 Rechner auf dem Weg ausgefallen ist oder ein Kabel beschädigt worden 
 ist. Dadurch werden Routen ungültig und es kommt zu 
 Übertragungsfehlern, die korrigiert werden müssen. Dies ist die 
 Aufgabe der vierten OSI-Schicht, der *transport layer*.
 
 Nach der vierten Ebene des OSI-Protokollturmes hat man ein 
-Verfahren definiert, daß es zwei beliebigen Programmen über ein 
+Verfahren definiert, dass es zwei beliebigen Programmen über ein 
 Rechnernetz hinweg erlaubt, einen beliebigen Bytestrom auszutauschen. 
 Dieser Datenstrom hat noch keine Struktur, so wie eine Datei aus der 
 Sicht des Betriebssystems zunächst auch nur eine strukturlose 
@@ -194,11 +194,11 @@ wählen. Bei dieser Form der Übertragung hat man ganzes Bündel von
 Datenleitungen, etwa 8 Datenleitungen zur parallelen Übertragung eines 
 Bytes bei der Centronics-Schnittstelle. Auf je einer Leitung wird 
 dabei eines der 8 Bits eines Bytes signalisiert. Leider sind 
-elektronische Bauteile nicht immer gleich schnell, sodaß es sein kann, 
-daß Bit 3 einer Leitung einen winzigen Bruchteil einer Sekunde eher 
+elektronische Bauteile nicht immer gleich schnell, sodass es sein kann, 
+dass Bit 3 einer Leitung einen winzigen Bruchteil einer Sekunde eher 
 verfügbar ist, als etwa Bit 6. Deswegen sieht man noch eine neunte 
 Leitung vor, die als Steuerleitung (*Strobe*, "Bitte sehr") 
-fungiert und signalisiert, daß die Inhalte der acht Datenleitungen 
+fungiert und signalisiert, dass die Inhalte der acht Datenleitungen 
 gültig sind.
 
 ![1995/02/bild3.gif](bild3.gif)
@@ -214,7 +214,7 @@ fertig ist.
 Auf diese Weise regelt sich nicht nur die 
 Übertragungsgeschwindigkeit zwischen den beiden Partnern ganz 
 automatisch, sondern man hat auch ohne Mehraufwand ein Verfahren zur 
-Flußkontrolle bekommen: Wenn der Drucker keine weiteren Daten annehmen 
+Flusskontrolle bekommen: Wenn der Drucker keine weiteren Daten annehmen 
 kann, weil sein Puffer voll ist oder er zur Bearbeitung eines Zeichens 
 längere Zeit benötigt (um etwa das Papier vorzuschieben), kann er das 
 Bestätigungssignal verzögern und so den Sender auf die von ihm 
@@ -227,9 +227,9 @@ Größenordnung von 60 bis 150 KB pro Sekunde. Noch größere
 Geschwindigkeiten erlauben die in der Regel recht trägen 
 Ausgangsbausteine eines PC nicht.
 
-Parallele Datenübertragung ist relativ aufwendig: Immerhin muß für 
+Parallele Datenübertragung ist relativ aufwendig: Immerhin muss für 
 jedes Bit, das zu Übertragen ist, eine eigene Leitung verlegt werden. 
-Das ist bei größeren Entfernungen zu teuer, denn man muß nicht nur 
+Das ist bei größeren Entfernungen zu teuer, denn man muss nicht nur 
 viele Kabel verlegen, sondern diese auch gegeneinander abschirmen, 
 damit sie sich nicht beeinflussen. Deswegen wird parallele 
 Datenübertragung nur dort eingesetzt, wo kurze Strecken zu überbrücken 
@@ -246,7 +246,7 @@ Empfangedaten und eine gemeinsame Masseleitung, damit ein elektrischer
 Bezugspegel existiert. Und dabei ist bei einer seriellen Schnittstelle 
 dann schon Kommunikation in beide Richtungen möglich, während eine 
 Centronics-Schnittstelle nur als Sender betrieben wird.  Doch dadurch, 
-daß die einzelnen Bits nacheinander über eine einzelne Leitung 
+dass die einzelnen Bits nacheinander über eine einzelne Leitung 
 übermittelt werden müssen, ist diese Art der Übertragung langsamer: 
 Ein PC erreicht eine Höchstgeschwindigkeit von 115200 Bit pro Sekunde, 
 das sind etwa 11.2 KB/Sekunde.
@@ -271,19 +271,19 @@ eingestellt sind, wird die Übertragung nicht gelingen.
 
 ![1995/02/bild5.gif](bild5.gif)
 
-*Bild 5: Bitfolge auf einem V.24 Kabel zur Übertragung eines 7 Bit Zeichens mit gerader Parität: Nach dem Startbit folgenden die 7 Datenbits, das niederwertigste Bit zuerst. Das Paritätsbit sorgt dafür, daß die Anzahl der Einsbits im Datenwort gerade ist. Mit dem Stopbit wird das Ende des Datenwortes signalisiert.*
+*Bild 5: Bitfolge auf einem V.24 Kabel zur Übertragung eines 7 Bit Zeichens mit gerader Parität: Nach dem Startbit folgenden die 7 Datenbits, das niederwertigste Bit zuerst. Das Paritätsbit sorgt dafür, dass die Anzahl der Einsbits im Datenwort gerade ist. Mit dem Stopbit wird das Ende des Datenwortes signalisiert.*
 
 Das Verfahren zur Übermittlung von Zeichen ist genau wie die 
 Steckerbelegung und die verwendeten Spannungen in der V.24-Norm 
 festgelegt. Wenn kein Zeichen zur Übertragung anliegt, soll die 
 Schnittstelle auf 1-Pegel liegen. Sobald dann ein Zeichen zu 
 übertragen ist, wird zunächst durch Übermittlung eines 0-Bits 
-signalisiert, daß jetzt ein Zeichen zu übertragen ist. Dieses 0-Bit 
+signalisiert, dass jetzt ein Zeichen zu übertragen ist. Dieses 0-Bit 
 wird als Startbit bezeichnet. Danach werden die einzelnen Bits eines 
 Bytes übermittelt, und zwar mit dem niederwertigsten Bit zuerst. Nach 
 dem Byte wird eventuell noch ein Paritätsbit zur Fehlererkennung 
 mitgesendet und danach wird die Leitung für eine gewisse Mindestdauer 
-auf den Ruhepegel logisch 1 gelegt. Diese Pause stellt sicher, daß ein 
+auf den Ruhepegel logisch 1 gelegt. Diese Pause stellt sicher, dass ein 
 nachfolgendes Startbit sicher erkannt werden kann und wird als Stopbit 
 bezeichnet.
 
@@ -321,11 +321,11 @@ achte Bit gesetzt, um die Anzahl der 1-Bits im Zeichen wieder auf eine
 gerade Anzahl zu bringen.
 
 Auf diese Weise kann man Übertragungsfehler leicht erkennen: Da 
-nur Zeichen mit gerader Parität übermittelt werden, muß ein Zeichen 
+nur Zeichen mit gerader Parität übermittelt werden, muss ein Zeichen 
 mit ungerader Parität einer Störung zum Opfer gefallen sein. Leider 
 besteht ohne ein Protokoll zur Fehlerkorrektur keine Möglichkeit, 
-dieses Zeichen erneut übertragen zu lassen, sodaß man zwar die 
-Information hat, daß ein Fehler aufgetreten ist, aber keine Chance 
+dieses Zeichen erneut übertragen zu lassen, sodass man zwar die 
+Information hat, dass ein Fehler aufgetreten ist, aber keine Chance 
 hat, diesen zu korrigieren. Da Parität als Fehlerkorrektur also nur 
 von begrenztem Nutzen ist, verwendet man sie heute normalerweise nicht 
 mehr, sondern nutzt das achte Bit als normales Datenbit mit. Während 
@@ -334,14 +334,14 @@ Stopbit als Schnittstellenparameter gewählt hat, verwenden heute fast
 alle Systeme 8 Datenbits, keine Parität und ein Stopbit.
 
 Im Gegensatz zum Protokoll einer Centronics-Schnittstelle bekommt 
-man bei der V.24 Schnittstelle die Datenflußkontrolle nicht als 
+man bei der V.24 Schnittstelle die Datenflusskontrolle nicht als 
 Abfallprodukt des Übertragungsprotokolls. Stattdessen müssen 
 ausdrückliche Vereinbarungen zwischen dem Sender und dem Empfänger 
 getroffen werden. Für die bereits erwähnte Dreidrahtleitung verwendet 
 man dazu zwei besondere ASCII-Zeichen, die Zeichen Control-S (XOFF, 
 ASCII 13h) und Control-Q (ASCII 11h, XON). Wenn der Empfänger keine 
 weiteren Daten mehr aufnehmen kann, sendet er das Zeichen XOFF an den 
-Sender. Der Sender muß daraufhin die Übertragung einstellen. Sobald 
+Sender. Der Sender muss daraufhin die Übertragung einstellen. Sobald 
 der Empfänger wieder bereit ist, Daten entgegenzunehmen, signalisiert 
 er dies dem Sender mit dem Zeichen XON.
 
@@ -356,19 +356,19 @@ einer nicht transparenten Leitung müssen die Zeichen, die nicht direkt
 übermittelt werden können mit Hilfe eines <I>Escape-Mechanismus</I> 
 umschrieben werden.
 
-Eine andere Methode der Flußkontrolle verwendet statt zweier 
+Eine andere Methode der Flusskontrolle verwendet statt zweier 
 Zeichen zwei zusätzliche Steuerleitungen an der V.24 Schnittstelle. 
 Die Leitungen an den Pins 4 (Request to Send, RTS) und 5 (Clear to 
 Send, CTS) signalisieren für jeweils eine Übertragungsrichtung, ob 
 gesendet werden darf oder nicht. Solange die zu der jeweiligen 
 Datenleitung gehörige Steuerleitung 1-Pegel führt, darf gesendet 
-werden. Sobald der Pegel auf 0 wechselt, muß der Sender seine Arbeit 
+werden. Sobald der Pegel auf 0 wechselt, muss der Sender seine Arbeit 
 so lange einstellen, bis der Pegel wieder auf 1 wechselt. 
-Datenflußkontrolle mit RTS und CTS ist nicht nur transparent, sondern 
+Datenflusskontrolle mit RTS und CTS ist nicht nur transparent, sondern 
 auch schneller und sicherer als XON/XOFF-Steuerung. Gerade bei höheren 
 Datenraten sollte man daher dieses Verfahren vorziehen.
 
-## Übertragungsstreß
+## Übertragungsstress
 
 Hohe Datenraten sind auch aus einem anderen Grund ein Problem: 
 Normalerweise wird die serielle Schnittstelle in einem PC von einem 
@@ -396,7 +396,7 @@ gesockelt ist, auch leicht ausgetauscht werden.
 ## Fehlerkorrektur
 
 Bei der Übertragung von Dateien und Programmen ist es sehr 
-wichtig, daß auch bei schlechten Verbindungen alle Daten unverfälscht 
+wichtig, dass auch bei schlechten Verbindungen alle Daten unverfälscht 
 und fehlerfrei übermittelt werden. Schon ein einziges falsch gesetztes 
 Bit in einer Programmdatei kann fatale Folgen haben. Deswegen schützt 
 man eine Datenübertragung in der Regel mit einem 
@@ -422,7 +422,7 @@ an anderer Stelle) nicht erkennen. CRC-Prüfziffern (*cyclic
 redundancy check*) erkennen alle diese und viele andere 
 Veränderungen an Daten und werden deswegen in der Computertechnik 
 immer dann eingesetzt, wenn die Integrität eines Datenblockes 
-gesichert werden muß.
+gesichert werden muss.
 
 *XMODEM* ist auch aus anderen Gründen ein relativ schlechtes
 Protokoll: Es überträgt keine Informationen über die Datei. Weder der 
@@ -430,17 +430,17 @@ Dateiname noch die Länge, das Datum oder eventuell vorhandene
 Dateieigentümer oder Zugriffsrechte werden übermittelt. Außerdem 
 wartet XMODEM nach jedem gesendeten Block erst auf die Bestätigung der 
 Gegenseite, bevor der nächste Datenblock verschickt wird. Ein 
-Datenpaket muß gewissermaßen erst seine Rundreise auf einer Leitung 
+Datenpaket muss gewissermaßen erst seine Rundreise auf einer Leitung 
 beendet haben, bevor das nächste Datenpaket verschickt werden kann. 
 Man kann sich eine Datenleitung vorstellen, wie einen Gartenschlauch: 
-Nachdem man das Ventil aufgedreht hat, muß der Schlauch erst 
+Nachdem man das Ventil aufgedreht hat, muss der Schlauch erst 
 vollaufen, bevor am Ende des Schlauches Wasser austritt. XMODEM 
 versendet die Daten jetzt nicht als Strom, sondern schickt sie 
 gewissermaßen schluckweise durch die Leitung. Auf diese Weise wird 
 möglicherweise ein Großteil der Übertragungskapazität der Leitung 
 verschenkt.
 
-ZMODEM hat diese Probleme nicht: Nicht nur, daß es Dateinamen, 
+ZMODEM hat diese Probleme nicht: Nicht nur, dass es Dateinamen, 
 Länge und andere Informationen mit überträgt. Es ist auch in der Lage, 
 weitere Datenblöcke zu versenden, bevor die Bestätigungen für 
 vorhergehende Pakete eingegangen sind.
@@ -449,15 +449,15 @@ vorhergehende Pakete eingegangen sind.
 
 *Bild 7: Der Sender kann dem Empfänger vorauseilen. Er sendet Daten,
 deren Empfang der Empfänger noch nicht bestätigt hat. Das bedeutet, für
-solche unbestätigten Daten muß der Sender damit rechnen, daß sie nicht
+solche unbestätigten Daten muss der Sender damit rechnen, dass sie nicht
 ordnungsgemäß beim Empfänger angekommen sind und noch einmal gesendet werden
 müssen. Daten, die bereits als fehlerfrei bestätigt sind, kann der Sender
 als erledigt betrachten.*
 
 *Die Frage ist: Wie groß darf soll der Sender das Transferfenster werden
-lassen? Läßt er es zu klein, kann es sein, daß er auf die Bestätigungen des
-Empfängers warten muß, bevor er weiter senden darf. Läßt der Sender das
-Transferfenster zu groß werden, muß er sehr viel Speicher für Puffer
+lassen? Lässt er es zu klein, kann es sein, dass er auf die Bestätigungen des
+Empfängers warten muss, bevor er weiter senden darf. Lässt der Sender das
+Transferfenster zu groß werden, muss er sehr viel Speicher für Puffer
 bereitstellen.*
 
 In diesem Fall 
@@ -483,7 +483,7 @@ durchgehendes Kabel, sondern vielfach durch Filter, Verstärker und
 andere elektrische Dinge unterbrochen. Sie ist für Gleichspannungen 
 nicht durchlässig, sondern kann nur Wechselspannungen, elektrisch 
 codierte Töne nämlich, übertragen. Bevor man Daten also über eine 
-Telefonleitung übertragen kann, muß man sie in hörbare Töne umwandeln. 
+Telefonleitung übertragen kann, muss man sie in hörbare Töne umwandeln. 
 Diese Umwandlung wird von einem *Modem* vorgenommen. Der Name ist 
 ein Kunstwort aus den Begriffen Modulator und Demodulator und 
 beschreibt in etwa die Funktionsweise des Gerätes: Ein gleichmäßiger 
@@ -491,7 +491,7 @@ Ton, der Datenträgerton, wird abhängig von den zu übertragenden Daten
 verändert.
 
 Im einfachsten Fall ordnet man dabei einem Eins-Bit einen Ton und 
-einem Null-Bit einen anderen Ton zu. Auf diese Weise beeinflußt man 
+einem Null-Bit einen anderen Ton zu. Auf diese Weise beeinflusst man 
 jedoch nur einen einzigen Parameter einer Schwingung, nämlich die 
 Tonhöhe, die Frequenz.  Außerdem überträgt man so nur ein Bit zur 
 Zeit.
@@ -500,7 +500,7 @@ Zeit.
 
 *Bild 8: Das Diagramm zeigt Phasenwinkel und Amplitudenwerte eines
 Signals. Der Sender steuert zur Signalisierung eines von 16 Zuständen Phase
-und Amplitude seines Signals so, daß er einen der markierten Punkte trifft.
+und Amplitude seines Signals so, dass er einen der markierten Punkte trifft.
 Auf diese Weise können in einem Zustand 4 Bit signalisiert werden.*
 
 *Durch Störungen der Übertragung kommt beim Empfänger nicht genau das Signal
@@ -508,8 +508,8 @@ an, das der Sender auf das Kabel schickt. Stattdessen wird der angesteuerte
 Punkt nur in der Nähe der markierten Punkte liegen und zwar um so weiter
 von den Punkten entfernt, je stärker das Signal gestört wird. Auf schlechten
 Leitungen verschwimmen die Punkte also stärker als auf guten Leitungen. Wenn
-die Störungen so groß werden, daß die Punkte ineinander verschwimmen, ist
-die Leitungsqualität so schlecht, daß keine Datenübertragung mehr möglich
+die Störungen so groß werden, dass die Punkte ineinander verschwimmen, ist
+die Leitungsqualität so schlecht, dass keine Datenübertragung mehr möglich
 ist.*
 
 Wenn man gleichzeitig mehrere Parameter einer Schwingung 
@@ -573,7 +573,7 @@ im zwei Richtungen vor. Grundsätzlich unterscheidet man drei Fälle:
  Damit sich die Signale der beiden Modems leicht getrennt werden, sendet der angerufene Partner bei den Normen V.21, V.22 und V.23 auf einer anderen Frequenz als der Anrufer (*answer mode/originate  mode*).
  Die unterschiedlichen Signale der beiden Modems lassen sich mit einem einfachen Filter voneinander trennen.
 
-Die Normen V.32 und höher sehen vor, daß Anrufer und Angerufener 
+Die Normen V.32 und höher sehen vor, dass Anrufer und Angerufener 
 beide auf denselben Frequenzen senden, sich also quasi "anschreien". 
 Auf der Leitung vermischen sich beide Signale zu einem nicht 
 entzifferbaren Datensignal. Da jedoch jedes der beiden Modems weiß, 
@@ -591,7 +591,7 @@ produziert werden. Entsprechend gibt es Modems für diese
 Modulationsverfahren sehr aufwendig und rechenintensiv ist.
 
 Für das neue V.34-Verfahren sind solche Chipsätze noch nicht 
-verfügbar, sodaß diese Modems zur Zeit noch unverhältnismäßig teuer 
+verfügbar, sodass diese Modems zur Zeit noch unverhältnismäßig teuer 
 sind.
 
 ```console
