@@ -26,7 +26,7 @@ _kikka>_ Physik. Ich weiß nicht, ob ich das kann. Und ob ich mich da
 ausdrücken kann.
 
 _Isotopp>_ Klar kannst Du. Geht es auch genauer? Was ist der Kontext? Was habt
-ihr zu dem Thema behandelt? Was ist das Ziel? Weisst Du was Alpha, Beta,
+ihr zu dem Thema behandelt? Was ist das Ziel? Weißt Du was Alpha, Beta,
 Gamma Zerfall ist?
 
 _kikka>_ Eine sehr gute Frage. Das haben wir mal nebenbei angeschnitten.
@@ -49,7 +49,7 @@ Energie freisetzen?"
 
 _Isotopp>_ Ah. Da kann man dann ja ein paar Stunden zu berichten. Also, wenn
 Du Dir mal die verschiedenen typischen Zerfälle anguckst, wie sie in
-Reaktoren stattfinden, U235 Zerfall etc. Dann siehst du ja, daß die Summe
+Reaktoren stattfinden, U235 Zerfall etc. Dann siehst du ja, dass die Summe
 der Reaktionsprodukte leichter ist als die der Ausgangsmaterialien ist, und
 da e = mc^2, bumm. Ditto bei Fusion. Jetzt muss man nur noch die typischen
 Fissions- und Fusionsreaktionen aufmalen.
@@ -193,7 +193,7 @@ _Isotopp>_ U238 -> 1 mol sind 238g
 
 _Isotopp>_ C12 -> 1 mol sind 12g
 
-_Isotopp>_ Wenn es ein Gas wär, wüßtest du auch, es sind 22.4l.
+_Isotopp>_ Wenn es ein Gas wär, wüsstest du auch, es sind 22.4l.
 
 _kikka>_ Ah, OK. 
 
@@ -217,7 +217,7 @@ _Isotopp>_ Wenn du also ein halbes Schnapsglas U235 hast, wiegt das 235g, so
 viel wie ein Becher Milch. Und wenn du das spaltest, gibt es einen fiesen
 Blitz, weil das 100g wasser um 30 mrd grad aufheizen würde. Und am Ende hast
 du einen Haufen Alphateilchen und Thorium 231. Vermutlich als Dampf. :) Eher
-als Plasma. Das ist Dampf, der so heiß ist, daß den Atomen die Elektronen
+als Plasma. Das ist Dampf, der so heiß ist, dass den Atomen die Elektronen
 wegfliegen, weils zu warm ist.
 
 _kikka>_ Und warum würde sowas passieren?
@@ -244,7 +244,7 @@ Moderator. Das kann Wasser sein, oder Kohlenstoff.
 _kikka>_ Ansonsten könnte sich das unguenstig ausbreiten, oder wie?
 
 _Isotopp>_ Der Moderator soll auch dazu dienen, generell Neutronen
-aufzusaugen, weil wir ja nicht wollen, daß sich in Sekundenbruchteilen 3 Bio
+aufzusaugen, weil wir ja nicht wollen, dass sich in Sekundenbruchteilen 3 Bio
 J freisetzen und bumm. Sondern weil wir wollen, dass unser Reaktor mal so
 grad Wasser am Kochen haelt, das dafür aber fuer viele Jahrhunderte.
 "unguenstig ausbreiten" exakt.
@@ -263,13 +263,13 @@ _kikka>_ Ja.
 
 _Isotopp>_ Ja, aber das ist nur ein technisches Detail. Schau noch mal auf
 deine Zeichnung mit der "Bindungsenergie". In der Natur gibt es etwas, das
-heisst "Entropie". Alle natürlichen Prozesse haben eine Richtung, alles in
+heißt "Entropie". Alle natürlichen Prozesse haben eine Richtung, alles in
 der Natur versucht immer den energieärmsten Zustand einzunehmen. Dinge
 werden von Natur aus immer unordentlicher und nie von selbst ordentlicher.
 
 _Isotopp>_ Du hast Kernreaktionen, also Umwandlungen von Elementen in andere
 Elemente. Bei Fusion entsteht etwa aus Wasserstoff Helium, und bei Fission
-aus Uran Thorium. In beiden faellen wird "Bindungsenergie" frei, das heisst
+aus Uran Thorium. In beiden faellen wird "Bindungsenergie" frei, das heißt
 das Reaktionsprodukt hat weniger Masse als die Summe der Ausgangsstoffe. Die
 fehlende Masse, das ist Energie, viel Energie.
 
@@ -314,7 +314,7 @@ Kurve hat ein Minimum. Wo liegt das?
 _kikka>_ Zwischen Fe und Sr?
 
 _Isotopp>_ Ziemlich genau bei Fe. Das ist Eisen. Ok, ich habe vorhin das Wort
-Entropie gebraucht und daß alles im Universum immer den energieärmsten
+Entropie gebraucht und dass alles im Universum immer den energieärmsten
 Zustand einnehmen will. He ist energieärmer als H. Durch Fusion entsteht aus
 2H + 3H -> 4He + 1n + MeV. Es wird also Energie frei, das Resultat ist um 17
 MeV energieärmer. Leichter, denn Energie ist Masse, sagt Einstein.
@@ -331,7 +331,7 @@ mit Fusion, oder von oben an Eisen ran durch Fission. Ok?
 
 _kikka>_ Ja.
 
-_Isotopp>_ Ok, Urknall. Das Universum entsteht. Grosser Blitz, alles Plasma,
+_Isotopp>_ Ok, Urknall. Das Universum entsteht. Großer Blitz, alles Plasma,
 Dinge kühlen ab, wir haben Wasserstoff. Wie ist das Uran entstanden? Erst
 mal, wie ist das Helium entstanden? Das ist leicht.
 
@@ -364,18 +364,18 @@ _kikka>_ Kann man da Schwung reindrücken?
 
 _Isotopp>_ Ja, das Elektron kann zum Beispiel ein Photon (Licht, Energie)
 absorbieren. Dann gewinnt es Energie. Das Photon ist weg, und das Elektron
-schneller, kreist weiter draussen. Oder das Elektron geht näher an den Kern,
-dazu muß es Energie los werden, abstrahlen. Das Elektron gibt ein Photon ab.
+schneller, kreist weiter draußen. Oder das Elektron geht näher an den Kern,
+dazu muss es Energie los werden, abstrahlen. Das Elektron gibt ein Photon ab.
 Wenn das Photon die richtige Menge Energie hat, ist es im Bereich des
 sichtbaren Lichtes, dann leuchtet das Material.
 
 Planck hat jetzt festgestellt: Atome brechen nicht zusammen. Das kann nicht
-sein. Er kann berechnen, dass ein Energie verloren gehen müßte, daß
-Elektronen langsamer werden müßten. Und danach wären wir alle tot, weil es
+sein. Er kann berechnen, dass ein Energie verloren gehen müsste, dass
+Elektronen langsamer werden müssten. Und danach wären wir alle tot, weil es
 keine kreisenden Elektronen mehr gibt. Das ist aber nicht der Fall -
 offensichtlich.
 
-Daher mußte Planck annehmen, daß es Energie nicht in stufenlosen Größen
+Daher musste Planck annehmen, dass es Energie nicht in stufenlosen Größen
 gibt, sondern nur in Energieeinheiten. Es gibt Energieatome.
 
 Und jede Form von Photon, die du siehst, kann nur eine Energie von x *
@@ -388,7 +388,7 @@ Das war um 1900, und die Geburtsstunde einer neuen Physik, nicht stufenlos,
 sondern auf der Basis von Energieteilchen, Wirkungsquanten. Wir nennen das
 Quantenphysik.
 
-Dummerweise paßt die Mathematik der Quantenphysik nicht zur Mathematik von
+Dummerweise passt die Mathematik der Quantenphysik nicht zur Mathematik von
 Einstein, der Relativitätstheorie.
 
 Da wird es dann kompliziert, unter anderem, weil wir heute, mehr als 100
@@ -403,7 +403,7 @@ Teilchen erzeugt werden. Die Kraft, die wir da haben, ist die
 elektromagnetische Kraft, Kraft 3 von 4. Und sie wird ausgeübt von Photonen.
 
 Auch für die weak und die strong force haben wir Teilchen, von denen wir
-wissen, daß es sie gibt, und daß sie die Kraft übertragen.
+wissen, dass es sie gibt, und dass sie die Kraft übertragen.
 
 Nur für die Gravitation, Kraft Nummer 4, haben wir das nicht.
 
@@ -412,7 +412,7 @@ _kikka>_ Ich nehme an, sowas kommt im LK Physik in der Oberstufe?
 _Isotopp>_ Wo auch immer das Standardmodell besprochen wird.
 [Standardmodell](http://de.wikipedia.org/wiki/Standardmodell)
 
-In dem Artikel heisst es: "Das SM ist eine relativistische
+In dem Artikel heißt es: "Das SM ist eine relativistische
 Quantenfeldtheorie". Das kannst du nun verstehen. Relativistisch ist die
 Mathematik von Einstein. Quantentheorie ist die Mathematik von Planck. Beide
 passen nicht zusammen. Eine relativistische Quantenfeldtheorie, wenn wir sie
@@ -429,7 +429,7 @@ _Isotopp>_ Wie haben Teilchen die elektromagnetische Kraft (Licht, Wärme,
 Radio) übertragen, die Photonen. Wir haben Gluonen und so. Aber uns fehlt
 das Teilchen, das Schwerkraft erzeugt, das Graviton.
 
-Im Standardmodell heisst das Graviton das
+Im Standardmodell heißt das Graviton das
 [Higgs Boson](http://de.wikipedia.org/wiki/Higgs-Boson) und der LHC wurde gebaut, um das
 Higgs zu finden. Wenn wir es finden und wissen wieviel Energie es besitzt,
 dann können wir die mathematischen Werkzeuge, die wir haben, kalibrieren,
@@ -450,7 +450,7 @@ _kikka>_ Hm. Dann kann dieser LHC ja gutes bringen.
 _kikka>_ Was passiert, wenn es dieses Higgs-Boson aber nicht gibt, und der
 LHC das nicht findet?
 
-_Isotopp>_ Dann können wir eine ganz Menge Mathe weg schmeissen.
+_Isotopp>_ Dann können wir eine ganz Menge Mathe weg schmeißen.
 
 _kikka>_ Ich mache lieber Hausaufgaben zu Ende.
 
@@ -529,12 +529,12 @@ entsteht nicht Energie aus dem Nichts.
 _kikka>_ Okay. Ich denke, das war genug Physik für eine ganze Woche. :)
 Danke dafür.
 
-_Isotopp>_ Und jetzt weisst du was Fusion mit Fission zu tun hat, und was
+_Isotopp>_ Und jetzt weißt du was Fusion mit Fission zu tun hat, und was
 Sterne mit Nukleonen zu tun haben, was die Physik so überhaupt die
 letzten 100 jahre gemacht hat, wer Feynman, Planck, Einstein und Weizäcker
 waren, wieso Kiel toll ist, und wieviel ein Mol ist, was Gramm mit Mol zu
 tun haben, was Gramm mit Milliliter zu tun haben über Dichte, und wie
-groß der Blitz ist, den ein Mol U235 macht. Du weisst was Alpha, Beta und
+groß der Blitz ist, den ein Mol U235 macht. Du weißt was Alpha, Beta und
 Gamma-Zerfall ist, was die vier Grundkräfte im Universum sind, und was die
 Worte GUT und relativistische Quantenfeldtheorie bedeuten. Und wieso das
 mit dem LHC letzte Woche wichtig war.
@@ -547,7 +547,7 @@ _Isotopp>_ Nein. Das ist ein super hartes Problem. Darum ja der ganze
 Aufstand mit dem LHC. 
 
 Du musst dir mal vorstellen, die schweizer Alpen, 27 km Tunnel, vier
-Stockwerke hoch, 100 Meter unter der Erde und das ist nur der Grosse Ring.
+Stockwerke hoch, 100 Meter unter der Erde und das ist nur der Große Ring.
 
 Die stärksten Magnete der Welt, Elektromagnete, super hoch gepowered, so
 viel Strom da drin wie in einer ganzen Stadt. Damit das geht, alles runter
@@ -558,8 +558,8 @@ beschleunigen, einen links rum, einen rechts rum.
 
 Ein Protonenpaket hat dabei so viel Masse wie ein auf 27km breit gezogenes
 Sandkorn, aber so viel Energie wie ein Jumbojet voll TNT. Und dann nimmt man
-zwei so grosse Pakete und läßt die aufeinander zu rasen, so genau
-fokussiert, daß die einander tatsächlich treffen, und zwar genau da wo man
+zwei so große Pakete und lässt die aufeinander zu rasen, so genau
+fokussiert, dass die einander tatsächlich treffen, und zwar genau da wo man
 so einen Detektor stehen hat und nicht irgendwo im Tunnel. Such mal Bilder
 von einem CERN ATLAS Detektor.
 
@@ -572,7 +572,7 @@ _Isotopp>_ Während der Explosion entstehen Trümmer, neue Teilchen. Das
 dauert Femtosekunden. Und in der Zeit zeichnen die Dinger Daten auf,
 digital, die werden gespeichert und ausgewertet. CERN generiert Terabytes
 an Daten pro Sekunde, alles irrelevanter Scheiß. Und irgendwo da drin
-steckt das Event, das beweist, daß das Higgs existiert und wieviel GeV es
+steckt das Event, das beweist, dass das Higgs existiert und wieviel GeV es
 hat.
 
 _kikka>_ ... OK. Und die müssen es dann raussuchen?
@@ -602,7 +602,7 @@ wissen, wieviel GeV das Higgs hat.
 _kikka>_ Okay. :) Giga-Elektronenvolt, nehme ich an.
 
 _Isotopp>_ Das war in etwa das, was man als Laie und ohne Mathe vom
-Universum im Grossen und im Kleinen wissen kann.
+Universum im Großen und im Kleinen wissen kann.
 
 _kikka>_ wie fein :)
 
