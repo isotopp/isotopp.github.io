@@ -42,7 +42,7 @@ Deutschland zu aktualisieren, sondern lediglich für Maps verwendet. Nein,
 man plane derzeit keine über die ersten 20 Städte hinaus gehenden neuen GSW
 Deutschland Veröffentlichungen.
 
-Google läßt Streetview also in Deutschland auf dem Status Quo vor sich hin
+Google lässt Streetview also in Deutschland auf dem Status Quo vor sich hin
 vergammeln, mindestens bis sich herausgestellt hat, wie doll Microsoft mit
 ihrem Streetview Clone auf das Maul bekommen haben werden.
 
