@@ -15,7 +15,7 @@ aliases:
 
 ![](datenschutz.gif) 
 
-Am 24.11.2006 findet in Berlin am BMWi die Abschlußveranstaltung des
+Am 24.11.2006 findet in Berlin am BMWi die Abschlussveranstaltung des
 Projektes 
 "[Starke Anonymität und Unbeobachtbarkeit im Internet](http://www.datenschutzzentrum.de/presse/20061124_anon-bmwi.htm)"
 (AN.ON) statt. AN.ON entwickelt und betreibt den vom BMWi geförderten
@@ -36,7 +36,7 @@ ist in Zeiten der Vorratsdatenspeicherung wichtiger denn je. Sie ist auch
 eine Vorraussetzung für die Durchführung freier, gleicher und geheimer
 Wahlen etwa von Computern zu Hause. Ob und wie AN.ON/JAP nach dem Auslaufen
 der Förderung fortgesetzt wird, ist noch unklar und wird laut Programm des
-Flyers auf der Abschlußveranstaltung leider auch nicht als Programmpunkt
+Flyers auf der Abschlussveranstaltung leider auch nicht als Programmpunkt
 thematisiert.
 
 Aber jeder mit einem eigenen Server im Internet kann selbst etwas für die
@@ -46,5 +46,5 @@ kann man selbst einen Knoten in einem internationalen und öffentlichen
 Netzwerk von Mixen betreiben. Das
 [Setup]({{< relref "2005-06-05-selber-zwiebeln-anonymit-t-selbst-gemacht.md" >}})
 ist nicht kompliziert und mit meinem Strato MR2 ziehe ich zur Zeit gut 2 TB
-Traffic im Monat durch. tor und JAP interoperieren auch, sodaß
+Traffic im Monat durch. tor und JAP interoperieren auch, sodass
 tor-Bandbreite in gewisser Weise auch AN.ON/JAP hilft.
