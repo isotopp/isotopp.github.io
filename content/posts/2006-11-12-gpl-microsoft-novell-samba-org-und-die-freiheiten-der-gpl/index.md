@@ -67,14 +67,14 @@ Auch nicht für die ursprünglichen Lizenzinhaber.
 Die GPL gibt damit Sicherheit:
 Die Freiheiten, die die GPL gewährt, sind auch dann sicher, wenn unter den Beteiligten in irgendeiner Weise Unstimmigkeiten herrschen oder ein offener Disput besteht.
 Die GPL und GPL lizensierte Software 
-[spielen nicht am Markt]({{< relref "2006-09-19-gpl-marktdurchdringung-ist-kein-wert-an-sich.md" >}}) der kompetitiven Player und sind im Gegensatz zu anderen Lizenzen absichtlich so gestaltet, daß die Lizenz-politischen Instrumente der kompetitiven Player nicht zum Einsatz kommen können.
+[spielen nicht am Markt]({{< relref "2006-09-19-gpl-marktdurchdringung-ist-kein-wert-an-sich.md" >}}) der kompetitiven Player und sind im Gegensatz zu anderen Lizenzen absichtlich so gestaltet, dass die Lizenz-politischen Instrumente der kompetitiven Player nicht zum Einsatz kommen können.
 
 Die GPL ist die Verfassung der kooperativen Spieler.
-Sie ist so gestaltet, daß sie alle Parteien für immer entwaffnet, solange sie im kooperativen Bereich spielen, und daß sie kompetitive Spieler draußen hält:
+Sie ist so gestaltet, dass sie alle Parteien für immer entwaffnet, solange sie im kooperativen Bereich spielen, und dass sie kompetitive Spieler draußen hält:
 Wer nach den Regeln der GPL spielt, kann die GPL nicht als Druckmittel einsetzen, weil dies nach Konstruktion nicht möglich ist.
 Wer nicht nach den Regeln der GPL spielt, kann GPL-lizenzierte Software für sich selbst zwar nutzen, sie aber wegen der fehlenden vierten Freiheit nicht weiterverbreiten (und damit auch nicht verkaufen oder auf GPL-Software basierendende Produkte verkaufen, also keinen kompetitiven Gewinn erzielen).
 
-So mag es nun sein, daß sich Novell, Microsoft, IBM und das Samba-Team gegenseitig boxen und an den Karren zu fahren versuchen.
+So mag es nun sein, dass sich Novell, Microsoft, IBM und das Samba-Team gegenseitig boxen und an den Karren zu fahren versuchen.
 Aber sie können es nicht über die Lizenzen ihrer Software tun, sofern es sich dabei um GPL-lizenzierte Software handelt.
 Das ist genau der Grund, warum Firmen wie Microsoft so stark Lobbypositionen 
 [für Softwarepatente](http://www.heise.de/newsticker/meldung/80891)
@@ -98,4 +98,4 @@ Das Samba-Team ist da
 [voll auf der Linie der FSF](http://news.samba.org/announcements/team_to_novell/): 
 Darum ja genau die harsche Reaktion auf den Vertrag zwischen Microsoft und Novell. 
 Nur: Die Software selbst wird nicht zum Spielball dieser Auseinandersetzung.
-Weil die GPL es nach Konstruktion nicht zuläßt.
+Weil die GPL es nach Konstruktion nicht zulässt.
