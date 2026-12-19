@@ -26,14 +26,14 @@ Das ist dann vor vier oder fünf Jahren plötzlich aus Datenschutzgründen unter
 Dabei ist -- datenschutztypisch -- keine Alternative genannt worden.
 
 Man hat also hastig eine Chatfunktion in die Schul-App integriert, also in unserem Fall für die Grundschule in [Parro](https://www.parnassys.nl/oplossingen/modules/parro).
-Da hatte man dann eine 50:50 Chance, daß die betreffende Lehrkraft das auch benutzt und in Time gesehen hat.
+Da hatte man dann eine 50:50 Chance, dass die betreffende Lehrkraft das auch benutzt und in Time gesehen hat.
 
 Die Schüler hatten alle kein Problem.
 Die hatten alle, sobald sie schreiben konnten, ein eigenes Handy.
 Entweder ohne SIM oder mit einer Prepaid-Karte drin.
 Und natürlich haben sie sich selbst pro Klasse WhatsApp-Gruppen gebaut.
 
-Wenn man also zuverlässig kommunizieren wollte, dann mußte man über die WhatsApp-Gruppe der Kinder herausfinden, welche WhatsApp-Gruppe die Eltern der Klasse organisiert hatten, und dann ging es weiter.
+Wenn man also zuverlässig kommunizieren wollte, dann musste man über die WhatsApp-Gruppe der Kinder herausfinden, welche WhatsApp-Gruppe die Eltern der Klasse organisiert hatten, und dann ging es weiter.
 Nur halt ohne Lehrer.
 
 Das ist hoffentlich für niemanden überraschend:
@@ -114,7 +114,7 @@ Und wie bei Handwerkern auch ist das Spektrum an Leistungsunterschieden sehr vie
 
 # Schwächen, aber nicht bei der Technik
 
-Alles in allem kann man sowohl für die Grundschule als auch die VWO sagen, daß die Technik funktioniert.
+Alles in allem kann man sowohl für die Grundschule als auch die VWO sagen, dass die Technik funktioniert.
 
 Die Schulgebäude sind modern, sauber und gut renoviert.
 Die Ausstattung mit der Technik ist natürlicht nicht optimal, aber weitgehend adäquat, und die Räume sind von der Ausstattung her in der Lage, die Technik zu tragen.
@@ -145,7 +145,7 @@ Diese spezielle Schule ist sehr stolz auf das Fach O&O ("Onderzoek & Ontwerpen",
 Die Grundidee ist fantastisch, weil das eine schulbegleitende, fächerübergreifende Ingenieursanwendung ist:
 Die Kinder sollen in Kleingruppen, gemeinsam, ein konkretes real-weltliches Problem lösen, also zum Beispiel ein Löwengehege im Artis-Zoo von Amsterdam entwerfen oder eine Upcycling-Lösung für ein Produkt einer Firma entwerfen.
 
-Die Umsetzung scheitert auf mehr als einer Ebene, und das müßte sie im Grunde nicht.
+Die Umsetzung scheitert auf mehr als einer Ebene, und das müsste sie im Grunde nicht.
 Wir reden hier nach deutscher Skala von Kindern 7. Klasse Gymnasium, die in einem neu zusammengewürfelten Klassenverband die neue Schule beginnen.
 Sie werden zufällig und für jedes Projekt neu in zufällige, nicht selbstbestimmte 4er-Gruppen geworfen, und natürlich geht das Team danach immer wieder neu durch die Forming, Storming, Norming and Performing-Phasen.
 Das wäre leicht vermeidbar, wenn man dies verstünde, die Teams stabil ließe und dabei dann behutsam Ausgleichs-Umbesetzungen vornähme, wo das notwendig ist.
@@ -155,8 +155,8 @@ Es wäre total sinnvoll, die erste Aufgabe als Wegwerf-Projekt zu inszenieren un
 Auch diese Chance wurde vergeben.
 
 Ebenso hätte man bei verschiedenen dieser Projekte die Konzepte von Stakeholdern, multilateralen Zielen, Design Constraints und andere Dinge einführen können.
-Artis ist zum Beispiel ein Zoo, der auf enorm kleinem Raum auskommen muß, weil er mitten in einer dicht gepackten Innenstadt liegt.
+Artis ist zum Beispiel ein Zoo, der auf enorm kleinem Raum auskommen muss, weil er mitten in einer dicht gepackten Innenstadt liegt.
 Die Bedürfnisse von Tieren, Besuchern, Wärtern und die finanziellen Constraints der Betreiber unter einen Hut zu bekommen ist so gut wie unmöglich, aber selbst mit einer vereinfachten Aufgabenstellung hätte man zumindest diese Blickwinkel, harte und weiche Einschränkungen und dergleichen mehr ansprechen können und das Projekt so pädagogisch sehr viel wertvoller machen können.
 
-Ich bin nicht nahe genug dran, um beurteilen zu können, warum das so ist, aber ich habe den laienhaften Eindruck, daß es da an strukturierter Aufbereitung der Ziele und der pädagogischen Umsetzung mangelt.
+Ich bin nicht nahe genug dran, um beurteilen zu können, warum das so ist, aber ich habe den laienhaften Eindruck, dass es da an strukturierter Aufbereitung der Ziele und der pädagogischen Umsetzung mangelt.
 Dort wären viele "leichte" Gewinne und einfache Verbesserungen möglich.
