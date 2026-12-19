@@ -13,9 +13,9 @@ Appliances sind eine Pest. Egal, welche Farbe sie haben und was sie tun.
 
 ![](appliance.jpg)
 
-Eine Appliance ist irgendein geschlossenes Gerät, das im lokalen Netz hängt und dort irgendwelche Funktionen erbringt, ohne daß man sich darauf einloggen kann oder sonstwie auseinander bauen kann. Eine Appliance ist ein Service in einer Kiste. Das Problem ist nicht der Service, das Problem ist die Kiste und die Tatsache, daß sie zu ist.
+Eine Appliance ist irgendein geschlossenes Gerät, das im lokalen Netz hängt und dort irgendwelche Funktionen erbringt, ohne dass man sich darauf einloggen kann oder sonstwie auseinander bauen kann. Eine Appliance ist ein Service in einer Kiste. Das Problem ist nicht der Service, das Problem ist die Kiste und die Tatsache, dass sie zu ist.
 
-Leute tun Services in Appliances, weil sie glauben, daß sie dadurch Komplexität verbergen und die Administration des Netzwerkes vereinfachen. Statt sich um einen Rechner mit Betriebssystem, Konfiguration und Service kümmern zu müssen, hat man nun einfach nur noch einen Service, um den man sich kümmern kann. Der Rest verschwindet durch die Tatsache, daß die Kiste zu ist.
+Leute tun Services in Appliances, weil sie glauben, dass sie dadurch Komplexität verbergen und die Administration des Netzwerkes vereinfachen. Statt sich um einen Rechner mit Betriebssystem, Konfiguration und Service kümmern zu müssen, hat man nun einfach nur noch einen Service, um den man sich kümmern kann. Der Rest verschwindet durch die Tatsache, dass die Kiste zu ist.
 
 Natürlich nicht.
 
