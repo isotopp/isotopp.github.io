@@ -22,19 +22,19 @@ genommen sagt das BDSG:
 > zulässig, soweit dieses Gesetz oder eine andere Rechtsvorschrift dies
 > erlaubt oder anordnet oder der Betroffene eingewilligt hat.
 
-Das heißt natürlich, daß die Verarbeitung personenbezogener Daten nicht
+Das heißt natürlich, dass die Verarbeitung personenbezogener Daten nicht
 wirklich _komplett_ verboten ist.  Sie ist erlaubt, "soweit dieses Gesetz
 oder eine andere Rechtsvorschrift dies erlaubt oder anordnet".  Das heißt,
 das BDSG kann sich selber durchlöchern und jedes andere Gesetz kann das
 auch.  Sich selbst erlaubt der Staat also die Verarbeitung personenbezogener
 Daten, gerne und großzügig, und schön verteilt über alle möglichen Gesetze,
-sodaß das nicht direkt sichtbar ist, in welchem Ausmaß das BDSG da mit
+sodass das nicht direkt sichtbar ist, in welchem Ausmaß das BDSG da mit
 Ausnahmetatbeständen durchlöchert wird.
 
 Die Verarbeitung personenbezogener Daten ist auch erlaubt, wenn "der
 Betroffene eingewilligt hat".  Nun ist Datenverarbeitung aber böse und der
-"Betroffene" darf nicht einfach so einwilligen.  Die Einwilligung muß
-stattdessen "informiert" erfolgen und sie muß zweckgebunden sein - eine
+"Betroffene" darf nicht einfach so einwilligen.  Die Einwilligung muss
+stattdessen "informiert" erfolgen und sie muss zweckgebunden sein - eine
 Pauschalerlaubnis ohne genaue Zweckbestimmung, eine Spielwiese - 
 zu deklarieren ist also rechtlich nicht machbar, so weit geht die
 informationelle Selbstbestimmung dann doch nicht.
@@ -42,16 +42,16 @@ informationelle Selbstbestimmung dann doch nicht.
 Wenn ich also in diesem Blog personenbezogene Daten verarbeiten will, oder
 gar Dritte das tun lassen will, dann ist das gar nicht so einfach.
 
-Einmal muß ich meine Nutzer darüber informieren, welche personenbezogenen
+Einmal muss ich meine Nutzer darüber informieren, welche personenbezogenen
 Daten denn hier genau zu welchem Zweck so verarbeitet werden.  Wenn ich das
-ändere, dann muß ich darüber natürlich auch informieren.  Ich kann also
+ändere, dann muss ich darüber natürlich auch informieren.  Ich kann also
 _immer_ (also bei jedem Beginn einer Session) informieren, oder ich kann so
 _richtig_ personenbezogene Daten verarbeiten, mir also merken, welche User
 ich schon gesehen habe und worüber ich schon informiert habe und wozu
 welcher User schon zugestimmt hat, damit ich jedem User nur noch die
 Änderungen anzeige, über die ich ihn noch nicht informiert habe und denen er
 noch nicht zugestimmt hat.  Wobei dann jeder User als Erstes der
-Verarbeitung seiner Daten zu Datenschutzzwecken zustimmen müßte (siehe die
+Verarbeitung seiner Daten zu Datenschutzzwecken zustimmen müsste (siehe die
 [EU Cookie Richtlinie](http://www.shopbetreiber-blog.de/2011/06/07/eu-cookie-richtlinie-was-bedeutet-der-fristablauf/), 
 die hat dasselbe Problem).
 
@@ -81,7 +81,7 @@ meinem Supermarkt vorgelegt bekomme:
 Informationen zum Datenschutz.
 
 Es handelt sich um die Informationen, wer meine Daten warum wie durch wen
-verarbeiten läßt, wenn ich meine Scheckkarte da zur Kassiererin
+verarbeiten lässt, wenn ich meine Scheckkarte da zur Kassiererin
 rüberschiebe, in epischer Breite.  Da unten dann ein Unterschriftenfeld. 
 Ich unterzeichne, schnell, denn hinter mir stehen noch 8 andere, die auch
 ihre Waren über den Scanner geschoben haben wollen, und drängeln.
@@ -103,18 +103,18 @@ Meine Bonkopie.  Ohne Datenschutz.
 
 Wie man sieht, geht es auch hier nicht wirklich um den Schutz von Daten oder
 meinen Interessen, sondern ein Verwaltungsritual, bei dem die Fiktion
-nachgewiesen werden muß, daß ich auch diesmal den Bon sorgfältig studiert
+nachgewiesen werden muss, dass ich auch diesmal den Bon sorgfältig studiert
 habe, bevor ich meine Einwilligung zur Verarbeitung meiner Kreditkartendaten
 durch Kreditkrakenfirmen gegeben habe.
 
 Was wäre, wenn ich aus irgendwelchen Gründen ein reales Problem mit der
 Verarbeitung meiner Kartendaten hätte?  Etwa, weil dort jemand arbeitet, von
-dem ich glaube, daß er mich stalken könnte oder mir sonstwie gefährlich oder
+dem ich glaube, dass er mich stalken könnte oder mir sonstwie gefährlich oder
 unangenehm werden könnte?  Würde der Datenschutz mir dann helfen?
 
 Sagen wir, ich bin Mitarbeiterin in einem Frauenhaus, und der Markt, in dem
 ich einkaufe und die Mengen und Art der gekauften Güter könnten den Standort
-einer sicheren Wohnung des Frauenhauses gefährden und Aufschluß darüber
+einer sicheren Wohnung des Frauenhauses gefährden und Aufschluss darüber
 geben, ob und wie stark eine solche sichere Wohnung genutzt wird, ob
 Babynahrung gekauft wird und so weiter.
 
@@ -134,7 +134,7 @@ Dieselbe organisierte Selbsttäuschung bemängelt Mario Sixtus in seinem G+
 Artikel zum Thema Heise Buttonlösung für Facebook.  Die Heise-Lösung deckt
 zwar Facebook-Like, Twitter und Google +1 Buttons ab, aber eben nur diese
 drei Dinge.  Sie deckt nicht die gut 30 anderen Trackingdienste ab, die etwa
-einem Plugin wie Ghostery bekannt sind - und so kommt es, daß die
+einem Plugin wie Ghostery bekannt sind - und so kommt es, dass die
 Heise-Buttonlösung zwar per Default keine Daten an Twitter, Facebook oder
 Google Plus sendet, aber zum Beispiel auf den Heise-Seiten noch immer bei
 jedem Zugriff Daten durch den Browser des Users an die IVW gesendet werden,
