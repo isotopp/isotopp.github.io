@@ -11,7 +11,7 @@ aliases:
 ---
 Bei meinem Arbeitgeber ist es verpflichtend, ein Daily zu schreiben.
 
-Im Daily schreibt man auf, was man an diesem Tag an persönlichen Zielen erreicht hat, und notiert weitere Dinge, von denen man glaubt, daß sie interessant sein können. 
+Im Daily schreibt man auf, was man an diesem Tag an persönlichen Zielen erreicht hat, und notiert weitere Dinge, von denen man glaubt, dass sie interessant sein können. 
 
 > - Kalibrierung der Warpspulen abgeschlossen.
 > - Deflektorkapazität wird bei weiterem Hochgeschwindigkeitsflug nicht mehr ausreichen. Upgradeoptionen evaluiert.
@@ -19,13 +19,13 @@ Im Daily schreibt man auf, was man an diesem Tag an persönlichen Zielen erreich
 
 Das Daily sendet man an seine Peers (als Teamleiter also an alle Teamleiter unter demselben Abteilungsleiter), upstream (also an den Abteilungsleiter) und an alle Leute, die man im Daily erwähnt hat (also an alle Leute, mit denen man an diesem Tag zu tun hatte). Außerdem kann jeder das Daily von jedem Kollegen anfordern, wenn er möchte.
 
-Da im Daily nicht nur die Sachen stehen, die einen angehen, sondern auch die Sachen, die der andere an diesem Tag sonst noch so gemacht hat, bekommt man einen recht schnellen und überraschend effektiven Informationsfluß hin. Es handelt sich quasi um ein institutionalisiertes <strike>Flur</strike>Turbolift-Gespräch.
+Da im Daily nicht nur die Sachen stehen, die einen angehen, sondern auch die Sachen, die der andere an diesem Tag sonst noch so gemacht hat, bekommt man einen recht schnellen und überraschend effektiven Informationsfluss hin. Es handelt sich quasi um ein institutionalisiertes <strike>Flur</strike>Turbolift-Gespräch.
 
 Dailies wurden in der Firma bisher per Mail getauscht. Das war okay, erzeugt aber keinen nachlesbaren Trail, auf dem man später noch einmal suchen kann.
 
 Einige Kollegen haben das it-wiki (ein MoinMoin) ein wenig aufgehackt und eine Seite mit SendDaily-Funktion entwickelt. Dort kann man sein Daily ins Wiki legen und am Ende des Tages dann SendDaily anklicken. SendDaily leert die Daily-Seite, sendet die Seite an die in der Seite angegebenen Empfänger, generiert aus einem Template eine neue leere Daily-Seite und hängt das Daily an das Daily-Archiv vorne an.
 
-Schon fast ein Blog. Aber man muß halt `KristianKöhntopp/Daily`, `KristianKöhntopp/DailyVorgabe` und `KristianKöhntopp/Archiv2004` warten und insbesondere in `/Archiv2004` lassen sich Sachen nur sehr schwer wiederfinden.
+Schon fast ein Blog. Aber man muss halt `KristianKöhntopp/Daily`, `KristianKöhntopp/DailyVorgabe` und `KristianKöhntopp/Archiv2004` warten und insbesondere in `/Archiv2004` lassen sich Sachen nur sehr schwer wiederfinden.
 
 Außerdem haben nicht alle Kollegen das Wiki verwendet, weil sie es nicht mögen. Wer ein MoinMoin mal gesehen hat, weiß was ich meine.
 
@@ -37,7 +37,7 @@ Wir haben seit Anfang Dezember dank [Jochen](http://www.jochen-lillich.de/) ein 
 - Wir lehren die Kollegen, Entry und Extended Entry zu unterscheiden. So sind auch längere Texte möglich, wenn man es wünscht.
 - S9Y hat eine wirklich gute Volltextsuche.
 - Hierarchische Kategorien bilden Delegationen direkt ab. Mehrfache Kategorien pro Eintrag erlauben gemeinsame Einträge.
-- RSS läßt den Lesern freie Wahl bei der Weiterverarbeitung.
+- RSS lässt den Lesern freie Wahl bei der Weiterverarbeitung.
 - Mehr Zusammenschau - man sieht mehr Dailies, und bekommt so mehr Streuinformation.
 
 Aber es entstehen auch einige Sicherheitsprobleme: So müssen externe Trackbacks und Pings unbedingt deaktiviert werden, oder es gibt eine Katastrophe. 
