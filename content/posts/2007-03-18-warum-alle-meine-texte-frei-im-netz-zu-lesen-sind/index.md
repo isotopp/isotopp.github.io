@@ -27,7 +27,7 @@ Mein Textarchiv reicht inzwischen 15 Jahre in die Vergangenheit zurück, bis in 
 Damals las ich einen ziemlich schlechten Artikel in den Fido-Diskussionsforen der c't über einen Vergleich zwischen AmigaOS und VMS und fühlte die Notwendigkeit, eine recht umfassende Antwort darauf zu
 schreiben.
 Kurz danach rief ein Redakteur der c't bei mir an und fragte, ob er diesen Artikel drucken könne. 
-Ich antwortete ihm, daß er das selbstverständlich nicht könne, da der Artikel für einen bestimmten Kontext
+Ich antwortete ihm, dass er das selbstverständlich nicht könne, da der Artikel für einen bestimmten Kontext
 geschrieben wäre, der in seiner Zeitung überhaupt nicht gegeben wäre. 
 Ich würde ihm aber gerne einen Artikel mit genau den gewünschten Inhalten für sein Magazin schreiben, der dann vom Kontext her auch alleine stehen könnte.
 
