@@ -14,7 +14,7 @@ aliases:
 Choose any font you like
 
 Seit MySQL 4.1 existiert in MySQL Support für Zeichensätze und
-Sortierreihenfolgen. Das bedeutet im Wesentlichen, daß an jedem CHAR,
+Sortierreihenfolgen. Das bedeutet im Wesentlichen, dass an jedem CHAR,
 VARCHAR und TEXT in der Datenbank und an jeder Stringkonstante dranklebt, in
 welcher Codierung der String vorliegt und mit welcher Sortierreihenfolge der
 String beim Sortieren und Vergleichen zu behandeln ist.
@@ -85,8 +85,8 @@ auf.
 
 Eine Collation hat eine Sortlen. Collations mit einer Sortlen von 0 sind
 nicht im Server compiliert, sondern mit einer externen Lookup-Table
-definiert. Sie können geändert oder sogar neu definiert werden ohne daß man
-den Server neu compilieren muß. Ich habe
+definiert. Sie können geändert oder sogar neu definiert werden ohne dass man
+den Server neu compilieren muss. Ich habe
 [an anderer Stelle](http://mysqldump.azundris.com/archives/50-latin1_german1_cs.html)
 ein Beispiel dafür gegeben.
 
@@ -142,9 +142,9 @@ root@localhost [(none)]> select hex("ö");
 1 row in set (0.00 sec)
 ```
 
-Ich muß dem Server jetzt mitteilen, in welchem Zeichensatz meine Statements
+Ich muss dem Server jetzt mitteilen, in welchem Zeichensatz meine Statements
 sein werden: Die Variable character_set_client legt dies fest. Der Server
-muß außerdem wissen, in welchem Zeichensatz meine Stringkonstanten sind:
+muss außerdem wissen, in welchem Zeichensatz meine Stringkonstanten sind:
 Dies legt character_set_connection fest - wenn dies nicht ausdrücklich an
 einer Konstante dran steht, indem sie etwa als _latin1 "ö" geschrieben
 wird..
@@ -239,7 +239,7 @@ root@localhost [demo]> select d, hex(d), e, hex(e) from t;
 1 row in set (0.00 sec)
 ```
 
-Man kann hier sehr schön sehen, daß der utf8-Umlaut in latin1 gewandelt
+Man kann hier sehr schön sehen, dass der utf8-Umlaut in latin1 gewandelt
 worden ist, bevor er in d eingefügt worden ist, während er in e ohne
 Konvertierung gespeichert werden konnte. Die Verbindung ist auf utf8
 gestellt, aber dennoch werden d und e im select korrekt angezeigt, weil der
@@ -249,8 +249,8 @@ Inhalt von d bei der Ausgabe wieder von latin1 in utf8 gewandelt wird.
 
 Beim Import von Daten in ein MySQL in Form eines Dumpfiles ist es also
 wichtig, erst einmal den Zeichensatz des Dumpfiles korrekt festzustellen.
-"od -t x1a" auf ein paar Umlaute im Dumpfile hilft dabei sehr. Der Dump muß
-dann mit einem SET NAMES-Statement beginnen, das zu diesem Zeichensatz paßt.
+"od -t x1a" auf ein paar Umlaute im Dumpfile hilft dabei sehr. Der Dump muss
+dann mit einem SET NAMES-Statement beginnen, das zu diesem Zeichensatz passt.
 
 Die Tabellendefinitionen im Zielsystem können vom Zeichensatz her so
 aufgesetzt sein, wie sie wollen, solange die Zeichen aus dem Dump im
@@ -259,6 +259,6 @@ beim Import so hin- und her konvertieren wie es notwendig ist.
 
 Anders herum hilft es auch genau gar nicht, die Zeichensatzdefinitionen von
 Spalten im Dump zu verändern, um vermeintliche Fehler zu korrigieren. Es ist
-lediglich ausschlaggebend, daß der Zeichensatz im Dump und das SET NAMES
+lediglich ausschlaggebend, dass der Zeichensatz im Dump und das SET NAMES
 korrekt übereinstimmen.
 
