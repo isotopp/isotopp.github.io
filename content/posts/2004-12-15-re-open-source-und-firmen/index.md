@@ -18,8 +18,8 @@ den er mir per Mail gesendet hat und den ich auf Nachfrage als Gastblogeintrag v
 > Ein sehr interessanter Beitrag auf Deinem Weblog. Leider ist mein Kommentar zu lang - daher als E-Mail. Ich hätte das auch noch auf meinem Weblog gepostet - aber da ich dort auf Englisch schreibe....
 
 Grundsätzlich würde ich diesen Ausführungen zustimmen.
-Auch wenn Unternehmen auf Open Source zurückgreifen, um ihre eigenen Lösungen zu erstellen, so haben auch wir häufig festgestellt, daß die Unternehmen dann lieber die Probleme im eigenen Haus beheben als z.B. in die Liste zu fragen, ob das Problem bekannt ist. 
-Dies führt in der Tat dazu, daß hauseigene Forks entstehen, die dann nur mit sehr viel Aufwand auf neuere Versionen des Open-Source-Projekts migriert werden können.
+Auch wenn Unternehmen auf Open Source zurückgreifen, um ihre eigenen Lösungen zu erstellen, so haben auch wir häufig festgestellt, dass die Unternehmen dann lieber die Probleme im eigenen Haus beheben als z.B. in die Liste zu fragen, ob das Problem bekannt ist. 
+Dies führt in der Tat dazu, dass hauseigene Forks entstehen, die dann nur mit sehr viel Aufwand auf neuere Versionen des Open-Source-Projekts migriert werden können.
 
 Man muss die Unternehmen in dieser Hinsicht "erziehen".
 
