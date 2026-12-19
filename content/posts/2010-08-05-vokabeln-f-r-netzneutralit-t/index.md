@@ -37,13 +37,13 @@ Basis von Traffic-Klassen geschehen, was immer das in diesem Fall im Detail
 bedeutet.
 
 Es ist auf jeden Fall ein schwerer Rückschlag für Netzneutralität, da der
-Ansatz die Regulierung von Knappheit gegenüber der Schaffung von Überfluß
+Ansatz die Regulierung von Knappheit gegenüber der Schaffung von Überfluss
 bevorzugt.
 
 ### Worum geht es?
 
 Netwerkneutralität im Allgemeinen dreht sich um das zentrale
-Konstruktionsprinzip des Internet, daß Netzwerk selbst 'dumm' zu halten und
+Konstruktionsprinzip des Internet, dass Netzwerk selbst 'dumm' zu halten und
 die 'Intelligenz' in den Endpunkten des Netzes zu installieren. 
 
 Genauer gesagt: Das Netz selbst soll nur eine Sache machen, und die dafür
@@ -79,12 +79,12 @@ pro Monat nicht kennen und nicht beurteilen können, verkauft man ihnen "Flat
 S, M, L und XL". Wären es wirklich Flatrates, also all-you-can-eat Angebote,
 wäre eine S/M/L/XL-Differenzierung sinnlos.
 
-"Flat" sind diese Verträge bestenfalls in dem Sinne, daß viele von ihnen bei
+"Flat" sind diese Verträge bestenfalls in dem Sinne, dass viele von ihnen bei
 Erreichen des Volumenlimits nicht ganz abriegeln, sondern noch einen
 Tröpfelbetrieb mit sehr stark limitierter Bandbreite erlauben. Das reicht
 meist immerhin noch für Chat.
 
-Weitere Einschränkungen von Flatrates ergeben sich meist in der Art, daß 
+Weitere Einschränkungen von Flatrates ergeben sich meist in der Art, dass 
 [Diensteinschränkungen](http://apcmag.com/mobile-carriers-seek-to-block-skype-on-iphone-blackberry.htm)
 existieren, und zwar wird besonders gerne der Betrieb von VoIP-Anwendungen
 und insbesondere Skype verboten.
@@ -111,7 +111,7 @@ als 5 GB von einem Mobiltelefon.
 
 Die Annahme ist eine andere: 
 
-Der Netzbetreiber spekuliert, daß ein Anwender mit einem Mobiltelefon sein
+Der Netzbetreiber spekuliert, dass ein Anwender mit einem Mobiltelefon sein
 Kontingent eher nicht ausschöpft, während das bei einem Benutzer an einem
 Laptop wahrscheinlicher ist, da das Mobiltelefon langsamer ist, einen
 kleineren Bildschirm und eine schlechtere Eingabemöglichkeit hat. Spätestens
@@ -191,7 +191,7 @@ für QoS-Anwendungen abgewandelt worden ist. Noch einen Schritt weiter geht
 der aber inzwischen mit dem Produkt synonym geworden ist. Dabei verwendet
 man DPI, um die Inhalte des Datenverkehrs zu analysieren, Werbebanner zu
 selektieren und dann manipuliert man die von einem Server heruntergeladenen
-Daten so, daß man seine Werbebanner dort in den Datenstrom hinein fälscht (
+Daten so, dass man seine Werbebanner dort in den Datenstrom hinein fälscht (
 [Phorm Schaubild](http://en.wikipedia.org/wiki/File:Phorm_diagram.svg)
 (SVG)). Überraschenderweise ist das in vielen Ländern so nicht legal.
 
@@ -212,15 +212,15 @@ bisher, an Glücksspielen interessiert, besonders Poker, Anzeigen mit
 Fetischeinschlag haben eine 1.4 mal bessere Conversion als solche mit
 normalen Frauen, ...').
 
-Der Punkt ist, daß insbesondere vertikale, personenbezogene Aspekte der
+Der Punkt ist, dass insbesondere vertikale, personenbezogene Aspekte der
 Netzneutralität auch Fragen des Jugendschutzes, des Urheber- und
 Lizenzrechtes und des Werbegeschäftes berühren, sowie viele andere
 Privacy-Probleme nach sich ziehen.
 
-Technisch ist es so, daß Informatiker QoS als ein Problem sehen, daß man nur
+Technisch ist es so, dass Informatiker QoS als ein Problem sehen, dass man nur
 hat, wenn man nicht genug Bandbreite bereitstellt - QoS greift nur, wenn es
 zu momentanen oder dauerhaften Netzwerkengpässen kommt und man dann bei den
-Opfern Triage machen muß.
+Opfern Triage machen muss.
 
 ### Kapazität im Netz, und die letzte Meile
 
@@ -236,7 +236,7 @@ Verlegekosten für das Kabel gratis, und daher ist die Aufrüstung der Leitung
 bei Auslastung auch extrem kostengünstig.
 
 Wenn sich also die Informatiker von Google mit den Nachrichtentechnikern von
-Verizon unterhalten, dann ist beiden Seiten klar, daß die
+Verizon unterhalten, dann ist beiden Seiten klar, dass die
 Betriebswirtschaftler von Verizon zwar gerne Dienste differenzieren möchten,
 es aber im Festnetz auch bei großer Anstrengung keinen denkbaren Grund dafür
 geben kann. Darum sichert also Verizon im Festnetz unbedingte
@@ -251,17 +251,17 @@ Zelle was machen wollen. Daher kann es - egal wie sehr man die Kapazitäten
 ausbaut - bei Zusammenballungen von Leuten immer zu Bandbreitenknappheit
 kommen. Zum Beispiel bricht unweigerlich auf jedem Chaos Communication
 Congress wie auf den meisten anderen großen Konferenzen das WLAN zusammen -
-das liegt nicht daran, daß die Leute vom Chaos weniger Ahnung von Netzwerken
-haben als Ihr mit Eurem WLAN daheim, oder daß die vielen bösen Hacker das
+das liegt nicht daran, dass die Leute vom Chaos weniger Ahnung von Netzwerken
+haben als Ihr mit Eurem WLAN daheim, oder dass die vielen bösen Hacker das
 Netz immer crashen lassen.
 
-Sondern es liegt einfach daran, daß WLAN bei mehr als x Personen pro Zelle
+Sondern es liegt einfach daran, dass WLAN bei mehr als x Personen pro Zelle
 schlicht nicht mehr geht und man sich dann dringend ankabeln will. Oder, als
 Netzbetreiber, die Zellen kleiner machen und mehr Channels bereitstellen,
 also mehr APs mit weniger Leistung aufstellen und so die Anzahl der Personen
 pro AP reduzieren. Aber auch das geht nur bis zu einem gewissen Punkt,
 danach ist einfach Ende. Auch bei Mobilfunknetzen ist es so, und es ist
-tatsächlich so, daß etwa die Telekom an der Kieler Spiellinie zur Kieler
+tatsächlich so, dass etwa die Telekom an der Kieler Spiellinie zur Kieler
 Woche zusätzliche Container aufstellt, in denen
 [GSM Mikrozellen](http://www.senderlisteffm.de/bilder03.html) gefahren
 werden, um mit der Handies tragenden Besuchermenge am Wasser fertig zu
@@ -270,9 +270,9 @@ eine gute Idee, schon um Notruf-Fähigkeit für das Netz zu erhalten.
 
 Weil bei mobilen Netzen immer mal Triage notwendig sein kann, haben die
 Google-Technikern den Verizon-Technikern hier weniger entgegen zu setzen,
-und so kommt es, daß sich Verizon in dem Vertrag zwischen den beiden Firmen
+und so kommt es, dass sich Verizon in dem Vertrag zwischen den beiden Firmen
 für mobile Netze diese Hintertür schon aus technischen Gründen offen halten
-müssen. Jetzt kommt es darauf an, sicherzustellen, daß die
+müssen. Jetzt kommt es darauf an, sicherzustellen, dass die
 Betriebswirtschaftler da nicht noch andere Dinge mit durch diese Lücke
 schmuggeln, also anfangen Dienste mit DPI horizontal oder vertikal zu
 differenzieren.
@@ -286,7 +286,7 @@ differenzieren.
 - [Google stellt klar](http://faz-community.faz.net/blogs/netzkonom/archive/2010/08/05/google-statement-zur-nyt-und-netzneutralitaet-the-new-york-times-is-quite-simply-wrong.aspx): 1. Wir bezahlen nichts für eine Vereinbarung mit Verizon. 2. Wir stehen weiter zu unseren Aussagen zu einem offenen Internet.
 - [Originaldementi](http://twitter.com/googlepubpolicy/statuses/20393606477) auf Twitter.
 
-Die letzten beiden Artikel stellen noch einmal ausdrücklich klar, daß
+Die letzten beiden Artikel stellen noch einmal ausdrücklich klar, dass
 Verizon gegenüber Google für das Verizon Nicht-Mobilnetz noch einmal
 ausdrücklich die Netzwerkneutralität bestätigt - Google zahlt also nichts,
 und Verizon verpflichtet sich ausdrücklich, niemanden, auch nicht Google, in
