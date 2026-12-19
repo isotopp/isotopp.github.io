@@ -85,41 +85,10 @@ Document any breaking changes from upstream in `AGENTS.md` for the next maintain
 
 ## Quick Start for Future Agents
 1. Run `hugo serve -D -E -F` at the repo root for live previews; rebuild with `hugo` before pushing if you want to sanity-check the static output locally.
-2. Leave `content/posts`, `content/assets`, and `static/uploads` untouched—coordinate with the human editors if you need data changes there.
+2. During code and theme changes, leave `content/posts`, `content/assets`, and `static/uploads` untouched; coordinate with the human editors if you need data changes there.
 3. Adjust styling in `assets/sass/` (not the theme’s copy) and JS in `assets/js/`; Hugo automatically takes care of bundling via the overridden partials.
 4. Template changes belong under `layouts/` so they override the theme cleanly; if you don’t find a partial there, check the theme directory before adding duplicates.
 5. Keep Git submodules (the theme) intact; if you update them, ensure `themes/hugo-bootstrap-bare` stays in sync and that GitHub Pages builds still run with submodules enabled.
 
-## Writing Style (Observed in 2025-2026 Posts)
-
-Use this as a style target when drafting or editing post copy.
-
-### General
-- Use proper language orthography. For German posts, write normal German with umlauts and `ß` where appropriate; do not transliterate to ASCII.
-- When generating new posts, set the front matter `date` to early morning UTC on the intended publication day so Hugo does not treat the post as future content during same-day deploys. Use `01:02:03` for the first post of that day, `02:03:04` for the next one, and continue that pattern for additional same-day posts.
-- Prefer direct, compact prose. Cut throat-clearing, filler, repetition, and meta-commentary.
-- Headings should be short, explicit, and functional. Prefer concise section labels over chatty or playful phrasing unless the post itself clearly calls for it.
-- If code blocks use line numbers, always use inline line numbers (`linenos=inline`), never table-style line numbers.
-- Mark code fences with the actual language whenever possible. Even short snippets should use `python`, `bash`, `text`, etc. accurately.
-
-### German (`lang_de`)
-- Voice: very direct, opinionated, practical; prefer clear claims over hedged language and remove unnecessary setup sentences.
-- Structure: start with context/problem, then reasoning, then conclusion or recommendation.
-- Evidence: use concrete numbers, units, and real observations (`kWh`, `EUR/kWh`, temperatures, time windows).
-- Paragraphing: short to medium paragraphs; one main idea per paragraph.
-- Headings: explicit, informative, and usually terse section titles; use `#` / `##` to separate argument steps.
-- Lists: use bullet lists for tradeoffs, setup facts, and actionable steps.
-- Links and references: include source links inline when stating external facts.
-- Tone details: plain-spoken technical German is preferred; occasional sharp phrasing is acceptable if content remains factual. Keep the text tighter rather than more conversational.
-- Language mix: German body text can keep established technical English terms (for example `Capex`, `E/P Ratio`, `Home Assistant`).
-
-### English (`lang_en`)
-- Voice: explanatory and assertive, with a conversational first-person perspective.
-- Structure: open with a concrete statement/question, then step through mechanics, then summarize implications.
-- Evidence: anchor claims in measurements, code output, reproducible commands, or cited sources.
-- Paragraphing: sentence-wrapped prose is common; keep paragraphs compact and readable in raw Markdown.
-- Headings: use clear topical headings for each conceptual block (`#`, `##`).
-- Code and commands: include runnable snippets and short interpretation text after each snippet.
-- Lists: use bullets for constraints, pros/cons, and conclusions.
-- Tone details: be pragmatic and specific; avoid marketing language and vague abstractions.
-- Technical style: prefer precise terminology and concrete examples over generic best-practice phrasing.
+## Writing Style
+- Drafting, editing or reviewing post copy in `content/posts`: read `WRITING-STYLE.md` first (front matter, source layout, German and English voice).
