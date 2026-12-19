@@ -11,7 +11,7 @@ aliases:
   - /2011/03/28/was-kindle-so-alles-ver-ndert.html
 ---
 Nachdem ich jetzt ein wenig mit dem Lesen auf Kindle for Mac und Kindle for
-Android herumprobiert habe, kann ich sagen, daß es für mich funktioniert.
+Android herumprobiert habe, kann ich sagen, dass es für mich funktioniert.
 Und zwar seltsamerweise auf dem Android besser als auf dem Mac. Ich kann nur
 noch nicht sagen wieso - wahrscheinlich spielt Gewicht tatsächlich eine
 größere Rolle als Screenspace.
@@ -32,7 +32,7 @@ Also lese ich jetzt zum Beispiel
 nix falsch machen kann, selbst wenn das Buch Dreck sein sollte (Bin im
 Kapitel 7, bisher ist es mehr wert als es kostet).
 
-Zu diesem Konzept der günstigen Buchpreise paßt auch das Format 
+Zu diesem Konzept der günstigen Buchpreise passt auch das Format 
 [Kindle Singles](http://www.golem.de/1101/81017.html).
 Das sind Texte, die kleiner sind als ein Buch, aber länger als ein Artikel -
 also etwa 30-90 Seiten gedruckt, und entsprechend bepreist.
@@ -41,7 +41,7 @@ Damit tritt Kindle auf eine Weise auch in Konkurrenz zu Flattr, weil die
 eingesetzten Beträge in der gleichen Größenordnung liegen, aber die
 Reichweite von Kindle viel größer als die von Flattr ist, und auf diese
 Weise auch ein Nicht-Geekiges Publikum erreicht werden kann. Zudem ist der
-Geldfluß aufgrund der individuellen Abrechnung besser kontrollierbar, und
+Geldfluss aufgrund der individuellen Abrechnung besser kontrollierbar, und
 das traditionelle Verkaufsmodell leichter verständlich als das Modell, das
 Flattr zugrunde liegt - Kunden sind geübter, Kaufentscheidungen zu treffen
 als Flattrspenden abzuschätzen.
