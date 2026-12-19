@@ -42,7 +42,7 @@ nehmen und der außerirdischen Technologie einige wichtige Geheimnisse zu
 entreißen - oder ist das Ganze Teil eines außerirdischen Plans, die Erde mit
 bestimmten Technologien zu unterwandern und sie von ihr abhängig zu machen?
 Unterdessen verwandeln sich die Teenager und Entdecker des zweiten Schiffes
-unter dem Einfluß der Technologien dieses Schiffes langsam in etwas anderes,
+unter dem Einfluss der Technologien dieses Schiffes langsam in etwas anderes,
 fremdartiges.
 
 Der zweite Teil ist die Fortsetzung der Geschichte, und more of the same,
