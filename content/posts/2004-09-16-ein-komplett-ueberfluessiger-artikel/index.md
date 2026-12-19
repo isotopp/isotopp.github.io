@@ -9,7 +9,7 @@ title: Ein komplett überflüssiger Artikel
 aliases:
   - /2004/09/16/ein-komplett-ueberfluessiger-artikel.html
 ---
-Diesen Artikel sollte ich eigentlich gar nicht mehr schreiben müssen. Er basiert auf alten Dokumenten, die ich für eine Folge von Consultingjobs in den Jahren 1993, 1994 und 1995 verfaßt habe, und den Erfahrungen mit einer Redhat Enterprise 2.3-Installation mit den HP/Compaq-Packages, die ich heute habe machen dürfen. Ich bin sehr, sehr deprimiert.
+Diesen Artikel sollte ich eigentlich gar nicht mehr schreiben müssen. Er basiert auf alten Dokumenten, die ich für eine Folge von Consultingjobs in den Jahren 1993, 1994 und 1995 verfasst habe, und den Erfahrungen mit einer Redhat Enterprise 2.3-Installation mit den HP/Compaq-Packages, die ich heute habe machen dürfen. Ich bin sehr, sehr deprimiert.
 
 Aber von vorne: Da ist nun also ein neuer Server, nicht unser Standardsystem, sondern etwas anderes, und es befindet sich außer dem Betriebssystem bislang nur ein Sortiment Treiber und Monitoring auf der Kiste. Eine gute Gelegenheit, besagte Betriebssysteminstallation einmal genauer unter die Lupe zu nehmen.
 
@@ -19,11 +19,11 @@ Es gibt eine Reihe von schnellen Routine-Handgriffen, die man auch ganz ohne "Se
 
 `find / \! -type l -perm -0002 -ls > /tmp/world-writeable-files.kris` ist ein guter Ansatzpunkt, um einmal zu sehen, was auf der Kiste denn so wirklich ganz kaputt ist. Dieser Aufruf spuckt eine ganze Reihe von `/dev`-Dateien aus, einige Verzeichnisse und einige Dateien außerhalb von `/dev`. 
 
-Für die `/dev`-Dateien muß man sicherstellen, daß für diese Devices auch ein Treiber vorhanden ist. Danach sollte man alle Nonstandard-Devicetreiber einmal abklopfen, um zu sehen, was man für fiese Dinge mit ihnen machen kann, wenn man Schreibzugriff auf die hat. 
+Für die `/dev`-Dateien muss man sicherstellen, dass für diese Devices auch ein Treiber vorhanden ist. Danach sollte man alle Nonstandard-Devicetreiber einmal abklopfen, um zu sehen, was man für fiese Dinge mit ihnen machen kann, wenn man Schreibzugriff auf die hat. 
 
 Manchmal findet man `/dev`-Dateien mit kaputten Permissions, auf denen man lustig ioctl(2) spielen kann.
 
-Wenn Verzeichnisse in der Liste sind, die world-writeable sind, dann verdienen diese besondere Beachtung. Handelt es sich um `/tmp`, `/var/tmp`, `/var/spool/uucppublic` oder incoming-Verzeichnisse, sollte man kontrollieren, ob die Permissions *1*777 sind - die Permissions 0777 sind bei solchen Verzeichnissen fast immer falsch. Das gesetzte t-Bit an dem Verzeichnis stellt sicher, daß nur der Eigentümer einer Datei, der Eigentümer des Verzeichnisses oder der Systemverwalter Daten löschen können. Ohne t-Bit kann jeder in dem Verzeichnis jede Datei löschen - das ist meiner Erfahrung nach niemals das gewünschte Verhalten.
+Wenn Verzeichnisse in der Liste sind, die world-writeable sind, dann verdienen diese besondere Beachtung. Handelt es sich um `/tmp`, `/var/tmp`, `/var/spool/uucppublic` oder incoming-Verzeichnisse, sollte man kontrollieren, ob die Permissions *1*777 sind - die Permissions 0777 sind bei solchen Verzeichnissen fast immer falsch. Das gesetzte t-Bit an dem Verzeichnis stellt sicher, dass nur der Eigentümer einer Datei, der Eigentümer des Verzeichnisses oder der Systemverwalter Daten löschen können. Ohne t-Bit kann jeder in dem Verzeichnis jede Datei löschen - das ist meiner Erfahrung nach niemals das gewünschte Verhalten.
 
 Writeable Home-Verzeichnisse sind immer eine willkommene Gelegenheit, um sich an den Punkt-Dateien des Users in diesem Home zu schaffen zu machen. Ein `cp /usr/bin/bash /tmp/...; chmod a+s /tmp/...` in der `.bashrc` eines Benutzers und schon hat man nach dem nächsten Login des Users eine bash, die SUID dieser User läuft, und das ist noch eine der harmloseren Aktionen.
 
@@ -53,7 +53,7 @@ Mit einer Variation des oben gezeigten Find-Kommandos findet man auch schnell SU
 
 `find / \! -type l -perm -4000 -ls > /tmp/suid-files.kris` und `find / \! -type l -perm -2000 -ls > /tmp/sgid-files.kris` sind zwei Listen von Dateien, die intensiver Aufmerksamkeit bedürfen. Betriebssystemhersteller haben die Angewohnheit, selbstgeschriebene privilegierte Programme sehr nachlässig zu schreiben. 
 
-Oft haben diese Programme Optionen, mit denen man eine Ausgabe in eine Datei leiten kann (a la `-l <protokolldatei>`). Die Chancen sind gut, daß dieses Programm "vergißt" seine Privilegien aufzugeben, bevor es diese Datei zum Schreiben öffnet. Ein `-l /etc/passwd` kann dann lustige Effekte erzielen. 
+Oft haben diese Programme Optionen, mit denen man eine Ausgabe in eine Datei leiten kann (a la `-l <protokolldatei>`). Die Chancen sind gut, dass dieses Programm "vergisst" seine Privilegien aufzugeben, bevor es diese Datei zum Schreiben öffnet. Ein `-l /etc/passwd` kann dann lustige Effekte erzielen. 
 
 Andere Hersteller erlauben solchen Programmen möglicherweise, Umgebungsvariablen auszuwerten oder Shells zu starten, um kurze Shellfragmente aufzurufen - ein `strings` auf solche SUID- oder SGID-Binaries ist meistens sehr erhellend. Sieht man in einem SUID-root Binary strings-Output wie
 
@@ -83,7 +83,7 @@ Aber auch alle Zeilen in der Nähe und Umgebung des Suchstrings PATH sind intere
 
 Namen von externen Programmen, die unser privilegiertes Herstellertool aufruft, sich auch lustig. Wird ein Mailer gestartet? Werden vor dem Starten des Mailers Privilegien gedroppt? Meist nicht. Kann man das Subject der Mail beeinflussen, oder wird der vom Benutzer eingestellte Betreff 1:1 an das `mailx -s %s` durchgereicht? Dergleichen Spielereien gibt es viele, und alleine der persönliche Grad der Perversion setzt dem interessierten Spielkind hier noch Grenzen.
 
-Manche Programme mit Privilegien legen auch an einer vorhersagbaren Stelle im Dateisystem Dateien an - `/tmp/<name der Logdatei>`, `$HOME/.<statusdatei>` und was dergleichen an Standardstellen mehr existiert. Ein `strace -e open` als Root auf das zu untersuchende Kommando ist dabei des Admins Freund. Danach sollte man das Programm noch einmal aufrufen, aber als User, und dabei zuvor Symlinks angelegt haben, die von der vorhergesagten Stelle im Dateisystem nach `/tmp/gotcha` zeigen. Existiert nach dem Aufruf `/tmp/gotcha` und hat die so erzeugte Datei die Rechte des privilegierten Users, hat das Herstellertool ein Problem. Wie leicht hätte das Symlink nach `/etc/shadow` zeigen können und beim Aufruf aus Versehen die Paßwortdatenbank wegschießen können?
+Manche Programme mit Privilegien legen auch an einer vorhersagbaren Stelle im Dateisystem Dateien an - `/tmp/<name der Logdatei>`, `$HOME/.<statusdatei>` und was dergleichen an Standardstellen mehr existiert. Ein `strace -e open` als Root auf das zu untersuchende Kommando ist dabei des Admins Freund. Danach sollte man das Programm noch einmal aufrufen, aber als User, und dabei zuvor Symlinks angelegt haben, die von der vorhergesagten Stelle im Dateisystem nach `/tmp/gotcha` zeigen. Existiert nach dem Aufruf `/tmp/gotcha` und hat die so erzeugte Datei die Rechte des privilegierten Users, hat das Herstellertool ein Problem. Wie leicht hätte das Symlink nach `/etc/shadow` zeigen können und beim Aufruf aus Versehen die Passwortdatenbank wegschießen können?
 
 #### Netzwerkaktivität
 
@@ -99,8 +99,8 @@ $cmd = sprintf("/path/zum/privilegierten/binary/additional/data/$path";
 
 oder ungeprüfte Übernahme von Daten aus `$_GET`, `$_POST`, `$_COOKIE` oder `$_SERVER["HTTP_*"]`-Variablen. Selbst ohne privilegiertes Binary ist diese PHP-Anwendung ein guter Einstieg in das System.
 
-Neben WBEM ist auch der Portmapper und die von ihm gestarteten Anwendungen sowie der inetd ein Quell der Freude. Gerade Solaris-Maschinen sind bekannt dafür, daß sie hier einen ganze Strauß unnötiger Dienste starten, von denen mehr als die Hälfte bereits ein- oder mehrmals Anlaß der Vergabe von CAN- oder CVE-Nummern gewesen ist.
+Neben WBEM ist auch der Portmapper und die von ihm gestarteten Anwendungen sowie der inetd ein Quell der Freude. Gerade Solaris-Maschinen sind bekannt dafür, dass sie hier einen ganze Strauß unnötiger Dienste starten, von denen mehr als die Hälfte bereits ein- oder mehrmals Anlass der Vergabe von CAN- oder CVE-Nummern gewesen ist.
 
-Schließlich ist bei vielen Maschinen nach der Installation auch ein SNMP-Daemon aktiv, und häufiger als nicht redet dieser auf Nachfrage mit jedem und gibt so wertvolle Systeminformation preis. In Zusammenarbeit mit WBEM hat man sogar eine gewisse Chance, daß der SNMP-Daemon nicht nur Read-Aufrufe, sondern auch Writes verarbeitet. Eine saubere Konfiguration, die Prüfung der Security und die Einschränkung auf Adressen aus dem Managementnetz sind hier zentral für das Überlegen der Maschine.
+Schließlich ist bei vielen Maschinen nach der Installation auch ein SNMP-Daemon aktiv, und häufiger als nicht redet dieser auf Nachfrage mit jedem und gibt so wertvolle Systeminformation preis. In Zusammenarbeit mit WBEM hat man sogar eine gewisse Chance, dass der SNMP-Daemon nicht nur Read-Aufrufe, sondern auch Writes verarbeitet. Eine saubere Konfiguration, die Prüfung der Security und die Einschränkung auf Adressen aus dem Managementnetz sind hier zentral für das Überlegen der Maschine.
 
 Ein schnelles Abspulen dieser Dinge auf einer neuen Installation sollte einem erfahrenen Systemadministrator ausreichend Anhaltspunkte geben, um ihn problemlos für einige Tage schlecht schlafen zu lassen.
