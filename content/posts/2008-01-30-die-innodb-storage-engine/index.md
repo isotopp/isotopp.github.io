@@ -46,7 +46,7 @@ root on mysql.sock [(none)]> show engines;
 
 ### Eine minimale Konfiguration für InnoDB
 
-Für die folgenden Beispiele ist es notwendig, daß der MySQL-Server mit einem
+Für die folgenden Beispiele ist es notwendig, dass der MySQL-Server mit einem
 funktionierenden InnoDB ausgestattet ist. Die folgende Minimal-Konfiguration
 ist nicht für die Produktion geeignet, sollte aber ausreichen um von
 `DISABLED` auf `YES` zu kommen. 
@@ -94,7 +94,7 @@ innodb_flush_log_at_trx_commit = 2
   Tuning ein.
 
 - Der Server ist zu starten. Er legt die o.a. drei Files
-  neu an, und hinterläßt entsprechende Nachrichten im Log. Die Engine InnoDB
+  neu an, und hinterlässt entsprechende Nachrichten im Log. Die Engine InnoDB
   wird in `SHOW ENGINES` jetzt mit `YES` angezeigt.
 
 ### InnoDB Tabellen anlegen
@@ -181,7 +181,7 @@ Statistik nicht gepflegt und an MySQL exportiert und wird daher als
 Data_length/Rows geschätzt. Für kleine Anzahlen von Zeilen ist dieser Wert
 falsch.
 
-Außerdem können wir sehen, daß die Index_length für diese Tabelle 0 ist,
+Außerdem können wir sehen, dass die Index_length für diese Tabelle 0 ist,
 obwohl ein Primary Key definiert ist. Das wird uns später noch im Detail
 beschäftigen. Für das erste genügt es zu wissen, das der Primary Key in
 InnoDB zu den Daten gerechnet wird und auch sonst magisch ist. Data_free
@@ -192,8 +192,8 @@ ist, anders als in MyISAM, immer 0.
 Mit den Kommando `ALTER TABLE` können wir eine existierende Tabelle von InnoDB
 nach MyISAM umwandeln oder zurück. Daten gehen dabei nicht verloren. Zum
 Vergleich hier einmal die Ausgabe von `SHOW TABLE STATUS` für dieselbe
-Tabelle, wenn sie als MyISAM-Tabelle existiert. Man kann sehen, daß MyISAM
-den Primary Key NICHT zu den Daten rechnet und daß MyISAM im Index ebenfalls
+Tabelle, wenn sie als MyISAM-Tabelle existiert. Man kann sehen, dass MyISAM
+den Primary Key NICHT zu den Daten rechnet und dass MyISAM im Index ebenfalls
 seitenbasiert arbeitet, nur sind die Seiten viel kleiner: Sie sind nur 1KB
 groß.
 
@@ -268,7 +268,7 @@ von Konsequenzen:
   oder durch Benutzer abgebrochen wird, wird die temporäre Tabelle gelöscht
   und die Originaltabelle bleibt unverändert stehen. 
 - Vorübergehend wird sehr viel mehr Speicher gebraucht, denn es müssen ja
-  beide Tabellen parallel existieren. Dabei ist zu beachten, daß InnoDB die
+  beide Tabellen parallel existieren. Dabei ist zu beachten, dass InnoDB die
   Daten weniger dicht packt als MyISAM. Eine InnoDB-Tabelle braucht etwa 1.6
   bis 2.2 mal so viel Platz wie eine MyISAM-Tabelle.
 - Während des ALTER TABLE sind beide Tabellen gelockt. Wenn das stört, kann
@@ -431,7 +431,7 @@ jede Zeile jeder Tabelle eine lineare Liste, die die vollständige Abfolge
 aller Versionen dieser Zeile darstellt. Irgendwann einmal jedoch wird der
 Undo-Eintrag, der jetzt ja nicht mehr gebraucht wird, von einer
 InnoDB-Aufräumkomponente, dem Purge-Thread, gelöscht und der Eintrag im
-Undo-Log gelöscht, sodaß das Undo-Log in der Realität nicht ins Unendliche
+Undo-Log gelöscht, sodass das Undo-Log in der Realität nicht ins Unendliche
 wächst.
 
 Das Kopieren von Versionen von Zeilen aus der Tabelle ins Undo-Log und die
@@ -466,13 +466,13 @@ Das kann bei vielen Zeilen auch mal länger dauern, da das Undo-Log
 zeilenweise und nicht seitenweise organisiert ist. Es ist günstig, seine
 Transaktionen nicht zu groß zu machen: In den meisten Fällen wird eine
 Transaktionsgröße von 1.000 bis 10.000 Zeilen für das Massenladen von Daten
-ein guter Kompromiß sein (Zu klein ist auch doof, wie wir noch sehen
+ein guter Kompromiss sein (Zu klein ist auch doof, wie wir noch sehen
 werden).
 
 ### Transaction Isolation Level Read Uncomitted
 
 Wenn wir die Transaktion von oben einmal von außen betrachten, also von
-einer zweiten Verbindung aus, dann kann es sein, daß wir sie beobachten
+einer zweiten Verbindung aus, dann kann es sein, dass wir sie beobachten
 können oder auch nicht. Auf der ersten Verbindung machen wir:
 
 ```console
@@ -502,15 +502,15 @@ root on mysql.sock [innodemo]> select * from kris;
 3 rows in set (0.00 sec)
 ```
 
-Wir sehen erst einmal, daß unser Lesezugriff nicht hängt oder wartet, obwohl
+Wir sehen erst einmal, dass unser Lesezugriff nicht hängt oder wartet, obwohl
 gerade eine Transaktion im Gange ist. In MVCC können lesende und schreibende
 Operationen einander niemals blockieren - das ist ein großer Unterschied zu
 MyISAM und einer der Gründe warum InnoDB bei Szenarien mit hoher
 Parallelität schneller ist als MyISAM, obwohl es ständig Kopien von den
-Daten machen muß.
+Daten machen muss.
 
 Wir sehen hier den alten Wert der Zeile mit der id = 1. Wir wissen von
-weiter oben, das in der ibd-Datei schon die neue Version steht. Also muß die
+weiter oben, das in der ibd-Datei schon die neue Version steht. Also muss die
 Datenbank hier für die Zeile id = 1 für unsere Verbindung dem
 Rollback-Pointer gefolgt sein und für uns die alte Version der Zeile
 gefischt haben. Die erste Verbindung dagegen sieht, wie noch weiter oben
@@ -537,7 +537,7 @@ root on mysql.sock [innodemo]> select * from kris;
 
 Wir merken uns: Eine schreibende Verbindung macht immer dasselbe: Sie
 kopiert die zu verändernden Daten vor der Änderung ins Undo-Log und
-verzeigert sie korrekt. Das muß sie tun, damit sie ein Rollback machen kann.
+verzeigert sie korrekt. Das muss sie tun, damit sie ein Rollback machen kann.
 
 Eine lesende Verbindung kann sich nun aussuchen, welche Version der Daten
 sie sehen will. Jede einzelne lesende Verbindung kann das unabhängig von
@@ -560,7 +560,7 @@ Ebene in das Undo-Log und liefert uns die Daten von dort. Dadurch bekommen
 wir immer Daten zu sehen, die "wirklich da sind" und sie hypothetischen
 Versionen der Wirklichkeit von `READ UNCOMITTED` werden für uns ausgefiltert.
 
-Jedoch besteht immer noch die Möglichkeit, daß wir sehen wir sich Daten
+Jedoch besteht immer noch die Möglichkeit, dass wir sehen wir sich Daten
 verändern, wenn wir sie zweimal lesen. 
 
 Gegeben sei etwa eine Anwendung, die mit der Anweisungssequenz `begin;
@@ -621,7 +621,7 @@ sieht diese Verbindung einen Snapshot der Datenbank, der sich nicht mehr
 verändert, bis die Transaktion beendet wird. In `REPEATABLE READ` hat also
 auch eine Read-Only-Transaktion eine Bedeutung.
 
-Intern wird dies so realisiert, daß beim Lesen einer Zeile nicht nur einen
+Intern wird dies so realisiert, dass beim Lesen einer Zeile nicht nur einen
 Schritt in die Vergangenheit der Zeile im Undo-Log gegangen wird, sondern
 den untereinander verbundenen Zeigern im Undo-Log so lange gefolgt wird bis
 die neuste Zeile gefunden wird, die für diesen Leser noch sichtbar ist.
@@ -630,27 +630,27 @@ weiter und weiter ändern, wandern mehr und mehr alte Versionen dieser Zeile
 ins Undo-Log, wo sie bis auf weiteres archiviert werden.
 
 Während bei `READ COMITTED` also immer nur ein Schritt von der Tabelle ins
-Undo-Log gemacht wird, kann es bei `REPEATABLE READ` vorkommen, daß für einen
+Undo-Log gemacht wird, kann es bei `REPEATABLE READ` vorkommen, dass für einen
 bestimmten Leser viele Schritte im Undo-Log in die Vergangenheit der Zeile
 gemacht werden müssen. Dadurch ist die Lebensdauer einzelner Einträge im
-Undo-Log aber nicht mehr einheitlich, sondern es kann sein, daß einmal mehr
+Undo-Log aber nicht mehr einheitlich, sondern es kann sein, dass einmal mehr
 oder weniger Einträge im Undo-Log aufbewahrt werden müssen. InnoDB hat einen
 globalen (für `SHOW PROCESSLIST` nicht sichtbaren) Purge-Thread, der schaut,
 was die älteste Transaktion im System für eine Transaktionsnummer noch
 brauchen würde. Der Purge-Thread löscht dann alle Einträge im Undo-Log, die
 noch älter sind als diese Transaktion.
 
-Das bedeutet aber anders herum auch, daß eine lange laufende Transaktion den
+Das bedeutet aber anders herum auch, dass eine lange laufende Transaktion den
 Purge-Thread effektiv still legt. Wenn zum Beispiel ein `mysqldump
 --single-transaction` eine große Datenbank exportiert, dann kann es sein,
-daß diese "single transaction" viele Minuten oder je nach Datenmenge gar
+dass diese "single transaction" viele Minuten oder je nach Datenmenge gar
 stundenlang stehen bleibt und damit auch der Purge Thread nichts löschen
 kann. 
 
 Finden in dieser Zeit viele Schreibzugriffe statt, wird das Undo-Log
 unter Umständen beträchtlich anwachsen. Wie weiter oben erklärt, liegt das
 Undo-Log _immer_ im ibdata-File, auch dann, wenn `innodb_file_per_table`
-aktiviert ist. Das bedeutet, daß das ibdata-File auch bei einem Server, der
+aktiviert ist. Das bedeutet, dass das ibdata-File auch bei einem Server, der
 `innodb_file_per_table` aktiviert hat, größer werden kann - 256M bis 1G sind
 unter Umständen vollkommen normal.
 
@@ -668,7 +668,7 @@ können. Ein Read-Modify-Write-Zyklus ist ein Zugriff, bei dem eine Anwendung
 Daten liest, in der Anwendung verarbeitet und dann die geänderten Daten
 zurück schreibt.
 
-Damit dies konsistent geschehen kann, muß sichergestellt sein, daß die Daten
+Damit dies konsistent geschehen kann, muss sichergestellt sein, dass die Daten
 im Datenbanksystem nicht mehr geändert werden nachdem die Anwendung sie
 gelesen hat, ansonsten bekommen wir eine Race-Condition, weil zwei
 Verbindungen zeitgleich dieselben Daten lesen und sich gegenseitig die
@@ -677,20 +677,20 @@ Verbindungen zeitgleich dieselben Daten lesen und sich gegenseitig die
 Wir erreichen dies durch eine Transaktion, in der die Daten mit einem `SELECT
 ... FOR UPDATE`-Statement gelesen werden. Dies ist eine Select-Anweisung, die
 normal lesend zugreift, aber dabei Locks erzeugt wie ein Update-Statement.
-In unserem Fall bedeutet dies, daß exclusive Locks auf allen Zeilen erzeugt
+In unserem Fall bedeutet dies, dass exclusive Locks auf allen Zeilen erzeugt
 werden, die vom Select-Statement über den Index zugegriffen wird. Die Locks
 bleiben bis zum Ende der Transaktion stehen. Das `FOR UPDATE` bewirkt also
-durch die Locks, daß zwei Änderungen an denselben Zeilen nacheinander, also
+durch die Locks, dass zwei Änderungen an denselben Zeilen nacheinander, also
 serialisiert, erfolgen.
 
 Dabei gilt es ein paar trickreiche Dinge zu beachten: 
 
 Zunächst einmal werden die Locks über den Index erzeugt. Wenn wir also einen
 `EXPLAIN`-Plan sehen, indem ein "using where" steht, dann heißt das in der
-Regel, daß mehr Zeilen über den Index selektiert werden als nachher im
+Regel, dass mehr Zeilen über den Index selektiert werden als nachher im
 Result Set zu sehen sind - es gibt weitere einschränkende Bedingungen, die
 den über den Index generierten Result Set weiter verkleinern. Für die Locks
-bedeutet es aber, daß unter Umständen mehr Zeilen gelockt werden als wir
+bedeutet es aber, dass unter Umständen mehr Zeilen gelockt werden als wir
 möchten oder im Result Set sehen können.
 
 Wir können das demonstrieren, indem wir eine Tabelle mit zwei Spalten a und
@@ -812,13 +812,13 @@ Rows matched: 1  Changed: 1  Warnings: 0
 ```
 
 Dieses Lockingverhalten hat also weitreichende Auswirkungen: Wir müssen beim
-Schreiben von SQL unbedingt darauf achten, daß die Querypläne von `SELECT ...
+Schreiben von SQL unbedingt darauf achten, dass die Querypläne von `SELECT ...
 FOR UPDATE`-Statements die korrekten Indizes benutzen. Ein ALL oder INDEX in
 der Type-Spalte des EXPLAIN würde hier zum Beispiel einen Index-Scan
 andeuten - da der ganze Index überstrichen wird, bekommen wir so effektiv
 ein sehr teures, aus Zeilenlocks zusammengesetztes Table-Lock.
 
-Das andere trickreiche und unerwartete Verhalten ist, daß InnoDB nicht nur
+Das andere trickreiche und unerwartete Verhalten ist, dass InnoDB nicht nur
 Zeilen lockt, sondern auch die Lücke hinter den Zeilen. Dieses Next-Key
 Locking vereinfacht die Implementierung von REPEATABLE-READ. Dieses
 Verhalten ist abschaltbar, der Schalter hat den unerwarteten Namen
@@ -829,9 +829,9 @@ sperren.
 Auf dem Transaction Isolation Level `SERIALIZABLE` verhält sich das System
 genau wie auf dem Level `REPEATABLE-READ`, führt aber jedes einzelne
 `SELECT` so aus, als sei es als `SELECT ... FOR UPDATE` geschrieben worden.
-Das führt dazu, daß jedes SELECT Locks erzeugt als wäre es in
+Das führt dazu, dass jedes SELECT Locks erzeugt als wäre es in
 UPDATE-Statement, jeder Lesezugriff lockt also wie ein Schreibzugriff. Dies
-führt effektiv dazu, daß sich selbst Lesezugriffe (die ja Schreiblocks
+führt effektiv dazu, dass sich selbst Lesezugriffe (die ja Schreiblocks
 erzeugen) gegenseitig in die Quere kommen, wenn sie zugleich dieselben Daten
 lesen wollen. Dies ist noch schlechteres Verhalten als in MyISAM!
 
