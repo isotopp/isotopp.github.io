@@ -19,7 +19,7 @@ Der Hamburger Wahlstift sah zunächst ja mal aus wie eine gute Idee: Der Wähler
 
 Das hat so nicht funktioniert: Der Stift war zwar PTB-geprüft, aber der Scope der Prüfung war falsch gewählt.
 
-Geprüft wurde nämlich nur der Stift und nicht das System Stift-Papier. Durch vertauschen der Scanmuster auf dem Papier konnte der CCC das System leicht hacken: Der Wähler kreuzt CDU an, aber der Stift registriert und zählt SPD. Zugleich hatte die Hamburger Bürgerschaft das Wahlgesetz so geändert, daß das Ergebnis des Stiftes und nicht das Papierkreuz maßgeblich sein sollten. Das Ergebnis: Ein Desaster - der Hack des CCC kurz vor der Wahl verhinderte den Einsatz des teuren Stiftes.
+Geprüft wurde nämlich nur der Stift und nicht das System Stift-Papier. Durch vertauschen der Scanmuster auf dem Papier konnte der CCC das System leicht hacken: Der Wähler kreuzt CDU an, aber der Stift registriert und zählt SPD. Zugleich hatte die Hamburger Bürgerschaft das Wahlgesetz so geändert, dass das Ergebnis des Stiftes und nicht das Papierkreuz maßgeblich sein sollten. Das Ergebnis: Ein Desaster - der Hack des CCC kurz vor der Wahl verhinderte den Einsatz des teuren Stiftes.
 
 Die [Arbeitsgemeinschaft Wahlstift versuchte nun juristisch gegen den CCC vorzugehen](https://www.ccc.de/de/updates/2009/wahlstift-hersteller-mussen-gerichtliche-schlappe-gegen-den-chaos-computer-club-einstecken) - vergebens: 
 
