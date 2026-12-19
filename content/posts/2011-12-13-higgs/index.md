@@ -16,8 +16,8 @@ Standard Model Higgs searches in ATLAS"/"Update on the Standard Model Higgs
 searches in CMS" und anschließend Fragen zum Thema. Die Schau wird 2 Stunden
 dauern.
 
-Man erwartet, daß das CERN das Higgs
-[Boson](http://en.wikipedia.org/wiki/Boson) gefunden hat. Es gerüchtet, daß
+Man erwartet, dass das CERN das Higgs
+[Boson](http://en.wikipedia.org/wiki/Boson) gefunden hat. Es gerüchtet, dass
 Atlas das [Higgs Boson](http://en.wikipedia.org/wiki/Higgs_boson) bei 124.5
 GeV mit 2 Sigma gefunden hat, während CMS es bei 126 GeV mit 3.5 Sigma
 sieht. Demnach wäre es gewichtet mit 125.5 GeV anzusetzen und die Konfidenz
