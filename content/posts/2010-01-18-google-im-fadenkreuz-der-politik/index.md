@@ -33,7 +33,7 @@ interdisziplinärem Denken.
 Der 
 [aktuelle Angriff](http://www.pcwelt.de/start/sicherheit/sicherheitsluecken/news/2108332/exploit-code-fuer-ie-luecke-veroeffentlicht/)
 auf Google aus China und die Drohung von Google, sich aus dem Chinageschäft
-zurück zu ziehen paßt entsprechend auch nicht so ganz ins Konzept. Die Zeit
+zurück zu ziehen passt entsprechend auch nicht so ganz ins Konzept. Die Zeit
 begrüßt das zwar im Prinzip, wähnt sich aber in
 
 [der Google-Republik](http://www.zeit.de/digital/internet/2010-01/google-china-zensur-3),
