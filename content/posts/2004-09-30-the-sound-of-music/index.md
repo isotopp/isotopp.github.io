@@ -11,7 +11,7 @@ aliases:
 ---
 Wir haben 2004. Fünf Jahre nach Napster. Noch immer beherrschen Klagen über Raubkopierer statt innovativer Konzepte die Musikindustrie. Wenn man die Berichterstattung in den Medien über die Popkomm auswertet, dann bekommen wir ein klares Bild von einer Industrie, die jeden Bezug zu ihren Kunden verloren hat, und die seit fünf Jahren statt mit Produkten mit Klagen agiert.
 
-Wenn dies ein [Artikel von M. Roell](http://www.roell.net/weblog/archiv/2004/09/29/weblogs_in_der_krisenkommunikation_kryptonite.shtml) wäre, dann müßte ich jetzt erklären, wie das Lesen von Blogs von Kunden der Industrie helfen könnte, zu verstehen, wie Musik heute wahrgenommen und abgespielt wird und was die Kunden dieser Industrie wollen und brauchen, um Musik in einer Weise zu benutzen, die sich mit ihrem Leben integriert. Ich müßte schildern, wie ein multimediales Bandvorstellungsblog mit Songauszügen und kurzen Berichten aus dem Alltag eines Reviewers Kontakt herstellen und halten könnte und wie die Auswertung von Feedback aus solchen Blogs helfen könnte. Ich würde am Beispiel von Blogs erklären, warum es für eine Branche und für jemanden in dieser Branche wichtig ist, möglichst dicht am Kunden zu sein, und daß das bedeutet, sich mit genau diesem Kunden zu unterhalten. 
+Wenn dies ein [Artikel von M. Roell](http://www.roell.net/weblog/archiv/2004/09/29/weblogs_in_der_krisenkommunikation_kryptonite.shtml) wäre, dann müsste ich jetzt erklären, wie das Lesen von Blogs von Kunden der Industrie helfen könnte, zu verstehen, wie Musik heute wahrgenommen und abgespielt wird und was die Kunden dieser Industrie wollen und brauchen, um Musik in einer Weise zu benutzen, die sich mit ihrem Leben integriert. Ich müsste schildern, wie ein multimediales Bandvorstellungsblog mit Songauszügen und kurzen Berichten aus dem Alltag eines Reviewers Kontakt herstellen und halten könnte und wie die Auswertung von Feedback aus solchen Blogs helfen könnte. Ich würde am Beispiel von Blogs erklären, warum es für eine Branche und für jemanden in dieser Branche wichtig ist, möglichst dicht am Kunden zu sein, und dass das bedeutet, sich mit genau diesem Kunden zu unterhalten. 
 
 Und ich hätte Recht - sogar, wenn dies [ohne Blogs](http://www.cluetrain.com/) geschieht. 
 
@@ -31,7 +31,7 @@ Stattdessen in [Popkomm: Musikwirtschaft erreicht die Talsohle](http://www.heise
 
 > Die Musikindustrie kämpft hier vor allem gegen die Aufrechterhaltung der Privatkopie im Urheberrecht, obwohl das Justizministerium ihr bereits weitgehend den Zahn gezogen hat.
 
-Würde die Branche funktionieren, hätte sie schon vor fünf Jahren verstanden, daß die Privatkopie nicht der Feind, sondern der Freund ist. Nichts zieht mehr Kunden, schneller Kunden und günstiger Kunden als die Empfehlung eines guten Freundes mit den Worten "Hier, hör Dir das mal an, das wird Dir gefallen".
+Würde die Branche funktionieren, hätte sie schon vor fünf Jahren verstanden, dass die Privatkopie nicht der Feind, sondern der Freund ist. Nichts zieht mehr Kunden, schneller Kunden und günstiger Kunden als die Empfehlung eines guten Freundes mit den Worten "Hier, hör Dir das mal an, das wird Dir gefallen".
 
 ## Die Quote
 
