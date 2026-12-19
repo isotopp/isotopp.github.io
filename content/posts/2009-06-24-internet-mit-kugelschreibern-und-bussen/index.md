@@ -18,7 +18,7 @@ Das da ist Kris.
 
 Mein Rechner hat keine Internet-Karte. Er hat Ethernet, Wi-Fi, Bluetooth, und
 wenn er ein wenig älter wär hätte er auch noch ISDN oder einen
-Modem-Anschluß. Aber eine Internet-Karte steckt da nicht drin.
+Modem-Anschluss. Aber eine Internet-Karte steckt da nicht drin.
 
 Wieso eigentlich nicht?
 
@@ -27,7 +27,7 @@ Welt.
 
 ![](kris-symbol-mit-zieladresse.png)
 
-Kris muß nach Norwalk, CT. Das ist in Connecticut, USA, Nordamerikanischer
+Kris muss nach Norwalk, CT. Das ist in Connecticut, USA, Nordamerikanischer
 Kontinent, gleich neben New York.
 
 Kris wohnt neben einer U-Bahn Station, der U6. Das hilft ihm aber nur
@@ -44,7 +44,7 @@ schon gerne gesehen hätte.
 Nehmen wir also Kris und setzen ihn in die U6.
 
 Kris hat weiter eine genaue Vorstellung von seiner Zieladresse. Aber in der
-U6 muß er erst mal mit U6-Adressen arbeiten. Nächster Halt also
+U6 muss er erst mal mit U6-Adressen arbeiten. Nächster Halt also
 Kurt-Schumacher-Platz. Dort wird Kris aus der U6 ausgepackt und in einen Bus
 verladen.
 
@@ -118,7 +118,7 @@ bis nach Norwalk, CT, oder jedenfalls bis New York. Für jede Station wird
 der Name und die IP-Nummer des Routers ausgegeben und es werden drei
 Beispielreisezeiten gemessen.
 
-Wie man sieht, reist das Paket ein wenig komplizierter als ich - es muß
+Wie man sieht, reist das Paket ein wenig komplizierter als ich - es muss
 mindestens 13 Mal umsteigen - und es reist über Frankfurt wo ich über
 Amsterdam nach New York gereist bin. Dennoch ist es unwesentlich schneller
 am Ziel als ich. Und vermutlich nicht gejetlagged. :)
@@ -130,7 +130,7 @@ anderen Dingen Pakete einkapselt und auskapselt.
 
 Das Prinzip der Kapselung ist aber nicht auf das Internet beschränkt. Es
 kann im Grunde genommen mit jedem Transport verwendet werden, um über diesem
-Transport ein Metanetz zu bauen, daß die Knoten dieses Transports enthält.
+Transport ein Metanetz zu bauen, dass die Knoten dieses Transports enthält.
 
 [Skype](http://en.wikipedia.org/wiki/Skype) macht das - es baut ein 
 [Peer-to-Peer](http://en.wikipedia.org/wiki/Peer-to-peer)-Netz aus Rechnern
