@@ -92,13 +92,13 @@ Hier ein Motiv 835 px hoch, und sein Druck, ca. 11 cm hoch.
 
 ![2023/08/t-shirt-02.jpg](t-shirt-02.jpg)
 
-Man kann sehen, daß man sich mit der Auflösung ziemlich entspannen kann. 
+Man kann sehen, dass man sich mit der Auflösung ziemlich entspannen kann. 
 
 Hier ein anderes Motiv (1629px breit) und sein Druck:
 
 ![2023/08/t-shirt-03.jpg](t-shirt-03.jpg)
 
 Die Druckvorlage ist eine Reproduktion: Ich habe vor einigen Jahren ein Barbie & Dragons T-Shirt geschenkt bekommen, aber hatte keine Vorlage.
-Im Jahr von Barbie-Film und Baldur's Gate 3 mußte ich das in frisch haben, also hab ich mir das selbst neu gemacht.
+Im Jahr von Barbie-Film und Baldur's Gate 3 musste ich das in frisch haben, also hab ich mir das selbst neu gemacht.
 
 ![2023/08/t-shirt-04.jpg](t-shirt-04.jpg)
