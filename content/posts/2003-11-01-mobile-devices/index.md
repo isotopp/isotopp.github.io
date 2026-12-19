@@ -41,7 +41,7 @@ Firewallkonzepte vs. Mobile Geräte
   - Trennt Zonen
     - unterschiedlicher Administration
     - unterschiedlicher Sicherheitslevels
-  - Ist Meßpunkt
+  - Ist Messpunkt
     - Art, Menge und Gültigkeit von Netzverkehr
   - Trust Boundary 
 
