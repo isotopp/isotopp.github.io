@@ -60,9 +60,9 @@ Wobei jetzt seit dem 2. Februar diesen Jahres auch der umgekehrte Weg offen
 steht:
 [Facebooks HipHop](http://developers.facebook.com/news.php?story=358&blog=1)
 macht aus PHP-Skripten C- bzw. C++-Source, der sich dann compilieren und als
-statisches Binary verwenden läßt.
+statisches Binary verwenden lässt.
 
-Und so kommt es, daß die beliebteste Anfänger-Programmiersprache der Welt
+Und so kommt es, dass die beliebteste Anfänger-Programmiersprache der Welt
 zugleich diejenige Plattform ist, auf denen die größten Websites der Welt
 laufen.
 
