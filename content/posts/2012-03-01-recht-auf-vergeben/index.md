@@ -27,7 +27,7 @@ war interessant, denn der Text erschien einem Teilnehmer dort als
 Ich teile diese Ansicht und zugleich auch nicht, denn es ist der
 Sprachgebrauch von "Vergessen", der hier die Sicht auf die Dinge verstellt.
 
-Ja, Friedrichs Gedanken sind sinnvoll in dem Sinne, daß ein "Recht auf
+Ja, Friedrichs Gedanken sind sinnvoll in dem Sinne, dass ein "Recht auf
 Vergessen" so wie es zuvor in der Politik diskutiert worden ist, extrem
 schädlich wäre (denn inhaltlich war das ein Recht auf Vernichtung).
 
@@ -66,7 +66,7 @@ die im wesentlichen sagt:
 da nur kosmetisch was dran tun.
 1. Jeder wird mal was tun, "that they shouldn't be doing in the first
 place" und daher werden wir alle gut daran tun, zu lernen, zu vergeben und
-anzuerkennen, daß wir alle lernen und uns weiter entwickeln und das Netz das
+anzuerkennen, dass wir alle lernen und uns weiter entwickeln und das Netz das
 zum Teil ungewollt dokumentiert.
 
 Auch Friedrich wird am Ende dort landen, ist aber zumindest öffentlich noch
@@ -109,5 +109,5 @@ Ich formuliere es in dem Text zur Spackeria so:
 > damals, als es den Begriff noch nicht gab, habe ich wie einer gelebt -
 > leben müssen.  Und halte Popcorn bereit.
 
-und stelle fest, daß Friedrich da eben einen großen Schritt in die
+und stelle fest, dass Friedrich da eben einen großen Schritt in die
 vorhergesagte Richtung getan hat.
