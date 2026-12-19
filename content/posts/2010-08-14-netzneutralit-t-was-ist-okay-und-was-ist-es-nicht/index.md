@@ -28,10 +28,10 @@ ernstes Gespräch mit mir führen, Flatrate oder nicht.
 Meistens stehen ausdrückliche Verkehrslimits in den Verträgen im
 Kleingedruckten ("nicht mehr als 1 TB pro Monat") - insbesondere bei
 Handy-"Flatrates" - oder sie werden als weiche Klauseln formuliert ("behält
-sich vor, den Vertrag zu kündigen, wenn mißbräuchliche Verkehrsmengen
+sich vor, den Vertrag zu kündigen, wenn missbräuchliche Verkehrsmengen
 erzeugt werden"). Erstere Formulierung ist aus Kundensicht weitaus besser
 als zweitere, denn Verträge macht man ja nicht für die Zeit, wenn man sich
-lieb hat, sondern für den Fall, daß man einmal Streit hat.
+lieb hat, sondern für den Fall, dass man einmal Streit hat.
 
 Wenn Provider Verträge untereinander machen, dann stehen da in der Regel
 untereinander nicht Volumina in den Verträgen ("5 TB pro Monat"), sondern
@@ -43,7 +43,7 @@ Techniker ihre Anwälte korrekt eingenordet haben - im Rahmen eines Service
 Level Agreements auch was zu anderen Parametern der Leitung - Verfügbarkeit,
 Paketverlustraten und Latenzen (Pingzeiten) zum Beispiel.
 
-Der Punkt dabei ist, daß man im Rahmen einer solchen Spezifikation
+Der Punkt dabei ist, dass man im Rahmen einer solchen Spezifikation
 Trafficmanagement betreiben kann.
 
 Das heißt, der Bandbreite liefernde Provider - der Anbieter - kann die
@@ -79,8 +79,8 @@ gezeigt aus (Vielleicht Position 1 und 2 getauscht).
 
 - Bidirektionaler Bulk-Traffic: P2P, Swarm Load
 
-Wichtig ist, daß den einzelnen Klassen keine festen Bandbreiten zugeordnet
-werden, sondern daß der Kunde seine gesamte gekaufte Bandbreite voll nutzen
+Wichtig ist, dass den einzelnen Klassen keine festen Bandbreiten zugeordnet
+werden, sondern dass der Kunde seine gesamte gekaufte Bandbreite voll nutzen
 kann, wobei Verkehr aus einer höheren Klasse Verkehr aus einer niederen
 Klasse verdrängt (oder bis auf eine garantierte Minimum-Bandbreite
 zusammendrückt). Würde man feste Grenzen zuordnen, sind Szenarien denkbar,
@@ -88,16 +88,16 @@ bei denen der Kunde seine gekaufte Bandbreite nicht voll nutzen kann, weil
 er nicht den Traffic von der richtigen Art hat ("Ja, sie haben noch 15
 MBit/s frei, aber die sind nur für Telefonie und nicht für P2P nutzbar").
 
-Wichtig ist aus wettbewerbsgründen auch, daß nach Diensten unterschieden
+Wichtig ist aus wettbewerbsgründen auch, dass nach Diensten unterschieden
 wird (durch QoS-Merkmale an den Paketen, aber dann kontrolliert es ja wieder
 der Kunde, oder Port-Nummern), aber nicht nach Dienstanbietern (nach
-IP-Nummern oder den AS-Nummern, die den IPs zugeordnet werden können), sodaß
+IP-Nummern oder den AS-Nummern, die den IPs zugeordnet werden können), sodass
 die Klasseneinteilung Anbieter-agnostisch ist.
 
 ### Das ist Netzwerkneutralität zweiter Ordnung, indirekte Netzwerkneutralität.
 
 Keine Netzwerkneutralität liegt vor, wenn der Anbieter beim Kunden dafür
-kassiert, daß bestimmte Dienste von Dritten besser (oder überhaupt)
+kassiert, dass bestimmte Dienste von Dritten besser (oder überhaupt)
 funktionieren, der Anbieter also den Dritten als Geisel nimmt, um gegenüber
 dem Kunden die Dienstleistung von Dritten zu monetarisieren. Das ist ein
 klarer Verstoß gegen Netzwerkneutralität - und wahrscheinlich auch ein
@@ -111,11 +111,11 @@ Netzwerkneutralität zweiter oder erster Ordnung können problemlos
 gewährleistet werden. Ein erster Schritt dazu wäre es, das unsinnige Wort
 "Flatrate" auszumerzen und den Kunden (Endkunden!) die Begriffe Volumen,
 Bandbreite und Latenz beizubringen und sie zu lehren, was für Anforderungen
-sie denn so im Rahmen dieser Begriffe im Schnitt an ihren Netzwerkanschluß
+sie denn so im Rahmen dieser Begriffe im Schnitt an ihren Netzwerkanschluss
 haben.
 
 Die meisten Kunden wissen es nicht und es ist die Unsicherheit, die aus
-dieser Unwissenheit folgt, die sie eine "Flatrate" kaufen läßt (die gar
+dieser Unwissenheit folgt, die sie eine "Flatrate" kaufen lässt (die gar
 keine ist). Kunden, die wissen, was sie brauchen, können mit ihrem
 Diensteanbieter dan auch sinnvoll argumentieren und vor allen Dingen echte
 Angebote mit echten technischen Daten vergleichen. Das ist genau die
@@ -173,7 +173,7 @@ Weitere lesenswerte Artikel zum Thema:
   vermutet, aber interessant.
 - [Wired.com:](http://www.wired.com/epicenter/2010/08/why-google-became-a-carrier-humping-net-neutrality-surrender-monkey/all/1)
   Why Google Became A Carrier-Humping, Net Neutrality Surrender Monkey.
-  TL;DR ist im wesentlichen: Googles Geschäft muß sich diversifizieren, und
+  TL;DR ist im wesentlichen: Googles Geschäft muss sich diversifizieren, und
   Android und Youtube sind Ecksteine in diesem Plan. Google braucht die
   Carrier als Verbündete, damit dieser Plan aufgeht.
 - [c't (Heise):](http://www.heise.de/ct/artikel/Nie-mehr-ohne-888264.html)
