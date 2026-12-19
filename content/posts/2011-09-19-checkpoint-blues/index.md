@@ -19,9 +19,9 @@ Wer
 InnoDB ist eine Storage Engine, die mit Hilfe von
 [MVCC](http://en.wikipedia.org/wiki/Multiversion_concurrency_control)
 Transaktionen implementiert. Transaktionen zu implementieren
-bedeutet, daß man in der Lage ist, mehrere Änderungen
+bedeutet, dass man in der Lage ist, mehrere Änderungen
 zusammenzufassen und als eine Einheit als gültig zu markieren
-oder zurück zu nehmen. Damit das Ganze trotzdem schnell ist, muß
+oder zurück zu nehmen. Damit das Ganze trotzdem schnell ist, muss
 man ein wenig herumtricksen.
 
 Angenommen, wir wollen eine Spalte in einer Zeile in der Tabelle t ändern: 
@@ -30,11 +30,11 @@ Angenommen, wir wollen eine Spalte in einer Zeile in der Tabelle t ändern:
 UPDATE t SET x=17 WHERE id=3
 ```
 
-Dann muß InnoDB das zunächst einmal in eine Zeilennummer in
+Dann muss InnoDB das zunächst einmal in eine Zeilennummer in
 einer Speicherseite übersetzen: InnoDB speichert Daten in Seiten
 von 16 KB (Defaultgröße) ab, und macht allen I/O in Richtung
 Tablespace immer nur in ganzen Seiten. In unserem Beispiel
-bedeutet das also, daß wir die Seite p lokalisieren müssen, in
+bedeutet das also, dass wir die Seite p lokalisieren müssen, in
 der die ID=3 der Tabelle t gespeichert ist, und diese ganze
 Seite in den Speicher laden.
 
@@ -47,7 +47,7 @@ Speicher.
 InnoDB lädt die Seite also aus dem Tablespace-File in den InnoDB
 Buffer Pool, und baut im Speicher die Transaktion auf. Dazu wird
 im Log Buffer die Transaktion gebastelt und parallel dazu die
-Speicherseite im InnoDB Buffer Pool angepaßt. Die alte Version
+Speicherseite im InnoDB Buffer Pool angepasst. Die alte Version
 der betroffenen Zeile wird außerdem in das Undo-Log verschoben
 (dies ist nicht mit eingezeichnet, weil es in diesem Text nicht
 darum gehen soll). Die geänderte Speicherseite im RAM wird nicht
@@ -72,7 +72,7 @@ Speicher wäre wieder CLEAN.
 
 Zwischen dem Eintrag im Redo-Log und der als DIRTY markierten
 Speicherseite besteht eine Verbindung, denn irgendwann einmal
-muß die Seite ja doch geschrieben werden. InnoDB versucht das
+muss die Seite ja doch geschrieben werden. InnoDB versucht das
 aber so gut es geht zu verzögern: Schreiben in das Redo-Log ist
 viel schneller als Schreiben in den Tablespace.
 
@@ -81,7 +81,7 @@ ganze Speicherseiten. Daher ist das Volumen der Daten im
 Redo-Log pro Transaktion meistens kleiner als das Volumen der
 als DIRTY markierten Pages.
 
-Und anderen ist es so, daß das Redo-Log ungefähr das Erste ist,
+Und anderen ist es so, dass das Redo-Log ungefähr das Erste ist,
 was eine neue MySQL-Instanz bei der Inbetriebnahme als Dateien
 anlegt. Die Dateien sind also, wenn man alles richtig gemacht
 hat, in einem leeren oder fast leeren Dateisystem angelegt
@@ -89,12 +89,12 @@ worden und nur sehr wenig fragmentiert. Da sie als Ringpuffer
 benutzt werden und niemals neu angelegt werden, bleibt diese
 Eigenschaft stabil über die Lebensdauer der Datenbank erhalten.
 
-Schließlich ist es so, daß die Daten in InnoDB ja in der
+Schließlich ist es so, dass die Daten in InnoDB ja in der
 Reihenfolge der Primärschlüsselwerte abgespeichert werden. Wählt
-man diesen geschickt, dann ist es so, daß häufig zusammen
+man diesen geschickt, dann ist es so, dass häufig zusammen
 angesprochene Daten auch physikalisch zusammen auf derselben
 InnoDB Speicherseite stehen. In diesem Fall ist es
-wahrscheinlich, daß eine bereits als DIRTY markierte Page noch
+wahrscheinlich, dass eine bereits als DIRTY markierte Page noch
 ein weiteres Mal in naher Zukunft geändert wird. Hätte man die
 Änderung bereits zurück geschrieben, wäre die Seite wieder CLEAN
 und würde gleich wieder als DIRTY markiert werden, um dann
@@ -126,7 +126,7 @@ zugleich wieder Speicher im Redo-Log der Datenbank frei.
 Dabei schreibt InnoDB Speicherseiten in zwei Schritten zurück:
 Eine einzelne Seite (16 KB) ist größer als ein Plattenblock.
 Wenn also das System mitten beim Schreiben einer Seite stehen
-bleibt, könnte es vorkommen, daß eine Seite zur Hälfte auf dem
+bleibt, könnte es vorkommen, dass eine Seite zur Hälfte auf dem
 neuen und zur Hälfte auf dem alten Stand ist. InnoDB verhindert
 das, indem ein Satz von 64 Speicherseiten zunächt einmal in den
 Doublewrite-Buffer (nicht eingezeichnet) geschrieben wird, das
@@ -159,13 +159,13 @@ InnoDB-Plugin.
 
 Wenn das fragliche System jedoch sehr beschäftigt ist und über
 eine längere Zeit eine kontinuierliche Schreiblast sieht, dann
-kann es passieren, daß gar nicht genug Idle-Zeiten vorhanden
-sind, um über diesen Prozeß Daten weg zu checkpointen. Im Bild
+kann es passieren, dass gar nicht genug Idle-Zeiten vorhanden
+sind, um über diesen Prozess Daten weg zu checkpointen. Im Bild
 oben sieht man eine InnoDB-Instanz mit Schreiblast und einem
 viel zu kleinen ib_logfile{0,1} von nur 2 x 128 MB. Nach einer
 Nachtpause wird das System wieder aktiv und bekommt genug
 Schreiblast, um im Redo-Log eine Art Backlog aufzubauen. Ab kurz
-nach 8 Uhr morgens ist die Last so groß, daß das genutzte
+nach 8 Uhr morgens ist die Last so groß, dass das genutzte
 Redo-Log fest auf ca. 50% Nutzung steht und das System
 kontinuierlich gezwungen ist, Daten nach hinten raus zu
 checkpointen.
@@ -181,7 +181,7 @@ zu Spitzenzeiten kaum höher als 5%. Da das Redo-Log jedoch
 vergleichsweise klein ist, geht von dort ausreichend
 Schreibdruck aus, um Checkpoints zu erzwingen.
 
-Es ist auch erkennbar, daß die Größen von Redo-Log und
+Es ist auch erkennbar, dass die Größen von Redo-Log und
 DIRTY-Pages nicht eng gekoppelt miteinander korrellieren: Zählt
 man in einer Schleife immer wieder denselben Zähler hoch
 ("UPDATE x SET z=z+1 WHERE id=1"), dann erzeugt man jede Menge
@@ -204,14 +204,14 @@ werden durch weitere Änderungen wieder als DIRTY markiert).
 Der Checkpointing-Algorithmus von InnoDB spielt also 17+4:
 Zögert er zu lange, läuft das Redo-Log voll, oder es sind keine
 Seiten im Buffer Pool mehr vorhanden, die nicht als DIRTY
-markiert sind. Dann muß das System einen Checkpoint erzwingen
+markiert sind. Dann muss das System einen Checkpoint erzwingen
 und hält alle Schreibzugriffe notgedrungen an, bis wieder Platz
 vorhanden ist. Das will man um jeden Preis vermeiden.
 Checkpointed der Algorithmus aber zu aggressiv, kommt es zu
 einer erhöhten Schreiblast im Plattensubsystem und die Datenbank
 kann nicht mit maximaler Performance schreiben.
 
-Der perfekte Algorithmus müßte in die Zukunft schauen können: Er
+Der perfekte Algorithmus müsste in die Zukunft schauen können: Er
 könnte anhand des noch vorhandenen Platzes, der Schreibkapazität
 der Spindeln und der kommenden Schreiblast maximal spät mit dem
 Schreiben anfangen.
@@ -223,7 +223,7 @@ verhalten sich im Benchmark etwa wie
 In einer Maschine mit einem großen Buffer Pool (72G) und einem
 großen Logfile (3.8G) kommt es immer wieder zu Schreibstürmen,
 während derer die Datenbank mit dem Checkpointen so beschäftigt
-ist, daß sie keine oder kaum noch Kommandos ausführt - im
+ist, dass sie keine oder kaum noch Kommandos ausführt - im
 Beispiel schafft es der Tester, die Datenbank wiederholt für
 Perioden von 4 Minuten lahm zu legen.
 
@@ -239,7 +239,7 @@ einer Zeile stehen in der Tabelle selbst. Diese "versandet" im
 Laufe der Zeit immer mehr, d.h. alte Versionen einer bestimmten
 Zeile blähen die Tabelle auf ein mehrfaches der minimal
 notwendigen Größe auf, im Index und in den Daten. Postgres
-kompaktiert Tabellen durch einen im Hintergrund laufenden Prozeß
+kompaktiert Tabellen durch einen im Hintergrund laufenden Prozess
 namen Vacuum, der alle Tabellen reihum durchgeht und veraltete
 Daten löscht.
 
@@ -260,16 +260,16 @@ gepult werden und mit den weiteren, ebenfalls dort geloggten
 Und zum Dritten ist das WAL bei Postgres nicht in seiner Größe
 begrenzt, sondern wird als fortlaufende Folge von numerierten
 WAL-Files analog zum MySQL-Binlog geschrieben. Unter Druck kann
-es wie bei InnoDB vorkommen, daß die Datenbank mit dem
+es wie bei InnoDB vorkommen, dass die Datenbank mit dem
 Checkpointen von DIRTY-Pages nicht hinterher kommt - der Anteil
 an WAL-Files, der in einer Recovery nach eine Crash benötigt
 werden würde, wächst so immer weiter über alle Grenzen hinaus.
 
-Aber dafür kann es nicht vorkommen, daß die Datenbank die
-Ausführung von Kommandos verzögern muß, um Platz in ihren Logs
+Aber dafür kann es nicht vorkommen, dass die Datenbank die
+Ausführung von Kommandos verzögern muss, um Platz in ihren Logs
 zu schaffen - im Falle eines Crashes gibt es jedoch keine obere
 Grenze für die Recovery-Zeit, und für die WAL-Dateien gibt es
-keine Fragmentierungs-Garantien (das läßt sich durch das Führen
+keine Fragmentierungs-Garantien (das lässt sich durch das Führen
 der WAL-Dateien in einem separaten Dateisystem aber unter
 Kontrolle bringen).
 
