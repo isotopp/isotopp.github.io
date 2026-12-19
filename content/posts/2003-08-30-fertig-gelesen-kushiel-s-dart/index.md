@@ -17,5 +17,5 @@ aliases:
 
 Die Heldin, eine Art Tempelkurtisane mit einer Wahrnehmungsstörung (Sie kann Pleasure und Pain nicht unterscheiden) wird von einem Altmeister der Spionage in die Lehre genommen und zu einer gefährlichen Waffe ausgebildet, die in den Salons und den Betten der Mächtigen zum Einsatz kommt.
 
-Außerdem der Beweis, daß ein Roman mit SM-Elementen nicht zwingend zu einem ekeligen 
-[Slave Girl of Gor](http://www.amazon.de/exec/obidos/ASIN/0886773709) werden muß. Ist ja auch von einer Frau geschrieben.
+Außerdem der Beweis, dass ein Roman mit SM-Elementen nicht zwingend zu einem ekeligen 
+[Slave Girl of Gor](http://www.amazon.de/exec/obidos/ASIN/0886773709) werden muss. Ist ja auch von einer Frau geschrieben.
