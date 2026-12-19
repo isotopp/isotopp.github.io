@@ -33,7 +33,7 @@ und um intern Musik zwischen den Endgeräten zu verteilen.
 Die alte S1 App war für die nativen UI-Systeme geschrieben, 
 die von den verschiedenen Plattformen verwendet werden und verwendete C++.
 Das war anstrengend, um neue Features zu realisieren, 
-weil es effektiv viermal gemacht werden mußte (Windows Desktop, Mac Desktop, Android und Mac Phone),
+weil es effektiv viermal gemacht werden musste (Windows Desktop, Mac Desktop, Android und Mac Phone),
 aber es war sehr performant.
 
 Die neue App verwendet ein Multiplattform-Framework für die Implementierung (angeblich Flutter).
@@ -50,7 +50,7 @@ weil sich hier die hohe Paketfrequenz mit dem Fehlen von Gruppenkommunikation zu
 Gruppiert man ein Dutzend Lautsprecher und zieht dann an den Reglern, gibt es einen Paketsturm im Netz.
 Sonos [erklärt](https://docs.sonos.com/docs/volume) wie man das vermeiden kann, aber hält sich nicht daran.
 
-Dazu kommt, daß alle Kommunikation jetzt über die Sonos Cloud läuft, 
+Dazu kommt, dass alle Kommunikation jetzt über die Sonos Cloud läuft, 
 statt zwischen der App ud den Streamingdiensten direkt zu laufen.
 Sonos positioniert sich so nicht nur als Intermediär und Datensammelpunkt,
 sondern auch als Performance-Bottleneck.
