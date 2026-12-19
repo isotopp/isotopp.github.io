@@ -19,7 +19,7 @@ wichtige Sache. Domas hat einen Artikel darüber
 und auch sonst sind solche Indices für viele MySQLer ein täglicher
 Bestandteil der Optimierungsarbeit.
 
-Nun las ich neulich in einem Artikel eine Seitenbemerkung, daß Postgres
+Nun las ich neulich in einem Artikel eine Seitenbemerkung, dass Postgres
 keine Covering Indices unterstützt und das scheint
 [tatsächlich der Fall zu sein](http://www.wikivs.com/wiki/MySQL_vs_PostgreSQL#Advanced_Indexing),
 auch wenn ich in der Doku selber keine Hinweise darauf gefunden habe.
@@ -53,19 +53,19 @@ noch sichtbar sein können.
 Postgres arbeitet ähnlich, aber nicht gleich: In Postgres verbleiben alte
 Versionen einer Zeile in der Tabelle (Postgres macht keine In-Place Updates
 wie InnoDB, sondern schreibt neue Versionen der Zeile an eine andere Stelle
-der Tabelle), sodaß die lineare Liste von Vorgängerversionen einer Zeile
+der Tabelle), sodass die lineare Liste von Vorgängerversionen einer Zeile
 nicht im Undo-Log, sondern in der Tabelle aufgebaut wird. Dadurch wächst die
 Tabelle im Laufe der Zeit durch Schreibzugriffe über alle Grenzen und alte
 Versionen der Daten vergiften langsam die Datenhaltung und auch die
 Index-Effizienz.
 
-Postgres wirkt dem entgegen, indem es einen Prozeß, der dem Purge Thread von
-InnoDB vergleichbar ist, ablaufen läßt: Vacuum geht zyklisch durch alle
-Tabellen und entfernt Datensätze, die so alt sind, daß sie von keiner
+Postgres wirkt dem entgegen, indem es einen Prozess, der dem Purge Thread von
+InnoDB vergleichbar ist, ablaufen lässt: Vacuum geht zyklisch durch alle
+Tabellen und entfernt Datensätze, die so alt sind, dass sie von keiner
 Transaktion mehr benötigt werden. Anders als bei MySQL ist dabei jedoch mehr
-Arbeit notwendig, da Platz in der Tabelle freigegeben werden muß (InnoDB
+Arbeit notwendig, da Platz in der Tabelle freigegeben werden muss (InnoDB
 macht eine vergleichbare Mehrarbeit beim Checkpointing: Damit In-Place
-Updates sicher sind, muß es einen Doublewrite Buffer verwenden und Daten
+Updates sicher sind, muss es einen Doublewrite Buffer verwenden und Daten
 zwei Mal schreiben. Aber das ist Thema für einen anderen Artikel).
 
 Alle diese Betrachtungen beziehen sich jedoch auf die Daten. Indices
@@ -73,7 +73,7 @@ enthalten Extrakte aus den Daten, die in Indexreihenfolge angeordnet sind,
 und dann einen Zeiger auf die verbleibenden Daten, die nicht im Index
 enthalten sind. Wenn man jedoch mehr als eine Version eines Datensatzes hat,
 wie in MVCC, welche Version des Datensatzes indiziert man dann und wie
-stellt man sicher, daß Transaktionen, die alte Sichten auf die Daten haben,
+stellt man sicher, dass Transaktionen, die alte Sichten auf die Daten haben,
 den Index dennoch zuverlässig verwenden können?
 
 Nun haben wir in der Firma MySQL Support gekauft, und zwar von der Art, der
@@ -134,12 +134,12 @@ Thread abgeräumt.
 Indexeinträge in sekundären Indices haben keine Transaktionsnummern an den
 Einträgen selbst, sondern es gibt nur Einträge an den Blatt-Pages des Index,
 die die Transaktionsnummer der letzten Änderung der Index-Seite enthalten.
-Wenn die Seite zu neu ist, dann muß InnoDB tatsächlich den Primärschlüssel
+Wenn die Seite zu neu ist, dann muss InnoDB tatsächlich den Primärschlüssel
 für jede Zeile lesen, die in der Seite enthalten ist (nicht nur für die
 geänderte Zeile, sondern auch für jede Zeile, die zufällig auf derselben
 Index-Blattseite gespeichert ist) und für die Zeilen, die durch den
 Schreibzugriff tatsächlich verändert worden sind, in das Undo-Log gehen, um
-alte Versionen der Daten zu finden. Das impliziert auch, daß ein Covering
+alte Versionen der Daten zu finden. Das impliziert auch, dass ein Covering
 Index für diese Situation zu einem normalen Zeilen-Read führen kann (den man
 ja gerade vermeiden will) und dann für die tatsächlich geänderten Zeilen
 sogar noch einen Abstieg in das Undo-Log nach sich zieht, je nach
