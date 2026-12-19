@@ -22,11 +22,11 @@ gehalten. Schon damals war
 verschiedenen Stellen im Vortrag "Jedes Readproblem ist ein Caching-Problem,
 jedes Schreibproblem ist ein Verteilungs- und Batchproblem":
 
-Zum Skalieren muß man seine Anwendung in Teilanwendungen unterteilen und die
-Daten replizieren. Die Replikation muß asynchron erfolgen, ohne Two Phase
+Zum Skalieren muss man seine Anwendung in Teilanwendungen unterteilen und die
+Daten replizieren. Die Replikation muss asynchron erfolgen, ohne Two Phase
 Commit (2PC), sonst gewinnt man wenig bis nichts. Schreibzugriffe müssen
 verzögert und gebatched werden, damit sie effizienter abgewickelt werden
-können. Um weitere Flaschenhälse zu vermeiden, muß man die Datenhaltung in
+können. Um weitere Flaschenhälse zu vermeiden, muss man die Datenhaltung in
 die Teilanwendungen dezentralisieren und eine zentrale Datenbank vermeiden.
 
 Das läuft natürlich allem zuwieder, was man von seinem Datenbankprofessor an
@@ -75,20 +75,20 @@ Corba-Layer, verheiratet. Der Mailer besteht also effektiv nicht mehr aus
 einer Maschine. Stattdessen hängt über das Netz nach hinten raus ein Sack
 voll Middleware mit drin.
 
-Wenn jetzt eine Mail eingeht, dann muß der Mailer eine ganze Menge Dinge
+Wenn jetzt eine Mail eingeht, dann muss der Mailer eine ganze Menge Dinge
 erfragen: 
 
-- Er muß einen Userservice fragen, ob der Kunde existiert
+- Er muss einen Userservice fragen, ob der Kunde existiert
   und ob es ein zahlender Kunde ist.
-- Er muß den Quotaservice/Benutzerprofilservice fragen, ob der Kunde noch
+- Er muss den Quotaservice/Benutzerprofilservice fragen, ob der Kunde noch
   Mail empfangen kann, und welche Präferenzen für den Mailempfang gesetzt
   sind.
-- Er muß den Virenfilterservice fragen, ob die Nachricht
+- Er muss den Virenfilterservice fragen, ob die Nachricht
   gefahrlos empfangen kann.
-- Er muß den IP Blacklisten-Service fragen, ob Mail von dieser IP angenommen
+- Er muss den IP Blacklisten-Service fragen, ob Mail von dieser IP angenommen
   werden kann.
-- Er muß den Spamfilter-Service fragen, ob die Mail verdächtig ist.
-- Er muß die Storage-Layer fragen, welche Storage Locations für die Mail in Frage kommen.
+- Er muss den Spamfilter-Service fragen, ob die Mail verdächtig ist.
+- Er muss die Storage-Layer fragen, welche Storage Locations für die Mail in Frage kommen.
 
 ### Diamantenmuster
 
@@ -108,7 +108,7 @@ Middleware-Instanzen verteilt. Die Middlewares gehen auf einen
 Connectionpool und werden von diesem auf einige Datenbank-Kopien verteilt.
 
 Dieses Muster (Auffächern, Konzentrieren, Auffächern, Konzentrieren, ...)
-erlaubt es, auf jeder Ebene der Architektur Ausfälle hinzunehmen ohne daß
+erlaubt es, auf jeder Ebene der Architektur Ausfälle hinzunehmen ohne dass
 dies die Funktionalität des Gesamtsystems beeinträchtigt. Es erlaubt auch,
 Lastprobleme auf Operatingebene abzufangen ohne damit höhere IT-Funktionen
 oder gar die Entwicklung zu behelligen: Bei Überlast auf einer Ebene kann
@@ -118,13 +118,13 @@ Mach mal ein paar Blades für das Newsportal klar."
 
 ### Komplexität
 
-Wenn man seine Anwendung auf diese Weise verteilt baut, dann muß man mit ein
+Wenn man seine Anwendung auf diese Weise verteilt baut, dann muss man mit ein
 paar unangenehmen Fakten leben:
 
 Zum Beispiel mit ungenauen oder veralteten Daten. 
 
 Wenn ich asynchron repliziere und kein 2PC verwende, dann kann es zum
-Beispiel sein, daß der Quotaservice mir zu kleine oder zu große Zahlen
+Beispiel sein, dass der Quotaservice mir zu kleine oder zu große Zahlen
 zurück liefert, weil dieser Benutzer gerade irgendwo anders eine Mail
 empfängt oder Mails gelöscht hat, diese Änderung aber ohne Locking und 2PC
 im Quotaservice noch nicht vermerkt und die Zahlen im Quotaservice nicht als
@@ -135,8 +135,8 @@ von Waits zu einem synchronen System umbauen. Wir machen ein System durch
 2PC also genauer, aber viel langsamer.
 
 Müssen wir das tun? Das hängt von den Anforderungen ab. Ist es wirklich
-notwendig, daß ein User immer unter seiner Quota bleibt? Die Antwort ist
-nein. Für den Dienst web.de als Ganzes ist es lediglich notwendig, daß alle
+notwendig, dass ein User immer unter seiner Quota bleibt? Die Antwort ist
+nein. Für den Dienst web.de als Ganzes ist es lediglich notwendig, dass alle
 User im Mittel unter ihrer Quota bleiben, damit das Storage Management bei
 seinen Planungen auch genug Platz bereit stellen kann. Es reicht also
 vollkommen aus, wenn der Quotadienst "ungefähr" die richtige Antwort gibt.
@@ -148,7 +148,7 @@ gewinnen wir Skalierbarkeit.
 
 Ein anderes unangenehmes Faktum, mit dem wir leben müssen, ist
 Asynchronizität auch bei den Calls. Der Mailer soll eine Mail annehmen. Dazu
-muß er eine Reihe von Diensten, sechs bis zehn Stück, über das Netz
+muss er eine Reihe von Diensten, sechs bis zehn Stück, über das Netz
 befragen. Würde er das in Sequenz tun, könnte jede Anfrage die Informationen
 der vorhergehenden Stufe mit nutzen. Aber wir würden Round Trip Times,
 Timeouts und andere Wartezeiten aufeinander türmen und bekämen Zustellzeiten
@@ -158,7 +158,7 @@ Antwort lesen, ...
 
 Hauen wir stattdessen die Anfragen an parallel asynchron raus, kann die
 ganze Middleware parallel losrödeln und ihre Antworten so schnell als
-möglich an den Mailer zurück schießen. Der Anfrageprozeß sieht aus der Sicht
+möglich an den Mailer zurück schießen. Der Anfrageprozess sieht aus der Sicht
 des Mailers jetzt so aus: Anfragen, Anfragen, ..., Warten, Antwort lesen,
 Antwort lesen, ... Das ist schneller, und zwar um so schneller, je mehr
 Dienste befragt werden müssen.
@@ -168,12 +168,12 @@ bestehen Abhängigkeiten. Zum Beispiel würde der Storageservice eine andere
 Location für die Mail zurückliefern, je nachdem ob der Empfänger ein
 zahlender User ist oder nicht und ob die Mail als Spam erkannt wurde oder
 nicht. Man kann solche Abhängigkeiten synchronisieren - die Anfrage an die
-Storage Layer müßte warten bis die Fragen nach dem Userstatus und der
+Storage Layer müsste warten bis die Fragen nach dem Userstatus und der
 Spamizität der Mail geklärt sind.
 
 Aber - wir erinnern uns - Waits sind ja böse, also könnte man auch eine
 andere Lösung in Betracht ziehen: Statt *die* Antwort zurück zu liefern
-bauen wir die Storage Layer so um, daß sie *alle* Antworten zurückliefert
+bauen wir die Storage Layer so um, dass sie *alle* Antworten zurückliefert
 und wählen dann im Mailer die Antwort aus, die in Frage kommt, sobald die
 anderen Fragen geklärt sind. Dann schreiben wir die Mail an diese Stelle und
 comitten unsere Entscheidung an den Storageservice zurück - Coolness:
@@ -194,27 +194,27 @@ will, anstatt das Corba Standardinterface, dann läuft man außerdem in
 ziemlich wenig getesteten Code und in eine Reihe von sehr aufregenden Bugs
 hinein.
 
-Wenn man außerdem mit ungenauen oder veralteten Daten arbeiten muß, dann muß
+Wenn man außerdem mit ungenauen oder veralteten Daten arbeiten muss, dann muss
 außerdem eine Reihe von Fehlerbedingungen behandeln, die man sonst nicht
 hätte und die unter Umständen schwer zu erkennen sind. Man stelle sich ein
-System vor, daß aus ca. 150 Diensten besteht und in dem kein 2PC verwendet
+System vor, dass aus ca. 150 Diensten besteht und in dem kein 2PC verwendet
 wird. Ein Benutzer will jetzt von Freemail-Kunde auf zahlender Kunde
 upgraden. Das ist eine Transaktion, aber da sie ohne 2PC nicht als solche
-abgewickelt werden kann, kann es also sein, daß ein Kunde in einem Subsystem
+abgewickelt werden kann, kann es also sein, dass ein Kunde in einem Subsystem
 schon ein Zahlkunde ist, in einem anderen aber noch nicht. Fragt man in so
 einem Moment die verschiedenen Subsysteme an, bekommt man inkonsistenten und
 widersprüchliche Antworten.
 
-Jedes Subsystem, jedes Stück Code, muß diesen Zustand erkennen und geeignet
+Jedes Subsystem, jedes Stück Code, muss diesen Zustand erkennen und geeignet
 behandeln (Etwa: Warten, und dann ganz von vorne alle Fragen noch mal
 stellen). Die dabei entstehenden Widersprüche können unter Umständen nicht
-automatisch aufgelöst werden, und so muß jeder Dienst ein Abstellgleis
+automatisch aufgelöst werden, und so muss jeder Dienst ein Abstellgleis
 haben, in dem er fehlgeschlagene Aktionen abstellt, und sie entweder nach
 einiger Zeit noch mal probiert oder - nach einer angemessenen Anzahl von
 Fehlversuchen - einem Menschen zum manuellen Debugging vorlegt.
 
-Will man diese Komplexität? Nein, nicht wenn man nicht muß. Das Problem ist:
-Ab einer bestimmten Größe muß man, denn dies ist die einzige bewiesene
+Will man diese Komplexität? Nein, nicht wenn man nicht muss. Das Problem ist:
+Ab einer bestimmten Größe muss man, denn dies ist die einzige bewiesene
 Wachstumsstrategie, die wir kennen, bei der wir bisher nicht an eine obere
 Grenze gestoßen sind.
 
@@ -281,26 +281,26 @@ stark zuwieder. Bei
 [Joel Spolsky](http://en.wikipedia.org/wiki/Joel_Spolsky) zum Beispiel
 kommen solcherart gelockerte Anforderungen unter dem Namen
 [Leaky Abstractions](http://www.joelonsoftware.com/articles/LeakyAbstractions.html)
-daher. Joel kommt in seinem Essay aber zu dem Schluß "Leaky Abstractions are
+daher. Joel kommt in seinem Essay aber zu dem Schluss "Leaky Abstractions are
 dragging us down" - er sieht das Durchscheinen der Implementierung bei einem
 Service als Bug. Für den Architekten einer Service Oriented Architecture
 sind sie aber eher der Schlüssel zum Erfolg.
 
 ### Andere Anwendungen desselben Patterns
 
-Dabei muß man aber nicht auf der Ebene der Architektur verbleiben. Wir
+Dabei muss man aber nicht auf der Ebene der Architektur verbleiben. Wir
 können dasselbe Pattern ("Lockern der Anforderungen, ohne die API zu
 verändern") auch auf viel niedrigerer Ebene anwenden. MySQL tut dies intern
 mit großem Erfolg: Dieselbe SQL-Query kann bis zu einem gewissen Grad
 entweder auf einer traditionellen
 [ACID](http://en.wikipedia.org/wiki/ACID) implementierenden Engine wie
 InnoDB abgewickelt werden, oder man kann die Betriebsparameter von InnoDB so
-relaxen, daß es nicht mehr ACID erfüllt, oder man kann eine andere Storage
+relaxen, dass es nicht mehr ACID erfüllt, oder man kann eine andere Storage
 Engine wie MyISAM oder Memory verwenden, die dieselbe Query unter Umständen
 viel schneller abwickeln können, jedoch viel laxer mit dem Speicher umgehen.
 
 Traditionelles ACID ist sicher - wenn das "COMMIT" zurück kommt, garantiert
-die Datenbank, daß die Daten auf einem persistenten Speicher stehen,
+die Datenbank, dass die Daten auf einem persistenten Speicher stehen,
 konsistent und vollständig sind. Wenn man das benötigt, kann man es von
 MySQL bekommen. In vielen Fällen - tatsächlich in den weitaus meisten Fällen -
 benötigt man es nicht, und die damit einher gehenden Waits (Commit wartet
@@ -312,11 +312,11 @@ MySQL erlaubt es, durch Konfigurationsänderungen für die ganze Datenbank
 oder durch Ändern der Storage Engine für einzelne Tabellentypen diese
 Anforderungen zu lockern, und so die Waits auf die Platte einzusparen, wo
 dies erlaubt ist. Dadurch kann eine bis zu zehn mal höhere Rate an
-Statements pro Sekunde erreicht werden - ohne daß sich die Art des Aufrufes
+Statements pro Sekunde erreicht werden - ohne dass sich die Art des Aufrufes
 durch die Anwendung ändert. Die API, die die Anwendung gegenüber der
 Datenbank verwendet, bleibt also invariant, die Änderung kann durch einen
-DBA auf Operatingebene vorgenommen werden ohne daß die Entwicklung die
-Anwendung anpassen muß.
+DBA auf Operatingebene vorgenommen werden ohne dass die Entwicklung die
+Anwendung anpassen muss.
 
 ### Links
 
