@@ -21,7 +21,7 @@ Dort lernte ich irgendwo an den üblichen Diskettentauschstellen Daniel kennen.
 Das war gut, denn so kannte ich jemanden, der wie ich im Gegensatz zu den üblichen Kopierkiddies auch selber was machte.
 Ob das, was wir da gemacht haben überhaupt technisch möglich war, hat uns nur am Rande interessiert.
 
-Irgendwann im Sommer 1985 haben wir dann gelernt, daß ein Monitorlautsprecher knackst, wenn man die SID-Lautstärke verstellt, und zwar proportional zur Änderung der Lautstärke. 
+Irgendwann im Sommer 1985 haben wir dann gelernt, dass ein Monitorlautsprecher knackst, wenn man die SID-Lautstärke verstellt, und zwar proportional zur Änderung der Lautstärke. 
 Wenn man also einige tausendmal pro Sekunde die Lautstärke umstellt, kann man eine beliebige Wellenform erzeugen.
 
 ![](64er-titel.jpg)
@@ -30,11 +30,11 @@ Daniel nahm also seinen Lötkolben und einen Haufen Drähte und verband den LED-
 Eine recht haarsträubende Schaltung zählte dabei die angeschalteten LEDs und generierte so die Bitkombinationen 00, 01, 10 und 11.
 
 Ich schrieb eine kleine Endlosschleife, mit der ich die Zwei-Bit-Codes vom Port abholte und mehr als 18.000-mal pro Sekunde in irgendwelche plötzlich gar nicht mehr so reichhaltig vorhandenen Bytes im Speicher shiftete.
-Weil für eine Prüfung einer Abbruchbedingung keine Zyklen mehr übrig waren, mußte ich die Schleife in einem NMI-Handler zerpoken, um sie zu verlassen.
+Weil für eine Prüfung einer Abbruchbedingung keine Zyklen mehr übrig waren, musste ich die Schleife in einem NMI-Handler zerpoken, um sie zu verlassen.
 Programmabbruch durch Drücken der "Restore"-Taste, die direkt mit dem NMI-Input des Prozessors verbunden war.
 
 All das hat fast gut funktioniert, nur der Klang war grauenhaft.
-Daniel wurmte das, und irgendwann hatte er alles so satt, daß er für den monströsen Betrag von DM 250 ein russisches Exil-Oszilloskop mit einem ca. 5 cm Schirm auf dem Gebrauchtmarkt erhökerte.
+Daniel wurmte das, und irgendwann hatte er alles so satt, dass er für den monströsen Betrag von DM 250 ein russisches Exil-Oszilloskop mit einem ca. 5 cm Schirm auf dem Gebrauchtmarkt erhökerte.
 Schon 15 Minuten nach dem Anschluss des Gerätes war das Problem klar:
 Das Levelmeter schneidet die Kurven unten ab, sodass wir immer nur das Intervall zwischen 0 Volt und +x Volt einer Kurve gesampled haben, aber niemals die negativen Teile der Welle.
 
@@ -62,4 +62,4 @@ Irgendwann Ende '86 hatte ich dann also keinen C64 mehr, sondern konnte auf eine
 Und so kommt es, dass mich das ganze Rechnerzeugs in diesem Monat seit 20 Jahren ernährt. 
 Und in 
 [ein paar Jahren](http://groups.google.com/group/sub.test/msg/1b2b1a01e36f92e9)
-blogge ich Euch dann im Rahmen der Reihe "Alter Sack bloggt" mal, wie es kommt, daß ich seit 20 Jahren online bin.
+blogge ich Euch dann im Rahmen der Reihe "Alter Sack bloggt" mal, wie es kommt, dass ich seit 20 Jahren online bin.
