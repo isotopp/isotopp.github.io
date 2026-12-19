@@ -20,7 +20,7 @@ Das da ist
 Dennis Ritchie schrieb zusammen mit Ken Thompson und vielen anderen Menschen
 in den späten 60er und den 70er Jahren die ersten Versionen des
 Unix-Betriebssystems, von dem viele der Systeme, die wir heute einsetzen,
-direkt abstammen oder substantiell beeinflußt wurden. Zusammen mit Brian
+direkt abstammen oder substantiell beeinflusst wurden. Zusammen mit Brian
 Kernighan entwarf er die Programmiersprache C. Ritchie schrieb auch die
 Dokumentation zu diesen Systemen, und jeder Informatikstudent auf diesem
 Planeten hat seine Bücher 'The C Programming Language' und eine Version des
