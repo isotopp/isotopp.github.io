@@ -29,10 +29,10 @@ ein MySQL.
 
 Das geht so:
 
-Zunächst einmal muß ich mir eine Tabelle definieren, in die ich den Load
+Zunächst einmal muss ich mir eine Tabelle definieren, in die ich den Load
 vornehmen kann. Diese Tabelle hat Felder, die in erster Linie dazu
 geschaffen sind, die Daten aufnehmen zu können. Wir müssen die Daten noch
-bereinigen, sodaß es sich noch nicht um die endgültigen Felder oder Typen
+bereinigen, sodass es sich noch nicht um die endgültigen Felder oder Typen
 handelt.
 
 ```sql
@@ -61,8 +61,8 @@ CREATE TABLE buchungen (
 truncate table buchungen;
 ```
 
-Es fällt auf, daß in den Kontoauszügen keine eindeutigen Transaktionsnummern
-sind, sodaß ich keinen Primärschlüssel definieren kann. Mit dem Unique
+Es fällt auf, dass in den Kontoauszügen keine eindeutigen Transaktionsnummern
+sind, sodass ich keinen Primärschlüssel definieren kann. Mit dem Unique
 Index, den ich dort definiere, versuche ich doppelte Datensätze zu
 entdecken. Dies kann jedoch falsche positive Treffer liefern.
 
@@ -100,9 +100,9 @@ alter table b change column id
 ```
 
 Jetzt können die Daten umgeladen werden und danach die Felder bereinigt
-werden: Das Betrag-Feld muß von "xxx.xxx,yy"-Syntax auf "xxxxxx.yy"
+werden: Das Betrag-Feld muss von "xxx.xxx,yy"-Syntax auf "xxxxxx.yy"
 umgestellt werden und die Datumsfelder valutatag_text und buchungstag_text
-müssen in ISO-Syntax umgestellt werden. Dabei muß das fehlende Jahr beim
+müssen in ISO-Syntax umgestellt werden. Dabei muss das fehlende Jahr beim
 buchungstag_text aus dem valutatag ergänzt werden.
 
 ```sql
