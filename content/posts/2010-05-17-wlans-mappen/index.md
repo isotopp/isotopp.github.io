@@ -19,7 +19,7 @@ die Straßen der Großstädte der Welt und zeichnen die Kennungen von WLAN
 Access Points und vermutlich auch GSM Basisstationen auf?*"
 
 Nun, jedesmal, wenn Ihr ein Handy online nehmt um dort eine Kartenanwendung
-Eurer Wahl zu aktivieren, muß das Handy seine Position bestimmen. Das kann
+Eurer Wahl zu aktivieren, muss das Handy seine Position bestimmen. Das kann
 vollkommen freihändig passieren, also nur mit dem GPS-Chip im Handy, wie es
 die originale Nokia Map-Anwendung in meinem E90 getan hat. Das Handy braucht
 dann freie Sicht zum Himmel und circa 80 Sekunden lang eine relativ stabile
@@ -27,10 +27,10 @@ Position, damit es funktioniert.
 
 Für die mobile Anwendung ist das nicht wirklich akzeptabel, wie ich selbst
 ausprobieren konnte, als ich auf der Suche nach dem Kunden mitten in London
-stand und jeweils 2 bis 3 Minuten lang zur Salzsäule wurde, bevor ich wußte,
-wo ich lang mußte.
+stand und jeweils 2 bis 3 Minuten lang zur Salzsäule wurde, bevor ich wusste,
+wo ich lang musste.
 
-Dazu kommt, daß GPS Hardware eine ganze Menge Strom zieht und den Akku des
+Dazu kommt, dass GPS Hardware eine ganze Menge Strom zieht und den Akku des
 Mobiltelefons binnen einer oder zweier Stunden auch bei guter Kondition und
 voller Ladung leicht leer lutschen kann. Auch das mit dem E90 getestet,
 indem ich auf der Suche nach besagtem Kunden vergessen habe die
@@ -50,7 +50,7 @@ unterschiedlich, sie können mehrere Kilometer groß sein, im
 Innenstadtbereich als Mikrozellen aber auch einzelne Plätze oder Teile von
 Plätzen abdecken.
 
-Technisch ist es auch denkbar, daß das Mobiltelefon das Mobilfunknetz nach einer 
+Technisch ist es auch denkbar, dass das Mobiltelefon das Mobilfunknetz nach einer 
 [Triangulation des Telefons](http://blogperso.univ-rennes1.fr/mohamed.laaraiedh/index.php/post/2008/10/09/FP7-WHERE-Project)
 fragt - das Netz 'sieht' ein Telefon ja oft mit mehr als einer Basisstation
 gleichzeitig, mit unterschiedlichen Signalstärken, und die Basisstation hat
@@ -61,11 +61,11 @@ Telefon das alleine kann und dem Telefon diese Informationen bereitstellen
 Daten verkaufen, also location based services).
 
 AGPS ist eine weitergehende Unterstützung der Positionsbestimmung des
-Telefons, in der das Telefon nur die Signale der GPS Satelliten mißt, sie
+Telefons, in der das Telefon nur die Signale der GPS Satelliten misst, sie
 aber nicht selber auswertet, sondern an einen Server im Netz weiter gibt.
 Der Server hat eine genauere Uhr als das Mobiltelefon, was für GPS
 Genauigkeit von entscheidener Bedeutung ist. Er hat weiterhin mehr Speicher
-und CPU, sodaß er die für die Berechnung der Position notwendigen
+und CPU, sodass er die für die Berechnung der Position notwendigen
 Nachschlagetabellen im Speicher halten kann statt sie erst herunter laden zu
 müssen (letzteres ist der Grund für 40 Sekunden der 80 Sekunden GPS
 Startzeit).
@@ -104,7 +104,7 @@ um das Netz für Empfänger in der Gegend anzupreisen.
 Wenn man den Access Point nicht versteckt (in privat betriebenen Netzen
 nicht üblich), dann strahlt der AP die Beacon laufend und im Klartext aus,
 auch wenn die Payload im Netz mit WEP oder einer WPA-Geschmacksrichtung
-verschlüsselt ist. Das muß er, damit ein Client (etwa ein Laptop) das Netz
+verschlüsselt ist. Das muss er, damit ein Client (etwa ein Laptop) das Netz
 'sehen' und dem Benutzer zur Auswahl anbieten kann. Der Benutzer verbindet
 den Laptop dann mit der ESSID des Netzes, indem er den Schlüssel für dieses
 Netz eingibt, und das wiederum erlaubt dann auch die Entschlüsselung von
@@ -119,7 +119,7 @@ anbieten können brauchen sie laufend aktuelle Karten, die sichtbare ESSIDs
 und MAC-Adressen auf GPS-Koordinaten abbilden. Dazu genügt es im Grunde, die
 Beacon-Pakete der Netze aufzufangen, die man bei der Durchfahrt sieht. Das
 ist auch das, was Google intendiert hatte. Man kann das zum Beispiel daran
-sehen, daß Google nach eigener Auskunft alle 200ms (fünf mal pro Sekunde)
+sehen, dass Google nach eigener Auskunft alle 200ms (fünf mal pro Sekunde)
 den Kanal wechselt, um so regelmäßig alle WLAN-Frequenzen durchzuprobieren,
 die in Deutschland zugelassen sind. Der Scanner im Street View- oder
 Skyhook-Wagen verhält sich dabei genau wie ein Laptop, der noch nicht mit
@@ -127,7 +127,7 @@ einer ESSID assoziiert ist und der für die Erstellung der Liste der WLANs in
 der Umgebung alle vorhandenen Frequenzen abtastet.
 
 In der Vergangenheit hat Google diese Daten von Skyhook lizensiert, aber
-wenn man sowieso Street View Cars durch die Straßen schicken muß, um
+wenn man sowieso Street View Cars durch die Straßen schicken muss, um
 Turn-Based Navigation realisieren zu können, dann kann man diese Daten
 natürlich auch selbst erfassen, statt Skyhook zu finanzieren - darum ein
 Stück
@@ -136,7 +136,7 @@ und eine WLAN-Antenne in den Street View Cars.
 
 Der Fehler, den Google dabei gemacht hat, ist alle empfangenen Pakete und
 Paketfragmente aufzuzeichnen, anstatt schon bei der Aufzeichnung nur die
-Beacons aufzuzeichnen. Empfangen muß Google genau wie Skyhook oder jeder
+Beacons aufzuzeichnen. Empfangen muss Google genau wie Skyhook oder jeder
 Client-Laptop auch erst einmal alle Pakete, weil erst dann durch das
 Typ/Subtyp-Feld im WLAN-Frame erkennbar wird, was ein Payload-Paket ist und
 was ein Management-Paket (Beacons sind nur ein Typ von Management Paketen,
