@@ -14,7 +14,7 @@ aliases:
 
 IP-Nummern werden
 [überbewertet]({{< relref "2005-05-23-identifizierung-durch-ip.md" >}})
-das wußten wir schon. Nach einigen
+das wussten wir schon. Nach einigen
 [theoretischen Anmerkungen zum Thema Anonymität]({{< relref "2005-05-24-ueber-anonymitaet-reden.md" >}})
 geht es jetzt in die Praxis, denn Anonymität kann man auch selber
 herstellen. Die Grundlage dafür ist
@@ -46,14 +46,14 @@ besonderen Wert auf geringe Latenzen und Benutzerbarkeit in der realen Welt.
 
 Für den Benutzer präsentiert sich Tor als SOCKS4a Proxy, der mit einem
 SOCKS-sprechenden HTTP/HTTPS-Proxy wie
-[Privoxy](http://www.privoxy.org/) ansprechen läßt. Das hat außerdem noch
-den Vorteil, daß die Anonymität der Kommunikation durch präpariertes
+[Privoxy](http://www.privoxy.org/) ansprechen lässt. Das hat außerdem noch
+den Vorteil, dass die Anonymität der Kommunikation durch präpariertes
 Javascript oder HTML nicht mehr so leicht zu durchbrechen ist. Andere
 TCP-basierende Protokolle wie ssh oder irc lassen sich mit Hilfe von
 [TSOCKS](http://tsocks.sourceforge.net/) ohne Eingriff in die Anwendung
 anonymisieren.
 
-Alle anonymisierenden Dienste haben das Problem, daß sie 
+Alle anonymisierenden Dienste haben das Problem, dass sie 
 [Abuse-Handling](http://tor.eff.org/eff/tor-legal-faq.html) definieren
 müssen. Tor geht dieses Problem an, indem sie dem Betreiber einer Tor-Node
 erlauben, die Rolle der eigenen Node in einer Verbindung zu definieren. Per
