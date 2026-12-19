@@ -151,14 +151,14 @@ Isotopp> Was ist das Problem?
 
 theclaw> Bin grad bisschen überfordert.
 
-Isotopp> Du hast eine Inode Nr 23. Du weisst, pro bg hast Du sagen wir 8192 Inodes. Und (23-1) / ext2_indes_per_group(sb) = 0.
+Isotopp> Du hast eine Inode Nr 23. Du weißt, pro bg hast Du sagen wir 8192 Inodes. Und (23-1) / ext2_indes_per_group(sb) = 0.
 Also ist inode 23 in bg 0.
 
 theclaw> *wartmal* 8192?!
 
 Isotopp> 8192 bei 1 kb blockgroesse, 32768 bei 4kb
 
-theclaw> Wie gross ist eine Inode nochmal?
+theclaw> Wie groß ist eine Inode nochmal?
 
 Isotopp> 128 bytes.
 ```c
@@ -181,7 +181,7 @@ kris@linux:~> ./probe
 
 theclaw> Also pro BG ist allein 1 MB bzw 4 MB an Inodes reserviert?
 
-Isotopp> Ja. Eine bg ist 8 MB oder 128 MB gross. Schau, hast du ein ext2 da?
+Isotopp> Ja. Eine bg ist 8 MB oder 128 MB groß. Schau, hast du ein ext2 da?
 
 theclaw> ja
 
@@ -311,7 +311,7 @@ Isotopp> Der n-te Block der Datei x kann irgendwo liegen. Wo, das sagt dir die I
 
 theclaw> Ich kann doch einfach von der Adresse auf der Platte X \* bytes_per_block lesen?
 
-Isotopp> Na ja, als root schon. Sonst nicht. debugfs macht das ja, die Disk als raw device auf und dann direkt auf die Blöcke klettern. Niemand sonst tut so etwas ausser debugfs und fsck. Alle anderen machen FILES auf und lesen dann am OFFSET in dem File. Punkt ist, dass du normal mit Files arbeitest und nicht mit Blöcken. Der Kernel arbeitet mit Blöcken. Und er muss irgendwie vom File + Offset auf den Block kommen.
+Isotopp> Na ja, als root schon. Sonst nicht. debugfs macht das ja, die Disk als raw device auf und dann direkt auf die Blöcke klettern. Niemand sonst tut so etwas außer debugfs und fsck. Alle anderen machen FILES auf und lesen dann am OFFSET in dem File. Punkt ist, dass du normal mit Files arbeitest und nicht mit Blöcken. Der Kernel arbeitet mit Blöcken. Und er muss irgendwie vom File + Offset auf den Block kommen.
 
 theclaw> Ja Klar
 
@@ -335,7 +335,7 @@ Isotopp> blocks 12-267 kriegen wir über den IND (single indirect block). Und bl
 
 Isotopp> 976-12=964, 964-256=708. 708/256=2.7656. Also müssen wir über den 2. IND des DIND gehen.
 
-theclaw> Ich weiss nicht ganz was du da rechnest.
+theclaw> Ich weiß nicht ganz was du da rechnest.
 
 Isotopp> Naja, 1 KB blockgroesse, 4 byte pro blocknummer, also 256 blockadressen pro Block. 976ter Block ist gefragt. 
 
@@ -351,7 +351,7 @@ Isotopp> In diesem speziellen Fall: ja. Die allgemeine Formulierung lautet so: W
 
 theclaw> jo
 
-Isotopp> Weil (maj, min) bei dieser Abbildung konstant sind (wir arbeiten immer innerhalb derselben partition), vergessen wir maj und min und reden von einer Funktion die (ino, offset) auf (phy block) abbildet. Das nennt man ein Mapping. Und zwar ein Mapping für Datenblöcke. Daher heisst die funktion `bmap`. Jedes Dateisystem hat so eine Funktion, daher reden wir hier über die bmap funktion von ext2, die heisst also sinnigerweise `ext2_bmap`.
+Isotopp> Weil (maj, min) bei dieser Abbildung konstant sind (wir arbeiten immer innerhalb derselben partition), vergessen wir maj und min und reden von einer Funktion die (ino, offset) auf (phy block) abbildet. Das nennt man ein Mapping. Und zwar ein Mapping für Datenblöcke. Daher heißt die funktion `bmap`. Jedes Dateisystem hat so eine Funktion, daher reden wir hier über die bmap funktion von ext2, die heißt also sinnigerweise `ext2_bmap`.
 
 theclaw> Schonmal sauhilfreich. ext2_bmap: Jetzt kann ich mir was darunter vorstellen. Danke. *codesuch*
 
@@ -365,7 +365,7 @@ Es gibt also eine Wertetabelle, die jedem (ino, offset) ein (phy block) zuordnet
 
 Die Wertetabelle _ist_ die Inode. Eine Inode ist also ein Array von Blocknummern. 
 
-Wenn es ein naives Array waere, dann waere die Inode variabel groß und für große Dateien sehr, sehr gross. Das ist wenig effizient. 
+Wenn es ein naives Array waere, dann waere die Inode variabel groß und für große Dateien sehr, sehr groß. Das ist wenig effizient. 
 
 Daher hat man die Inode komprimiert, für kleine dateien (bis 12 blocks) speichert man die Wertetabelle tatsächlich _in_ der Inode (i_blocks[0-11]), 
 aber stell Dir dieses Verfahren mal für 1000 Blocks vor. Das wäre doof. 
@@ -500,7 +500,7 @@ Isotopp> Ja, das ist auch noch ein Limit. Aber da wir nur 2^32 viele Blocknummer
 
 theclaw> Okay, irgendwie so ;)
 
-Isotopp> Du müßtest schon die Blocknummern länger machen als ein `__u32`, damit mehr geht, dann passen aber weniger direct_blocks in eine Inode, oder die Inode wird größer.
+Isotopp> Du müsstest schon die Blocknummern länger machen als ein `__u32`, damit mehr geht, dann passen aber weniger direct_blocks in eine Inode, oder die Inode wird größer.
 
 Isotopp> Aber wir wollen mal weiter im Code. Schau in zeile 207. Was machen die da?
 
@@ -545,7 +545,7 @@ theclaw> Kleinen Moment, das Bitshifting finde ich verwirrend.
 
 Isotopp> ja
 
-theclaw> ich weiss jetzt, was `ext2_block_to_path` macht.
+theclaw> ich weiß jetzt, was `ext2_block_to_path` macht.
 
 theclaw> Also warte mal. Lass mich mal zusammenfassen.
 
@@ -586,7 +586,7 @@ ___\ /___
 
 Isotopp> Ein Eintrag, der für viele steht. Ein Blatt Papier mit zwei Knicks, ein Eintrag (der zwischen \ /) steht für Drei (\_\_\_)
 
-Isotopp> Und zum Schluß 
+Isotopp> Und zum Schluss 
 [http://www.tamacom.com/tour.html](http://www.tamacom.com/tour.html), 
 [http://www.tamacom.com/tour/kernel/unix/](http://www.tamacom.com/tour/kernel/unix/), 
 [http://www.tamacom.com/tour/kernel/unix/S/97.html#L18](http://www.tamacom.com/tour/kernel/unix/S/97.html#L18). 
