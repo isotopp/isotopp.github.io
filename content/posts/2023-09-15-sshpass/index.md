@@ -12,7 +12,7 @@ aliases:
   - /2023/09/15/sshpass.html
 ---
 
-Heute lernte ich, daß das Utility `sshpass` existiert.
+Heute lernte ich, dass das Utility `sshpass` existiert.
 Ich habe das beim Lesen eines `.gitlab.ci.yml` Files gelernt.
 Und ihr wundert Euch, wieso Sysadmins alle Schwarz tragen und an Whisky interessiert sind.
 
