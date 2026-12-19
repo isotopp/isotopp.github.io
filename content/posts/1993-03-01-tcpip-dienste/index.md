@@ -17,7 +17,7 @@ aliases:
 
 *Das größte Problem bei einem Artikel über das Internet ist es, zu definieren, was das Internet überhaupt ist.
 Eigentlich existiert so etwas wie "das Internet" nämlich überhaupt nicht. 
-Das ändert natürlich nichts an der Tatsache, daß Millionen Menschen es jeden Tag benutzen.
+Das ändert natürlich nichts an der Tatsache, dass Millionen Menschen es jeden Tag benutzen.
 Wie erklärt sich ein solcher Widerspruch?*
 
 Am besten, man beginnt am Anfang:
@@ -25,7 +25,7 @@ Ende der Siebziger Jahre hatte das amerikanische Verteidigungsministerium bedarf
 die unterschiedlichsten Computersysteme an verschiedenen Orten miteinander zu vernetzen.
 Um die Möglichkeiten einer solchen Vernetzung auszuloten und die dazu notwendigen Technologien zu entwickeln und zu erproben,
 wurde im Jahre 1969 im Rahmen eines Forschungsprojektes ein experimentelles Computernetz ins Leben gerufen.
-Schon bald zeigte sich, daß nicht nur das Verteidigungsministerium einen Bedarf an derartiger Technik hatte.
+Schon bald zeigte sich, dass nicht nur das Verteidigungsministerium einen Bedarf an derartiger Technik hatte.
 
 Das ARPANET war viel erfolgreicher als ursprünglich geplant: 
 Nach kurzer Zeit schon begannen viele Organisationen das Netz nicht nur für experimentelle Zwecke zu nutzen,
@@ -75,7 +75,7 @@ von einem Server irgendwo in Deutschland oder gar in Taiwan oder den USA bekommt
 Allein an der Übertragungsgeschwindigkeit könnte man einen Unterschied  feststellen.
 Leider birgt diese Transparenz gelegentlich Probleme in sich: 
 Für den Benutzer ist es gleich schwierig, einen Dienst über Transatlantik-Leitungen zu benutzen wie einen Dienst im lokalen Ethernet.
-Es könnte sogar sein, daß sich ein guter Teil der Netzwerk-Benutzer gar nicht darum kümmert,
+Es könnte sogar sein, dass sich ein guter Teil der Netzwerk-Benutzer gar nicht darum kümmert,
 woher genau die Daten jetzt kommen und wie viel Technik dafür in Bewegung gesetzt werden muss.
 In Folge kommt es zu den Stoßzeiten auf überregionalen Leitungen mehr oder weniger stark zu Kapazitätsproblemen.
 
@@ -101,7 +101,7 @@ und zusätzliches Material für den Vortrag zu bekommen oder um Fragen zu stelle
 
 Wer die Mailgrößen und die Zustellgeschwindigkeiten von Mailboxnetzen gewohnt ist, wird im Internet allerdings umdenken müssen. 
 Internet ist in der Lage, in kurzer Zeit große Datenmengen zu bewegen und dementsprechend wird dieser Dienst auch genutzt. 
-Es kann einem leicht passieren, daß man auf eine Anfrage, ob diese oder jene Datei vorhanden sei,
+Es kann einem leicht passieren, dass man auf eine Anfrage, ob diese oder jene Datei vorhanden sei,
 kein "Ja", sondern kurzerhand die Quelle zugestellt bekommt.
 
 Mit Mail ist es möglich, private Nachrichten an Personen zu verschicken. 
@@ -132,7 +132,7 @@ FTP steht für "File Transfer Protocol" und ist zugleich der Name eines Übertra
 die dieses Protokoll benutzt, um per Internet Dateien zu übertragen. 
 Viele Institutionen, die einen schnellen Internet-Anschluss haben und ein wenig Plattenplatz erübrigen können,
 richten Bereiche ein, in denen man auch ohne Passwort per FTP Programme ablegen oder abholen kann.
-Teilweise sind diese Rechner so konfiguriert, daß sie ihre Datenbestände untereinander automatisch abgleichen, ihre Platten also gegenseitig spiegeln.
+Teilweise sind diese Rechner so konfiguriert, dass sie ihre Datenbestände untereinander automatisch abgleichen, ihre Platten also gegenseitig spiegeln.
 Auf diese Weise erübrigt sich für den Benutzer das Horten von Quelltexten auf der eigenen Platte:
 Wenn man ein Programmpaket benötigt, um es zu installieren oder mit den Quellen zu arbeiten,
 wird man sowieso nicht das private Archiv mit der veralteten Version aufsuchen,
@@ -152,7 +152,7 @@ und das Anklicken der Knöpfe "Query" und (nach Auswahl des gewünschten Servers
 
 Es gibt im Internet noch weitere frei zugängliche Datenbanken. 
 Da es jedoch keine zentrale Administration des Netzwerks gibt, ist es hier etwas schwierig einen Überblick zu bekommen.
-Es ist zum Beispiel bekannt, daß sehr viele Bibliotheken in den USA einen Zugang ins Internet haben 
+Es ist zum Beispiel bekannt, dass sehr viele Bibliotheken in den USA einen Zugang ins Internet haben 
 und ihre Kataloge als Datenbank öffentlich zugänglich machen.
 Aber auch andere Institutionen bieten Datenbanken zur freien Abfrage an. 
 Man erreicht diese Datenbanken per TELNET, einem TCP/IP-Dienst, der es einem erlaubt, sich auf einem entfernten Rechner einzuloggen.
@@ -191,8 +191,8 @@ wenn diese die dazu notwendig Infrastruktur vor Ort organisieren können.
 Wenn man sich in der Nähe eines solchen Zugangspunktes wohnt, also etwa in Kiel, Hamburg, Berlin, Oldenburg,
 im Ruhrgebiet, in Frankfurt oder in München, dann genügt es,
 sich an den entsprechenden Anbieter zu wenden (siehe Kasten"Adressen").
-Ansonsten wird man sich überlegen müssen, ob man einen Anschlußpunkt in der Nähe finden kann
-oder wie man die Entfernung zum nächsten Anschlußpunkt überbrücken kann.
+Ansonsten wird man sich überlegen müssen, ob man einen Anschlusspunkt in der Nähe finden kann
+oder wie man die Entfernung zum nächsten Anschlusspunkt überbrücken kann.
 
 ## Informationsquellen
 
@@ -239,7 +239,7 @@ Modifikationen dienen nur noch der Ausbesserung von Fehlern und Ungenauigkeiten.
 
 Schließlich wird die Spezifikation nach angemessener Zeit zum "standard" befördert 
 und ist damit ein fester Teil der Internet-Spezifikationen.
-[RFC  1280](http://src.doc.ic.ac.uk/public/rfc/rfc1280.txt.gz) gibt eine Übersicht über den Standardisierungsprozeß und nennt den Status der verschiedenen Dokumente.
+[RFC  1280](http://src.doc.ic.ac.uk/public/rfc/rfc1280.txt.gz) gibt eine Übersicht über den Standardisierungsprozess und nennt den Status der verschiedenen Dokumente.
 
 Nicht alle Standards im Internet müssen von allen Programmpaketen unterstützt werden.
 Die RFCs unterscheiden zwischen Fähigkeiten, die alle beteiligten Programme unterstützen müssen (required),
