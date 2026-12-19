@@ -55,7 +55,7 @@ Notwendigkeit heraus wurde eine Klasse **DB_SQL** zum Zugriff
 auf solche Datenbanken entwickelt, die ein einheitliches,
 datenbankunabhängiges Interface zum Zugriff auf diese
 Datenbanken zur Verfügung stellt. Diese Klasse ist sogar so
-flexibel, daß sie vollkommen unabhängig von PHPLIB verwendet
+flexibel, dass sie vollkommen unabhängig von PHPLIB verwendet
 werden kann - selbst wenn man eine Anwendung ohne Sessions, aber
 mit Datenbanken entwickelt, ist es also sinnvoll, diese Klasse
 zum Zugriff auf die Datenbank zu verwenden: Einerseits gewinnt
@@ -68,7 +68,7 @@ Fertigkeiten dazu. Wenn man Sessionvariablen hat, ist es zum
 Beispiel recht einfach, sich daran zu erinnern, ob ein Anwender
 sich schon einmal eingeloggt hat und wann das war. Auf diese
 Weise kann man Webseiten recht einfach mit Benutzerkennungen und
-Paßworten schützen, ganz ähnlich wie mit .htaccess-Dateien und
+Passworten schützen, ganz ähnlich wie mit .htaccess-Dateien und
 HTTP-Authentisierung. 
 
 Anders als bei HTTP-Authentisierung hat
@@ -80,13 +80,13 @@ kann. Man hat außerdem auch viel mehr Kontrolle über die
 Anmeldung selbst: Man kann Anwender gezielt oder zeitgesteuert
 automatisch wieder ausloggen, man kann die Benutzereingaben
 gegen beliebige SQL-, LDAP-, NIS- oder NT PDC-Datenbanken mit
-Paßworten authentisieren und man ist nicht darauf angewiesen,
-daß ein Benutzer durch einen Benutzernamen identifiziert wird,
+Passworten authentisieren und man ist nicht darauf angewiesen,
+dass ein Benutzer durch einen Benutzernamen identifiziert wird,
 sondern kann sich beliebige Schemata ausdenken (E-Mail Adressen,
 Vorname/Nachname/Telefon oder was immer passend ist). Außerdem
-hat man auch Einfluß auf die Übertragung der Anmeldedaten vom
+hat man auch Einfluss auf die Übertragung der Anmeldedaten vom
 Anwender zum Webserver und kann dort kryptographische Methoden
-einsetzen, um eine Übertragung von Klartext-Paßworten zu
+einsetzen, um eine Übertragung von Klartext-Passworten zu
 vermeiden. Zu einem Benutzer gehören auch Benutzerrechte und so
 bekam PHPLIB zusätzlich eine Klasse **Perm** zur Verwaltung
 von Zugriffsrechten.
@@ -95,7 +95,7 @@ Die letzte Erweiterung der Kernfunktionen von PHPLIB war dann
 die Schaffung von Variablen, die nicht mehr an eine Session-ID
 gebunden waren, sondern an eine Benutzerkennung. Die
 PHPLIB-Klasse **User** bedient sich ganz genauso wie eine
-**Session**, nur daß die nach einer Benutzeranmeldung Daten
+**Session**, nur dass die nach einer Benutzeranmeldung Daten
 verwalten kann, die zu dem Login des Benutzers gehören. Auf
 diese Weise ist es sehr leicht, personalisierte Websites zu
 erzeugen, die sich erinnern, welche Voreinstellungen ein
@@ -149,7 +149,7 @@ englischsprachig.
 
 Da die Bibliothek unter der "nicht infektiösen" LGPL frei
 verfügbar ist, kann sie sowohl in GNU Projekten als auch in
-kommerziellen Softwareprojekten gefahrlos und ohne daß
+kommerziellen Softwareprojekten gefahrlos und ohne dass
 Lizenzgebühren anfallen eingesetzt werden. Der genaue Text der
 Lizenzvereinbarung ist Bestandteil des Paketes und findet sich
 in der Datei COPYING.
@@ -170,7 +170,7 @@ als Bestandteil des Paketes.
 Bevor man daran gehen kann, sich mit der eigentlichen
 Installation von PHPLIB zu beschäftigen, solle man zunächst
 einmal seine Installation von PHP3 überprüfen und einige Fakten
-darüber in Erfahrung bringen. Für den Installationsprozeß ist es
+darüber in Erfahrung bringen. Für den Installationsprozess ist es
 notwendig zu unterscheiden, ob man ein CGI PHP3 oder ein
 mod_php3 als Bestandteil eines Apache Webservers hat. Wie die
 meisten Fragen zum Thema PHP3-Installation beantwortet sich
@@ -191,21 +191,21 @@ ist die Installation korrekt erfolgt. Taucht dagegen der
 CGI-Pfad und der Name des Interpreters als Bestandteil der
 Variablen auf (`/cgi-bin/php/test.php3`), ist der Interpreter
 ohne die Option `--force-cgi-redirect` übersetzt worden.
-Abgesehen davon, daß dies eine enorme Sicherehitslücke ist, wird
+Abgesehen davon, dass dies eine enorme Sicherehitslücke ist, wird
 PHPLIB mit so einem Interpreter nicht korrekt funktionieren. Mit
 einem dergestalt falsch installierten PHP3-Interpreter lassen
 sich beliebige Dateien, auch außerhalb der Document-Root des
 Webservers, lesen und herunterladen
 (`/cgi-bin/php/../../../../../../etc/passwd`).
 
-Mit Hilfe der Ausgabe von phpinfo() läßt sich auch die Version
-des PHP3-Interpreters prüfen. Für PHPLIB muß sie ausreichend neu
+Mit Hilfe der Ausgabe von phpinfo() lässt sich auch die Version
+des PHP3-Interpreters prüfen. Für PHPLIB muss sie ausreichend neu
 sein: mindestens 3.0.6 oder höher, besser wäre ein aktuelles
 Release wie 3.0.11 oder höher. Es hat keinen Zweck versuchen zu
 wollen, PHPLIB mit einer älteren Version von PHP3 zu
 installieren: Ältere Versionen von PHP3 haben zu viele Fehler in
 der Speicherverwaltung und in der Behandlung von
-objektorientierten Erweiterungen als daß sie mit PHPLIB
+objektorientierten Erweiterungen als dass sie mit PHPLIB
 zusammenarbeiten könnten.
 
 Für die korrekte Installation von PHPLIB ist es außerdem
@@ -250,10 +250,10 @@ include_path global vorgeben, ist eine Änderung in der php3.ini zu machen.
 In welchem Verzeichnis diese Datei gesucht wird, geben neuere Versionen in
 der Ausgabe von phpinfo() als Überschrift der Tabelle
 "Configuration" mit an. In der php3.ini ist der Parameter
-include_path so zu setzen, daß er das Verzeichnis mit den
+include_path so zu setzen, dass er das Verzeichnis mit den
 *.inc-Dateien von PHPLIB enthält. Setzt man dagegen mod_php ein
 und möchte die Änderung der Konfigurationsparameter nur für ein
-Unterverzeichnis vornehmen, muß man in einem `<Directory>`-Block
+Unterverzeichnis vornehmen, muss man in einem `<Directory>`-Block
 in der httpd.conf oder in einer .htaccess-Datei einen Eintrag
 der Form "php3_include_path
 /pfad/zum/verzeichnis" vornehmen, damit das betreffende
@@ -262,7 +262,7 @@ Verzeichnis mit durchsucht wird.
 Auf jeder Seite, die PHPLIB verwendet, müssen nun die Dateien
 mit den Definitionen der Klassen von PHPLIB eingebunden werden.
 Zu diesem Zweck existiert eine vordefinierte Datei, die sich nun
-in dem neuen Include-Verzeichnis befinden muß: prepend.php3.
+in dem neuen Include-Verzeichnis befinden muss: prepend.php3.
 Entweder kann diese Datei manuell auf jeder einzelnen
 PHPLIB-Seite eingebunden werden oder sie kann automatisch vor
 jede dieser Seiten gesetzt werden. Letzteres erreicht man, indem
@@ -283,14 +283,14 @@ dem LDAP-, DBM- oder Shared Memory-Interface, ist diese
 require-Anweisung auszukommentieren und stattdessen die
 Anweisung 'require("ct_sql.inc")' in der Zeile darunter
 entsprechend anzupassen. In dieser Anleitung gehen wir davon
-aus, daß eine Standardinstallation mit MySQL verwendet werden
+aus, dass eine Standardinstallation mit MySQL verwendet werden
 soll. Dann sind in der prepend.php3 keine Änderungen notwendig.
 
 Im nächsten Schritt sind in der Datenbank die benötigten
-Tabellen anzulegen. In MySQL muß der Datenbank-Administrator
+Tabellen anzulegen. In MySQL muss der Datenbank-Administrator
 dazu zunächst einmal eine logische Datenbank mit dem Kommando
 'CREATE DATABASE' anlegen, etwa 'CREATE DATABASE beispieldb'.
-Danach muß dem Benutzer, unter dem PHP3 später ausgeführt wird,
+Danach muss dem Benutzer, unter dem PHP3 später ausgeführt wird,
 auf die übliche Weise Zugriffsrecht auf diese Datenbank gegeben
 werden. Es ist dringend empfohlen, keine gesonderte logische
 Datenbank für PHPLIB anzulegen, sondern die Tabellen von PHPLIB
@@ -307,7 +307,7 @@ Ein einfaches 'SHOW TABLES' in dieser Datenbank sollte einem
 dann die Tabellen active_sessions und active_sessions_split,
 auth_user und auth_user_md5 sowie db_sequence zeigen.
 
-Schließlich muß man PHPLIB noch auf seine eigenen Bedürfnisse
+Schließlich muss man PHPLIB noch auf seine eigenen Bedürfnisse
 anpassen, d.h. der Bibliothek mitteilen, wo sie die Datenbank
 findet und mit welchen Parametern sie arbeiten soll. Alle diese
 Änderungen werden in der Datei local.inc vorgenommen. Diese
@@ -367,7 +367,7 @@ class DB_Example extends DB_Sql {
 Dies definiert eine Klasse DB_Example, die sich ganz genau wie
 DB_Sql verhält, aber gegen die Datenbank test auf dem Rechner
 localhost connected, indem sie sich als Benutzer kk mit einem
-leeren Paßwort anmeldet. In seiner Anwendung kann man nun
+leeren Passwort anmeldet. In seiner Anwendung kann man nun
 Datenbankobjekte der Klasse DB_Example erzeugen und diese
 Objekte wissen automatisch wo und wie sie sich anzumelden haben.
 
@@ -375,10 +375,10 @@ Objekte wissen automatisch wo und wie sie sich anzumelden haben.
 ### Abfragen an eine Datenbank senden
 
 DB_Sql merkt sich intern, ob bereits eine Datenbankverbindung
-besteht oder ob noch eine erzeugt werden muß. Die Klasse kümmert
+besteht oder ob noch eine erzeugt werden muss. Die Klasse kümmert
 sich vor der Verarbeitung einer neuen Query auch darum, das alte
 Anfrageergebnis freizugeben, wenn eines existiert. Für den
-Entwickler bedeutet dies, daß er sich um diese Details nicht
+Entwickler bedeutet dies, dass er sich um diese Details nicht
 mehr kümmern braucht, sondern nach dem Erzeugen seines
 Datenbankobjektes direkt die Query absenden kann. Eine typische
 Anwendung der Klasse sieht zum Beispiel so aus:
@@ -435,17 +435,17 @@ enthielt, kann man mit den Funktionen num_fields() und
 num_rows() die Anzahl der Spalten und Zeilen des Ergebnisses
 erfragen, falls die Datenbank dies unterstützt. Bei MySQL ist
 dies der Fall, aber andere Datenbanken liefern das Ergebnis
-einer Query asynchron, sodaß man die Größe der Resultatmenge
+einer Query asynchron, sodass man die Größe der Resultatmenge
 nicht auf diese Weise abfragen kann: In Oracle ist es
-beispielweise möglich, daß die Datenbank schon die ersten mit
+beispielweise möglich, dass die Datenbank schon die ersten mit
 next_record() abfragbaren Ergebnisse zur Verfügung stellt,
 während der hintere Teil der Query noch bearbeitet wird. Die
 Funktion num_rows() liefert hier immer das Ergebnis 0. In so
-einem Fall muß man die Größe der Resultatmenge vorab mit einem
+einem Fall muss man die Größe der Resultatmenge vorab mit einem
 'SELECT count(*) FROM ...' manuell bestimmen, bevor man die
 eigentlich Query danach absendet. Das erzeugt zum Glück nicht
 übermäßig Last auf dem Datenbank-Server, weil dieser die Anfrage
-und deren Ergebnis zwischenspeichert, sodaß die zweite Query im
+und deren Ergebnis zwischenspeichert, sodass die zweite Query im
 Vergleich zur ersten sehr schnell bearbeitet werden kann.
 
 Sendet man statt einer Abfrage stattdessen Anweisungen, die
@@ -622,7 +622,7 @@ beispieltabelle verweist.
 Die großen Datenbanken wie Oracle und Sybase haben umfangreiche
 Mechanismen, um Datensätze gegen gleichzeitigen Zugriff durch
 mehrere Programme zu sperren. Bei kleinen Datenbankservern wie
-MySQL muß man dies dagegen selbst machen. Eine sehr einfache,
+MySQL muss man dies dagegen selbst machen. Eine sehr einfache,
 aber auch wenig effiziente Methode ist die Sperrung der ganzen
 Tabelle, entweder um darin zu schreiben oder um aus ihr zu
 lesen. DB_Sql stellt die Funktionen lock() und unlock() zur
@@ -656,23 +656,23 @@ aufzugeben.
 Eine Session ist in PHPLIB ein Weg, Variablen zu haben, die
 automatisch von einer PHP-Seite zur nächsten mitgeschleppt
 werden. Dazu wird dem Browser des Anwenders eine Kennung
-verpaßt, die dieser bei jedem Zugriff an die Anwendung zurück
+verpasst, die dieser bei jedem Zugriff an die Anwendung zurück
 übermittelt - entweder in Form eines Cookie oder in Form eines
-GET-Parameters, der an jede URL angehängt werden muß, die der
+GET-Parameters, der an jede URL angehängt werden muss, die der
 Anwender aufrufen kann. Mit Hilfe dieser Kennung kann PHPLIB nun
 die mitzuschleppenden Variablen am Ende einer Seite abspeichern
 und beim Zugriff auf die Folgeseite wieder laden.
 
-Um mit Sessions zu arbeiten, muß man in seiner local.inc-Datei
+Um mit Sessions zu arbeiten, muss man in seiner local.inc-Datei
 eine Unterklasse der Klasse Session aus PHPLIB erzeugen. In
 dieser Klasse wird wieder mit einer Reihe von Parametern
 festgelegt, auf welche Weise die Variablen zu speichern sind und
 auf welche Weise die Kennung weitergegeben wird. Wie schon bei
 der Datenbank-Klasse geschieht dies im wesentlichen, indem man
 eine Reihe von vordefinierten Variablen mit den gewünschten
-Werten überschreibt. Eine Besonderheit besteht darin, daß man
+Werten überschreibt. Eine Besonderheit besteht darin, dass man
 (ab PHPLIB-7) der Session-Klasse mit einer Hilfsklasse (CT_SQL)
-mitteilen muß, wo und auf welche Weise die Session-Daten zu
+mitteilen muss, wo und auf welche Weise die Session-Daten zu
 speichern sind.
 
 
@@ -727,16 +727,16 @@ einem anderen Speichermedium abzulegen.
 **Abbildung 2:** *Klassensystem nach dem Einlesen von local.inc.*
 
 Durch die Definitionen in local.inc entstehen aus den
-Standardklassen der Bibliothek angepaßte Unterklassen, die für
+Standardklassen der Bibliothek angepasste Unterklassen, die für
 die spezielle Anwendung und Installation konfiguriert sind. Eine
-PHPLIB-Anwendung verwendet immer diese angepaßten Unterklassen
+PHPLIB-Anwendung verwendet immer diese angepassten Unterklassen
 aus local.inc, niemals die Standardklassen aus der Bibliothek.
 
 In local.inc findet man also nach der Definition der Klasse für
 den Datenbankzugriff (DB_Example, siehe oben) Definitionen für
 den Storage Container und die Session-Klasse. Die Daten, die
 konfiguriert werden müssen, sind im wesentlichen die Namen der
-Klassen, so wie sie sich untereinander benutzen, d.h. man muß
+Klassen, so wie sie sich untereinander benutzen, d.h. man muss
 dem Storage Container den Namen der Datenbank-Klasse mitteilen
 und der Session-Klasse den Namen des Storage Containers, der
 verwendet werden soll.
@@ -764,7 +764,7 @@ class Example_Session extends Session {
 
 Im Storage Container wird durch den Namen der Datenbank-Klasse
 implizit klargemacht, an welchen Server mit welchem
-Benutzernamen und welchem Paßwort connected werden soll.
+Benutzernamen und welchem Passwort connected werden soll.
 Außerdem kann konfiguriert werden, wie der Name der Tabelle
 lautet, in dem später einmal die Session-Daten gespeichert
 werden sollen. Damit dies mit den create_database-Definitionen
@@ -834,7 +834,7 @@ Das Beispielprogramm
 selbst verwendet dann die vordefinierten PHPLIB-Funktionen
 page_open() und page_close(), um Variablen am Anfang der Seite
 einzulesen und am Ende der Seite wieder abzuspeichern. Der
-Funktion page_open() wird dabei mitgeteilt, daß diese Seite die
+Funktion page_open() wird dabei mitgeteilt, dass diese Seite die
 Session-Funktionalität von PHPLIB verwenden möchte und zwar wie
 sie in der Klasse Example_Session konfiguriert ist. 
 
@@ -860,8 +860,8 @@ von $s und kann ihn so von einem Aufruf der Seite zum nächsten
 hochzählen.
 
 Wenn man die Seite aufruft und seinen Browser so eingestellt
-hat, daß er beim Setzen von Cookies eine Warnung ausgibt, dann
-wird man feststellen, daß der Webbrowser versucht, einen Cookie
+hat, dass er beim Setzen von Cookies eine Warnung ausgibt, dann
+wird man feststellen, dass der Webbrowser versucht, einen Cookie
 mit dem Namen "Example_Session" auf irgendeinen wilden Wert zu
 setzen. Dieser Cookie identifiziert den Browser eindeutig und in
 der Tabelle active_sessions in der Datenbank werden unter dem
@@ -956,11 +956,11 @@ weiter Cookie-Mode verwendet. Hat der Anwender jedoch die
 Annahme von Cookies verweigert, schaltet PHPLIB automatisch auf
 GET-Parameter um.
 
-In beiden Fällen muß man seine Anwendung jedoch speziell
+In beiden Fällen muss man seine Anwendung jedoch speziell
 präparieren, damit die Session-ID in der URL weitergereicht
-wird. Genaugenommen muß man alle URLs in seiner Anwendung durch
+wird. Genaugenommen muss man alle URLs in seiner Anwendung durch
 PHPLIB erzeugen lassen, anstatt sie einfach ins HTML zu
-schreiben, d.h. man muß statt
+schreiben, d.h. man muss statt
 
 ```php
 <a href="/index.html">zurück zur Hauptseite</a>
@@ -980,9 +980,9 @@ purl() stattdessen die URL "/index.html?Fallback_Session=...."
 erzeugt. 
 
 Wie man sieht, ist dieses Verfahren sehr aufwendig in der
-Codierung: Man muß jedes Link und jede URL in seiner Anwendung
+Codierung: Man muss jedes Link und jede URL in seiner Anwendung
 manuell anfassen und auf PHP umstellen. Dies ist leider nicht zu
-ändern, daß die Sprache PHP3 normales HTML niemals anfaßt,
+ändern, dass die Sprache PHP3 normales HTML niemals anfasst,
 sondern ausschließlich PHP-Sektionen interpretiert. Wenn man
 sich dennoch entschließt, dieses Verfahren anzuwenden, sollte
 man sich auf jeden Fall für die Fallback-Lösung entscheiden,
@@ -1006,7 +1006,7 @@ PHP-Anweisung "global" vorher exportiert werden.
 
 Das Beispiel
 mit Example_Session und der globalen Variablen $s (siehe oben)
-läßt sich damit auch wie nachstehend realisieren.
+lässt sich damit auch wie nachstehend realisieren.
 
 In local.inc:
 
@@ -1072,11 +1072,11 @@ und sorgt für eine korrekte Initialisierung der Anwendung.
 PHPLIB-Seiten sind meistens veränderlich und dürfen daher von
 einem öffentlichen Cache wie z.B. dem Squid-Cache der Firma oder
 des Providers nicht gespeichert werden. Wenn das nicht so wäre,
-könnte es sein, daß andere Anwender Seiten aus diesem Cache
+könnte es sein, dass andere Anwender Seiten aus diesem Cache
 bekommen, die Inhalte enthalten, die nicht für sie bestimmt
 waren. Anders sieht es mit privaten Caches aus, etwa dem Cache,
 den Netscape für jeden Anwender getrennt anlegt. In vielen
-Anwendungen ist es zulässig, daß Seiten hier abgelegt werden, um
+Anwendungen ist es zulässig, dass Seiten hier abgelegt werden, um
 den Bildaufbau zu beschleunigen. Dies ist zugleich auch die
 Default-Einstellung von PHPLIB (ab Version 7, Version 6.x verbot
 das Caching von Seiten vollständig).
@@ -1088,7 +1088,7 @@ sie im Cache verbleiben können. Für die Variable $allowcache
 sind die drei Werte "public", "private" (der Default) und "no"
 zugelassen. Mit der Einstellung "public" sendet PHPLIB eine
 entsprechende Cache-Control-Zeile als Header, die die
-Speicherung der Seite in öffentliches Caches zuläßt; mit der
+Speicherung der Seite in öffentliches Caches zulässt; mit der
 Einstellung "private" ist nur die Speicherung in privaten Caches
 zugelassen. In beiden Fällen wird dem Cache die Speicherung der
 Seite für $allowcache_expire Minuten gestattet, der Defaultwert
@@ -1116,12 +1116,12 @@ class Nocache_Session extends Session {
 Mit Hilfe der Sessions und der Klasse Cart von PHPLIB kann man
 sich recht einfach einen Warenkorb für einen Webshop gestalten.
 Die Klasse Cart ist in der Include-Datei "cart.inc" von PHPLIB
-definiert. Damit man sie verwenden kann, muß man sie auf seinen
+definiert. Damit man sie verwenden kann, muss man sie auf seinen
 Webseiten einbinden. Zweckmäßigerweise geschieht dies indem man
 in der Datei prepend.php3 an der markierten Stelle die Anweisung
 'require("cart.inc")' einfügt.
 
-Um einen Warenkorb verwenden zu können, muß man sich beim Start
+Um einen Warenkorb verwenden zu können, muss man sich beim Start
 einer Session einen definieren. Am einfachsten geschieht dies
 mit dem bereits erwähnten auto_init-Feature der Session-Klasse.
 
@@ -1197,7 +1197,7 @@ Anzeigelogik ausgestattet, um den Inhalt des Warenkorbes
 darzustellen. In einer konkreten Anwendung wird man daher die
 vier Anzeigefunktionen mit eigenem Code überschreiben wollen,
 der in der Definition von My_Cart in local.inc eingefügt werden
-muß.
+muss.
 
 ```php
 cart My_Cart extends Cart {
@@ -1257,7 +1257,7 @@ Sessions geben dem Entwickler Webseiten mit
 Grundlage dieser Eigenschaft weitere Features realisieren. 
 
 Man kann sich zum Beispiel daran erinnern, ob ein Anwender im Rahmen
-dieser Session schon einmal einen Benutzernamen und ein Paßwort
+dieser Session schon einmal einen Benutzernamen und ein Passwort
 angegeben hat und wann das der Fall war. Dieses Feature nennt
 man Authentication, Authentifizierung, und PHPLIB bietet mit der
 Klasse Auth eine eigene Implementierung davon an.
@@ -1268,7 +1268,7 @@ in der Konfigurierung etwas damit zu tun. Warum also eine eigene
 Lösung?
 
 HTTP Authentifizierung sind die kleinen grauen Login-Fenster mit
-Username und Paßwort, die auf Paßwortgeschützten Webseiten
+Username und Passwort, die auf Passwortgeschützten Webseiten
 aufgehen. Sie haben gegenüber der Authentifizierung von PHPLIB
 eine Reihe von Nachteilen. PHPLIB Auth hat im einzelnen die
 folgenden Vorteile:
@@ -1290,18 +1290,18 @@ folgenden Vorteile:
   Standarddistribution von PHPLIB gezeigt, gegen eine
   Datenbanktabelle. Da die Authentifierung durch eine
   benutzerdefinierte PHP3-Funktion erfolgt, kann sie
-  vollkommen frei den Bedürfnissen angepaßt werden.
+  vollkommen frei den Bedürfnissen angepasst werden.
 <li>Die Authentifizierung erfolgt seitenweise, nicht für
   Teilbäume von Seiten.
 <li>Es ist möglich, Authentisierung mit Registrierung zu
-  erzeugen: Anwender, die noch kein Paßwort haben, können
+  erzeugen: Anwender, die noch kein Passwort haben, können
   ein Formular mit Benutzerdaten ausfüllen und die Anwendung
   legt den Benutzer nach Bedarf und mit Standardrechten an.
 <li>PHPLIB Auth funktioniert mit CGI PHP und mit mod_php, während
   durch PHP gesteuerte HTTP Authentifizierung nur mit mod_php
   korrekt funktioniert.
 <li>PHPLIB Auth ist direkt mit einem Zugriffrechteschema
-  gekoppelt, sodaß man ganze Seiten oder Teile von Seiten nur
+  gekoppelt, sodass man ganze Seiten oder Teile von Seiten nur
   für Benutzer mit den passenden Rechten sichtbar werden lassen
   kann.
 </ul>
@@ -1312,7 +1312,7 @@ In PHPLIB erzeugt man Seiten mit einem Login - wie könnte es
 anders sein - indem man eine Unterklasse der PHPLIB-Klasse Auth
 erzeugt. Eine Beispiel-Unterklasse ist in der Datei local.inc in
 der Distribution bereits enthalten. Diese Unterklasse verwendet
-eine Datenbanktabelle auth_user, um Loginnamen und Paßworte zu
+eine Datenbanktabelle auth_user, um Loginnamen und Passworte zu
 speichern.
 
 ```console
@@ -1330,22 +1330,22 @@ speichern.
 **Abbildung 3:** *Klassenschema von Auth für den Gebrauch mit
  local.inc.*
 
-Eine Unterklasse von Auth muß mindestens die Funktionen
+Eine Unterklasse von Auth muss mindestens die Funktionen
 auth_loginform() und auth_validatelogin() definieren. Die
 Funktion auth_loginform() wird aufgerufen, um den
-Loginbildschirm selbst zu malen. Dieser Loginbildschirm muß alle
+Loginbildschirm selbst zu malen. Dieser Loginbildschirm muss alle
 benötigten Eingabefelder enthalten, damit der Benutzer sich
 identifizieren und authentisieren kann.
 
 In der Regel wird der
 Loginschirm also ein Feld für die Eingabe des Benutzernamens und
-ein Feld für die Eingabe eines Paßwortes enthalten. Wird dieses
+ein Feld für die Eingabe eines Passwortes enthalten. Wird dieses
 Formular abgeschickt, werden seine Inhalte auf dem Server der
 Funktion auth_validatelogin() bereitgestellt. Diese Funktion
 kann mit den Eingabedaten aus dem Formular beliebige Dinge
 anstellen, um die Identität des Benutzers zu bestätigen. 
 
-Die Auth-Klasse erwartet, daß die Funktion den Wert "false" liefert,
+Die Auth-Klasse erwartet, dass die Funktion den Wert "false" liefert,
 falls das Login nicht stimmig ist, oder eine gültige User-ID,
 falls das Login korrekt ist. Wie die Funktion die User-ID
 ermittelt und welcher anderen Hilfsmittel sie sich dazu bedient
@@ -1353,9 +1353,9 @@ ermittelt und welcher anderen Hilfsmittel sie sich dazu bedient
 Datenbankobjekt), ist der Auth-Klasse selbst vollkommen egal.
 
 Das Standardbeispiel einer Unterklasse von Auth geht davon aus,
-daß es eine Tabelle auth_users in der Datenbank gibt, die den
+dass es eine Tabelle auth_users in der Datenbank gibt, die den
 nachstehend gezeigten Aufbau hat. Zu jedem Benutzer werden ein
-Benutzername username und das dazugehörige Paßwort password
+Benutzername username und das dazugehörige Passwort password
 gespeichert. Außerdem gehören zu einem Benutzer noch die
 gewünschten Berechtigungen perms und die interne User-ID uid,
 mit der die Auth-Klasse arbeitet.
@@ -1388,12 +1388,12 @@ Loginverfahren arbeiten können soll, darf die Bibliothek keine
 Annahmen über die menschenlesbare Benutzeridentifikation machen  -
 statt eines einzelnen Feldes username ist es genauso möglich,
 ein Tripel (vorname, nachname, telefon) zu definieren und zu
-verlangen, daß diese drei Werte statt eines Benutzernamens
+verlangen, dass diese drei Werte statt eines Benutzernamens
 eingegeben werden. Die auth_user-Tabelle dient dann dazu, diese
 externe Darstellung einer Benutzeridentität in das festgelegte
 interne Format, die uid, zu übersetzen.
 
-Eine eigene Auth-Klasse beginnt damit, daß sie Auth erweitert.
+Eine eigene Auth-Klasse beginnt damit, dass sie Auth erweitert.
 Es können einige Variablen vorbelegt werden, die das Verhalten
 von Auth steuern, aber im einfachsten Fall genügt die
 nachstehende Definition:
@@ -1422,20 +1422,20 @@ class Example_Auth extends Auth {
 ```
 
 Die Funktion auth_loginform(), die der Entwickler selber
-schreiben muß, hat die Aufgabe, den Loginschirm zu zeichnen. Wir
-tun dies hier im Beispiel einfach dadurch, daß wir die Datei
+schreiben muss, hat die Aufgabe, den Loginschirm zu zeichnen. Wir
+tun dies hier im Beispiel einfach dadurch, dass wir die Datei
 loginform.ihtml aus dem Includeverzeichnis einbinden. Die Datei
 enthält ein gewöhnliches HTML-Formular, das in einer Tabelle
-zwei Eingabefelder für einen Usernamen und ein Paßwort zeichnet.
+zwei Eingabefelder für einen Usernamen und ein Passwort zeichnet.
 
 Das Formular übergibt das Ergebnis der Eingabe in den globalen
 Variablen $username und $password. Nach der Eingabe wird die
 Funktion auth_validatelogin() von der Auth-Klasse aufgerufen, um
 die Eingabe zu prüfen. Da es sich bei den beiden Variablen um
-globale Variablen handelt, muß die Funktion auth_validatelogin()
+globale Variablen handelt, muss die Funktion auth_validatelogin()
 diese Werte zunächst einmal importieren. Sie kann dann in der
 Datenbank nachschlagen, ob es einen Wert in der Datenbank gibt,
-bei dem sowohl der Username als auch das Paßwort zutreffend
+bei dem sowohl der Username als auch das Passwort zutreffend
 sind.
 
 Falls ja, wird die zugehörige User-ID an die Auth-Klasse
@@ -1512,11 +1512,11 @@ sieht so aus:
 ```
 
 Die Auth-Klasse bzw. ihre Unterklasse Example_Auth sorgt dafür,
-daß der Funktionsaufruf page_open() nur dann erfolgreich
+dass der Funktionsaufruf page_open() nur dann erfolgreich
 zurückkehrt, wenn der betreffende Benutzer sich erfolgreich
 anmelden konnte. Intern startet page_open() bei dem gezeigten
 Aufruf die Funktionen des Example_Auth-Objektes und dieses sorgt
-bei nicht angemeldeten Benutzern dafür, daß der Loginschirm
+bei nicht angemeldeten Benutzern dafür, dass der Loginschirm
 gemalt wird und das Programm dann beendet wird. Das bedeutet: In
 so einem Fall wird der Rest der Seite, nach dem
 page_open()-Aufruf, gar nicht mehr angezeigt.
@@ -1530,12 +1530,12 @@ beeinflussen kann.
 Die wichtigste ist die Variable $lifetime,
 mit der man die Lebensdauer einer Anmeldung in Minuten festlegen
 kann. Ist ein Benutzer für die angegebene Zeit oder länger
-inaktiv, erlischt seine Anmeldung automatisch und er muß sich
+inaktiv, erlischt seine Anmeldung automatisch und er muss sich
 beim System erneut anmelden.
 
 Die $lifetime einer Auth-Klasse
 unterscheidet sich fundamental von der $lifetime einer
-Session-Klasse und man muß beide genau unterscheiden: Die
+Session-Klasse und man muss beide genau unterscheiden: Die
 Lifetime einer Session bestimmt, wie lange der Cookie im Browser
 des Users gültig ist. Erlischt eine Session, ist nicht nur die
 Anmeldung eines Benutzers verloren, sondern alle seine Variablen
@@ -1572,7 +1572,7 @@ der beiden Funktionen auth_loginform() und auth_validatelogin()
 die Funktionen auth_registerform() und auth_doregister()
 aufgerufen.
 
-auth_registerform() muß wieder einen Bildschirm
+auth_registerform() muss wieder einen Bildschirm
 zeichnen, in dem in diesem Fall die von dem Benutzer vorlangten
 Daten abgefragt werden und auth_doregister() hat dann diese
 Informationen in die Datenbank einzutragen und die User-ID des
@@ -1593,7 +1593,7 @@ In PHPLIB wird
 dies durch die Klasse Perm erledigt, in der die Zugriffsrechte,
 die die Anwendung kennt, definiert werden und die im Fehlerfall
 einen Bildschirm zeichnet, der den Benutzer draußen hält. Als
-Entwickler muß man dazu die Klasse Perm durch Bildung einer
+Entwickler muss man dazu die Klasse Perm durch Bildung einer
 Unterklasse an seine Bedürfnisse anpassen. Die Abbildung zeigt
 das zugehörige Klassendiagramm.
 
@@ -1672,7 +1672,7 @@ Der Zugriff auf eine Seite ist gestattet, wenn der Benutzer alle
 in $perm->check() verlangten Zugriffsrechte besitzt. Dazu werden
 die Bitmuster der im $perm->check() aufgeführten Rechte
 miteinander ver-ODER-t und mit den effektiven Rechten des
-Benutzers ver-UND-et. Das Resultat muß den verlangten Rechten
+Benutzers ver-UND-et. Das Resultat muss den verlangten Rechten
 der Seite entsprechen.
 
 ```console
@@ -1697,7 +1697,7 @@ Die Zugriffsrechte in diesem Beispiel bezeichnen wir als
 einzelnen gesetzten Bit entspricht. Atomare Zugriffsrechte sind
 die einfachsten aller Rechteschemata, weil sie sehr einfache
 Rechteprüfungen erlauben: Um eine Seite zu sehen, die mit den
-Rechten user,editor,admin geschützt ist, muß man mindestens die
+Rechten user,editor,admin geschützt ist, muss man mindestens die
 Rechte user,editor,admin in der auth_user-Tabelle zugewiesen
 bekommen haben.
 
@@ -1751,9 +1751,9 @@ MÜSSEN SEIN verlangte Rechte    1 => Zugriff erlaubt.
 In vielen Anwendungen möchte man Benutzer ohne Anmeldung nicht
 einfach hinauswerfen, sondern ihnen eine gewisse
 Grundfunktionalität bieten, die man für angemeldete Benutzer
-erweitert. In PHPLIB ist es nicht möglich, daß auf Seiten, die
+erweitert. In PHPLIB ist es nicht möglich, dass auf Seiten, die
 eine Anmeldung verlangen unangemeldete Benutzer operieren, aber
-man kann dafür sorgen, daß nicht angemeldete Benutzer auf eine
+man kann dafür sorgen, dass nicht angemeldete Benutzer auf eine
 spezielle Gastbenutzer-Identität, nobody, abgebildet werden.
 
 Wenn man PHPLIB auf diese Weise verwenden möchte, definiert man
@@ -1761,7 +1761,7 @@ sich eine Unterklasse von Auth, in der die Variable $nobody auf
 true gesetzt ist. Sobald man eine Seite betritt, auf der eine
 Anmeldung verlangt wäre, man selbst jedoch nicht angemeldet ist,
 setzt PHPLIB die Benutzeridentität auf den speziellen Wert
-"nobody", ohne daß ein Loginschirm verlangt wird. 
+"nobody", ohne dass ein Loginschirm verlangt wird. 
 
 ```php
 class Example_Auth extends Auth {
@@ -1789,7 +1789,7 @@ class Example_Auth extends Auth {
 }
 ```
 
-Um die Anzeige des Loginschirms zu erzwingen muß man speziellen
+Um die Anzeige des Loginschirms zu erzwingen muss man speziellen
 Code auf seiner Seite unterbringen: Die Funktion login_if() der
 Klasse Auth zeigt den Loginbildschirm an, wenn sie mit einem
 Argument aufgerufen wird. Man kann also einen Button oder ein
@@ -1818,8 +1818,8 @@ In Code sieht das folgendermaßen aus:
 
 ## Benutzerspezifische Variablen
 
-Dadurch, daß PHPLIB intern User-IDs statt Usernamen verwendet
-und daß diese User-IDs dasselbe Format wie Session-IDs haben,
+Dadurch, dass PHPLIB intern User-IDs statt Usernamen verwendet
+und dass diese User-IDs dasselbe Format wie Session-IDs haben,
 ist es möglich, eine Klasse User zu haben, die ebenso wie die
 Klasse Session funktioniert, aber mit User-IDs arbeitet.
 
@@ -1859,9 +1859,9 @@ benutzerbezogene Einstellungen ablegen.
 **Abbildung 7:** *Klassendiagramm für die Klasse User.*
 
 Die Klasse User ist von der Klasse Session abgeleitet, und dann
-so modifiziert worden, daß sie statt Cookies und Session-IDs die
+so modifiziert worden, dass sie statt Cookies und Session-IDs die
 UID des angemeldeten Users verwendet. Um diese Klasse verwenden
-zu können, muß man sich eine von User abgeleitete Klasse in
+zu können, muss man sich eine von User abgeleitete Klasse in
 local.inc definieren.
 
 Die Beispielklasse Example_User in der
@@ -1944,7 +1944,7 @@ User:
 : Benutzername, mit dem sich die Anwendung auf dem Datenbankserver anmelden soll.
 
 Password:
-: Paßwort, mit dem die Anmeldung erfolgen soll.
+: Passwort, mit dem die Anmeldung erfolgen soll.
 
 Row:
 : Zeilennummer der aktuellen Zeile eines Anfrageergebnisses, beginnend bei 0.
@@ -2080,13 +2080,13 @@ halt($msg):
 ### Funktionen:
 
 page_open(array()); :
-: Diese Funktion muß am Anfang einer Seite aufgerufen werden.  Sie enthält eine Zuordnung von gewünschten Features der Seite zu Klassennamen. Derzeit existieren die folgenden Features:
+: Diese Funktion muss am Anfang einer Seite aufgerufen werden.  Sie enthält eine Zuordnung von gewünschten Features der Seite zu Klassennamen. Derzeit existieren die folgenden Features:
 
 sess:
 : Die Seite verwendet Session-Variablen.
 
 auth:
-: Die Seite verwendet Authentisierung. Um das auth-Feature verwenden zu können, muß auch sess aktiviert sein.
+: Die Seite verwendet Authentisierung. Um das auth-Feature verwenden zu können, muss auch sess aktiviert sein.
 
 perm:
 : Die Seite verwendet Benutzerrechteverwaltung. Um das perm-Feature verwenden zu können, müssen auch sess und auth aktiviert sein.
@@ -2103,7 +2103,7 @@ Eine beispielhafte Anwendung sieht so aus:
 Dieser Aufruf erzeugt eine Instanz der Klasse Example_Session unter dem Namen $sess. Diese Instanz kann dann in Aufrufen verwendet werden ($sess->register("s")). Die abgeleiteten Klassen, die als Parameter zu jedem Feature angegeben werden, werden in der Regel in der Datei local.inc definiert.
 
 page_close():
-: Die Funktion muß am Ende jeder Seite aufgerufen werden
+: Die Funktion muss am Ende jeder Seite aufgerufen werden
  (nachdem alle registrierten Variablen ausgerechnet wurden). Sie
  speichert diese Variablen zurück in der Datenbank. Momentan ist
  es harmlos, page_close() auf einer Seite mehrfach aufzurufen,
@@ -2128,14 +2128,14 @@ Die Klasse wird von Session intern verwendet und hat keine allgemein anwendbaren
 ## CT_Split_Sql
 
 Diese Klasse ist praktisch mit der CT_Sql-Klasse identisch, mit
-dem Unterschied, daß sie mehrere Zeilen in der Tabelle verwenden
+dem Unterschied, dass sie mehrere Zeilen in der Tabelle verwenden
 kann, wenn die Menge der zu speichernden Daten über das
 hinausgeht, was die Datenbank verarbeiten kann. Dies ist vor
 allen Dingen interessant, wenn die Datenbank Probleme mit BLOBs
 hat.
 
 **Hinweis:** Die Klasse ist nicht tabellenkompatibel mit CT_Sql. Es
-muß eine Tabelle active_sessions_split verwendet werden, deren
+muss eine Tabelle active_sessions_split verwendet werden, deren
 Layout in den create_database.*-Scripten im stuff-Verzeichnis
 der Distribution beschrieben ist.
 
@@ -2154,7 +2154,7 @@ Die Klasse wird von Session intern verwendet und hat keine allgemein anwendbaren
 
 ## CT_Shm
 
-Um Sessions in System V Shared Memory-Segmenten zu speichern, muß der PHP-Interpreter mit shm-Support übersetzt worden sein (Die Ausgabe der phpinfo()-Funktion zeigt dies an) und es muß als Containerklasse bei Session CT_Shm oder eine Unterklasse davon angegeben werden.
+Um Sessions in System V Shared Memory-Segmenten zu speichern, muss der PHP-Interpreter mit shm-Support übersetzt worden sein (Die Ausgabe der phpinfo()-Funktion zeigt dies an) und es muss als Containerklasse bei Session CT_Shm oder eine Unterklasse davon angegeben werden.
 
 ### Variablen:
 
@@ -2175,25 +2175,25 @@ Die Klasse wird von Session intern verwendet und hat keine allgemein anwendbaren
 
 ## CT_Dbm
 
-Um Sessions in UNIX DBM-Dateien zu speichern, muß der
+Um Sessions in UNIX DBM-Dateien zu speichern, muss der
 PHP-Interpreter mit dem passenden DBM-Support übersetzt worden
 sein (Die Ausgabe der phpinfo()-Funktion zeigt dies an) und es
-muß als Containerklasse bei Session CT_Dbm bzw. eine Unterklasse
+muss als Containerklasse bei Session CT_Dbm bzw. eine Unterklasse
 davon angegeben werden.
 
 ### Variablen:
 
 dbm_file:
-: Der Pfadname der zu verwendenden DBM-Datei. Die Datei muß  bereits existieren und durch den Server beschreibbar sein.
+: Der Pfadname der zu verwendenden DBM-Datei. Die Datei muss  bereits existieren und durch den Server beschreibbar sein.
 
 Die Klasse wird von Session intern verwendet und hat keine allgemein anwendbaren Funktionen.
 
 ## CT_Ldap
 
-Um Sessions auf einem LDAP-Server zu speichern, muß der
+Um Sessions auf einem LDAP-Server zu speichern, muss der
 PHP-Interpreter mit LDAP-Support übersetzt worden sein (Die
 Ausgabe der phpinfo()-Funktion zeigt dies an) und es
-muß als Containerklasse bei Session CT_Ldap bzw. muß als
+muss als Containerklasse bei Session CT_Ldap bzw. muss als
 Containerklasse bei Session CT_Dbm bzw. eine Unterklasse
 davon angegeben werden.
 
@@ -2212,7 +2212,7 @@ rootdn:
 : Wurzel-DN des LDAP-Servers, wird benötigt, um sich mit dem Server verbinden zu können.
 
 rootpw:
-: Zur rootdn passendes Paßwort.
+: Zur rootdn passendes Passwort.
 
 objclass:
 : Name der objectclass, der von PHPLIB zu werden ist (siehe auch ldap.ldif im stuff-Verzeichnis der Distribution)
@@ -2286,7 +2286,7 @@ that_class:
 auto_init:
 : Name einer Datei aus dem include-Verzeichnis, die beim
  Erstellen einer neuen Session geladen und ausgeführt wird. Die
- Ausführung der Datei erfolgt im Kontext einer Funktion, sodaß
+ Ausführung der Datei erfolgt im Kontext einer Funktion, sodass
  alle zu definierenden globalen Variablen mit "global" importiert
  werden müssen.
 
@@ -2296,7 +2296,7 @@ register("varname"):
 : Die Variable mit dem angegebenen Namen wird bei der Session
  registriert. Der Name kann sich auf eine globale Variable vom
  Typ Skalar, Array oder Objekt beziehen. Wenn es sich bei der
- Variablen um ein Objekt handelt, muß es die folgenden beiden
+ Variablen um ein Objekt handelt, muss es die folgenden beiden
  Slots besitzen:
 
  classname: String, Name der Klasse des Objektes.
@@ -2316,7 +2316,7 @@ delete():
 : Die aktuelle Session wird zerstört und der Session-Cookie
  wird gelöscht. Der Eintrag für die Session wird aus der
  Datenbank entfernt.
- Weil der Session-Cookie gelöscht wird, muß diese Funktion sehr
+ Weil der Session-Cookie gelöscht wird, muss diese Funktion sehr
  früh auf einer Seite aufgerufen werden (bevor irgendein HTML
  ausgegeben wurde). Da die Session durch die Funktion zerstört
  wird, darf am Ende der Seite nicht mehr page_close() aufgerufen
@@ -2380,7 +2380,7 @@ reimport_cookie_vars():
 Die Auth-Klasse im PHPLIB verwaltet alle Anmeldevorgänge und
 merkt sich, wann sich der Benutzer unter welchem Namen
 angemeldet hat. Da sich die Auth-Klasse selbst persistent macht,
-setzt sie voraus, daß auf allen Seiten, auf denen Auth verwendet
+setzt sie voraus, dass auf allen Seiten, auf denen Auth verwendet
 wird, auch Session verwendet wird.
 
 ### Variablen:
@@ -2388,13 +2388,13 @@ wird, auch Session verwendet wird.
 classname:
 persistent_slots:
 : Diese Variablen sind notwendig, damit sich Auth in der
-Session speichern und laden kann. Normalerweise muß man
+Session speichern und laden kann. Normalerweise muss man
 classname auf den Namen seiner Unterklasse setzen und braucht
 persistent_slots nicht anzupassen.
 
 lifetime:
 : Nachdem ein Benutzer $lifetime Minuten lang keine Seiten
-abgerufen hat, muß er sich neu am System anmelden, um
+abgerufen hat, muss er sich neu am System anmelden, um
 weiterarbeiten zu können.
 
 mode:
@@ -2436,8 +2436,8 @@ verwendet wird.
 
 unauth($nobody = false):
 : Diese Funktion meldet den aktuellen Benutzer beim System ab,
-sodaß beim nächsten Seitenaufruf ein neuer Login notwendig wird.
-Der Benutzername bleibt jedoch erhalten, sodaß eine korrekt
+sodass beim nächsten Seitenaufruf ein neuer Login notwendig wird.
+Der Benutzername bleibt jedoch erhalten, sodass eine korrekt
 geschriebene Login-Seite diesen Namen als Vorgabe präsentieren
 kann.
 Seit PHPLIB Version 6 ist es möglich, die Funktion mit dem
@@ -2448,7 +2448,7 @@ Beispielanwendung: $auth->unauth($auth->nobody).
 logout($nobody = $this->nobody):
 : Diese Funktion entspricht der Funktion unauth(), außer das
 alle Logininformation einschließlich des Benutzernamens
-beseitigt wird. Bei der Neuanmeldung muß der Benutzer das
+beseitigt wird. Bei der Neuanmeldung muss der Benutzer das
 gesamte Loginformular neu ausfüllen, es existieren keine
 Vorgaben.
 
@@ -2459,23 +2459,23 @@ gültig ist.
 
 auth_preauth():
 : Diese Funktion kann durch den Entwickler überschrieben
-werden. Sie wird als allererste Funktion im Loginprozeß
+werden. Sie wird als allererste Funktion im Loginprozess
 aufgerufen und kann entweder false oder eine gültige uid
 zurückliefern (Default: Die Funktion liefert immer false).
 Wenn die Funktion eine gültige User-ID zurückliefert, wird der
-Loginprozeß nicht durchgeführt, sondern diese User-ID verwendet.
+Loginprozess nicht durchgeführt, sondern diese User-ID verwendet.
 Die Funktion könnte zum Beispiel mit Hilfe von Cookies im
-Browser des Users ein automatisches Login durchführen, sodaß der
+Browser des Users ein automatisches Login durchführen, sodass der
 Benutzer sich nicht mehr anzumelden braucht, wenn sein Browser
 diese Cookies akzeptiert.
 
 auth_loginform():
-: Diese Funktion muß durch den Entwickler überschrieben werden
+: Diese Funktion muss durch den Entwickler überschrieben werden
 und sollte das HTML ausgeben, das das Loginformular zeichnet.
 
 auth_validatelogin():
 : Diese Funktion wird aufgerufen, wenn der Benutzer das durch
-auth_loginform() gezeichnete Loginformular absendet. Sie muß die
+auth_loginform() gezeichnete Loginformular absendet. Sie muss die
 Benutzereingaben prüfen und entweder false oder eine gültige
 User-ID zurückliefern.
 Die Funktion sollte außerdem $this->auth["uname"] mit dem
@@ -2496,7 +2496,7 @@ des Benutzers in die Datenbank eintragen.
 Die Perm-Klasse im PHPLIB verwaltet Benutzerrechte und kann
 prüfen, ob ein angemeldeter Benutzer Zugang zu einer Seite oder
 einer Funktion hat. Benutzerrechte setzen einen angemeldeten
-Benutzer voraus, daher setzt Perm voraus, daß auf allen Seiten,
+Benutzer voraus, daher setzt Perm voraus, dass auf allen Seiten,
 auf denen Perm verwendet wird, auch Auth und Session verwendet
 werden.
 
@@ -2536,8 +2536,8 @@ HTML-Elemente die angegebene Klasse als CSS stylesheet-Klasse.
 ## User
 
 Die Klasse User ist eine Unterklasse von Session. Sie
-funktioniert im wesentlichen genauso wie Session, nur daß sie
-Werte benutzerbezogen speichert. Das bedeutet, daß bei der
+funktioniert im wesentlichen genauso wie Session, nur dass sie
+Werte benutzerbezogen speichert. Das bedeutet, dass bei der
 Klasse User registrierte Variablen nur auf Seiten zur Verfügung
 stehen, die authentisiert sind. Das user-Features kann also nur
 zusammen mit auth und sess verwendet werden.
