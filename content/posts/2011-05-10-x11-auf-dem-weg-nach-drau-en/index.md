@@ -17,10 +17,10 @@ Echtfarbe ohne Paletten, keine Transparency und vor allen Dingen keine
 Ahnung.
 
 X11 war für Unix das Displaysystem der Wahl. Es macht eine ganze Menge Dinge
-falsch: Zum Beispiel lebt es unter der Annahme, daß das Grafiksubsystem des
+falsch: Zum Beispiel lebt es unter der Annahme, dass das Grafiksubsystem des
 Rechners keine Rechenpower und wenig Speicher hat. So definiert es dann auch
 einen Haufen Zeichenprimitive, die kilometerweit unter den Bedürfnissen
-eines Fenstersystems liegen und läßt den Windowmanager auf der anderen Seite
+eines Fenstersystems liegen und lässt den Windowmanager auf der anderen Seite
 des Netzwerkes als X11-Anwendung laufen. Es hat per Default Double Buffering
 abgeschaltet und zeichnet per Default auch auf dem sichtbaren Screen statt
 auf einem Offscreen-Puffer, der dann eingeblittet oder besser noch
@@ -60,7 +60,7 @@ weiter zu helfen, hier ein paar Dinge zum Nachlesen.
 - Moderne Grafikhardware hat 3D Beschleuniger. Ein 3D-Beschleuniger
   verwendet eine Tile (Kachel), um damit die Kanten von dreidimensionalen
   Objekten zu bemalen. Die Hardware projeziert, skaliert und verformt dabei
-  die Tile so, daß sie auf die Seite des 3D-Objektes abgebildet wird. Wenn
+  die Tile so, dass sie auf die Seite des 3D-Objektes abgebildet wird. Wenn
   das dreidimensionale Objekt eine rechteckige Leinwand ist, die nicht
   skaliert und verformt ist, dann wird die Kachel per Hardware 1:1 auf der
   Leinwand abgebildet und man hat einen Bildschirm, dessen Fenster-Rechtecke
