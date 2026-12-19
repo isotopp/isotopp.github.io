@@ -20,8 +20,8 @@ Für das Schreiben von Daten möchte man diese dann
 bringen, um 
 [Anomalien](http://de.wikipedia.org/wiki/Anomalie_(Informatik)#Anomalien_im_Einbenutzerbetrieb)
 bei Änderungen von Daten zu verhindern und um die Datenmenge kompakt zu
-halten.  Kompakte Daten haben den Vorteil, daß sie von der Datenbank ganz
-oder in wesentlichen Teilen im Speicher gehalten werden können, sodaß
+halten.  Kompakte Daten haben den Vorteil, dass sie von der Datenbank ganz
+oder in wesentlichen Teilen im Speicher gehalten werden können, sodass
 lediglich tatsächliche Schreibzugriffe irgendwann die Platte treffen.
 
 In den meisten Fällen wird man Daten nicht übernormalisieren wollen, weil
@@ -35,7 +35,7 @@ finden.
 Normalisierte Darstellung von Daten: 1:n-Relation (Ein Hotel kann 0 oder
 mehr Reviews haben).
 
-Webanwendungen zeichnen sich häufig dadurch aus, daß sie weitaus mehr
+Webanwendungen zeichnen sich häufig dadurch aus, dass sie weitaus mehr
 Lesezugriffe als Schreibzugriffe haben - Benutzer einer Webanwendung sehen
 große Datenmengen durch, nehmen aber im Vergleich wenig Änderungen vor: Sie
 'browsen'.  Daher ist es oft lohnend, Daten für Webanwendungen in eine Form
@@ -65,8 +65,8 @@ CREATE TABLE mv AS
 
 und wenn man schlau ist definiert man auch noch ein paar passende Indices da
 mit drauf.  Hier hat man den Resultset der Query materialisiert, und kann
-nun Anfragen darauf fahren, ohne daß man die Operation zur Generierung des
-Resultats jedes Mal wieder neu ausführen muß.  Das kann - muß aber nicht!  -
+nun Anfragen darauf fahren, ohne dass man die Operation zur Generierung des
+Resultats jedes Mal wieder neu ausführen muss.  Das kann - muss aber nicht!  -
 sehr viel schneller sein.
 
 ![Materialized View](materialized_view.png)
@@ -86,9 +86,9 @@ Materialized View: Ausgejointe 1:n Beziehung zwischen Hotels und Reviews.
 ```
 
 
-Der materialisierte Resultset hat den Nachteil, daß er einen Schnappschuß
+Der materialisierte Resultset hat den Nachteil, dass er einen Schnappschuss
 der möglicherweise sehr volatilen Daten zu einem bestimmten Zeitpunkt
-darstellt und daß die Daten in dem materialisierten View unter Umständen
+darstellt und dass die Daten in dem materialisierten View unter Umständen
 nicht aktuell sind.  Viele SQL-Datenbanksysteme 
 [stellen](http://dcx.sybase.com/1200/en/dbusage/workingwdb-s-3165842.html)
 [elaborate](http://wiki.postgresql.org/wiki/Materialized_Views)
@@ -104,17 +104,17 @@ bestehenden Daten ('Delta-Processing') wo das möglich ist.
 Man ist aber bei der Definition von solchen Systemen gar nicht auf
 Datenbankmechanismen angewiesen, und tatsächlich ist dies in vielen Fällen
 auch nicht opportun.  Dann nämlich, wenn die zu materialisierenden
-Datenmengen sehr groß sind, oder wenn der Umwandlungsprozeß aus der
+Datenmengen sehr groß sind, oder wenn der Umwandlungsprozess aus der
 normalisieren Darstellung in die denormalisiere Darstellung besser in einer
-richtigen Programmiersprache statt in SQL dargestellt wird, läßt man den
-Prozeß besser extern laufen.
+richtigen Programmiersprache statt in SQL dargestellt wird, lässt man den
+Prozess besser extern laufen.
 
 Dazu wird man Änderungen an den normalisierten Daten aufzeichnen wollen,
-damit man dem externen Umwandlungsprozeß die Primärschlüssel der geänderten
-Zeilen zur Verfügung stellen kann und man einen Delta-Processing Prozeß
+damit man dem externen Umwandlungsprozess die Primärschlüssel der geänderten
+Zeilen zur Verfügung stellen kann und man einen Delta-Processing Prozess
 betreiben kann.  Dies kann man mit Triggern in der Datenbank machen, aber
-das hat zumindest in MySQL den Nachteil, daß es synchron zur Datenänderung
-ausgeführt wird und so die Schreibzugriffe selber beeinflußt.  Alternativ
+das hat zumindest in MySQL den Nachteil, dass es synchron zur Datenänderung
+ausgeführt wird und so die Schreibzugriffe selber beeinflusst.  Alternativ
 kann man diese Änderungen auch einfach in der Anwendung selber ausführen,
 wenn man Kontrolle über den Quelltext aller Schreiber auf die normalisierten
 Daten hat.
@@ -123,16 +123,16 @@ Daten hat.
 
 Denormalisierungsmaschine
 
-Ein solches Setup sieht in einem mir bekannten Beispiel so aus, daß eine
-Quelldatenbank existiert, die in den Hauptspeicher einer Maschine paßt - die
+Ein solches Setup sieht in einem mir bekannten Beispiel so aus, dass eine
+Quelldatenbank existiert, die in den Hauptspeicher einer Maschine passt - die
 Gesamtdatenmenge besteht aus ca.  200GB Daten.  Die Datensätze sind relativ
 klein, rein numerisch: IDs von Entities in anderen Datenbanken und
 Preisdaten.  Die Daten haben eine recht hohe Change-Rate: Externe Bearbeiter
-und entfernte Systeme ändern die Daten laufend und so schnell, daß es
-durchaus sinnvoll ist, daß die Darstellung normalisiert und schreiboptimiert
+und entfernte Systeme ändern die Daten laufend und so schnell, dass es
+durchaus sinnvoll ist, dass die Darstellung normalisiert und schreiboptimiert
 erfolgt.
 
-Zur Erzeugung eines read-optimierten Views wurde das System so geändert, daß
+Zur Erzeugung eines read-optimierten Views wurde das System so geändert, dass
 die schreibenden Prozesse auch die geänderten IDs in einer Work Queue
 hinterlegen.  Von dort greifen ca.  100 Worker parallel die Arbeitsaufträge
 ab, transformieren die Daten in eine read-optimierte Darstellung und legen
@@ -148,19 +148,19 @@ dieser vier Maschinen hat ihre Daten auf zwei SSD in einer RAID-0
 Konfiguration.
 
 Die Schreibraten sind insbesondere im Fall einer kompletten Neugenerierung
-des denormalisierten Bestandes so groß, daß MySQL 5.5 nicht mithalten kann. 
+des denormalisierten Bestandes so groß, dass MySQL 5.5 nicht mithalten kann. 
 
 MySQL 5.6 hat verschiedene Lockingprobleme im InnoDB Kern gelöst und kann
 Redo-Logs größer als 4 GB handhaben.  Dadurch kann auf dem oben erwähnten
 SSD-Setup eine dauerhafte pro Instanz Schreibrate von 150 MB/sec netto (also
-auf Datenbankseite) erreicht werden, sodaß das ganze System recht entspannt
+auf Datenbankseite) erreicht werden, sodass das ganze System recht entspannt
 auf eine aggregierte dauerhafte Schreibrate von 600 MB/sec kommt.
 
-Natürlich ist eine solche Schreibrate zu hoch als daß MySQL Replikation noch
+Natürlich ist eine solche Schreibrate zu hoch als dass MySQL Replikation noch
 mithalten könnte.  Man kann dann anfangen, das Schema auf einer Maschine in
 unabhängige Subschemata zu unterteilen und mit MySQL 5.6 Parallel
 Replication herum zu experimentieren.  Aber wenn man den Code sowieso
-anfassen muß, dann kann man auch stattdessen in den Queue Workern einfach
+anfassen muss, dann kann man auch stattdessen in den Queue Workern einfach
 parallel auf mehrere Instanzen direkt schreiben und Replikation komplett
 umgehen.
 
@@ -180,10 +180,10 @@ Datenbank dann wieder produktiv ist.
 _Anekdote:_ Während der Entwicklung haben wir die Generierung sehr oft
 komplett durchlaufen lassen müssen.  Dabei haben wir die volle Schreibrate
 der SSD tatsächlich über Wochen voll ausgenutzt und uns ist tatsächlich in
-zwei Kisten die SSD durchgebrannt.  Wir haben schon gewitzelt, daß HP Server
-bauen muß, wo hinten auf so einer Rutsche neue Platten nachrutschen, wenn
+zwei Kisten die SSD durchgebrannt.  Wir haben schon gewitzelt, dass HP Server
+bauen muss, wo hinten auf so einer Rutsche neue Platten nachrutschen, wenn
 die aktive SSD als ausgebrannt erkannt wird.  Dann kann man per
-Rechenzentrum einen Heizer haben wie auf einer Dampflok, nur daß der Platten
+Rechenzentrum einen Heizer haben wie auf einer Dampflok, nur dass der Platten
 schaufelt statt Kohlen.
 
 Im Wirkbetrieb normalisiert sich das dann recht schnell auf sinnvolle
