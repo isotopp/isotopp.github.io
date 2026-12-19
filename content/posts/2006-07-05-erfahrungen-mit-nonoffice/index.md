@@ -22,9 +22,9 @@ Als ich von web.de zu MySQL gewechselt bin, war ich am Anfang sehr skeptisch und
 Auch in den Fällen, in denen ich neue Kollegen interviewed habe ist dies die Frage, die mir in der Regel zuerst gestellt wird.
 
 Meine Antwort auf diese Frage ist inzwischen "Hast Du einmal in irgendeinem Open-Source-Projekt mitgearbeitet und Dich mit den Leuten dort abstimmen müssen?" 
-Wenn die Antwort "ja" lautet (und damit man von MySQL interviewed wird, muss sie in der Regel "ja" lauten), kann ich antworten "Es ist genau wie da, nur daß Du Geld dafür bekommst."
+Wenn die Antwort "ja" lautet (und damit man von MySQL interviewed wird, muss sie in der Regel "ja" lauten), kann ich antworten "Es ist genau wie da, nur dass Du Geld dafür bekommst."
 
-In der Praxis sieht das so aus, daß MySQL über einen von mehreren Wegen einen Lead hereinbekommt, der vom Sales-Team entweder telefonisch oder vor Ort in einen Auftrag umgewandelt wird.
+In der Praxis sieht das so aus, dass MySQL über einen von mehreren Wegen einen Lead hereinbekommt, der vom Sales-Team entweder telefonisch oder vor Ort in einen Auftrag umgewandelt wird.
 Sales geht dabei mit dem Presales-Support und einigen Fragebögen daher und produziert so ein Informationspaket, bei dem die Schedulerin und Consulting meist eine relativ gute Idee haben, was das Projekt ist und welche Fähigkeiten dabei gefordert sind. 
 Zusammen finden wir die passenden Personen zur Abwicklung des Projektes und machen mit dem Kunden und dem Consultant einen Terminplan.
 Der Consultant reist dann an, macht sein Ding und reist einen glücklichen Kunden hinterlassend wieder ab.
@@ -32,13 +32,13 @@ Der Consultant reist dann an, macht sein Ding und reist einen glücklichen Kunde
 So die Theorie, und im Regelfall auch die Praxis.
 
 MySQL als Firma besteht aus einer an mehreren Stellen konzentrierten Infrastruktur, die Sales, Presales, Scheduling, Consulting, Training, aber auch Support, Development, Maintenance und den die betriebswirtschaftlichen Dinge abwickelnden Geschäftsstellen Dienste anbietet.
-Diese Dienste sind, wo immer es geht, web-basierend und so gestaltet, daß sie so Browser-unabhängig sind wie irgend möglich. 
+Diese Dienste sind, wo immer es geht, web-basierend und so gestaltet, dass sie so Browser-unabhängig sind wie irgend möglich. 
 Zu diesen Diensten gehören verschiedene Firmen-Wikis, einige Eventum-Taskmanager-Instanzen, der Teamkalender für Training und Consulting und viele andere Dinge. 
 Auch Nicht-Webdienste, etwa Bitkeeper, Continous Build Services, ein Firmen-IRC-Server, Mail- und Newsdienste und eine verteilte Asterisk-Installation gehören dazu.
 
 Am Ende ist dies keine Sache, die so verschieden wäre von etwa dem Setup, das KDE intern verwendet, plus die Sales- und BWL-Seite dazu.
 
-Für mich als Consultant bedeutet dies, daß ich Zugriff auf meine Kollegen bei Consulting, Training und im Support habe, in dem ich Skype, Mail und IRC verwende.
+Für mich als Consultant bedeutet dies, dass ich Zugriff auf meine Kollegen bei Consulting, Training und im Support habe, in dem ich Skype, Mail und IRC verwende.
 Bei einer Firma, die so verteilt ist wie MySQL, ist zu jeder Tages- und Nachtzeit jemand zu sprechen, der mir helfen kann.
 Wir kommunizieren dabei nicht nur dienstlich, sondern ich habe so wie beim normalen ircen auch einige gute Freunde gewonnen, von denen ich einen Teil noch nicht persönlich getroffen habe.
 Die Zusammenarbeit ist noch intensiver beim Support-Team:
@@ -64,7 +64,7 @@ Meistens hat der Kunde einen Sprung-Host in seiner DMZ, auf den ich per `ssh` dr
 Nachdem ich mich mit `screen -x` an seine Session angeklemmt habe, bitte ich ihn, mich huckepack mit nach drinnen in sein Netz zu nehmen.
 Über seinen Firmen-IRC-Server, über Skype oder über SkypeOut können wir nun reden, während wir uns eine Shell-Session im `screen` teilen und er sehen kann, was ich tippe.
 Dies ist für die Teile der Arbeit, die synchron erledigt werden müssen, in den meisten Fällen genauso effektiv als wäre ich vor Ort.
-Asynchrones Arbeiten geht im Grunde genau so, nur daß ich idR einen `ssh`-Login bekomme, mit dem ich zu meinen Zeiten alleine arbeiten kann.
+Asynchrones Arbeiten geht im Grunde genau so, nur dass ich idR einen `ssh`-Login bekomme, mit dem ich zu meinen Zeiten alleine arbeiten kann.
 
 Für die Dinge, die ich dabei auf eigenen Systemen ausprobieren muss, damit sie beim Kunden reibungslos klappen kann ich entweder auf meinem Laptop mit vmware Instanzen simulieren oder auf Rechnern in den firmeneigenen Labors in Cupertino oder Uppsala Rechenzeit reservieren.
 Auch auf diese Rechner komme ich problemlos mit `ssh` oder `rdesktop` über das Firmen-VPN drauf.
@@ -83,13 +83,13 @@ Dort finden sich auch Abgesandte aller anderen Abteilungen, sodass dies eine aus
 Weitere Gelegenheiten dieser Art sind die US-amerikanische und die europäische User Conference, MySQL Usergroup-Treffen, bei denen man neben Anwendern auch Kollegen aus demselben geografischen Gebiet treffen kann, und natürlich Abteilungsmeetings.
 Wir in Consulting streben drei solcher Treffen im Jahr an, und für die anderen Abteilungen geschieht dies nach Bedarf...
 
-Alles in allem kann ich nach 9 Monaten MySQL sagen, daß dies die fremdartigste Firma ist, in der ich je gearbeitet habe.
+Alles in allem kann ich nach 9 Monaten MySQL sagen, dass dies die fremdartigste Firma ist, in der ich je gearbeitet habe.
 Keine "casual communication", keinen Flurfunk zu haben, ist manchmal etwas anstrengend und kostet sicherlich mehr Energie als in einer traditionellen Firma. 
 
 Andererseits habe ich mich sofort zu Hause gefühlt: 
 Während MySQL als Firma fremdartig ist, sind mir die Methoden der Zusammenarbeit vertraut, denn ich habe sie außerhalb der Firma in den Projekten, an denen ich mitgearbeitet habe, jahrelang gelebt. 
 
-Neu ist im Grunde nur, daß das, was vorher mein Hobby war, jetzt mein Leben ist. 
+Neu ist im Grunde nur, dass das, was vorher mein Hobby war, jetzt mein Leben ist. 
 Ein anstrengendes, spannendes und überaus aufregendes Leben.
 
 Also liebe Kollegen, bekannter und unbekannterweise:
