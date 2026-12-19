@@ -72,7 +72,7 @@ In Solaris mit den drei Kommandos `prtconf`, `psrinfo` und `prtdiag`.
 In Linux mit `lscpu`, `lspci` oder indem man manuell durch `/proc` turnt.
 
 Peilung der Systemauslastung und der anwesenden Benutzer:
-Neben `w` und `uptime` einmal die Prozeßliste ansehen (`ps -ef`, `ps axuwww`) und die Systemlast checken (`iostat`, `vmstat`).
+Neben `w` und `uptime` einmal die Prozessliste ansehen (`ps -ef`, `ps axuwww`) und die Systemlast checken (`iostat`, `vmstat`).
 
 # Speicher und Last
 
@@ -224,7 +224,7 @@ Vergleiche Prozeduren bei uns im Haus:
 - Automounter?
   - Mit NIS/NIS+?
 - Samba?
-  - Klartextpaßworte?
+  - Klartextpassworte?
   - Public Shares?
   - Logfiles?
 
@@ -360,7 +360,7 @@ Bonusfolien aus der alten Schulung
   - rwx? sst?
   - Verzeichnisrechte vs. Dateirechte
   - Dateiattribute? Dateisystemattribute?
-- Welche Spuren hinterläßt so ein Zugriff?
+- Welche Spuren hinterlässt so ein Zugriff?
 - [RWX - sonst nix?]({{< relref "1996-03-01-rwx-sonst-nix.md" >}})
 
 - Wer bin ich?
