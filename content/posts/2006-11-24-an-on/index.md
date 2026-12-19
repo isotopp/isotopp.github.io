@@ -31,13 +31,13 @@ Als Projekt mit der Uni Dresden und dem ULD Schleswig-Holstein als
 Projektpartner versucht AN.ON einen Überbau zu liefern, der gegenüber allen
 drei Parteien Vertrauen schafft: JAP operiert mit einer Rechtsgrundlage, die
 durch die Selbstverpflichtung der Kaskadenbetreiber definiert wird.
-Gegenüber Nutzern gibt diese Garantien ab, die zum Beispiel verhindern, daß
+Gegenüber Nutzern gibt diese Garantien ab, die zum Beispiel verhindern, dass
 Exit-Traffic gesnifft wird, wie dies einige tor-Nodes tun. Gegenüber
 Betreibern definiert diese bestimmte Standardverfahren- und prozesse, die
 die Betreiber mit nutzen können (so hat das ULD zum Beispiel die Betreiber
 von Kaskaden mit rechtlicher Beratung versehen). Und gegenüber
 Bedarfsträgern definiert das Projekt eine juristisch starke und so eng als
-möglich gefaßte Schnittstelle, um so einen rechtlichen Rahmen zu finden, in
+möglich gefasste Schnittstelle, um so einen rechtlichen Rahmen zu finden, in
 dem der Betrieb von Anonymisierungsdiensten trotz des Drucks der
 Bedarfsträger weiter ermöglicht wird.
 
