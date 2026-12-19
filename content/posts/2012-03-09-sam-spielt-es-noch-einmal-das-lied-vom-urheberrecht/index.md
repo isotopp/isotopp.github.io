@@ -15,7 +15,7 @@ aliases:
 Wolfgang Michal schreibt auf carta.info: 
 [Kleine Anfrage an die Kritiker des geistigen Eigentums](http://carta.info/41917/kleine-anfrage-an-die-kritiker-des-geistigen-eigentums/)
 das übliche Zeugs.  Das heißt, er zieht sich an dem Begriff "Geistiges
-Eigentum" hoch und schlägt vor, daß die Gegner des Kampfbegriffes "Geistiges
+Eigentum" hoch und schlägt vor, dass die Gegner des Kampfbegriffes "Geistiges
 Eigentum" auch das dingliche Eigentum gleich mit abschaffen, wegen weil.
 
 Die Diskussion und die Argumente sind nicht neu, wir finden sie auch im
@@ -23,7 +23,7 @@ hinteren Teil der Diskussion
 [mit Lena Falkenhagen im November](https://plus.google.com/109379939195289805891/posts/3XQnYzbSqLA), 
 die ich seinerzeit in 
 [Nicht das Urheberrecht ist das Kernthema]({{< relref "2011-11-08-nicht-urheberrecht-ist-das-kernthema.md" >}})
-zusammengefaßt habe.  Sicherheitshalber hat Marcel Weiss 
+zusammengefasst habe.  Sicherheitshalber hat Marcel Weiss 
 [die Standardantwort auf diese Standardfrage](http://www.neunetz.com/2012/03/07/kleine-antwort-an-die-befuerworter-des-geistigen-eigentums/)
 noch einmal aufgeschrieben, denn manchmal braucht auch einer wie Wolfgang
 Michael einmal eine FAQ an die Birne geknallt.
@@ -170,7 +170,7 @@ Mördern gezogen, aber man kommt nicht so richtig weiter.  Oder doch?  Lena:
 > beliebtesten Unterhaltungsprodukte, an denen momentan einfach so
 > partizipiert wird, "weil man es kann", nicht mehr möglich.
 
-Doch, man kommt weiter.  Denn Christian läßt sich von der fruchtlosen
+Doch, man kommt weiter.  Denn Christian lässt sich von der fruchtlosen
 Diskussion nicht blenden, und geht auf den entscheidenden Punkt ein:
 
 > Lena Falkenhagen:  "Daher müssen neue Wege gefunden werden, Urheber
@@ -223,7 +223,7 @@ und schließt mit der Betrachtung
 > Knappheit entstehen, nämlich eine an wirklich neuen Schöpfungen."
 
 Aber da unterschätzt Andreas Eschbach wahrscheinlich seine Leser und Kunden. 
-Denn es existieren jede Menge Gegenbeispiele, die zeigen, daß genau diese
+Denn es existieren jede Menge Gegenbeispiele, die zeigen, dass genau diese
 Aufklärungsarbeit bei den Lesern offene Türen einrennen würde.  Christian
 Buggedei ist jedenfalls, wie ich, genau dieser Auffassung:
 
