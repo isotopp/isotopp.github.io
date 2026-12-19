@@ -40,7 +40,7 @@ h743107:~ # fg
 mysql -u root -p
 ```
 
-An diesem Beispiel können wir sehen, daß eine Suche auf unseren Daten immer so um die 20 Sekunden lang dauert.
+An diesem Beispiel können wir sehen, dass eine Suche auf unseren Daten immer so um die 20 Sekunden lang dauert.
 Dabei spielt es keine Rolle, ob die zu suchenden Daten am Anfang oder am Ende der Tabelle stehen, weil wir ja mit dem SELECT-Kommando nach allen Vorkommen des gesuchten Wertes graben müssen - MySQL muss also durch die ganze Tabelle laufen und alle 20 Millionen Werte abprüfen.
 
 Die zweite Query ist auch nicht viel schneller als die erste Query, weil die zu durchsuchenden Daten größer sind, als der dem System zur Verfügung stehende Buffer Cache (Spalte `cached` bei `free -m`).
@@ -68,7 +68,7 @@ root@localhost [rootforum]> SELECT * from t where i = 1163012190 limit 1;
 
 Führt man eine bereits einmal durchgeführte Query noch einmal aus, bekommt man die Antwort sehr, sehr schnell, denn MySQL hat einen Query Cache, der einmal gestellte Queries wiedererkennen kann und dann einfach noch einmal das alte Result-Set abspielt, statt die Query tatsächlich noch einmal auszuführen.
 Dabei kommt es auf die Schreibweise an.
-Schon das unterschiedliche "S" bei den folgenden beiden Queries sorgt dafür, daß MySQL die Query nicht mehr als "alt" erkennt, sondern neu ausführen muss.
+Schon das unterschiedliche "S" bei den folgenden beiden Queries sorgt dafür, dass MySQL die Query nicht mehr als "alt" erkennt, sondern neu ausführen muss.
 
 ```console
 root@localhost [rootforum]> select * from t where i = 1163012190;
