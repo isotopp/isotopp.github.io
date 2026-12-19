@@ -38,13 +38,13 @@ aber gesamtgesellschaftlich ist Deutschland ohne durchgehende
 Motorisierung nicht funktionsfähig - das ist selbst den
 linkesten Ökos klar. Gestritten wird günstigstenfalls über die
 Höhe des zu entrichtenden Preises bzw. der Ausgleichszahlungen
-in Form von Steuern für diesen Luxus. Außerdem muß jeder, der
+in Form von Steuern für diesen Luxus. Außerdem muss jeder, der
 den Automobilverkehr grundsätzlich kritisiert und den
 Grundkonsens in Frage stellt sich fragen lassen, ob er auf die
 ohne Frage nützlichen oder gar lebensrettenden Effekte schneller
 Personen- und Güterbeförderung verzichten möchte.
 
-Trotzdem wir alle wissen und akzeptieren, daß Automobile töten
+Trotzdem wir alle wissen und akzeptieren, dass Automobile töten
 können und immer töten werden, kämpfen wir alle doch um jedes
 einzelne Unfallopfer weniger. Jeder von uns trägt jeden Tag
 seinen Teil dazu bei, den Straßenverkehr sicherer zu machen.
@@ -72,7 +72,7 @@ Geschwindigkeitsbegrenzung einzuführen. Eine
 Kryptoreglementierung kommt stattdessen einem Verbot von
 Ottomotoren gleich.
 
-Es gibt politische Stimmen, die befürchten, daß durch den freien
+Es gibt politische Stimmen, die befürchten, dass durch den freien
 Gebrauch von Kryptographie Menschen zu schaden kommen können.
 
 Das ist richtig.
@@ -100,7 +100,7 @@ reglementieren und damit effektiv zu verbieten, dann müssen wir
 uns fragen lassen, ob wir auf die nützlichen oder gar
 lebensrettenden Effekte dieser Technologie verzichten wollen.
 
-Der Grundkonsens muß klar sein: Deutschland kann seine Position
+Der Grundkonsens muss klar sein: Deutschland kann seine Position
 als eines der führenden Industrieländer nicht halten, wenn es
 auf die Basistechnologie der digitalen Industrie verzichtet -
 das ist selbst den rechtesten Hardlinern klar. Einzelne mögen
@@ -124,12 +124,12 @@ den beteiligten Instituten noch Dritten bekannt sind.
 
 Ist es nicht besser, wenn einige Verbrechen unaufgeklärt
 bleiben, weil es keine zentrale Schlüsselhinterlegungszentrale
-gibt, als daß auch nur die Möglichkeit bestünde, daß jemand
+gibt, als dass auch nur die Möglichkeit bestünde, dass jemand
 Zugriff auf die _gesamte_ deutsche Wirtschaft bekommt, weil eine
 ebensolche Schlüsselhinterlegungszentrale existiert?
 
-Wir müssen wissen und akzeptieren, daß es solche unaufgeklärten
-Verbrechen geben wird. Und wir müssen trotzdem kämpfen, daß es
+Wir müssen wissen und akzeptieren, dass es solche unaufgeklärten
+Verbrechen geben wird. Und wir müssen trotzdem kämpfen, dass es
 weniger solche Verbrechensopfer geben wird. Aber wir können uns
 dabei auf keinen Fall leisten, auf starke kryptographische
 Verfahren zu verzichten, ja wir müssen sogar unbedingt alle nur
@@ -137,7 +137,7 @@ verfügbare Energie in die Entwicklung noch härterer Verfahren
 stecken und jede nur denkbare Schwachstelle in den vorhandenen
 Verfahren ausmerzen.
 
-Aber laßt uns nicht in die Falle von Dorothy Denning gehen: Weil
+Aber lasst uns nicht in die Falle von Dorothy Denning gehen: Weil
 im Schutze digitaler Kommunikation und Verschlüsselung einige
 schreckliche Verbrechen geschehen, können wir nicht auf die
 Schlüsseltechnologie des nächsten Industriezeitalters verzichten
