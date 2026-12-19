@@ -19,7 +19,7 @@ ist echter
 Unterdessen fragt der CSU-Europaabgeordnete Manfred Weber wieso "die
 Löschung von Daten keine Zensur sei, aber das reine Sperren."
 
-Das, lieber Herr Weber, fängt schon mal damit an, daß bei einer Löschung von
+Das, lieber Herr Weber, fängt schon mal damit an, dass bei einer Löschung von
 Daten der jeweils Betroffene quasi zwangsläufig davon erfährt und dadurch
 dann auch die Möglichkeit hat, die ihm zustehenden Rechtsmittel einzulegen.
 Falls Ihnen rein hypothetisch einmal durch ein bedauerliches Versehen in
@@ -51,7 +51,7 @@ herunterzuladen, und es taucht dann später an vielen neuen Stellen wieder
 auf. Zudem wirkt die Sperrung nicht auf den Inhalt selbst, sondern nur auf
 einen kleinen Teil der Rezipienten - die Inhalte sind also gar nicht
 wirklich für alle unzugänglich (nicht mal für viele). Und schließlich
-hinterläßt die Weise, wie sie die Formulierung 'staatliche Unwerturteile'
+hinterlässt die Weise, wie sie die Formulierung 'staatliche Unwerturteile'
 verwenden, bei mir einen komischen Beigeschmack. Ich wünschte, sie würden
 das anders formulieren.
 
