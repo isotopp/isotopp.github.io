@@ -14,7 +14,7 @@ Mail wird über SMTP (Port 25) versendet, weiß man ja.
 In [RFC 2476](http://www.ietf.org/rfc/rfc2476.txt) wird nun eine Abwandlung
 von SMTP diskutiert, das Mail Submission Protocol. Submission ist im
 wesentlichen SMTP auf Port 587 (submission), mit dem zusätzlichen
-Requirement, daß irgendeine Art der Absender-Authentisierung stattfindet.
+Requirement, dass irgendeine Art der Absender-Authentisierung stattfindet.
 Mail Submission spezifiziert dabei ausdrücklich nicht, wie diese
 Authentisierung stattfinden soll:
 
@@ -25,13 +25,13 @@ Authentisierung stattfinden soll:
 
 Submission wird von einigen Leuten als Werkzeug im Kampf gegen Spam
 verkauft, aber dort ist es nur eingeschränkt wirksam - die erhofften
-Vorteile basieren darauf, daß man nun Mail Transport (Port 25) und Mail
-Submission (Port 587) trennen kann, und daß auf Port 587 zwingend
+Vorteile basieren darauf, dass man nun Mail Transport (Port 25) und Mail
+Submission (Port 587) trennen kann, und dass auf Port 587 zwingend
 Authentication verlangt wird, also hoffentlich keine offenen Relays
 existieren werden.
 
 Für den Endanwender hat Submission auch Vorteile, die jedoch hauptsächlich
-darauf basieren, daß es als Protokollvariante noch nicht sehr bekannt ist
+darauf basieren, dass es als Protokollvariante noch nicht sehr bekannt ist
 und deswegen gerne übersehen wird.
 
 Manche ISPs verwenden zum Beispiel transparente Proxies auf Port 25, um ihre
@@ -51,7 +51,7 @@ quit
 ```
 
 In diesem Fall kann es nützlich sein, statt Port 25 den Port 587 zum
-Mailversand zu verwenden, in der Hoffnung, daß der ISP diesen Port noch
+Mailversand zu verwenden, in der Hoffnung, dass der ISP diesen Port noch
 nicht mit seinem Proxy gedeckelt hat.
 
 ```console
