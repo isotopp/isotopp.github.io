@@ -18,7 +18,7 @@ Ich hatte Grund, mich mit [Restic]() für Backup auseinander zu setzen.
 
 `restic` ist eine Datensicherung in ein Repository,
 das intern als ein Content-Addressable Storage aufgebaut ist.
-Das heißt, daß innerhalb des Backups Datenstücke liegen, 
+Das heißt, dass innerhalb des Backups Datenstücke liegen, 
 die genau ihre (SHA256-) Prüfsumme als Dateinamen haben.
 
 ```bash
@@ -69,7 +69,7 @@ Filesystem              Size  Used Avail Use% Mounted on
 *Situation mit den Dateisystemen auf dem Dedi.*
 
 Real erfolgen faktisch alle Änderungen am Content immer unter Usern in `/home`, 
-sodaß vor allen Dingen die Sicherung dieser Partition dringend ist.
+sodass vor allen Dingen die Sicherung dieser Partition dringend ist.
 Speziell der Minecraft-Spieluser hat eine Menge Churn,
 weil dort im Home alle Server-Instanzen liegen, auf denen gearbeitet wird.
 
@@ -80,7 +80,7 @@ das Backup nach Hause verwendet ebenfalls das sftp-Backend.
 
 Damit alles nicht so weh tut, verwenden wir einen speziellen Backup-Key,
 der nur zur Datensicherung verwendet wird, und der nur die Funktion hat,
-ein paßwortloses Login auf den Backup-Zielen zu erlauben.
+ein passwortloses Login auf den Backup-Zielen zu erlauben.
 
 Wir generieren den Key mit
 
@@ -134,7 +134,7 @@ und kann zum Beispiel mit `help` eine Kommandoliste bekommen.
 
 Damit `restic` Dinge tun kann, muss man das Repository, in dem die Backups landen,
 erst einmalig initialisieren.
-Dabei wird auch ein Verschlüsselungspaßwort festgelegt, das nicht verloren gehen darf.
+Dabei wird auch ein Verschlüsselungspasswort festgelegt, das nicht verloren gehen darf.
 
 ```bash
 # restic -r sftp://storagebox/restic init
@@ -248,7 +248,7 @@ Dies sind die Regeln, nach denen alte Backups verworfen werden:
 - Wir heben 12 Monate lang das neuste Backup jeden Monats auf.
 
 Auf diese Weise haben wir bis zu einem Jahr Historie.
-Dabei ist noch einmal in Erinnerung zu rufen, daß Dinge, die sich nicht ändern,
+Dabei ist noch einmal in Erinnerung zu rufen, dass Dinge, die sich nicht ändern,
 nur einmal gespeichert werden, weil `restic` dedupliziert.
 
 Die Deduplizierung ist sehr effektiv:
@@ -272,11 +272,11 @@ Filesystem             Type  Size  Used Avail Use% Mounted on
 *1.8 TB Daten werden von 57 GB Plattenplatz repräsentiert.* 
 
 Das `--prune` nach dem Forget gibt Plattenplatz wieder frei. 
-Dabei kann es vorkommen, daß
+Dabei kann es vorkommen, dass
 
 - Der Linkcount einer Datei erniedrigt wird, sonst nichts.
 - Daten frei markiert werden, aber als ungenutzter Datei in einem 16 MB "Pack" rumstehen.
-- Der freie Platz im "Pack" so groß wird, daß das Pack neu geschrieben wird.
+- Der freie Platz im "Pack" so groß wird, dass das Pack neu geschrieben wird.
 - Das Pack komplett frei wird und gelöscht werden kann.
 
 ```bash
@@ -519,7 +519,7 @@ Eine modifizierte Version von `run-restic` von oben sollte nun Daten in diesen S
 [`rest-server`](https://github.com/restic/rest-server) ist ein Unterprojekt von `restic`,
 das ein Server-Backend für das REST-Protokoll von `restic` implementiert.
 Es hat einen `--append-only` Modus, mit dem man Backups aus unsicheren Quellen annehmen kann,
-ohne daß die Backup-Quelle das Backup zerstören oder löschen kann.
+ohne dass die Backup-Quelle das Backup zerstören oder löschen kann.
 Natürlich müssen `forget` und `prune` dann lokal auf dem Server getriggert werden und nicht durch den Backup-Prozess.
 
 Das Projekt kommt mit einer umfangreichen Installationsanleitung und mit offiziellen Docker-Images,
@@ -570,6 +570,6 @@ Löschen von Backups mit `forget` und `prune` ist durch den Client nicht mehr ma
 
 Stattdessen kann man das Backup lokal als `-r /backup/testing` ansprechen und per Cron
 das entsprechende `forget --prune --keep...`-Regel laufen lassen.
-Dabei muß man sicherstellen, daß die Datei-Eigentümer sauber bleiben,
+Dabei muss man sicherstellen, dass die Datei-Eigentümer sauber bleiben,
 am Besten indem man `rest-server` und den `forget`-Cronjob unter demselben
-Owner laufen läßt.
+Owner laufen lässt.
