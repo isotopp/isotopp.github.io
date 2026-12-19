@@ -26,7 +26,7 @@ Welt haben sich getroffen, und waren gemeinsam besorgt:
 > [veröffentlichten Entschließung](http://www.bfdi.bund.de/SharedDocs/Publikationen/Entschliessungssammlung/IntDSK/2011InternetIPv6.pdf?__blob=publicationFile)
 > (PDF-Datei).
 
-Lutz Donnerhacke hat das zum Anlaß genommen, IP V6 einmal unter
+Lutz Donnerhacke hat das zum Anlass genommen, IP V6 einmal unter
 Datenschutzgesichtspunkten zu analysieren.
 
 Sein [Artikel](http://www.iks-jena.de/ger/Blog/IPv6-und-der-Datenschutz)
@@ -54,7 +54,7 @@ kommt zu dem Fazit:
 Eines der Hauptprobleme beim Umgang mit IP V6 ist, es als IP V4 mit langen
 Adressen anzusehen. Das ist nicht der Fall, wie Lutz an mehreren Beispielen
 mit Datenschutzbezug illustriert: Mit IP V6 haben wir so viele Adressen zur
-Verfügung, daß einem Kunden nicht nur mehrere Prefixe zugeteilt werden
+Verfügung, dass einem Kunden nicht nur mehrere Prefixe zugeteilt werden
 können, sondern einzelne Adressen auch für Dinge wie
 Authentisierungsmechanismen (CGA, Cryptographically Generated Adresses)
 verwendet werden können. Er zeigt, wie mit Hilfsmitteln wie rotierenden
