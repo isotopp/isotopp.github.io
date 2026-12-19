@@ -12,7 +12,7 @@ Ich sitze hier daheim beim PHPlätzchenbacken und Kore fragt mich eben: "Sage
 einmal, ich habe daheim so einen Router, der NAT macht und den ich als
 Sprunghost verwende, und dahinter meinen Desktop-Rechner. Kann ich
 eigentlich Dateien von daheim von meinem Desktop auf mein Netbook kopieren,
-ohne daß ich die auf dem Router als Zwischenkopie ablegen muß?"
+ohne dass ich die auf dem Router als Zwischenkopie ablegen muss?"
 
 Es geht sogar besser als das, und dafür braucht man eine
 $HOME/.ssh/config-Datei auf seinem Netbook und eine Kopie von 'netcat' oder
@@ -52,7 +52,7 @@ Host *
 
 Der Router ist dabei ein wenig langsam und es ist sehr mühsam, die erste
 dieser Verbindungen aufzubauen. Sobald die Verbindung aber steht, ist sie
-normal schnell. Der ControlMaster sorgt dafür, daß überhaupt nur eine
+normal schnell. Der ControlMaster sorgt dafür, dass überhaupt nur eine
 ssh-Verbindung per Host aufgebaut wird. ssh tunnelt dann die anderen
 ssh-Verbindungen zum selben Host wegen des ControlMaster per Multiplexer
 durch die eine bestehende Verbindung. Das ist in diesem Fall nett, weil es
@@ -84,8 +84,8 @@ von router zu desktop auf Port 22.
 
 Das Kommando 'ssh desktop' baut also eine Verbindung vom Netbook (wo immer
 das gerade ist) zum router auf und von dort automatisch weiter zum Desktop.
-Das funktioniert so gut, daß man nicht nur auf dem Laptop 'ssh desktop'
-tippen kann und dann daheim ist, sondern daß man sogar 'scp
+Das funktioniert so gut, dass man nicht nur auf dem Laptop 'ssh desktop'
+tippen kann und dann daheim ist, sondern dass man sogar 'scp
 desktop:/etc/my.cnf Desktop/' auf dem Netbook tippen kann und die Datei wird
 durch den Router hindurch von daheim geholt und auf dem lokalen Desktop
 abgelegt.
@@ -107,7 +107,7 @@ news.mein-freund.de so aus, als käme die Verbindung vom Desktop-Rechner und
 nicht vom Netbook und die Datenübertragung vom Netbook zum Desktop ist
 natürlich ssh-verschlüsselt.
 
-Der DynamicForward 1080 bewirkt, daß die ssh auf dem Netbook ein
+Der DynamicForward 1080 bewirkt, dass die ssh auf dem Netbook ein
 SOCKS5-Proxy ist. Stellt man in seinem Firefox in den Proxy-Einstellungen
 einen SOCKS5-Proxy auf 127.0.0.1:1080 ein, dann reicht Firefox als URLs über
 ssh an den Desktop-Rechner weiter, der dann an Stelle des Netbook die Daten
