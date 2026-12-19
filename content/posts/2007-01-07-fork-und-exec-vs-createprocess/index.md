@@ -132,7 +132,7 @@ das Environment des neuen Prozesses nach dem `fork()` vor dem Start des neuen Pr
 Windows dagegen erzeugt eine alles-in-einem Funktion, 
 die für den häufigen Anwendungsfall und alle denkbaren Varianten Extraparameter hat.
 Windows hat dabei die Sicht von außen auf den Kindprozess.
-Dies führt zu nützlichen Dingen wie einer Thread- und Prozeß DACL,
+Dies führt zu nützlichen Dingen wie einer Thread- und Prozess DACL,
 ist aber konzeptuell nicht gut erweiterbar.
 Dinge wie ein `setuid()`-Aufruf zwischen `fork()` und `exec()` sind mit `CreateProcess()` nicht abbildbar 
 und machen weitere Funktionen erforderlich, die noch mehr Parameter haben.
@@ -151,7 +151,7 @@ und dass man unter Umständen ein Problem mit der Atomizität bekommen kann.
 
 Beispiel ist hier die Aufgabe:
 "Starte aus einem Debugger ein Programm in einem Kindprozess,
-und zwar so, dass der Kindprozeß ohne Racecondition auf der ersten Anweisung des Kindes stoppt und debugbar ist."
+und zwar so, dass der Kindprozess ohne Racecondition auf der ersten Anweisung des Kindes stoppt und debugbar ist."
 
 Das Problem war lange Zeit nicht lösbar, und wurde von Linux durch das PTRACE_TRACEME-Flag zu ptrace() gelöst,
 das neben einigen anderen Dingen bewirkt,
