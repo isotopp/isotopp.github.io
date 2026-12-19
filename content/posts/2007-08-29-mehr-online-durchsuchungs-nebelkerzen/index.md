@@ -23,7 +23,7 @@ Laut
 Mal sehen, ob ich das richtig geparsed bekomme, was Ziercke da erzählt: Er
 möchte in einer missionskritischen Anwendung in einer Gefahrensituation
 unter Zeitdruck eine ungetestete Software in einer Situation einsetzen, in
-der er das Zielsystem nicht vollständig kontrollieren kann. Faßt es das in
+der er das Zielsystem nicht vollständig kontrollieren kann. Fasst es das in
 etwa zusammen?
 
 Was will er sonst noch machen? Bungeejumping ohne Seil? Nein, so hanebüchene
