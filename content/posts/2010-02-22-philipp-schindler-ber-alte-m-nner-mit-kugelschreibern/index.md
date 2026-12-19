@@ -14,5 +14,5 @@ aliases:
 ---
 [Google-Chef im Zeit Online Dialog über Kulturwandel](https://www.youtube.com/watch?v=KPnDiWV7zG8)
 
-Das ist die netteste Weise jemandem zu sagen, daß er ein Dinosaurier ist und
+Das ist die netteste Weise jemandem zu sagen, dass er ein Dinosaurier ist und
 bald aussterben wird, die ich je erlebt habe.
