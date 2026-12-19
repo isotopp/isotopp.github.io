@@ -248,7 +248,7 @@ Zunächst wird das ServerRoot-Verzeichnis angelegt und der Server selber in ihm 
 
 Danach müssen die vorgefertigten Dateien aus den Verzeichnissen `cgi-bin`, `conf` und `icons` übernommen werden.
 
-```comsole
+```console
 /var# cd httpd
 /var/httpd# mkdir cgi-bin conf icons logs support
 /var/httpd# chown root.root cgi-bin conf icons logs support

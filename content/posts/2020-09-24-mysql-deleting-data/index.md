@@ -314,7 +314,8 @@ Now the system reaches a stable state and will add and drop partitions in sync w
 
 From inside SQL we can see the number of rows in the table rise, and then suddenly drop by 10.000 as we drop a partition.
 
-```sqlkris@localhost [kris]> select count(*) from data;
+```sql
+kris@localhost [kris]> select count(*) from data;
 +----------+
 | count(*) |
 +----------+

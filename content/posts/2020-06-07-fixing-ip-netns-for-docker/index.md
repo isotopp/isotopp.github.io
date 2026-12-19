@@ -73,7 +73,9 @@ java    3900157 docker  159u  IPv6 34927887      0t0  UDP *:5000
 
 [@ascii158](https://twitter.com/ascii158/status/1269868957458186240) points me at
 
-```console# nsenter -n -t $(docker inspect <containername> -f '{{.State.Pid}}') lsof -i -n -P```
+```console
+# nsenter -n -t $(docker inspect <containername> -f '{{.State.Pid}}') lsof -i -n -P
+```
 
 as an alternative solution.
 That works, but is also quite a lot to type. Like the former solution it needs a script, just a different one.

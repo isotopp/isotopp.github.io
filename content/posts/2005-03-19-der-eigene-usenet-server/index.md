@@ -383,7 +383,7 @@ peer koehntopp-all {
 }
 ```
 Schließlich wird in der Datei `newsfeeds` festgelegt, welche Daten über die ausgehende Verbindung gesendet werden sollen.
-```conole
+```console
 # koehntopp.de Kristian Koehntopp <kris@koehntopp.de>
 koehntopp-all/koehntopp.de\
     :!*,@*,de.*,!de.alt.dateien.*/!local\

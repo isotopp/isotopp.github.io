@@ -555,7 +555,7 @@ When creating new files, the new file gets an owner UID, a file GID and a defaul
 
 Let's try this:
 
-```conosle
+```console
 kris@server:~$ id
 uid=1000(kris) gid=1000(kris) 
   groups=1000(kris),4(adm),24(cdrom),27(sudo),30(dip),46(plugdev),122(lpadmin),134(lxd),135(sambashare),143(docker)

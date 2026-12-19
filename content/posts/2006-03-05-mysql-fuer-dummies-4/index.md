@@ -48,7 +48,7 @@ Bücher   Suchoperationen
 Aus einer Bibliothek mit 20 Millionen Büchern kann man also mit weniger als 24-25 Operationen die Bücher von Jeremey Zawodny finden, wenn man einen nach Autorennamen sortierten Katalog zur Verfügung hat:
 Man bekommt so eine Liste der Standorte, und muss dann zu den auf den Karten notierten Standorten laufen, um die Bücher tatsächlich abzuholen.
 
-```consonle
+```console
 root@localhost [(none)]> select log(20000000)/log(2) as ops;
 +-----------------+
 | ops             |
