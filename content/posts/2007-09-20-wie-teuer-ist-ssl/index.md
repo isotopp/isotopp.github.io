@@ -23,7 +23,7 @@ Rundet man dies auf, landet man bei 28 Blades, oder genau 2 Enclosures mit je 14
 *Ein Enclosure hat eine Leistungsaufnahme von 3.5 kW (3500 Watt) maximal, sodass man etwa 7 kW oder 10 PS veranschlagen kann. 
 Das ist ein kleines Motorrad oder ein [Original-2CV](http://de.wikipedia.org/wiki/2CV).*
 
-Unsere Messungen haben gezeigt, daß der größte Teil der Rechenpower im SSL Key Exchange und der asymmetrischen Verschlüsselung versenkt wird. 
+Unsere Messungen haben gezeigt, dass der größte Teil der Rechenpower im SSL Key Exchange und der asymmetrischen Verschlüsselung versenkt wird. 
 Sobald das SSL erst einmal im symmetrischen Stream ist, sinkt der CPU-Verbrauch dramatisch.
 Oder anders gesagt:
 Wenn man eine IVW-Box ist, die praktisch nur SSL Key Exchange macht, weil die Payload nur 41 Byte große transparente Pixel sind, die dann aber per SSL rausmüssen, wenn man also eine solche IVW-Box ist, dann ist das wesentlich härteres Brot. 
