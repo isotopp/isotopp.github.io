@@ -38,13 +38,13 @@ In meinem früheren Leben als Datenbank-Consultant bin ich viel als Fremder
 in Firmennetzen gewesen und oft nicht richtig in deren IT-Infrastruktur
 integriert gewesen: Jedes mal, wenn ich bei einem Kunden aufgeschlagen bin,
 war einer der ersten Handgriffe, Vernetzung herzustellen und meinem Laptop
-einen Weg _nach draussen_ ins Internet zu bahnen - und das nicht nur für das
+einen Weg _nach draußen_ ins Internet zu bahnen - und das nicht nur für das
 Web, sondern auch für alle anderen Dienste. Erst in zweiter Linie habe ich
 dann das Problem gelöst, im Netz des Kunden auf deren Datenbankserver
 zugreifen zu können.
 
 Bei einigen Kunden war das nicht so leicht möglich, weil deren Firewalls die
-Mitarbeiter und mich so weit isoliert haben, daß ich keinen Zugriff auf die
+Mitarbeiter und mich so weit isoliert haben, dass ich keinen Zugriff auf die
 Außenwelt bekommen konnte. Solche Aufträge waren immer besonders schwierig
 und für den Kunden nicht sehr produktiv.
 
@@ -124,12 +124,12 @@ IRC-Server und meine Kollegen bei anderen Kunden gegeben, bei meiner
 jetzigen Arbeit gibt es mir Zugriff auf meine ehemaligen Kollegen aus einer
 Reihe von vergangenen Jobs, auf Ex-Kunden, die inzwischen anderswo arbeiten
 und gute Bekannte geblieben sind, und auf viele Nachschlagequellen, an die
-ich mich erinnere, aber die ich neu suchen muß, wenn ich wirklich damit
+ich mich erinnere, aber die ich neu suchen muss, wenn ich wirklich damit
 arbeiten wollte. Plus eine Riesenwelle an News, RSS, Tweets und Mail sowie
 drei bis vier verschiedene Chatsysteme, die mich nahe bei den Leuten hält,
 die mir wichtig sind.
 
 Ein Arbeitgeber, der so etwas abtrennte, bekäme eine kleinere Person und
 einen weitaus schwächeren Mitarbeiter - für die Zeit die ich überbrücken
-müßte, bis ich eine richtige Stelle gefunden hätte. Denn so werde ich
+müsste, bis ich eine richtige Stelle gefunden hätte. Denn so werde ich
 dauerhaft nie arbeiten wollen.
