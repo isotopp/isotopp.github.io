@@ -110,4 +110,4 @@ von IBM gibt einen netten Überblick über "Cold Aisle, Warm Isle", über das Pr
 IBM bewirbt in dem Paper Rear Door Heat Exchangers, also Abluftkühler in Racktüren.
 Aber selbst wenn man deren Produkt nicht will, ist das Papier eine nette Sammlung von typischen Kühlungsproblemen, die man mit ein wenig Aerodynamik und geordneter Luftführung in den auch passiv Griff bekommen kann.
 
-Wenn Ihr das nächste Mal also Google benutzt, oder Yahoo, oder web.de, dann denkt mal an Euren Klimatechniker und was der damit zu tun hat, daß das Internet noch funktioniert.
+Wenn Ihr das nächste Mal also Google benutzt, oder Yahoo, oder web.de, dann denkt mal an Euren Klimatechniker und was der damit zu tun hat, dass das Internet noch funktioniert.
