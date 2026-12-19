@@ -54,5 +54,5 @@ Innenminister haben ihre Geheimdienste auch so komplett nicht im Griff:
 > Sprecherin der taz.
 
 So viel zum Thema 
-[Vertrauensvorschuß](http://www.sueddeutsche.de/,tt1m4/deutschland/artikel/401/102299/).
-"Der Bürger darf den Diensten hier einen Vertrauensverschiß geben..."
+[Vertrauensvorschuss](http://www.sueddeutsche.de/,tt1m4/deutschland/artikel/401/102299/).
+"Der Bürger darf den Diensten hier einen Vertrauensverschiss geben..."
