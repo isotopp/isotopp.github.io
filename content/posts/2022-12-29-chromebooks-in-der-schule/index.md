@@ -43,26 +43,26 @@ Wir haben gar keines gekauft, sondern ein Angebot eines
 wahrgenommen, und mieten für 13.70 Euro im Monat.
 Dadurch haben wir immer ein aktuelles und funktionsfähiges Gerät (und Daten können prinzipbedingt sowieso nicht verloren gehen), und brauchen uns keine Sorgen zu machen.
 
-Technisch ist das so, daß das Kind ein von der Schule bereitgestelltes Google Edu Login bekommt.
+Technisch ist das so, dass das Kind ein von der Schule bereitgestelltes Google Edu Login bekommt.
 Mit dem Login kann er sich auf dem Gerät oder auf seinem Rechner daheim anmelden.
 Danach kann er dann die von der Schule bereitgestellten Dienste und Daten nutzen.
 Dabei spielt es keine Rolle wo er ist, und ob er das Chromebook oder seinen privaten Rechner benutzt, solange er im Browser mit der Schul-Identität unterwegs ist.
 
-Angenehm ist, daß
+Angenehm ist, dass
 
 - das Gerät im Grunde keine Rolle spielt, sondern nur das Login wichtig ist
-- keine Daten auf dem Gerät sind, sodaß nichts verloren gehen kann und nahtlos zwischen daheim und der Schule gewechselt werden kann
-- der Chrome-Browser mehrere Identitäten verwalten kann, sodaß das Kind sowohl auf dem Chromebook als auch auf dem privaten Rechner in unterschiedlichen Fenstern unterschiedliche Identitäten haben kann
+- keine Daten auf dem Gerät sind, sodass nichts verloren gehen kann und nahtlos zwischen daheim und der Schule gewechselt werden kann
+- der Chrome-Browser mehrere Identitäten verwalten kann, sodass das Kind sowohl auf dem Chromebook als auch auf dem privaten Rechner in unterschiedlichen Fenstern unterschiedliche Identitäten haben kann
 - Zugriffsregeln und Rechte vom Login abhängen und nicht vom Gerät
 
-Nützlich ist auch, daß das Gerät eine Tastatur und Maus hat.
+Nützlich ist auch, dass das Gerät eine Tastatur und Maus hat.
 Dadurch kann man auf dem Gerät sinnvoll schreiben und Inhalte erzeugen. 
 Es gibt Geräte mit Touchscreen und Tablet-Betrieb, wenn man das *auch* braucht, 
 aber generell sind dies "richtige Laptops" und keine Tablet-Geräte, die auf Konsum von Inhalten optimiert sind.
 
 ## Keine Viren
 
-Chromebooks unterscheiden sich von normalen Computern dadurch, daß sie in der normalen Betriebsart einen "trusted boot" durchführen.
+Chromebooks unterscheiden sich von normalen Computern dadurch, dass sie in der normalen Betriebsart einen "trusted boot" durchführen.
 Das System ist dann vom Systemstart an validiert und durch Prüfsummen abgesichert -- weder das System noch der Browser können durch Viren, unangemeldete Systemerweiterungen oder Browser-Plugins "verunreinigt" werden.
 Wenn der Zustand des Rechners einmal fragwürdig sein sollte, drückt Ctrl-Alt-Shift-R und wählt Restart -> Powerwash.
 Das System führt dann einen "[Powerwash](https://support.google.com/chromebook/answer/183084)" durch, und ist danach wieder auf den abgesicherten Fabrikzustand zurückgesetzt.
@@ -92,11 +92,11 @@ Die Kurzform:
 
 - Identität ist der Login-Name, der mich im Kontext meiner Organisation repräsentiert.
   Also so etwas wie "kristian.koehntopp@schulname.nl".
-- Authentisierung ist der Mechanismus, oder die Kombination von Mechanismen, mit der ich gegenüber dem System beweise, daß ich wirklich "kristian.koehntopp@schulname.nl" bin.
-  Also so was wie mein Paßwort und der Knopfdruck auf meinem Yubikey.
-- Anker ist die Bestätigung der Organisation, daß ich wirklich zur Organisation gehöre und welche Rolle ich dort habe.
+- Authentisierung ist der Mechanismus, oder die Kombination von Mechanismen, mit der ich gegenüber dem System beweise, dass ich wirklich "kristian.koehntopp@schulname.nl" bin.
+  Also so was wie mein Passwort und der Knopfdruck auf meinem Yubikey.
+- Anker ist die Bestätigung der Organisation, dass ich wirklich zur Organisation gehöre und welche Rolle ich dort habe.
   Das ist vor allen Dingen bei Self-Signup wichtig, also wenn man Login nicht durch die Schule generiert worden wäre, sondern ich mich selbst anmelde.
-  Mit der Verankerung verhindert die Organisation, daß jemand  sich anmeldet und sich selbst dann Attribute wie "gehört der Schule an", "ist Mitglied des Lehrkörpers" und so weiter zuweist.
+  Mit der Verankerung verhindert die Organisation, dass jemand  sich anmeldet und sich selbst dann Attribute wie "gehört der Schule an", "ist Mitglied des Lehrkörpers" und so weiter zuweist.
 - Autorisierung ist der Satz an Rechten, den ich auf Grund meiner bewiesenen Identität habe.
   - Der Rechtesatz ist in der Regel identisch mit dem vieler anderer Nutzer, die die gleiche Rolle wie ich haben ("Schüler", "Lehrer", "Administrator").
   - Der Rechtesatz kann automatisch generiert werden, wenn verifizierte Attribute bereitstehen ("Lehrer"-Rolleninhaber können nur die Daten "ihrer Klasse" sehen).
@@ -104,9 +104,9 @@ Die Kurzform:
   - Ein Audit-Event ist dann so etwas wie "Der Lehrer Lempel hat die Mathematik-Note von Kristian Köhntopp am ... um ... unter Benutzung der IP ... auf 3 gesetzt."
 - Accounting ist ein spezielles Auditing, das die Grundlage der Rechnungslegung ist.
 
-Der eigentliche Clou, für die Schule und ihre Administration, ist dabei das IAM, also die Tatsache, daß der Schule und ihren Partnern ein konfigurierbares, offenes IAM bereitgestellt wird.
+Der eigentliche Clou, für die Schule und ihre Administration, ist dabei das IAM, also die Tatsache, dass der Schule und ihren Partnern ein konfigurierbares, offenes IAM bereitgestellt wird.
 Partner kann dabei auch ein IT-Partner sein, also eine Firma oder Behörde, die für die Schule die Konfiguration und den Betrieb von Google Edu übernimmt.
-Dabei ist das System selbstverständlich so gestaltet, daß ein solcher Partner zwar die Rechte der Benutzer konfigurieren kann, aber natürlich nicht ihre Daten sehen oder verändern.
+Dabei ist das System selbstverständlich so gestaltet, dass ein solcher Partner zwar die Rechte der Benutzer konfigurieren kann, aber natürlich nicht ihre Daten sehen oder verändern.
 
 ## OAuth2
 
@@ -117,7 +117,7 @@ Dabei kann für jeden Dienst einzeln und unterscheidbar Zugriff gewährt werden,
 Wenn die Schule also etwa mit Schulbuchverlagen und den Anbietern von Schulsoftware zusammenarbeitet, dann kann die Schule Anwendungen von solchen Anbietern einzelnen Schülern oder Klassen zuweisen.
 Die Schule kann dabei auch festlegen, welche Daten vom Schüler ("keine, nur ein anonymes Identifikationstoken", "die Loginkennung", "der volle Name des Schülers", "die Daten des Schülers in anderen Diensten") mit dem Softwareanbieter geteilt werden.
 Schüler können die ihnen zugewiesenen Anwendungen sehen, und auch welche Daten und Rechte damit verbunden sind.
-Anbieter von Anwendungen können sich sicher sein, daß die Identitäten der Nutzer authentisch sind.
+Anbieter von Anwendungen können sich sicher sein, dass die Identitäten der Nutzer authentisch sind.
 
 Alle können im Falle einer Sicherheitsschwankung die Auswirkungen begrenzen:
 Sollte es zu Einbrüchen bei externen Anbietern kommen, können Zugriffs-Tokens zurückgerufen werden und die Account-Sicherheit so vergleichsweise einfach wieder hergestellt werden.
@@ -129,7 +129,7 @@ Selbst ohne die Google-eigenen Anwendungen ist das Zusammenspiel von IAM, OAuth 
 Für die Schule und die Anbieter von Inhalten entsteht so eine offene Plattform, gegen die entwickelt werden kann:
 Anbieter können sich auf der Basis von offenen Standards (HTML, CSS, Javascript, dokumentierte Browser-APIs) und verifizierten Identitäten mit einem Rechtesystem in einem Ökosystem gruppieren, in dem sich Dienste anbieten, regeln und abrechnen lassen.
 
-Die Plattform selbst besteht dabei aus gut verstandenen Komponenten: Linux, Chrome, offenen Standards und Schnittstellen und einem vielfach verifizierten und zertifizierten Dienstanbieter mit einem ausgezeichneten Sicherheitsbewußtsein.
+Die Plattform selbst besteht dabei aus gut verstandenen Komponenten: Linux, Chrome, offenen Standards und Schnittstellen und einem vielfach verifizierten und zertifizierten Dienstanbieter mit einem ausgezeichneten Sicherheitsbewusstsein.
 
 Dazu kommen optional noch die Werkzeuge aus dem Google-Werkzeugkasten selbst.
 Aber dies sind auch nur Anwendungen, die wie externe Anwendungen dazu geschaltet werden können.
@@ -140,6 +140,6 @@ Das ist bemerkenswert, weil dies bisher nicht nur bei deutschen Schulen, sondern
 Während es viele europäische Dienste gibt, die (meist auf der Basis von Openstack) virtuelle Maschinen oder Dienste anbieten, gibt es kaum einen europäischen Cloud- oder Schulanbieter, der IAM/OAuth und ein Verwaltungs-Framework darum herum anbietet.
 Ganz zu schweigen von "Null Aufwand"-Clients, die eine über viele Jahre stabile und weiterentwickelte Hardware in Schülerhand darstellen, und bei der sich die Verwaltungsarbeit zentral gesteuert und kryptografisch abgesichert bis in den Client hinein erstreckt.
 
-Tatsächlich ist es so, daß die Diskussion in Deutschland sich meist in abstrakten Datenschutzbeschwörungen ("Google böse") und Hardware-Streitereien ("iPads oder Windows-Laptop") Gerede erschöpft.
+Tatsächlich ist es so, dass die Diskussion in Deutschland sich meist in abstrakten Datenschutzbeschwörungen ("Google böse") und Hardware-Streitereien ("iPads oder Windows-Laptop") Gerede erschöpft.
 Es wäre sinnvoller, stattdessen einmal Ende-zu-Ende Betriebskonzepte zu besprechen und bewerten.
 Und dabei die Erkenntnisse und Entwicklungen der letzten zehn Jahre auf dem Gebiet der Auftragsdatenverarbeitung ("Cloud") und des Rechnerbetriebs zu berücksichtigen.
