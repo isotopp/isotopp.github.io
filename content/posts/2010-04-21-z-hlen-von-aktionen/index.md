@@ -93,7 +93,7 @@ root@localhost [kris]> select * from t;
 ```
 
 Wir sollten mit values(id) und einem concat() sogar eine Liste der
-Primärschlüssel bekommen können, die wir angefaßt haben.
+Primärschlüssel bekommen können, die wir angefasst haben.
 
 ```sql
 root@localhost [kris]> set @id = "";
@@ -125,7 +125,7 @@ root@localhost [kris]> select @x, @id;
 ```
 
 
-Und falls einer von Euch jetzt einwirft "Ich wußte nicht, daß man das machen
+Und falls einer von Euch jetzt einwirft "Ich wusste nicht, dass man das machen
 kann": Ich auch nicht. Und machen SOLLTE man das wahrscheinlich auch nicht.
 
 **Nachtrag:** Ich habe diesen Aufschrieb dann mal an eine Kollegin
