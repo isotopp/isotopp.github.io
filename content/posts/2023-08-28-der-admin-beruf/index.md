@@ -37,7 +37,7 @@ Das - der Wert und die Schwierigkeit von Operations - ist auch etwas, das von vi
 Das ist einer der Gründe, wieso Amazon reich ist und Elastic oder HashiCorp im Vergleich eher nicht.
 
 Auf eine Weise ist es auch der Grund warum viele deutsche Betriebe dem modernen DevOps Hipster skeptisch gegenüber stehen. 
-Man spürt, daß es mit dem Entwickeln, Day 1 Installation und Inbetriebnahme nicht getan ist.
+Man spürt, dass es mit dem Entwickeln, Day 1 Installation und Inbetriebnahme nicht getan ist.
 Zugleich scheitert man an der Transferleistung, die Schaffung von Betriebsprozessen, 
 die aus der eigenen Produktion wohlbekannt ist, auf die IT auszudehnen und methodisch umzusetzen.
 
@@ -94,7 +94,7 @@ Juliane:
 > Überdimensionierte und dann tendenziell schlecht gepflegte Systeme sind für uns alle auch eine Gefahr.
 
 Da machst Du ein Fass auf. 
-Das TL;DR ist, daß Du zu große und zu wenige Maschinen hast und daher Technik zum Kleinschneiden von Servern brauchst.
+Das TL;DR ist, dass Du zu große und zu wenige Maschinen hast und daher Technik zum Kleinschneiden von Servern brauchst.
 
 Und dann landest Du schnell bei Kubernetes.
 
@@ -102,7 +102,7 @@ Die letzten Bare metal-Maschinen, mit denen ich gearbeitet habe, sind in etwa da
 
 Da waren [zwei $400 CPUs drin](https://www.intel.com/content/www/us/en/products/sku/123547/intel-xeon-silver-4110-processor-11m-cache-2-10-ghz/specifications.html),
 eine oder zwei 2 TB NVME und 10 Gbit Netz, sowie 128 GB in RAM.
-Das war schon damals nicht mehr kosteneffektiv in dem Sinne, daß man lieber größere Kisten gekauft und klein gesägt hätte.
+Das war schon damals nicht mehr kosteneffektiv in dem Sinne, dass man lieber größere Kisten gekauft und klein gesägt hätte.
 
 Das erzeugt zwei Probleme, eines für kleine Betriebe und eines für alle:
 Du hast weniger Maschinen und in Folge weniger Racks.
@@ -116,13 +116,13 @@ Das ist die Idee hinter Cloud – große shared Infrastruktur,
 und Du belegst auf vielen Maschinen ein Fitzel statt auf einer Maschine alles.
 
 Und das zweite Problem:
-Du hast jetzt viel mehr Komplexität, weil Du nicht nur Deine Anwendungen managen mußt,
+Du hast jetzt viel mehr Komplexität, weil Du nicht nur Deine Anwendungen managen musst,
 sondern auch die enorm aufwendige Abstraktion darunter: Openstack oder Kubernetes.
 Mit verteiltem Compute und Isolation von Anwendungen, verteiltem Storage und dessen Komplexitäten und mit einer Menge Netz.
 Oder Du kaufst das fertig dazu von jemandem, der das für Dich betreibt – wieder landest Du in einer Cloud.
 
 Was Du nicht mehr tun kannst: Anwendungen lokal auf Rechnern betreiben, eine Anwendung pro Rechner.
-Das geht deswegen nicht, weil Du keine Kisten mehr bekommst, die so klein sind, daß Du sie mit einer Anwendung voll bekommst.
+Das geht deswegen nicht, weil Du keine Kisten mehr bekommst, die so klein sind, dass Du sie mit einer Anwendung voll bekommst.
 
 Du wirst Dich also gezwungenermaßen mit solchen Dingen auseinandersetzen müssen, 
 oder jemanden dazu nehmen müssen, der das für Dich tut.
@@ -131,7 +131,7 @@ Openstack oder Kubernetes (oder das Äquivalent in einer Public Cloud) bringen e
 aber es sind Standardprodukte, für die Du Leute finden und einstellen kannst.
 Mit etwas Kleinerem, das nur die für Dich notwendigen Optionen hat, kannst Du das nicht, weil es kein Standardprodukt ist.
 
-Die Behauptung ist, daß eine Reihe von finanziellen, strukturellen und demografischen Faktoren Dich als Unternehmen zwingen,
+Die Behauptung ist, dass eine Reihe von finanziellen, strukturellen und demografischen Faktoren Dich als Unternehmen zwingen,
 so viel als möglich in eine Cloud zu verlagern.
 Das kann eine öffentliche Cloud oder eine private sein, aber Du kommst da nicht dran vorbei.
 
@@ -193,7 +193,7 @@ Das kannst Du mit Virtualisierung (Openstack) oder mit Containern (K8s) machen, 
 Das Erste zu lösende Problem ist die Installation von Anwendungen und deren rückstandsfreie Entfernung.
 Du bekommst Images:
 
-Wenn Du die nicht hast, mußt Du gezwungenermaßen einen 250k Files, 10 GB Size großen Linux-Tree an die Stelle kopieren, wo Deine Anwendung sitzt,
+Wenn Du die nicht hast, musst Du gezwungenermaßen einen 250k Files, 10 GB Size großen Linux-Tree an die Stelle kopieren, wo Deine Anwendung sitzt,
 zusammen mit den Binaries, Configdateien und Daten der Anwendung.
 Das dauert lange.
 
@@ -227,7 +227,7 @@ Das endet im Fall Openstack mit einem SDN, und im Fall K8s mit einem SDN, einem 
 weil manche Leute Hosenträger und Gürtel wollen.
 
 In jedem Fall hast Du eine komplett neue Anforderungsliste für das Netz und das Netzwerk-Debugging an der Backe,
-einfach dadurch, daß Du Images irgendwo im Cluster haben und debuggen können mußt.
+einfach dadurch, dass Du Images irgendwo im Cluster haben und debuggen können musst.
 So weit, so billig.
 Das hat ja auch was Gutes.
 
@@ -266,7 +266,7 @@ Der Cluster wird gesteuert.
 Dazu gibt es eine Controlplane, und die weiß, was wo läuft und wem es gehört.
 Wir bekommen also vom Cluster garantierte Identitäten und das Management dazu.
 
-Ich weiß, daß die Gegenstelle auf meinem Port 8080 der Dienst x für den User z ist, 
+Ich weiß, dass die Gegenstelle auf meinem Port 8080 der Dienst x für den User z ist, 
 denn die Controlplane kann es mir garantieren oder mir sagen. 
 Und weil jede Kommunikation im Cluster von der Controlplane gesteuert und erlaubt wird,
 ist diese Auskunft so verbindlich wie die Sicherheitsstruktur und Isolation des Clusters selbst.
@@ -276,7 +276,7 @@ die ich so auf dedizierten Bare-Metal Maschinen in der Regel nicht habe.
 
 Mit einem Mesh kann ich sogar den Code dazu weglassen, 
 denn Verschlüsselung, Metriken sammeln, Finden von Endpoints, Backoff und viele andere Dinge
-passieren automatisch und standardisiert im Mesh, sodaß ich das in meine Anwendung nicht rein codieren muss.
+passieren automatisch und standardisiert im Mesh, sodass ich das in meine Anwendung nicht rein codieren muss.
 
 Ich mache einfach ein GET auf `localhost:3081` und das "Richtige" passiert.
 
@@ -285,7 +285,7 @@ sondern es kommt als logische Folge der Eskalation,
 die in Gang gesetzt wird, wenn ich Hardware klein schneiden und effizient nutzen will.
 
 Und all das wirst Du duplizieren oder sogar in V1 dupliziert haben müssen, wenn Du selbst Clustern willst.
-Nur daß Du K8s-Leute direkt einstellen kannst, die für Deinen selbst gekochten Cluster nicht.
+Nur dass Du K8s-Leute direkt einstellen kannst, die für Deinen selbst gekochten Cluster nicht.
 
 ## Versteckt das nicht Kosten?
 
