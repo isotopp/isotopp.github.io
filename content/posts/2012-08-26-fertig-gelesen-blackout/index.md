@@ -21,10 +21,10 @@ hatten: Ebendieser hat auf Google plus "Blackout" empfohlen, also habe ich
 mir das einmal angesehen.
 
 Der Hintergrund ist systematisch dem Vorgehen von Eschbach bei "Eine Billion
-Dollar" ähnlich, nur daß es diesmal um Strom, Stromnetzwerke und Smartmeter
+Dollar" ähnlich, nur dass es diesmal um Strom, Stromnetzwerke und Smartmeter
 geht: In Europa kommt es nach dem Ausfall in Teilen des Kontinents zu einer
 Kettenreaktion und einem kontinentalen Blackout.  Das Wiederanfahren des
-Stromnetzes will ebenfalls nicht gelingen, und langsam wird klar, daß es
+Stromnetzes will ebenfalls nicht gelingen, und langsam wird klar, dass es
 sich bei dem ganzen Vorfall um einen terroristischen Sabotageakt handelt. 
 Diese Information jedoch zu den passenden Stellen weiter zu kommunizieren
 und die entsprechenden Maßnahmen umzusetzen erweist sich so ganz ohne Strom
