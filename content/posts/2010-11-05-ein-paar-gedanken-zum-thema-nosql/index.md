@@ -17,10 +17,10 @@ Frage, wieso man das alles überhaupt will. Genauer: Was genau ist das
 Problem, das man mit NoSQL lösen möchte?
 
 Diejenigen Leute, die NoSQL-Lösungen einsetzen, haben in der Regel die
-Schwierigkeit, daß ihre Datenmenge größer wird, als man auf einer einzelnen
+Schwierigkeit, dass ihre Datenmenge größer wird, als man auf einer einzelnen
 Maschine mit der geforderten Servicequalität handhaben kann.
 
-Im Webbereich sind die Anforderungen für interaktives Browsen oft so, daß
+Im Webbereich sind die Anforderungen für interaktives Browsen oft so, dass
 man die gewünschten Antwortzeiten nur dann erreichen kann, wenn die dabei
 verwendeten Datenbanken ihre Daten und Indices zum allergrößten Teil im RAM
 halten können. Verfügbarkeit und Preis von Speicher sind aber Grenzen
@@ -42,8 +42,8 @@ Gesucht ist also Technologie, die es mir erlaubt, ein Datenbankschema über
 mehr als eine Maschine zu verteilen. Je weniger ich dabei in meiner
 Anwendung davon sehe oder merke, um so schöner.
 
-Um ein großes Schema zu verteilen muß ich meine Daten partitionieren. Das
-heißt, ich muß eine Menge (an Daten) in Teilmengen zerlegen, sodaß die
+Um ein großes Schema zu verteilen muss ich meine Daten partitionieren. Das
+heißt, ich muss eine Menge (an Daten) in Teilmengen zerlegen, sodass die
 Teilmengen sich nicht überlappen und ihre Vereinigung wieder die Gesamtmenge
 ergibt. Liegen die Teilmengen alle zusammen auf einer Maschine reden wir in
 der Regel von einer Partition. Liegen sie auf verschiedenen Maschinen reden
@@ -52,10 +52,10 @@ wir in der Regel von Sharding (von Shard, Splitter).
 Die manuelle Vorgehensweise zum Sharding ist, ein Schema funktional zu
 zerteilen. Dabei wird man alle Tabellen, die mit Funktionalität a zu tun
 haben auf einen Server verlegem und alle Tabellen, die mit Funktionalität b
-befaßt sind auf einen anderen Server. Das geht aber immer noch davon aus,
-daß eine Tabelle zur Gänze auf einer einzelnen Maschine gehalten werden kann
-und es setzt auch voraus, daß man sich Gedanken darüber macht, was man wie
-warum wo hin schiebt. Der manuelle Ansatz hat den Vorteil, daß man mit
+befasst sind auf einen anderen Server. Das geht aber immer noch davon aus,
+dass eine Tabelle zur Gänze auf einer einzelnen Maschine gehalten werden kann
+und es setzt auch voraus, dass man sich Gedanken darüber macht, was man wie
+warum wo hin schiebt. Der manuelle Ansatz hat den Vorteil, dass man mit
 konventionellem Denken noch weiter kommt und auch konventionelle Abfragen
 innerhalb einer Maschine noch wie erwartet funktionieren.
 
@@ -66,9 +66,9 @@ Automatisches Sharding
 Ansätze zum automatischen Sharding nehmen auf solche Dinge weniger
 Rücksicht: Ich kann für jede Zeile jeder Tabelle auf irgendeine Weise eine
 Maschinenadresse berechnen und den entsprechenden Datensatz dann auf diese
-Maschine verschieben. Der automatische Ansatz hat den Vorteil, daß es keine
-absoluten Skalierungslimits mehr gibt, sondern daß man die Datenmenge und
-die Systemleistung "einfach" dadurch skalieren kann, daß man mehr Maschinen
+Maschine verschieben. Der automatische Ansatz hat den Vorteil, dass es keine
+absoluten Skalierungslimits mehr gibt, sondern dass man die Datenmenge und
+die Systemleistung "einfach" dadurch skalieren kann, dass man mehr Maschinen
 zum Cluster hinzu fügt.
 
 Der automatische Ansatz hat auch einen Preis:
@@ -77,7 +77,7 @@ Von den anderswo erklärten
 [Operationen der  Relationenalgebra]({{< relref "2010-04-28-was-bedeutet-eigentlich-relationale-algebra.md" >}})
 sind einige nun recht teuer geworden - der SQL-Join und die SQL-Aggregation.
 
-Für den Join stellt sich das Problem, daß man zwischen Tabellen eine
+Für den Join stellt sich das Problem, dass man zwischen Tabellen eine
 Verknüpfung erzeugen will, die zur Gänze oder in Teilen auf
 unterschiedlichen Maschinen in einem Cluster liegen können. Je nachdem
 welcher
@@ -85,7 +85,7 @@ welcher
 verwendet wird, kann dabei sehr viel Netzwerk-Kommunikation notwendig
 werden.
 
-Das gilt um so mehr, wenn wir uns in Erinnerung rufen, daß wir dieses ganze
+Das gilt um so mehr, wenn wir uns in Erinnerung rufen, dass wir dieses ganze
 Sharding-Geschäft angefangen haben damit wir alle Daten im Speicher halten
 können - Netzwerk-Latenzen werden also leicht die dominierenden Kosten bei
 der Berechnung eines Joins 
@@ -104,7 +104,7 @@ Cluster versucht das dynamisch und automatisch zu machen und nennt das
 Condition Pushdown
 ([Webinar zu MySQL Cluster Condition Pushdown](http://johanandersson.blogspot.com/2010/10/pushed-down-joins-webinar.html), 
 [In Pursuit Of The Holy Grail](http://blogs.oracle.com/mysql/2010/10/in_pursuit_of_the_holy_grail_-_mysql_cluster_and_push_down_joins.html),
-über Condition Pushdown in Cluster). VoltDB verlangt stattdessen, daß das
+über Condition Pushdown in Cluster). VoltDB verlangt stattdessen, dass das
 statisch und vorab gemacht wird: Die Entwickler müssen alle Abfragen als
 Stored Procedures in Java schreiben und zur Laufzeit werden dann nur noch
 Stored Procedures abgerufen.
@@ -158,8 +158,8 @@ Slots owner des Dokumentes 3.
 Das ist eine Pfadabgabe (etwa eine XPath-Expression) relativ zur Wurzel des
 Dokumentes mit der ID 3, und nicht stabil: Werden Elemente vorne in das
 Array name eingefügt, oder wird der Typ des Slot owner verändert (der Skalar
-owner wird zu einem Array owner[], sodaß es jetzt 3.owner[1].name[2] heißen
-muß) oder der Nestinglevel von owner geändert, ist die Referenz ungültig.
+owner wird zu einem Array owner[], sodass es jetzt 3.owner[1].name[2] heißen
+muss) oder der Nestinglevel von owner geändert, ist die Referenz ungültig.
 Und das Subdokument kann nicht von zwei Dokumenten 3 und 5 zugleich
 referenziert werden, da es literal Bestandteil von entweder 3 oder 5 ist.
 
@@ -221,11 +221,11 @@ zugleich
 
 Was die meisten NoSQL-Nondatenbanken stattdessen machen ist schemalessness
 zu propagieren. Dabei werden oftmals
-[eigenartige Schlußfolgerungen](http://nosql.mypopescu.com/post/949327075/why-your-startup-should-use-a-schema-less-database)
+[eigenartige Schlussfolgerungen](http://nosql.mypopescu.com/post/949327075/why-your-startup-should-use-a-schema-less-database)
 gezogen:
 > Avoiding schema changes and data migration are good reasons.
 
-Die Folgerung "Aus Schemalessness folgt, daß man Schema Changes und
+Die Folgerung "Aus Schemalessness folgt, dass man Schema Changes und
 Datenmigration vermeiden kann" ist offensichtlicher Unsinn, wie jeder
 erkennen kann, der einmal reale Anwendungen entwickelt hat - die Migration
 wird nun jedoch wieder einmal dem Anwendungsprogrammierer zur Modellierung
@@ -238,9 +238,9 @@ nicht, wendet er die notwendigen Transformationen auf das gelesene Objekt
 an. Beim Zurückschreiben der Daten wird das aktuelle Datenmodell mit der
 höchsten Versionsnummer geschrieben.
 
-Oder man tut das nicht, und verläßt sich auf obskure Defaults der verwendeten Plattform
+Oder man tut das nicht, und verlässt sich auf obskure Defaults der verwendeten Plattform
 ([MongoDB Blog Beispiel](http://blog.mongodb.org/post/119945109/why-schemaless) und die
-Diskussion unten dran kommt zu demselben Schluß wie ich hier).
+Diskussion unten dran kommt zu demselben Schluss wie ich hier).
 
 Was also sucht man, wenn man sich mit NoSQL beschäftigt?
 
@@ -252,9 +252,9 @@ Was also sucht man, wenn man sich mit NoSQL beschäftigt?
   - Das Problem des Joins und der Aggregation in diesen Szenarien angehen.
   - Lösungen dafür existieren, ob man sie nun Condition Pushdown oder
     Map-Reduce nennt - beides ist sehr ähnlich.
-  - Ich erwarte, daß Autosharding und verteilte Ausführung von SQL, hinter
+  - Ich erwarte, dass Autosharding und verteilte Ausführung von SQL, hinter
     den Kulissen mit Map-Reduce/Condition Pushdown, in absehbarer Zeit
     Bestandteil von Open Source SQL-Produkten werden.
-  - Ich erwarte, daß auch damit die Effekte, die sich aus der Verteilung des
+  - Ich erwarte, dass auch damit die Effekte, die sich aus der Verteilung des
     Systems ergeben nicht vollständig in allen Fällen vor dem Endanwender
     verborgen werden können.
