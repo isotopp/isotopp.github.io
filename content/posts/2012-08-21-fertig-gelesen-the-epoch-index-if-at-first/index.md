@@ -18,12 +18,12 @@ Christian Cantrell, USD 0.99
 ![Cantrell: The Epoch Index](epoch_index.png)
 
 Ranveer bringt Leute um, und er ist gut darin.  Quinn Mitchell jagt Mörder,
-und sie ist so gut darin, daß sie es eigentlich von ihrem Schreibtisch aus
+und sie ist so gut darin, dass sie es eigentlich von ihrem Schreibtisch aus
 tut: Sie ist Data Analyst für die CIA und sie findet ihre Ziele, indem sie
 Beziehungen und Querverbindungen zwischen Tatsachen, Menschen und
 Ereignissen herausfiltert und Muster erkennt.
 
-In diesem Fall jedoch zeigen alle Querverbindungen auf ein Dokument, daß es
+In diesem Fall jedoch zeigen alle Querverbindungen auf ein Dokument, dass es
 nicht geben dürfte: Den Epoch Index - Daten, die das LHC aus der Zukunft
 aufgefangen hat.  Jemand in der Zukunft möchte Menschen in der Gegenwart tot
 sehen…  Mitchell findet den Feind, und es ist…
