@@ -70,7 +70,7 @@ Die Welt, in der ihr groß geworden seid, bzw. die Welt mit der Struktur der Arb
 die mal funktioniert haben, existiert nicht mehr.
 Die Politik, die ihr kennt, könnt Ihr nicht fortsetzen, weil ihre Methoden nicht mehr adäquat sind.
 Wenn man sich hinstellt, mit dem Fuß aufstampft und "Ich will aber" wählt, 
-dann wird das nicht funktionieren, weil die Methode nicht mehr zum Problem paßt.
+dann wird das nicht funktionieren, weil die Methode nicht mehr zum Problem passt.
 
 Aber das werden wir jetzt im Detail ausprobieren.
 
@@ -103,7 +103,7 @@ Genau wird auch Kobalt nicht mehr gebraucht und viele andere seltene oder schwie
 Entsprechend hat sich die Anzahl der installierten PV Batteriesysteme in einem Jahr, in 2023, mehr als verdoppelt,
 *und der Trend beschleunigt sich.* [Quelle](https://renewablesnow.com/news/germanys-solar-battery-capacity-doubles-in-2023-846621/)
 
-Alles, was ihr über die Probleme und die Kosten einer Energietransition wißt oder an Artikeln lest,
+Alles, was ihr über die Probleme und die Kosten einer Energietransition wisst oder an Artikeln lest,
 das älter als 12 Monate ist, ist wahrscheinlich falsch und basiert auf veralteten Annahmen.
 Der Wandel passiert schneller, ist einfacher und gefahrloser und sehr, sehr viel billiger als ihr denkt.
 
