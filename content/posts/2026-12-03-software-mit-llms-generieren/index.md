@@ -86,7 +86,7 @@ Dann kann der Server die Zwischenrechnungen für diesen Anfang speichern und wie
 
 Wenn wir im Chat das Modell wechseln oder den Chat lange genug unterbrechen, dann steht der KV-Cache nicht zur Verfügung.
 
-Ich kann zwar die Session fortsetzen, aber sie muß mindestens einmal von Anfang an neu gerechnet werden – die erste Frage nach einem Modellwechsel oder einer langen Pause ist langsam und teuer.
+Ich kann zwar die Session fortsetzen, aber sie muss mindestens einmal von Anfang an neu gerechnet werden – die erste Frage nach einem Modellwechsel oder einer langen Pause ist langsam und teuer.
 
 
 ![Zum Kontext im Harness gehören neben dem Dialog auch Anhänge, Erinnerungen und Werkzeugaufrufe.](llms-for-software.011.webp)
@@ -95,9 +95,9 @@ In einem modernen Harness steht nicht nur Chat, sondern noch viel mehr, weil das
 
 Der Context kann schnell sehr groß werden und an die Grenze des Context Window für das Modell stoßen.
 
-Der Context wird dann zusammengefaßt. Das heißt *Compaction*. Wie der Context danach wirklich aussieht ist für uns nicht mehr reproduzierbar: Es ist nicht mehr der Chatverlauf, sondern seine Zusammenfassung.
+Der Context wird dann zusammengefasst. Das heißt *Compaction*. Wie der Context danach wirklich aussieht ist für uns nicht mehr reproduzierbar: Es ist nicht mehr der Chatverlauf, sondern seine Zusammenfassung.
 
-Wir sollten so arbeiten, daß eine Compaction nie notwendig wird, also eher neue Sessions anfangen bevor die Compaction zuschlägt. Stattdessen sollten wir Artefakte, Entscheidungen oder Hintergründe in Dateien im Repository für das Projekt ablegen, und dem Modell sagen, was wo steht.
+Wir sollten so arbeiten, dass eine Compaction nie notwendig wird, also eher neue Sessions anfangen bevor die Compaction zuschlägt. Stattdessen sollten wir Artefakte, Entscheidungen oder Hintergründe in Dateien im Repository für das Projekt ablegen, und dem Modell sagen, was wo steht.
 
 ## Was ein Harness tut
 
@@ -121,7 +121,7 @@ Git hält die eingecheckten Zwischenstände fest.
 
 Die meisten Tool-Aufrufe sind simpel, "ls", "cat", "sed" und dergleichen mehr. Dazu kommen projektspezifische Werkzeuge, "pytest", "ruff", "ty" oder "pyrefly".
 
-Die Sandbox und eine Permission Policy legt hart fest, welche Werkzeuge der Agent aufrufen darf, und welche Dateien er lesen und schreiben darf. Will der Agent mehr, muß er fragen und jemand muß es ihm erlauben.
+Die Sandbox und eine Permission Policy legt hart fest, welche Werkzeuge der Agent aufrufen darf, und welche Dateien er lesen und schreiben darf. Will der Agent mehr, muss er fragen und jemand muss es ihm erlauben.
 
 Das kann ich von Hand machen, aber das nervt, oder ein Approval Agent, also ein 2. LLM, das sich die gewünschte Aktion im Detail anschaut und dann ja oder nein sagt.
 
@@ -135,7 +135,7 @@ Im nächsten Schritt prüfte Codex den Merge-Stand, erkannte den Fehler und korr
 
 Sobald wir Files in einem Repo haben, ist der Context des Models ein Cache. Er kann veraltet sein, insondere, wenn die Datei am Agent vorbei direkt im Dateisystem geändert wird.
 
-Ich muß dem Agent von Hand sagen, daß ich das getan habe, damit er davon weiß und die Datei er neu lesen kann.
+Ich muss dem Agent von Hand sagen, dass ich das getan habe, damit er davon weiß und die Datei er neu lesen kann.
 
 Das gilt auch, wenn wir mehrere Agenten seitgleich auf demselben Repo arbeiten lassen: Zwei Agenten, die gleichzeitig dieselbe Arbeitskopie benutzen, können das Repo sehr effizient schreddern.
 
@@ -161,7 +161,7 @@ Das Model Context Protocol (MCP) beschreibt, wie die Anwendung solche Werkzeuge 
 
 ![Der Agent lädt Dateien, Skills und Werkzeugergebnisse nach Bedarf in seinen Kontext.](llms-for-software.017.webp)
 
-Die grundlegende Innovation ist, daß wir durch Tool Calls (Dateien lesen, Skills lesen, MCP verwenden) in der Lage sind, den Agent sich seinen Context selbst zusammenbauen zu lassen und auch auszuwählen, was in den Context geladen wird.
+Die grundlegende Innovation ist, dass wir durch Tool Calls (Dateien lesen, Skills lesen, MCP verwenden) in der Lage sind, den Agent sich seinen Context selbst zusammenbauen zu lassen und auch auszuwählen, was in den Context geladen wird.
  
 Damit der Agent diese Entscheidung sinnvoll treffen kann, ist es hilfreich, am Anfang einer Datei aufzuschreiben, was in der Datei steht und wozu sie hilfreich zu lesen ist. Bei Markdown bietet sich die Front Matter, der Teil zwischen der ersten und der zweiten `---`-Zeile dafür an.
 
@@ -180,7 +180,7 @@ Nicht nur ich kann nicht coden, sondern das Modell auch nicht.
 Wenn ein Agent Code schreibt, will ich also vorher sehen, woran er merkt, dass er fertig ist
 .
 Er schreibt einen Test für das zugesagte Verhalten und führt ihn aus.
-Der Test soll am fehlenden Verhalten scheitern. Er muß also initial Rot sein.
+Der Test soll am fehlenden Verhalten scheitern. Er muss also initial Rot sein.
 
 Dann implementiert der Agent die Änderung und führt den Test erneut aus, und ändert seinen Code so lange bis der Test grün wird.
 
@@ -194,7 +194,7 @@ Tests sind ein Beispiel für ein *Quality Gate*. Ein Compiler kann die Syntax ch
 
 Jedes deterministische System, das eine Metrik prüft, kann so ein Quality Gate sein.
 
-Nichtsdestotrotz ist es so, daß man eine schlechtere Codebasis bekommt, wenn man ohne Pause neue Features in ein Projekt drückt ohne Innzuhalten und einmal nachzudenken. Das ist keine spezifische Eigenschaft von LLMs, sondern von jeder Softwareentwicklung.
+Nichtsdestotrotz ist es so, dass man eine schlechtere Codebasis bekommt, wenn man ohne Pause neue Features in ein Projekt drückt ohne Innzuhalten und einmal nachzudenken. Das ist keine spezifische Eigenschaft von LLMs, sondern von jeder Softwareentwicklung.
 
 Wir müssen also alle paar Epics einmal eine solche Pause zum Aufräumen einplanen, uns die Codebasis in Ruhe ansehen oder ansehen lassen, und dann entscheiden, auf welche Weise wir aufräumen müssen.
 
@@ -235,9 +235,9 @@ Nichts davon ist neu. Eine hoch automatisierte, hoch durchgemessene Entwicklungs
 
 Oder tut es vielleicht gar, wenn Dein Laden es drauf hat.
 
-Der Unterschied ist, daß ein LLM von einem SonarQube Report nicht genervt ist, sondern die Findings dort als Hinweise auf notewendige Verbesserungen interpretiert, während menschliche Entwickler mit den Augen rollen.
+Der Unterschied ist, dass ein LLM von einem SonarQube Report nicht genervt ist, sondern die Findings dort als Hinweise auf notewendige Verbesserungen interpretiert, während menschliche Entwickler mit den Augen rollen.
 
-Meine Situation ist jetzt eine andere als vorher: Ich bin ein Product Owner/Project Manager und bekomme von einem Team von Null Leuten einen Haufen Code. Ich muß jetzt entscheiden, ob der Code gut ist.
+Meine Situation ist jetzt eine andere als vorher: Ich bin ein Product Owner/Project Manager und bekomme von einem Team von Null Leuten einen Haufen Code. Ich muss jetzt entscheiden, ob der Code gut ist.
 
 Wie kann ich wissen, ob mein Team die Spec korrekt umgesetzt hat? Wie kann ich wissen, ob die Spec korrekt ist?
 
@@ -273,7 +273,7 @@ Ich fahre das volle Programm zu Hause natürlich nicht.
 Für eine Kata reicht mir weniger als für einen Dienst, den andere Leute betreiben.
 Wenn ein Container ins Spiel kommt, kann ich gezielt das Image prüfen. Für einen kleinen CLI-Befehl bringt mir meist ein guter Test am Ein- und Ausgang mehr.
 
-Je größer das Projekt ist, je mehr User Stories und Tests es umfasst, je mehr Dependencies es rein zieht, um so mehr Prüfungen muß ich formal einführen, um sicher zu stellen, daß alles auf Spur bleibt.
+Je größer das Projekt ist, je mehr User Stories und Tests es umfasst, je mehr Dependencies es rein zieht, um so mehr Prüfungen muss ich formal einführen, um sicher zu stellen, dass alles auf Spur bleibt.
 
 ## Ein Durchlauf mit OpenCode
 
@@ -288,7 +288,7 @@ Die Zookeeper Kata stellt mit zwei CLI-Stubs eine Service Discovery nach, wie si
 - Datenbankserver werden neu generiert, testen sich selbst, holen in der Replikation auf und melden sich zum Dienst. Der Server registriert seinen Dienst-Endpunkt (`<ipv4>:3306`) bei einem Zookeeper in einem Verzeichnis, das den Cluster spezifiziert.
 - Client subscribe sich für ein Verzeichnis und holen sich bei Änderungen eine komplette Liste aller Endpunkte für diesen Cluster. Sie materialisieren diese Liste in einer lokalen Datei und on-connect wählen sie zufällig einen Endpunkt aus der Liste aus.
 
-Auf diese Weise muß nicht für jeden Connect der Server befragt werden,
+Auf diese Weise muss nicht für jeden Connect der Server befragt werden,
 Änderungen propagieren sich durch das PubSub sofort,
 und Datenbankserver können jederzeit aus dem Pool genommen werden oder neu in den Pool geschubst werden.
 
@@ -332,7 +332,7 @@ Das sind die Tests, die ich selber dafür schreiben würde.
 ![Im Verzeichnis developer liegen die datierten Epics mit User Stories, Tickets und Review sowie das gemeinsame Glossar.](llms-for-software.037.webp)
 
 Ich habe eine `specialization-workflow` Skill, die eine bestimmte Arbeitsweise erzwingt - wir gehen von einem allgemeinen Freitext-Interview in eine Reihe von 
-User Stories. Dann gehen wir von den User Stories, die beschreiben, WAS gemacht werden soll, zu den Tickets, die sagen, WIE das zu erfolgen hat und wie es strukturiert werden muß. Schließlich erfolgt die Codegenerierung und die Abnahme.
+User Stories. Dann gehen wir von den User Stories, die beschreiben, WAS gemacht werden soll, zu den Tickets, die sagen, WIE das zu erfolgen hat und wie es strukturiert werden muss. Schließlich erfolgt die Codegenerierung und die Abnahme.
 
 Das alles hinterlege ich im Repo als Entwicklungsgeschichte.
 
@@ -348,7 +348,7 @@ Wir nennen das `specialization-workflow`, weil die Gegenstände unserer Arbeit s
 
 ![Ein Commit-Skill beschreibt, wann er geladen wird, wie Änderungen aufzuteilen sind und was in die Nachricht gehört.](llms-for-software.039.webp)
 
-Ich verwende Skills. Sie halten fest, wie ich bestimmte Dinge haben will, ohne daß ich das jedesmal vom Urschleim her erklären muß.
+Ich verwende Skills. Sie halten fest, wie ich bestimmte Dinge haben will, ohne dass ich das jedesmal vom Urschleim her erklären muss.
 
 Zum Beispiel `git-commit`: Warum braucht es dafür einen Git-Skill? Das Modell kann doch Git.
 
@@ -427,7 +427,7 @@ Die Abschnitte muss ich vor der Freigabe lesen. Sonst hätte ich sie mir sparen 
 ![Eine Race Condition dient als Ausgangspunkt, um konkurrierende Zugriffe im ganzen Projekt zu untersuchen.](llms-for-software.048.webp)
 
 Manchmal werde ich beim Review im Code einen Fehler finden.
-Es ist sehr wahrscheinlich, daß der Fehler nicht in einer Zeile steckt, sondern die Zeile repräsentativ für eine fehlende Annahme oder Unterspezifikation ist.
+Es ist sehr wahrscheinlich, dass der Fehler nicht in einer Zeile steckt, sondern die Zeile repräsentativ für eine fehlende Annahme oder Unterspezifikation ist.
 
 Weise ich eine Korrektur der Zeile an, fixiert sich das Modell auf diese Zeile und den Sonderfall dort.
 
