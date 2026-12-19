@@ -26,6 +26,6 @@ In
 von Sun wird die verzweifelte derzeitige Situation recht schön deutlich: 
 Man startet bis zu 32 Instanzen von MySQL auf derselben Kiste, nutzt also 8 <strike>Cores</strike> Threads pro mysqld - die einzelnen mysqld haben aber nichts gemeinsam und könnten genauso gut auch auf anderen Kisten laufen.
 
-Man kann sich leicht ausrechnen, daß das derzeit für Sun keine sehr befriedigende Situation ist. 
+Man kann sich leicht ausrechnen, dass das derzeit für Sun keine sehr befriedigende Situation ist. 
 Sicherlich ist man intern gerade intensiv dabei, das zu ändern. 
 Bis dahin jedoch ist eine 256-Core-Box für ein normales MySQL-Setup eher nicht so schick.
