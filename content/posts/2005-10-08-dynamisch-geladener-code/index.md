@@ -11,19 +11,19 @@ title: Dynamisch geladener Code
 aliases:
   - /2005/10/08/dynamisch-geladener-code.html
 ---
-Inzwischen bin ich so weit, daß ich viele
+Inzwischen bin ich so weit, dass ich viele
 Unix-Kommandozeilenprogramme zwar nützlich finde, aber in einem
 größeren Maßstab als unhandlich und schlecht wiederzuverwenden
-ansehe. Das liegt daran, daß das Konzept der Pipeline und der
+ansehe. Das liegt daran, dass das Konzept der Pipeline und der
 Kommandozeile zwar sehr mächtig sind, insbesondere wenn man sie
 mit einer guten Shell verwendet, aber einen nur so weit bringen.
 
-Manchmal muß man doch richtigen Code schreiben, und wenn man
+Manchmal muss man doch richtigen Code schreiben, und wenn man
 dann den Compiler oder auch nur eine Scriptsprache schwingen
-muß, dann nützen einem die ganzen Kommandozeilen-Utilities gar
+muss, dann nützen einem die ganzen Kommandozeilen-Utilities gar
 nichts mehr.
 
-Ja, es geht sogar so weit, daß sich diese ganzen Hilfsmittel als
+Ja, es geht sogar so weit, dass sich diese ganzen Hilfsmittel als
 gefährlich erweisen, wenn irgendein Schlaumeier in seiner
 Gedankenlosigkeit Benutzereingaben und Kommandozeilenbefehle
 zusammenmischt und dann ohne das Gehirn einzuschalten an
@@ -32,7 +32,7 @@ Perl ist voll von solchen bedauerlichen Betriebsunfällen und
 tausende von deface-ten Webseiten existieren, um Zeugnis davon
 abzulegen.
 
-Recode ist so ein Utilitiy gewesen, daß ich nützlich gefunden
+Recode ist so ein Utilitiy gewesen, dass ich nützlich gefunden
 hätte, wenn ich es - damals - in den nn hätte einbauen können.
 Aber eine librecode gab es nicht - immerhin hat man einen
 Bugreport irgendwann erhört und eine solche erzeugt und so war
@@ -43,7 +43,7 @@ Tidy ist ebenso ein Fall, der als Bibliothek sehr viel
 nützlicher gewesen wäre als als Kommandozeilenprogramm, und
 immerhin gibt es inzwischen auch eine Libtidy, auch wenn Suse
 Tidy per Default ohne diese baut und man daher das Suse-Paket
-erst einmal durch was richtiges ersetzen muß, bevor man sich ein
+erst einmal durch was richtiges ersetzen muss, bevor man sich ein
 zeitgemäßes PHP5 übersetzt.
 
 Es gibt eine ganze Reihe von Programmen, die ich ebenfalls sehr
@@ -152,14 +152,14 @@ Der dritte Teil, `func.h`, ist winzig klein:
 extern int func(int para);
 ```
 
-Die `"extern`-Anweisung in dieser Include-Datei muß in `prog.c` eingebunden
-werden. Sie macht dem Compiler, der `prog.c` übersetzt, klar, daß es eine
+Die `"extern`-Anweisung in dieser Include-Datei muss in `prog.c` eingebunden
+werden. Sie macht dem Compiler, der `prog.c` übersetzt, klar, dass es eine
 Funktion `func()` gibt, und welche Parameter sie ergibt sowie welches Ergebnis
-sie liefert. Ohne diese Include-Datei würde der Compiler nicht wissen, daß
+sie liefert. Ohne diese Include-Datei würde der Compiler nicht wissen, dass
 es eine solche Funktion gibt und einen Fehler generieren. Mit dem Include
 vertagt er seine Entscheidung auf später, und generiert lediglich eine
 "undefined reference" auf die Funktion, die dann zu einem späteren Zeitpunkt
-gefunden und gelinkt werden muß.
+gefunden und gelinkt werden muss.
 
 Bevor wir uns das genauer ansehen, hier erst einmal das
 Makefile: 
@@ -238,7 +238,7 @@ zugeügt wird, wenn man dies nicht abbestellt.
 
 Der C-Startupcode, der sich auch um die Parameterbehandlung mit
 argc und argv kümmert, ruft dann `main` auf. Er kann dies, weil
-`main` ein definiertes (und exportiertes) Symbol ist, sodaß er
+`main` ein definiertes (und exportiertes) Symbol ist, sodass er
 die Funktion finden kann.
 
 ## Eine statische Bibliothek bauen und verwenden
@@ -294,13 +294,13 @@ aktualisieren von Bibliotheksmodulen) fügen wir `func.o` in die
 neue Bibliothek ein. 
 
 Mit Hilfe der Suboption `c` (`Create`, Anlegen der Bibliothek
-bei Bedarf) sorgen wir dafür, daß die Bibliothek auch erzeugt
+bei Bedarf) sorgen wir dafür, dass die Bibliothek auch erzeugt
 wird, wenn sie noch nicht existiert. 
 
 Die Suboption `s` erzeugt einen Objektindex im Archiv oder
 aktualisiert diesen. Dies erleichtert dem Linker später die
 Arbeit, wenn er das Programm aus Bibliotheksmodulen
-zusammenbauen muß.
+zusammenbauen muss.
 
 Unser Programm-Modul `prog.o` enthält nun ein undefined Symbol,
 `func`. Mit der Option `-L` setzen wir den Suchpfad für
@@ -317,9 +317,9 @@ hinzugefügt wird - in unserem Beispiel `printf`. Aber `printf`
 war ja sowieso schon auf der Liste der undefinierten Symbole,
 denn es wird ja auch in `prog.o` verwendet.
 
-Es ist wichtig, eine Bibliothek so zu schreiben, daß sie aus
+Es ist wichtig, eine Bibliothek so zu schreiben, dass sie aus
 vielen kleinen Objektdateien besteht - jeweils eine Funktion pro
-Objektdatei. Das muß so sein, weil der Linker für jedes
+Objektdatei. Das muss so sein, weil der Linker für jedes
 undefined symbol die Objektdatei aus dem Archiv extrahiert und
 dem Programm hinzufügt, die eine Definition für das gesuchte
 Symbol enthält. Wenn die Objektdateien groß sind und viele
@@ -336,8 +336,8 @@ schreiben und in dem wir `func` verwenden, eine Kopie von
 starten, dann stehen auf dem Rechner drei oder vier Kopien von
 `func` im Speicher.
 
-Das muß nicht so sein. Wir können - wieder ohne Code zu ändern -
-unser Programm so bauen, daß es stattdessen dynamische
+Das muss nicht so sein. Wir können - wieder ohne Code zu ändern -
+unser Programm so bauen, dass es stattdessen dynamische
 Bibliotheken verwendet. Eine dynamische Bibliothek wird immer
 als Ganzes geladen, steht dafür aber nur einmal im Speicher.
 Wenn also drei oder vier verschiedene Programme die Bibliothek
@@ -389,8 +389,8 @@ So wie man `nm` auf Objektdateien (`*.o`) und Bibliotheken
 (`*.a`) anwenden kann, kann man mit `objdump -T libfunc.so`
 eine Liste der in der .so-Datei definierten Symbole bekommen -
 leider bekommt man neben den interessanten Informationen auch
-noch eine ganze Menge Verwaltungsklimbim angezeigt, sodaß man
-das Ergebnis ein wenig filtern muß, bevor man es sinnvoll lesen
+noch eine ganze Menge Verwaltungsklimbim angezeigt, sodass man
+das Ergebnis ein wenig filtern muss, bevor man es sinnvoll lesen
 kann.
 
 Der eigentliche Build-Aufruf ist
