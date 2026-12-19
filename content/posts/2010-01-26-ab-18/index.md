@@ -35,13 +35,13 @@ ins Internet zu stellen oder als Privatanbieter 'frei ab 18' zu bewerten,
 als sich um das niedrigste legale Rating für seine Inhalte zu bemühen. Und
 so sind konsequenterweise auch meine Sites alle mit dem höchsten
 generierbaren ICRA-Label versehen, das Minderjährige konsequent ausschließt
-(wenn es denn jemanden kümmern würde, daß ein solches Label an meiner Site
+(wenn es denn jemanden kümmern würde, dass ein solches Label an meiner Site
 klebt).
 
 Der [neue Jugendmedienschutz-Staatsvertrag](http://blog.odem.org/2010/01/12/Arbeitsentwurf-JMStV--Stand-2009-12-07.pdf)
 ist nun nichts weiter als ein Hilferuf des Staates. Der Staat _will_ nun
 endlich nach Jugendschutzkriterien bewertete Angebote im Internet, und dabei
-muß er Bedingungen erzeugen, die einerseits bewirken, daß die Bewertungen
+muss er Bedingungen erzeugen, die einerseits bewirken, dass die Bewertungen
 nicht zu niedrig sind, andererseits es aber Anbietern nicht attraktiv
 erscheinen lassen, sich sicherheitshalber zu hoch zu bewerten oder gar
 unbewertet zu publizieren (was einer "ab 18"-Einstufung gleich käme).
@@ -49,9 +49,9 @@ unbewertet zu publizieren (was einer "ab 18"-Einstufung gleich käme).
 Der Arbeitsentwurf, der dabei veröffentlicht wurde, setzt allen Anbietern -
 Inhaltsanbietern, Hostern und Providern - jetzt die Pistole auf die Brust.
 Es ist die Art der Politik zu sagen "Löst dieses Problem jetzt, oder wir
-machen Regeln, mit denen niemand zufrieden ist". Blöd nur, daß die
+machen Regeln, mit denen niemand zufrieden ist". Blöd nur, dass die
 wirtschaftlichen Rahmenbedingungen sich dabei in jedem Fall so verändern
-werden, daß die Transaktionskosten für eine Veröffentlichung von irgendwas
+werden, dass die Transaktionskosten für eine Veröffentlichung von irgendwas
 steigen werden: Kostenlos ist grad teurer geworden.
 
 Andererseits ist das auch genau eine Linie der Politik der aktuellen
@@ -75,7 +75,7 @@ Die Analysen und Aufrufe von
 - [Nerdcore](http://www.nerdcore.de/wp/2010/01/25/zensur-dank-jugendschutz/) und 
 - [Ingo Jürgensmann](http://blog.windfluechter.net/archives/889-Zensur-ueber-Umweg-des-Jugendmedienschutz-Staatsvertrags.html)
 
-zeigen die wichtigen Punkt auf. Sie zeigen aber nicht, daß sich hier gerade
+zeigen die wichtigen Punkt auf. Sie zeigen aber nicht, dass sich hier gerade
 eine unheilige Allianz von Politik und Großmedien aufbaut, denen eine solche
 Entwicklung genau die gewünschten Veränderungen erzeugt: 
 
@@ -88,7 +88,7 @@ Entwicklung genau die gewünschten Veränderungen erzeugt:
    legitimieren  und die Bedarfsträger können endlich mit Identitäten statt
    IP-Nummern operieren, wenn sie ermitteln wollen.
 4. Mit diesen Identitäten lassen sich auch Meldungen und ihre Weitergabe
-   ausgezeichnet tracken, sodaß wir auch eine technische Basis für den
+   ausgezeichnet tracken, sodass wir auch eine technische Basis für den
    Verteilschlüssel der Einnahmen aus dem neuen Leistungsschutzrecht
    haben.
 
