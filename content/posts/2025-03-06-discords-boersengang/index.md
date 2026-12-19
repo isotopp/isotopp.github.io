@@ -40,7 +40,7 @@ kann Bilder und Emojis einbetten,
 und der Chat kann auch als Filesharing/Dateitransport-Dienst verwendet werden.
 
 Der Dienst ist auch nicht föderiert, und der Client einigermaßen kontrolliert.
-Das heisst, man hat 95 % des Spam-Problems nicht, das zum Beispiel Google Hangouts vor 10 Jahren
+Das heißt, man hat 95 % des Spam-Problems nicht, das zum Beispiel Google Hangouts vor 10 Jahren
 durch Förderation mit XMPP Instanzen hatte, die speziell zum Versenden von Spam gebaut wurden.
 Google konnte das Probem  am Ende nur durch die Abriegelung von Hangouts lösen.
 Außerdem gibt so genau eine offizielle Timeline, und es gibt keinen Lag durch Nachrichten-Ausbreitung zwischen Servern.
@@ -95,7 +95,7 @@ Und sobald man E2EE macht, hat man
 und das alles notlos, weil für mehr als 99 % aller Anwendungsfälle E2EE ein Antifeature ist.
 Der Dienst würde profitieren, wenn er das Feature nicht hätte, 
 da die Inhalte im virtuellen Server im Grunde öffentlich sind (jedenfalls nicht geheim),
-und man nun arbeiten muß, um die oben angedeuteten Eigenschaften bereit zu stellen.
+und man nun arbeiten muss, um die oben angedeuteten Eigenschaften bereit zu stellen.
 
 Ein Dienst, den man sich anschauen sollte, ist das [hier reviewte Revolt](https://itsfoss.com/revolt/).
 Dem fehlen noch eine Reihe von Features für Parity, aber es scheint ein sehr guter Ansatz zu sein.
