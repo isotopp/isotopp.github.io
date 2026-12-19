@@ -135,11 +135,11 @@ $ cvs status -v
 $ cvs annotate <datei> | less
 ```
 
-# CVS - Paßworte und Optionen
+# CVS - Passworte und Optionen
 
 ![2000/12/cvs-007.gif](cvs-007.gif)
 
-- Paßworte werden in der Datei .cvspass abgelegt
+- Passworte werden in der Datei .cvspass abgelegt
   - Verschlüsselung nur schwach
 ```console
 kk@wwwx ~ $ cat .cvspass
@@ -191,11 +191,11 @@ $ cvs init
 
 - `CVSROOT/config`
   - `SystemAuth="no"`
-    - Unix-Paßwortdatei wird nicht beachtet.
+    - Unix-Passwortdatei wird nicht beachtet.
   - `passwd`
     - Drei Spalten
       - User
-      - Paßwort
+      - Passwort
       - Unix-User-Mapping
   - `3readers`
     - Ein Username pro Zeile
