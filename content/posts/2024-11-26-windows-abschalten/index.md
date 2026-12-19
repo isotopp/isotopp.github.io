@@ -32,7 +32,7 @@ Ich könnte warten.
 Dann geht er nach 30 Minuten idle aus. 
 Aber das sind 30 Minuten 80 Watt für nix.
 
-Man kann einem Windows auf der Kommandozeile sagen, daß es ritellen Selbstmord begehen soll:
+Man kann einem Windows auf der Kommandozeile sagen, dass es ritellen Selbstmord begehen soll:
 [Shutdown Command](https://learn.microsoft.com/en-us/windows-server/administration/windows-commands/shutdown)
 
 ```
@@ -48,7 +48,7 @@ $ ssh Admin@rtx.local "shutdown /s /f /t 0"
 Password:
 ```
 
-Das Paßwort stört.
+Das Passwort stört.
 
 # Passwordless `ssh` for `Admininstrators`
 
@@ -69,7 +69,7 @@ Dann ist es so:
 
 Beachte, dass das nicht per User ist, sondern Shared für alle User, die in `Administrators` sind.
 
-Nun gut, ist ja eine Personal Workstation, gibt also nur einen User und der ist immer Administrator, also muß das immer nach da und nie nach `%HOME%\.ssh`.
+Nun gut, ist ja eine Personal Workstation, gibt also nur einen User und der ist immer Administrator, also muss das immer nach da und nie nach `%HOME%\.ssh`.
 
 ```console
 # Get the public key file generated previously on your client
