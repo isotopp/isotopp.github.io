@@ -19,7 +19,7 @@ Klar kann ich.  Wo ich arbeite machen wir etwas, das wir
 [Testing in Production]({{< relref "2011-12-02-testing-in-production.md" >}})
 nennen.
 
-Für Lasttests bedeutet das, daß wir einzelne Systeme im Loadbalancer so
+Für Lasttests bedeutet das, dass wir einzelne Systeme im Loadbalancer so
 lange relativ höher gewichten bis sie Probleme bekommen und umfallen.  Zur
 Kontrolle legen wir mit Apache Siege eine Reihe von Sensor-Requests in das
 zu testende System, nicht zur Lastgenerierung, sondern um zu sehen, wann die
@@ -44,7 +44,7 @@ Replication Delay legt das Krisenfenster in die Zeit zwischen 16:53 (Delay
 Spike) und 17:00 (Recovery).
 
 Zur selben Zeit auch ein Disk Read Spike.  Read Spikes sind ungewöhnlich,
-weil das betreffende System so dimensioniert ist, daß es seinen Working Set
+weil das betreffende System so dimensioniert ist, dass es seinen Working Set
 praktisch vollständig im Hauptspeicher halten kann:
 
 ![System: Disk I/O Operations](mysql-problem2-disk-read-spike.png)
