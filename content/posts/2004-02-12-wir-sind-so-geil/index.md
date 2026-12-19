@@ -14,12 +14,12 @@ Wir sind so geil,
 [wir sprechen XML](http://www.supergarv.de/serendipity/archives/311_s9y_Individualisierter_RSSFeed_per_Conditional_Get.html).
 Nicht irgendein XML, nein, sogar RSS.
 
-Nicht, daß mich jemand falsch versteht: Ich liebe S9Y und ich respektiere
-Garvins Arbeit. Es ist nur einer dieser Tage, an denen ich glaube, daß ich
-mich an den Kopf fassen muß.
+Nicht, dass mich jemand falsch versteht: Ich liebe S9Y und ich respektiere
+Garvins Arbeit. Es ist nur einer dieser Tage, an denen ich glaube, dass ich
+mich an den Kopf fassen muss.
 
 Da sitzt ein Haufen Leute aufeinander und schwallt sich mit "Blogriffen" und
-Wortblödungen zu, daß
+Wortblödungen zu, dass
 [nicht nur mir](http://www.naomiwatts.info/serendipity/archives/104_Blogwhat__Blogroll_blogarama_blogtree_blogwise_blogcheck_blogoo.html)
 ganz blümerant im Schädel wird. Oder
 [wundert sich öffentlich](http://blogosfear.org/eintrag.php?id=29), warum
@@ -30,11 +30,11 @@ rumschwappt, der dies alles schwierig macht. Es ist nicht nur die
 verwirrende Vielfalt von nicht richtig durchdachten und nicht richtig
 interoperablen Formaten mit Versionsnummern, die sich
 [nur in Hundersteln unterscheiden](http://uckan.info/wasistrss.htm#a1), aber
-alle mit 0 anfangen. Es ist auch nicht, daß diese Formate weder richtig
+alle mit 0 anfangen. Es ist auch nicht, dass diese Formate weder richtig
 spezifiziert sind, noch die Inhalte in diesen sogenannten Formaten in den
 meisten Fällen richtig validiert sind.
 
-Es ist auch noch so, daß sich diese ganze Technik wie Dreck skaliert. Da
+Es ist auch noch so, dass sich diese ganze Technik wie Dreck skaliert. Da
 habe ich nun also einen dieser megageilen RSS-Aggregatoren, die nur unter
 Windows zu kriegen sind und kann endlich 378 Blogs auf einmal lesen, ohne
 dabei sterben zu müssen ([Manche Nisis](http://beissholz.de/pivot/entry.php?id=178) behaupten das
@@ -51,17 +51,17 @@ geschrieben."
 Nur, wenn ich den Code in S9Y richtig gelesen habe, macht es genau dies -
 kein Stück mehr Informationsgehalt. Es wird der tatsächliche Content meines
 Eintrages nicht an den gepingten Service geposted. Dann kann er auch nicht
-von dort runtergeladen werden, sondern muß direkt von meinem Blog geholt
+von dort runtergeladen werden, sondern muss direkt von meinem Blog geholt
 werden.
 
 Es wird nicht mal eine eindeutige ID generiert, oder die URL des neuen
 Eintrages abgeliefert, nur die Base-URL des Blogs und ggf. die Base-URL des
 RSS-Feeds. Also kann sich ein Client vom Pingservice nicht einmal eine Liste
-der Einträge, die neu sind, runterladen, sondern muß sich das einzeln von
+der Einträge, die neu sind, runterladen, sondern muss sich das einzeln von
 den Blogs geben lassen. Wieviel schlauer wäre es, den Content gezippt im
 Batch direkt vom Pingservice zu ziehen?
 
-Garvin schreibt jetzt in seinem Artikel, daß man auch den RSS-Feed eines
+Garvin schreibt jetzt in seinem Artikel, dass man auch den RSS-Feed eines
 Blogs normal nicht nach "alle Artikel seit dem x.y.2004" fragen kann, oder
 alle Artikel seitdem URL z veröffentlicht wurde". Man kann auch nicht sagen
 "Ich hab schon r, s, t, x, y, z" und das Blog antwortet "Dann fehlen Dir u,
