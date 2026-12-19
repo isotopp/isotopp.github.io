@@ -81,7 +81,7 @@ struct  dinode
 ```
 
 *Bild 2: Aufbau einer I-Node eines modernen UNIX-Dateisystems. 
-Die Datenstruktur paßt in ein Feld von 128 Bytes, 
+Die Datenstruktur passt in ein Feld von 128 Bytes, 
 sodass ein Hardware-Plattenblock 8 I-Nodes halten kann.
 Sie enthält alle Metainformationen über eine Datei mit Ausnahme der Namen der Datei.*
 
@@ -97,7 +97,7 @@ In diesem indirekten Datenblock werden jetzt die Blocknummern der weiteren Daten
 Bei einer angenommenen Blockgröße von einem Kilobyte können in einem indirekten Block 256 Blocknummern gespeichert werden, 
 von denen jede einen Datenblock von einem Kilobyte adressiert.
 Zusammen mit den direkten Datenblöcken können also Dateien bis zu einer Größe von 266 KB angelegt werden,
-ohne daß mehr als eine Ebene der Indirektion durchlaufen werden muss.
+ohne dass mehr als eine Ebene der Indirektion durchlaufen werden muss.
 Modernere Dateisysteme, die mit einer Blockgröße von 8 Kilobyte arbeiten, bringen 2048 Blocknummern in einem Block unter 
 und können so bis zu 16 Megabyte große Dateien mit einem einzigen indirekten Block verwalten.
 
@@ -210,7 +210,7 @@ Je kleiner die Verwaltungseinheiten des Dateisystems sind, umso effektiver kann 
 Andererseits ist der Datendurchsatz eines Dateisystems um so größer, je größer die Blöcke sind, die es verwaltet.
 Und schließlich kann man bei der Verwendung von großen Datenblöcken oft mehrfach indirekte Blöcke einsparen und macht das Dateisystem auf diese Weise schneller und reduziert den Verwaltungsaufwand.
 In modernen UNIX-Dateisystem löst man dieses Dilemma, indem man ein Dateisystem mit einer relativ großen Blockgröße (meistens 8 Kilobyte) anlegt, Dateienden aber in speziellen Blöcken, den Fragmenten, speichert.
-Fragmente werden erzeugt, in dem man einen normalen Plattenblock in mehrere gleich grosse Teilblöcke unterteilt, die jeweils das Dateiende einer anderen Datei aufnehmen können. 
+Fragmente werden erzeugt, in dem man einen normalen Plattenblock in mehrere gleich große Teilblöcke unterteilt, die jeweils das Dateiende einer anderen Datei aufnehmen können. 
 
 ![1994/02/bsdfragment.gif](bsdfragment.gif)
 
@@ -218,17 +218,17 @@ Fragmente werden erzeugt, in dem man einen normalen Plattenblock in mehrere glei
 
 Auf diese Weise werden die Dateienden verschiedener Dateien praktisch in einem Block zusammen komprimiert und der Verlust an Plattenplatz durch nicht ausgenutzte Blöcke wird reduziert.
 Trotzdem kann das Dateisystem die meiste Zeit mit vollständigen, großen Blöcken arbeiten und so hohe Geschwindigkeiten erreichen.
-Der Nachteil dieses Systems ist, daß ein Dateiende unter Umständen mehrfach umkopiert werden muss, wenn eine Datei wächst:
+Der Nachteil dieses Systems ist, dass ein Dateiende unter Umständen mehrfach umkopiert werden muss, wenn eine Datei wächst:
 Zunächst passt das Dateiende noch in sein Fragment hinein, wenn es wächst, muss jedoch ein größeres Fragment gesucht werden, das jedoch durch weitere Schreiboperationen sofort wieder überläuft, bis die Datei endlich den nächsten vollständigen Block füllt.
 Solche Kopieroperationen lassen sich vermeiden, wenn Anwendungsprogramme ihre Schreiboperationen der Blockgröße des Dateisystems anpassen.
 Da so etwas sehr unbequem ist, wenn man es selber programmieren muss, nimmt die C-Standardbibliothek in einem UNIX-System einem diese Arbeit ab:
-Sie fragt die Blockgröße des unterliegenden Dateisystems ab und stimmt ihre Schreibzugriffe so ab, daß mit maximaler Geschwindigkeit geschrieben werden kann.
+Sie fragt die Blockgröße des unterliegenden Dateisystems ab und stimmt ihre Schreibzugriffe so ab, dass mit maximaler Geschwindigkeit geschrieben werden kann.
 
-Weitere Geschwindigkeitsvorteile lassen sich erzielen, wenn man dafür sorgen kann, daß Dateien möglichst hintereinanderliegende Blöcke auf einer Platte belegen.
+Weitere Geschwindigkeitsvorteile lassen sich erzielen, wenn man dafür sorgen kann, dass Dateien möglichst hintereinanderliegende Blöcke auf einer Platte belegen.
 Die Platte kann in diesem Fall ihren internen Cache füllen und die Daten schneller abliefern.
 Außerdem entfallen Bewegungen des Schreib-/Lesekopfes der Platte.
 Wie man am Beispiel von DOS sehen kann, ist es leider ist es nicht damit getan, die Blöcke einer Datei hintereinander anzuordnen.
-Man muss ausserdem auch Platz lassen, damit Dateien wachsen können.
+Man muss außerdem auch Platz lassen, damit Dateien wachsen können.
 
 ![1994/02/fragmentierung.gif](fragmentierung.gif)
 
@@ -237,9 +237,9 @@ Man muss ausserdem auch Platz lassen, damit Dateien wachsen können.
 Moderne UNIX-Dateisysteme unterteilen eine Festplatte deswegen in Streifen von einigen Megabyte Größe, sogenannte cylinder groups.
 Jeder dieser Streifen enthält eine eigene kleine I-Nodetabelle und seinen Anteil an Datenblöcken.
 Neue Dateien werden in derjenigen Zylindergruppe angelegt, die im Verhältnis am meisten freie Datenblöcke aufzuweisen hat.
-Dadurch wird sichergestellt, daß solche Dateien gerade nicht direkt hintereinanderliegen, sondern genügend freien Platz haben, um zu wachsen.
+Dadurch wird sichergestellt, dass solche Dateien gerade nicht direkt hintereinanderliegen, sondern genügend freien Platz haben, um zu wachsen.
 Bei sehr langen Dateien wird außerdem nach dem Schreiben von jeweils einem Megabyte an Daten ein Wechsel der Zylindergruppe erzwungen:
-Man geht davon aus, daß man sehr lange Dateien sowieso nicht in einem Stück zusammenhängend lagern kann.
+Man geht davon aus, dass man sehr lange Dateien sowieso nicht in einem Stück zusammenhängend lagern kann.
 Stattdessen versucht man, die einzelnen Stücke möglichst groß zu machen. 
 
 ![1994/02/bsdlayout.gif](bsdlayout.gif)
@@ -250,7 +250,7 @@ das Verhältnis von belegten Datenblöcken zu belegten I-Nodes in allen cylinder
 Außerdem würde eine sehr lange Datei alle Datenblöcke, aber nur eine einzige I-Node in einer Zylindergruppe belegen.
 Die Daten zu den I-Nodes aller weiteren Dateien in derselben Zylindergruppe müssten dann auf andere Zylindergruppen verlagert werden, was dort wiederum das ausgewogene Verhältnis zwischen freien I-Nodes und freien Datenblöcken stören würde.
 Dadurch, dass man jeweils ein Megabyte einer sehr großen Datei auf eine andere Zylindergruppe verlagert, wird der Platz auf der Platte gleichmäßig verbraucht.
-Man verhindert, daß andere Dateien dann nicht mehr günstig auf der Platte angeordnet werden können.
+Man verhindert, dass andere Dateien dann nicht mehr günstig auf der Platte angeordnet werden können.
 
 ## Abgeleitete Dateisysteme
 
@@ -258,7 +258,7 @@ Die grundlegenden Strukturen des UNIX-Dateisystems wurden von Ritchie und Thomps
 Selbst das Entwicklerteam von BSD UNIX, das das Dateisystem vor 10 Jahren einer gründlichen Überarbeitung unterzogen hat, hat die zugrundeliegenden Ideen nicht verändert, sondern UNIX lediglich beigebracht, auf die Geometrie der Platte Rücksicht zu nehmen, um weitere Geschwindigkeitsgewinne zu erzielen.
 
 Das UNIX-Dateisystem ist dem nur halb so alten, aber wesentlich weniger effektiv organisierten MS-DOS Dateisystem in Sachen Geschwindigkeit, Zugriffsschutz und Benutzerfreundlichkeit weit überlegen.
-Die Ideen der UNIX-Entwickler waren letztlich so überzeugend, daß sie sich letztendlich im OS/2 HPFS und schließlich auch im Dateisystem von Windows NT wiederfinden.
+Die Ideen der UNIX-Entwickler waren letztlich so überzeugend, dass sie sich letztendlich im OS/2 HPFS und schließlich auch im Dateisystem von Windows NT wiederfinden.
 
 ![1994/02/mount.gif](mount.gif)
 
