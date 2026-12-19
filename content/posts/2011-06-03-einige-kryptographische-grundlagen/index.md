@@ -22,11 +22,11 @@ nie veröffentlicht. Das hole ich hier nach.
 Der Text sollte kryptographische Primitive und ihre Anwendung erklären und
 die Rechtslage mit der Technik verknüpfen.
 
-Weil ich uns die Mathematik erspart habe, muß man einige Annahmen glauben,
+Weil ich uns die Mathematik erspart habe, muss man einige Annahmen glauben,
 anstatt sich durch die Beweise zu kämpfen: Es gibt Algorithmen, die in einer
 Richtung wenig Aufwand brauchen, etwa die Multiplikation einiger Zahlen. Die
 umgekehrte Richtung ist dagegen sehr aufwendig, weil keine Abkürzung
-existiert: Aus einem bekannten Produkt muß man die unbekannten Faktoren
+existiert: Aus einem bekannten Produkt muss man die unbekannten Faktoren
 bestimmen.
 
 Mit solchen Algorithmen kann man Verschlüsselungssysteme bauen.
@@ -45,7 +45,7 @@ entsprechende Mathematik zu beherrschen.
 Aber von vorne:
 
 Eine Grundaufgabe der Kryptographie: Ein Sender, Andreas, möchte einer
-Empfängerin, Birgit, eine Nachricht senden, ohne daß Dritte mithören können.
+Empfängerin, Birgit, eine Nachricht senden, ohne dass Dritte mithören können.
 Die Nachricht heißt Message (M). Andreas verschlüsselt sie mit einer
 allgemein bekannten und gut untersuchten Verschlüsselungsfunktion. Diese
 braucht einen geheimen Schlüssel, den Key (K).
@@ -62,7 +62,7 @@ nicht der Schlüssel wäre.
 
 Andreas verschlüsselt seine Nachricht an Birgit, weil er sich bedroht fühlt. 
 
-Wer sich mit Sicherheit beschäftigt, muß die Bedrohung ausformulieren und
+Wer sich mit Sicherheit beschäftigt, muss die Bedrohung ausformulieren und
 die Ziele und Fähigkeiten des Angreifers benennen. Erst daraus lassen sich
 die Gefahren ableiten und vorgeschlagene Abwehrmaßnahmen bewerten.
 
@@ -79,16 +79,16 @@ Ein Kryptosystem kann den Inhalt einer Nachricht geheim halten: Nur Absender
 und Empfänger können ihn kennen, Dritte nicht. Eine schwächere Forderung
 wäre, eine Nachricht integer zu halten, also Veränderungen der Nachricht
 durch Dritte erkennbar zu machen. Eine stärkere Forderung wäre, nicht nur
-den Inhalt einer Nachricht vertraulich zu halten, sondern die Tatsache, daß
+den Inhalt einer Nachricht vertraulich zu halten, sondern die Tatsache, dass
 zwei bestimmte Personen überhaupt miteinander kommuniziert haben, zu
 verbergen - Unbeobachtbarkeit.
 
 Man kann fordern, die Identitäten des Senders und des Empfängers voreinander
-zu verbergen - dann hat man Anonymität. Oder man kann fordern, daß die
+zu verbergen - dann hat man Anonymität. Oder man kann fordern, dass die
 Identitäten des Senders und des Empfängers beweisbar bekannt und unfälschbar
 sind, dann bekommt man Authentizität.
 
-Man kann fordern, daß ein System trotz gefälschter oder defekter Nachrichten
+Man kann fordern, dass ein System trotz gefälschter oder defekter Nachrichten
 verfügbar bleibt.
 
 Angreifer können versuchen, diese Schutzziele zu vereiteln. Man kann ihnen
@@ -121,7 +121,7 @@ Daher müssen solche Systeme immer "Key Recovery" erlauben, also eine
 Kontrolle der Firma steht.
 
 Speicherverschlüsselung ohne Key Recovery ist wertlos, und bei der
-Diskussion über Key Recovery zählt nicht, daß sie existiert, sondern wer die
+Diskussion über Key Recovery zählt nicht, dass sie existiert, sondern wer die
 Recovery Keys kontrolliert.
 
 
@@ -132,7 +132,7 @@ Auguste Kerckhoffs hat 1883 das
 formuliert. Der frühe Kryptograph untersuchte kryptographische Verfahren
 und stellte eine Reihe von Anforderungen an Kryptosysteme auf.
 
-In einer modernen Formulierung besagt das Kerckhoffsche Prinzip, daß die
+In einer modernen Formulierung besagt das Kerckhoffsche Prinzip, dass die
 Sicherheit eines Kryptosystems nicht von der Geheimhaltung des verwendeten
 Algorithmus abhängen darf, sondern nur von der Geheimhaltung der verwendeten
 Schlüssel.
@@ -141,7 +141,7 @@ Schärfer formuliert: Ein Kryptosystem, dessen Algorithmen nicht allgemein
 bekannt und durch viele anerkannte Kryptographen untersucht und bestätigt
 worden sind, ist wahrscheinlich unsicher und sollte nicht verwendet werden.
 
-Wir können nach dem heutigen Stand der Mathematik nicht beweisen, daß ein
+Wir können nach dem heutigen Stand der Mathematik nicht beweisen, dass ein
 Algorithmus unangreifbar ist. Wir können lediglich unsere hellsten Köpfe auf
 einen Algorithmus loslassen. Wenn die dann alle scheitern (und was das
 bedeutet, klären wir gleich), dann ist der Algorithmus wahrscheinlich zur
@@ -157,7 +157,7 @@ zur Verschlüsselung von DVD-Inhalten ist zum Beispiel ein solches System:
 Seine Schlüssellänge ist mit 40 Bit sowieso zu kurz. Eine Analyse des
 Algorithmus reduzierte die effektive Schlüssellänge sogar auf 16 Bit.
 Bei der Entwicklung von CSS hatte eine ausreichende Analyse gefehlt.
-Damit läßt sich CSS mit trivialer Rechenleistung angreifen und ist etwa
+Damit lässt sich CSS mit trivialer Rechenleistung angreifen und ist etwa
 so sicher wie Klartext.
 
 Ein anderes Beispiel ist der vom GSM-Konsortium selbstgekochte 
@@ -167,22 +167,22 @@ anerkannten Algorithmus zu nehmen. Auch die verschiedenen Varianten von A5
 sind gebrochen worden und mit diesen (inzwischen nicht mehr verwendeten)
 Algorithmen verschlüsselte Kommunikation ist abhörbar geworden.
 
-Jedes Verschlüsselungsverfahren läßt sich brechen, indem man einfach alle
+Jedes Verschlüsselungsverfahren lässt sich brechen, indem man einfach alle
 möglichen Schlüssel durchprobiert. Diesen Angriff nennt man einen 'brute
 force'-Angriff. Damit er gelingen kann, müssen zwei Dinge gelten:
 
-Einmal muß man überhaupt mitbekommen, daß man fertig ist.
+Einmal muss man überhaupt mitbekommen, dass man fertig ist.
 
 Bei einem Brute Force-Angriff entschlüsselt man eine verschlüsselte
 Nachricht (also unlesbaren Bitsalat) mit dem falschen Schlüssel (bekommt
 also anderen unlesbaren Bitsalat). Erwischt man zufällig den korrekten
-Schlüssel, bekommt man lesbaren Text - und muß diese Situation erkennen. Das
+Schlüssel, bekommt man lesbaren Text - und muss diese Situation erkennen. Das
 heißt, es hilft, wenn man ein wenig über den Klartext weiß ('es handelt sich
 um englischen Text', 'am Ende des Textes ist eine CRC32-Prüfsumme über alle
 vorhergehenden Bytes, und wenn die Prüfsumme aufgeht, ist die Nachricht
 korrekt').
 
-Hat man solches Wissen nicht, muß man raten - etwa wenn die Nachricht nur
+Hat man solches Wissen nicht, muss man raten - etwa wenn die Nachricht nur
 gültige Zeichen in dem und dem Zeichensatz enthält und die relativen
 Häufigkeiten der Buchstaben in etwa dem Muster englischer Sprache
 entsprechen, dann ist die Nachricht möglicherweise korrekt entschlüsselt
@@ -196,28 +196,28 @@ waren jedoch mit demselben Schlüssel verschlüsselt, der auch für andere
 wichtige Nachrichten verwendet worden ist.
 
 Wenn man das Wetter an der Position des U-Bootes kennt und weiß, wie ein
-militärischer Wetterbericht abgefaßt wird, dann kann man den Klartext der
+militärischer Wetterbericht abgefasst wird, dann kann man den Klartext der
 Wettermeldung des U-Bootes recht gut vorhersagen und hat eine gute
 Stopp-Bedingung für einen Brute Force-Angriff.
 
-Zum anderen muß man fertig werden können. Der Schlüsselraum (alle möglichen
-K) muß klein genug sein, daß die Entschlüsselungsmaschine alle Schlüssel in
+Zum anderen muss man fertig werden können. Der Schlüsselraum (alle möglichen
+K) muss klein genug sein, dass die Entschlüsselungsmaschine alle Schlüssel in
 der verfügbaren Zeit durchprobieren kann.
 
-Wenn man weiß, daß die Nachricht etwa das Datum des Angriffes eines Gegners
+Wenn man weiß, dass die Nachricht etwa das Datum des Angriffes eines Gegners
 enthält ('Angriff im Morgengrauen!'), dann ist die Nachricht wertlos,
 nachdem der Angriff des Gegners erfolgt ist. Ist der Schlüsselraum so groß,
-daß es unmöglich ist, die verschlüsselte abgefangene Nachricht vor dem
+dass es unmöglich ist, die verschlüsselte abgefangene Nachricht vor dem
 Morgengrauen zu entschlüsseln, indem man alle möglichen Schlüssel
 durchprobiert, dann ist das Verfahren _sicher_.
 
-Man muß also die Schlüssellänge so wählen, daß sie der benötigten
+Man muss also die Schlüssellänge so wählen, dass sie der benötigten
 Schutzfrist gegen einen Brute Force-Angriff genügt. Angenommen, man hätte
 [1933](http://de.wikipedia.org/wiki/Reichstagswahl_1933) elektronisch wählen
 können und jemand hätte die Wahlnachrichten mit Absenderkennungen damals
-aufzeichnen, aber nicht entschlüsseln können - wie lange muß ein solches
+aufzeichnen, aber nicht entschlüsseln können - wie lange muss ein solches
 System die Nachrichten gegen Brute Force schützen
-(technologischen Fortschritt eingerechnet)? Muß ein militärisches System für
+(technologischen Fortschritt eingerechnet)? Muss ein militärisches System für
 taktische Kommunikation ('Angriff im Morgengrauen') oder ein elektronisches
 Wahlsystem sicherer sein? Wieviel sicherer?
 
@@ -226,7 +226,7 @@ Genau.
 Darum haben wir keine Wahlcomputer und keine elektronischen Wahlen über
 Netzwerk.
 
-Läßt sich der Schlüssel K effizienter ermitteln als durch Brute Force, gilt
+Lässt sich der Schlüssel K effizienter ermitteln als durch Brute Force, gilt
 das System als _gebrochen_.
 
 Das ist etwas anderes als _unsicher_. Es gibt unsichere Systeme, die nicht
@@ -245,7 +245,7 @@ Andererseits existiert der DES-Nachfolger
 hat einen K-Raum mit 2^256 Einträgen, aber AES ist
 [gebrochen](http://en.wikipedia.org/wiki/Advanced_Encryption_Standard#Known_attacks) -
 der K-Raum ist auf 2^200 Einträge reduziert, also kleiner als Brute Force.
-Allerdings ist diese Zahl immer noch so groß, daß der Algorithmus als sicher
+Allerdings ist diese Zahl immer noch so groß, dass der Algorithmus als sicher
 gilt.
 
 
@@ -262,17 +262,17 @@ DES hat nur 56 Bit, das sichere 3DES hat 112 Bit und AES sollte man mit 256
 Bit betreiben, damit es sicher ist. Da die Laufzeit eines
 Verschlüsselungsalgorithmus in vielen Fällen proportional zur Länge der
 Schlüssel ist, sind die meisten symmetrischen Verfahren relativ schnell -
-speziell AES wurde so entwickelt, daß es sich auf heute üblichen Prozessoren
-leicht implementieren läßt. Es eignet sich daher besonders, wenn es auf
+speziell AES wurde so entwickelt, dass es sich auf heute üblichen Prozessoren
+leicht implementieren lässt. Es eignet sich daher besonders, wenn es auf
 Geschwindigkeit ankommt.
 
-Das Hauptproblem von symmetrischen Verfahren ist, daß sich der Sender und
+Das Hauptproblem von symmetrischen Verfahren ist, dass sich der Sender und
 der Empfänger auf einen Schlüssel einigen müssen. Wie kommt der Schlüssel K,
 mit dem Andreas seine Nachrichten an Birgit verschlüsselt, zu Birgit, wenn
 Andreas der Strecke zwischen sich und Birgit nicht trauen kann?
 
-Manchmal kann man das Problem dadurch lösen, daß der Schlüssel so angenehm
-kurz ist: Nehmen wir an, daß Andreas seiner Internet-Verbindung zu Birgit
+Manchmal kann man das Problem dadurch lösen, dass der Schlüssel so angenehm
+kurz ist: Nehmen wir an, dass Andreas seiner Internet-Verbindung zu Birgit
 nicht traut, aber seiner Telefonverbindung - dies nennen wir einen sicheren
 Kanal.
 
@@ -300,7 +300,7 @@ Empfänger oder übergebe diese dem Empfänger, wenn man ihn trifft.
 
 Später, wenn man Bedarf an sicherer Kommunikation hat, sendet man dem
 Empfänger die Nachricht XOR-codiert mit diesen Zufallszahlen und streicht
-diese Zahlen, sodaß sie niemals wieder verwendet werden können.
+diese Zahlen, sodass sie niemals wieder verwendet werden können.
 
 Dieses Verfahren nennt sich 
 [One-Time Pad](http://en.wikipedia.org/wiki/One-time_pad) und ist das
@@ -313,7 +313,7 @@ oder bestimmen ihn nicht wirklich zufällig. Diese
 Verfahren sind sehr, sehr leicht brechbar.
 
 Symmetrische Verfahren haben noch ein anderes Problem, wenn es um
-Gruppenkommunikation geht: Für jede Kombination von Sender und Empfänger muß
+Gruppenkommunikation geht: Für jede Kombination von Sender und Empfänger muss
 man einen anderen Schlüssel vereinbaren, wenn dieses Paar privat und
 unabhängig von den anderen Paarungen miteinander kommunizieren können soll.
 Daher hat man bei n Teilnehmern (n*(n-1))/2 mögliche K zu verwalten, bei 100
@@ -347,8 +347,8 @@ diese Nachricht mit P wieder zu entschlüsseln. Nur Birgit (oder jede andere
 Person, die aus welchen Gründen auch immer ihr Q kennt) kann die Nachricht
 wieder in Klartext verwandeln: M = Q(C) = Q(P(M)).
 
-So muß man deutlich weniger Schlüssel verwalten: Statt 4950 Schlüsseln für
-100 Teilnehmer sind nur 100 PQ-Paare zu verwalten, genauer: Es muß ein
+So muss man deutlich weniger Schlüssel verwalten: Statt 4950 Schlüsseln für
+100 Teilnehmer sind nur 100 PQ-Paare zu verwalten, genauer: Es muss ein
 Verzeichnis von 100 öffentlichen Schlüsseln P der Empfänger bekannt gemacht
 werden, und die 100 geheimen Schlüssel halten die Empfänger geheim.
 
@@ -365,7 +365,7 @@ die Nachricht symmetrisch mit einem zufällig ausgewürfelten Schlüssel K.
 Diesen verwendet man nur einmal oder bei einer stehenden Verbindung nur für
 kurze Zeit.
 
-Der Empfänger muß K erfahren. Dafür verwenden wir das asymmetrische
+Der Empfänger muss K erfahren. Dafür verwenden wir das asymmetrische
 Verfahren. Das geht schnell, weil diese Nachricht nur K enthält und daher
 recht kurz ist.
 
@@ -398,18 +398,18 @@ entschlüsselt den Session-Key der DVD von dort und kann so die DVD
 abspielen.
 
 Das wäre angreifbar, weil der geheime Schlüssel jedes Lizenznehmers in jedem
-seiner Produkte - den Playern - stecken müßte. Tatsächlich hat man diese
+seiner Produkte - den Playern - stecken müsste. Tatsächlich hat man diese
 Schlüssel eine Zeitlang aus Software-DVD-Spielern extrahiert. Dann merkte
-man, daß das symmetrische Verschlüsselungsverfahren CSS sowieso Schrott ist
+man, dass das symmetrische Verschlüsselungsverfahren CSS sowieso Schrott ist
 und man sich das Lesen der Keys aus dem Index vorne sparen kann...
 
 Zwei Probleme bleiben:
 
-Erstens: Wir müssen sicherstellen, daß der Schlüssel, der uns als der
+Erstens: Wir müssen sicherstellen, dass der Schlüssel, der uns als der
 Schlüssel von Birgit im Verzeichnis verkauft wird, auch wirklich der
-Schlüssel ist, der zu Birgits Q paßt.
+Schlüssel ist, der zu Birgits Q passt.
 
-Zweitens: Bei einigen Nachrichten sollte man sicherstellen, daß nicht
+Zweitens: Bei einigen Nachrichten sollte man sicherstellen, dass nicht
 irgendjemand auf dem Weg C = K(M) abfängt und ein zweites Mal abspielt.
 
 Wenn Andreas etwa eine Nachricht an Birgit sendet "Bitte zahle Kris 100 EUR
@@ -417,8 +417,8 @@ aus." und Kris fängt diese Nachricht ab, dann kann er Birgit eventuell dazu
 bringen, ihm jedesmal 100 EUR auszuzahlen, wenn er diese verschlüsselte
 Nachricht noch einmal sendet.
 
-Dieses zweite Problem läßt sich lösen, indem man der Nachricht eine
-Folgenummer oder eine Zufallszahl verpaßt, die mit codiert wird - am besten
+Dieses zweite Problem lässt sich lösen, indem man der Nachricht eine
+Folgenummer oder eine Zufallszahl verpasst, die mit codiert wird - am besten
 beides. Nachrichten gleichen Inhaltes werden dadurch unterscheidbar und
 Duplikate können erkannt werden. Diese Zahlen müssen mit verschlüsselt
 werden, damit sie nicht leicht zu ändern sind.
@@ -427,7 +427,7 @@ werden, damit sie nicht leicht zu ändern sind.
 ![](kryptogrundlagen/img7.png)
 
 Verschlüsselungsverfahren arbeiten in Blöcken von x Bits. Nachrichten sind
-jedoch nicht immer genau Vielfache dieser Blöcke lang. Daher muß man sie
+jedoch nicht immer genau Vielfache dieser Blöcke lang. Daher muss man sie
 durch Füllbytes am Ende zu einem solchen Blockvielfachen auffüllen - das
 nennt man Padding. Die Nachricht M besteht dann aus Teilnachrichten. Jede
 Teilnachricht ist einen solchen Block lang: M<sub>1</sub> M<sub>2</sub>
@@ -500,7 +500,7 @@ Grundkonstrukt in der Kryptographie, den Hash. Ein Hash ist eine
 Prüfsummenfunktion: Man füttert eine beliebig lange Nachricht hinein und
 bekommt eine Zahl h mit einer festen Anzahl von Bits heraus: h = Hash(M).
 
-Allen Prüfsummen ist gemeinsam, daß man aus einer gegebenen Prüfsumme die
+Allen Prüfsummen ist gemeinsam, dass man aus einer gegebenen Prüfsumme die
 Originalnachricht nicht eindeutig rekonstruieren kann, da es mehr als eine
 Nachricht gibt, die diese Prüfsumme hat. Das gilt selbst für eine
 [ISBN](http://en.wikipedia.org/wiki/International_Standard_Book_Number#ISBN-10):
@@ -512,12 +512,12 @@ eine bestimmte vorgegebene Prüfziffer (hier: 2) hat.
 
 Bei einer kryptographischen Prüfsumme, einem Hash, fordert man zusätzlich:
 Es soll nicht möglich sein, eine Nachricht M zu konstruieren, die eine
-bestimmte Prüfsumme h ergibt. Um so eine Nachricht zu finden, müßte man
+bestimmte Prüfsumme h ergibt. Um so eine Nachricht zu finden, müsste man
 idealerweise den ganzen M-Raum durchsuchen (also einen Brute Force-Angriff
 starten).
 
 In der Praxis gibt es einige populäre Funktionen, von denen wir geglaubt
-haben, daß sie diese Eigenschaft hätten, und das ist auch eine Weile gut
+haben, dass sie diese Eigenschaft hätten, und das ist auch eine Weile gut
 gegangen. Derzeit sieht es aber eher schlecht aus.
 
 
@@ -525,7 +525,7 @@ gegangen. Derzeit sieht es aber eher schlecht aus.
 
 Wir können Hashes verwenden, um Daten digital zu unterschreiben. Nehmen wir
 an, Andreas will Birgit eine Nachricht M senden. Birgit soll erkennen
-können, daß die Nachricht unverändert ist und von Andreas stammt.
+können, dass die Nachricht unverändert ist und von Andreas stammt.
 
 Dazu nehmen wir einen Klartext M und berechnen die Prüfsumme Hash(M).
 Andreas verschlüsselt nun die Prüfsumme mit seinem _geheimen_ Schlüssel
@@ -537,7 +537,7 @@ jedermann bekannt.
 Wir berechnen selber die Prüfsumme h = Hash(M) und vergleichen sie mit der
 Prüfsumme, die Andreas mit seinem Private Key verschlüsselt hat und die
 jeder entschlüsseln kann, der den Public Key von Andreas kennt. Stimmen
-beide überein, wissen wir, daß die Nachricht unverändert ist.
+beide überein, wissen wir, dass die Nachricht unverändert ist.
 
 "Unverändert" (oder authentisch) bedeutet hier: Der Inhalt, den wir sehen,
 ist identisch mit dem, den jemand abgesendet hat, der Andreas' Private Key
@@ -546,7 +546,7 @@ ist das nur Andreas.
 
 Andreas sendet "M Q<sub>Andreas</sub>(Hash(M))" und nicht
 "Q<sub>Andreas</sub>(M)". Beweistechnisch macht das keinen Unterschied: In
-beiden Fällen muß der Absender der Nachricht den geheimen Schlüssel von
+beiden Fällen muss der Absender der Nachricht den geheimen Schlüssel von
 Andreas gekannt haben. Im ersten Fall ist die Nachricht jedoch auch dann
 noch lesbar, wenn der Empfänger der Nachricht keinen Zugriff auf den
 öffentlichen Schlüssel von Andreas hat (dann ist jedoch die Authentizität
@@ -579,7 +579,7 @@ Schlüssel der jeweils anderen kommen. Ein Angreifer darf Andreas dabei nicht
 seinen eigenen Schlüssel als den von Birgit unterschieben können oder Birgit
 als den von Andreas.
 
-Dazu muß man die Identität von Personen an Schlüssel binden. Das macht man
+Dazu muss man die Identität von Personen an Schlüssel binden. Das macht man
 mit einem Zertifikat.
 
 Ein Zertifikat ist eine Datenstruktur, die einen öffentlichen Schlüssel
@@ -600,10 +600,10 @@ immer auch ein geheimer Schlüssel, und es ist unmöglich, den geheimen
 Schlüssel geheim zu halten, wenn er nicht an eine natürliche Person gebunden
 ist.
 
-Empfänger, die juristische Personen sind, muß man über Personengruppen oder
+Empfänger, die juristische Personen sind, muss man über Personengruppen oder
 über Verwendungszwecke/Rollen simulieren.
 
-Die Laufzeit hilft, einige häßliche Skalierungsprobleme im System zu
+Die Laufzeit hilft, einige hässliche Skalierungsprobleme im System zu
 begrenzen. Dazu später mehr.
 
 Hinten am Zertifikat steht ein weiteres Datenpaket - die Signatur einer CA,
@@ -612,12 +612,12 @@ einer Certification Authority. Sie "beglaubigt" diese Daten.
 
 ![](kryptogrundlagen/img15.png)
 
-Das Problem, das wir lösen wollen: Wie kann Andreas sicher sein, daß
+Das Problem, das wir lösen wollen: Wie kann Andreas sicher sein, dass
 P<sub>Birgit</sub> wirklich von Birgit stammt?
 
 Der Ansatz mit einer CA definiert <strike>einen Single Point of
 Failure</strike> eine Zertifikations-Station, die einen Schlüssel
-P<sub>CA</sub> veröffentlicht, etwa dadurch, daß dieser in einem Browser
+P<sub>CA</sub> veröffentlicht, etwa dadurch, dass dieser in einem Browser
 eingebaut ist.
 
 Birgit publiziert nun nicht P<sub>Birgit</sub>, sondern
@@ -635,12 +635,12 @@ Birgit _irgendetwas_ zu unterschreiben, um ihr Geld zu bekommen.
 Wenn man nicht genau weiß, wie die CA vorgeht, bevor sie P<sub>Birgit</sub>
 unterschreibt, ist das Zertifikat wertlos.
 
-Und: Man beachte, daß die CA zum Unterschreiben von P<sub>Birgit</sub> keine
-Kenntnis von Q<sub>Birgit</sub> haben muß, d.h. den geheimen Schlüssel von
-Birgit muß die CA weder erzeugen noch muß Birgit ihn der CA aushändigen.
+Und: Man beachte, dass die CA zum Unterschreiben von P<sub>Birgit</sub> keine
+Kenntnis von Q<sub>Birgit</sub> haben muss, d.h. den geheimen Schlüssel von
+Birgit muss die CA weder erzeugen noch muss Birgit ihn der CA aushändigen.
 
 Und: Eine CA ist ein großes und spannendes Ziel für einen Angreifer. Der
-Q<sub>CA</sub> muß wirklich gut bewacht werden.
+Q<sub>CA</sub> muss wirklich gut bewacht werden.
 
 ![](kryptogrundlagen/img16.png)
 
@@ -685,11 +685,11 @@ nicht umsetzbar.
 
 Soweit die Technik.
 
-Jetzt soll das Ganze in Deutschland auch juristisch anwendbar sein. Dazu muß
+Jetzt soll das Ganze in Deutschland auch juristisch anwendbar sein. Dazu muss
 man das Gesetz mit der Technik verkabeln. Diese Aufgabe haben die
 EU-Signaturrichtlinie, das deutsche Signaturgesetz und die
 Durchführungsverordnung dazu sowie eine Reihe von Gesetzen, die bestehende
-Gesetze so ändern, daß die alte Vokabel "Unterschrift" zu einem Hook wird,
+Gesetze so ändern, dass die alte Vokabel "Unterschrift" zu einem Hook wird,
 der wahlweise eine traditionelle Unterschrift oder eine digitale Signatur
 aufrufen kann.
 
@@ -698,6 +698,6 @@ aufrufen kann.
 Dazu definiert das Signaturgesetz drei Dinge: Die "Einfache elektronische
 Signatur", die vollkommen nutzlos ist, die "fortgeschrittene elektronische
 Signatur", die man etwa mit PGP oder einer OpenSSL-CA selber generieren
-kann, und die "Qualifizierte elektronische Signatur", die verlangt, daß eine
+kann, und die "Qualifizierte elektronische Signatur", die verlangt, dass eine
 solche CA nach bestimmten technischen und organisatorischen Richtlinien
 betrieben und zertifiziert wird.
