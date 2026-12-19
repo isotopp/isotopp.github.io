@@ -16,7 +16,7 @@ Neu in Google Maps: Leaderboard, bei dem man um Checkin-Punkte kämpfen kann.
 
 Wenn man auf so ein Management-Simulationsseminar geht, dann haben die da
 gerne so Rollenspiele zum Einüben des Gesagten.  Vor einigen Jahren haben
-sie uns kurz vor Schluß einer solchen Veranstaltung die Aufgabe gegeben,
+sie uns kurz vor Schluss einer solchen Veranstaltung die Aufgabe gegeben,
 einen Jahresbonus auf Mitarbeiter zu verteilen.  Es gab also einen Topf, der
 war kleiner als 'letztes Jahr', und wir hatten alle 'Mitarbeiter', komplett
 mit einer Hintergrundgeschichte, persönlichen Problemen und solchen Sachen.
@@ -24,7 +24,7 @@ mit einer Hintergrundgeschichte, persönlichen Problemen und solchen Sachen.
 Dann wurden wir zusammengesetzt und bekamen die Aufgabe "Dies ist die letzte
 Übung für heute.  Teilt den Topf gemeinsam auf, legt dazu den Fall für Euren
 Mitarbeiter dar gemäß der Dinge, die wir heute gelernt haben und dann einigt
-Euch.  Es muß eine Einigung geben bevor wir in die Kneipe gehen können, ihr
+Euch.  Es muss eine Einigung geben bevor wir in die Kneipe gehen können, ihr
 habt 45 Minuten Zeit.  Für 1 Euro/Minute könnt Ihr mehr Zeit kaufen."
 
 Sie hatten mich bei 'letzte Übung' und 'Kneipe'.  Brillianter Scheiß.
@@ -66,7 +66,7 @@ Sinnlose Checkins zur Punktemaximierung.
 > mastery and autonomy, and by taking advantage of humans' psychological
 > predisposition to engage in gaming.
 
-Das setzt natürlich voraus, daß die Anreize, die das Spiel gibt, und die
+Das setzt natürlich voraus, dass die Anreize, die das Spiel gibt, und die
 tatsächlichen Missionsziele, die da als Spiel verpackt werden sollen, in
 irgendeiner Weise übereinstimmen oder übereinstimmend gemacht werden können. 
 
@@ -109,7 +109,7 @@ genau das zum Spielprinzip erhebt).
 
 Am schnellsten degeneriert die Situation, wenn man Gamification auf
 Programmierer; Leute, die mal im Security-Bereich gearbeitet haben oder
-Politiker losläßt: Diese Leute sind darauf trainiert, Grenzfälle in
+Politiker loslässt: Diese Leute sind darauf trainiert, Grenzfälle in
 Regelsystemen zu erkennen und gegebenenfalls auszunutzen.
 
 Das sieht man auch sehr schön am "Leaderboard", das Google nun in Google
