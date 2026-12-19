@@ -7,7 +7,7 @@ toc: false
 tags:
   - lang_de
   - gaming
-  - elite-dangerous
+  - elite dangerous
 aliases:
   - /2023/09/20/elite.html
 ---
