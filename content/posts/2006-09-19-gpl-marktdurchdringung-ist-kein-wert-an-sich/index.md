@@ -55,7 +55,7 @@ Dung Deiner Kühe auch in diese Allmende. Darum funktioniert die
 GPL. Sie ist nachhaltig.
 
 Die kooperative und die kompetitive Welt können nicht zusammen
-existieren, ohne daß die Regeln der kompetitiven Welt die
+existieren, ohne dass die Regeln der kompetitiven Welt die
 kooperative Welt zerstören. Darum trennt die GPL im Gegensatz
 zu allen anderen Open-Source-Lizenzen beide Welten und darum ist
 die GPL die einzige Open-Source-Lizenz, die vor dem kompetitiven
@@ -100,14 +100,14 @@ Es ist lediglich Gier angesichts der überwältigenden Menge von
 GPL-Code von teilweise wirklich ausgezeichneter Qualität die
 manche Menschen oder Firmen glauben lässt, sie könnten an
 diesem Pool teilhaben ohne sich an die Spielregeln halten zu
-müssen. Diese Leute müssen lernen, daß dieser Pool von
+müssen. Diese Leute müssen lernen, dass dieser Pool von
 lohnenswertem Zeug nur deswegen existiert, weil all den
 Gierhälsen die glauben, sie könnten hier betrügen, mit der
 ganzen Härte des neu verschärften Urheberrechts auf ihre
 Spuddelfinger gehauen wird.
 
-Wenn man natürlich ein Geschäftskonzept so baut, daß es ohne
-einen solchen Betrug nicht funktioniert, dann bedeutet das, daß
+Wenn man natürlich ein Geschäftskonzept so baut, dass es ohne
+einen solchen Betrug nicht funktioniert, dann bedeutet das, dass
 man ohne den GPL-Code kein Produkt hat. Das ist aber kein Zwang
 vonseiten der GPL, sondern die Dummheit desjenigen Kriminellen,
 der hier seinen Teilhabern und sich selbst in die Tasche gelogen
@@ -159,8 +159,8 @@ einfacher gemacht, selbst dann, wenn mein Code wie bei
 SpamAssassin aus anderen Gründen nicht unverändert in den
 aktuellen Code übernommen worden ist.
 
-Der Punkt ist, daß in keinem dieser Fälle primär die Absicht
-Bestand, diesen Code zu ändern, sondern daß es sich aus
+Der Punkt ist, dass in keinem dieser Fälle primär die Absicht
+Bestand, diesen Code zu ändern, sondern dass es sich aus
 persönlichen Bedürfnissen oder einem Projekt so ergeben hat.
 Das Projekt hat seinen Scope spontan geändert und die
 verwendeten GPL-Teile haben das genauso spontan mit getragen.
@@ -169,11 +169,11 @@ realisiert gewesen, dann hätten diese Möglichkeiten nicht
 bestanden und das Projekt wäre auf den Stand "Plattform
 evaluieren" zurückgeworfen worden.
 
-Der andere Punkt ist, daß ich nur im kooperativen Umfeld die
+Der andere Punkt ist, dass ich nur im kooperativen Umfeld die
 Möglichkeiten habe, meine Situation über die Paketgrenzen
 hinweg bis zum Grade eines prototypischen oder produktionsreifen
 Patches zu evaluieren, ohne mich Ressourcen-technisch zu
-verausgaben, und daß ich das dann im Rahmen des Projektes oder
+verausgaben, und dass ich das dann im Rahmen des Projektes oder
 privater Weiterbildung auch tue.
 
 Input loswerden kann ich auch mit schwächeren Open-Source-Lizenzen,
@@ -189,13 +189,13 @@ eigentlich, um das Leben allen denen einfacher zu machen, die
 nach mir kommen. Ich kann dazu beitragen, Infrastrukturkosten zu
 sozialisieren und meine Arbeit in einen größeren Kontext zu
 stellen. Ich kann das deswegen, weil die (L)GPL mich davor
-schützt, daß jemand unser aller Tree forkt und unter eine
+schützt, dass jemand unser aller Tree forkt und unter eine
 Käseglocke stellt.
 
 Es geht nicht darum, wie viele Menschen den Kernel auf ihrem
 Handy austauschen wollen - es ist uns beiden vollkommen klar,
-daß die meisten das nicht wollen werden. Sondern es geht darum,
-daß ein jeder der - aus welchem Grund auch immer - der Meinung
+dass die meisten das nicht wollen werden. Sondern es geht darum,
+dass ein jeder der - aus welchem Grund auch immer - der Meinung
 ist, dies tun zu müssen es auch tun kann. Und das ist sogar
 für den Hersteller des Handys ein Grund, diese Möglichkeit zu
 bieten, wenn der Hersteller sich die Mühe macht, da mal ein
@@ -211,9 +211,9 @@ wenig drüber nachzudenken.
 Nein, wenn Du kein GPL willst, dann benutze halt keinen
 GPL-Code. Nur, ähm, das ist nicht der Sachverhalt.
 
-Es ist nicht so, daß da plötzlich eine Gruppe von Leuten ist,
+Es ist nicht so, dass da plötzlich eine Gruppe von Leuten ist,
 die plötzlich und unerwartet etwas Überraschendes fordert.
-Sondern es ist so, daß der Hersteller einer proprietären
+Sondern es ist so, dass der Hersteller einer proprietären
 Software GPL-Code illegal und wider besseres Wissen lizenzwidrig
 verwendet hat. Alles was gefordert wird, und zwar schon immer
 und nicht plötzlich und überraschend, ist eine Einhaltung des
@@ -222,7 +222,7 @@ entweder Offenlegung der Sourcen, aller Sourcen, und der dazu
 notwendigen Werkzeuge. Oder Entfernung des GPL-Codes aus dem
 Produkt. Beides ist legitim und möglich.
 
-Es ist notwendig, daß man sich als Firma vorher Gedanken
+Es ist notwendig, dass man sich als Firma vorher Gedanken
 darüber macht, unter welchen Lizenzen man geistiges Eigentum in
 sein Produkt einbringt. Das gilt für selbst erstellten Code
 genauso wie für erworbene Lizenzen Dritter - seien sie nun
@@ -239,7 +239,7 @@ Sina-Box, einem Voip-Telefon, einem WLAN-Router, einem
 Festplattenrecorder oder einem Handy einem Linux beim Booten
 zuzusehen. Der Kick kommt aber nicht vom Pinguin-Logo, sondern
 er kommt von den Möglichkeiten, die damit einhergehen und von
-der Gewissheit, daß eine starke GPL mir diese Möglichkeiten
+der Gewissheit, dass eine starke GPL mir diese Möglichkeiten
 offen hält.
 
 Es ist im engeren Sinne jedoch genaugenommen vollkommen egal wie
@@ -250,7 +250,7 @@ damit einhergehen.
 
 Und darum ist die klare und informierte Durchsetzung der GPL so
 wichtig: Sie markiert die Trennlinie zwischen dem kooperativen
-und dem kompetitiven Lager. Und es sei daran erinnert, daß es
+und dem kompetitiven Lager. Und es sei daran erinnert, dass es
 die Copyright-Faschisten des kompetitiven Lagers waren, die
 diese Trennlinie in den letzten fünf Jahren so vermint haben.
 Ich habe noch immer kein Mitleid.
