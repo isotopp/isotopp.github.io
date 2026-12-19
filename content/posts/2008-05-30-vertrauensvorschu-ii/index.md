@@ -5,12 +5,12 @@ feature-img: assets/img/background/rijksmuseum.jpg
 tags:
   - politik
   - lang_de
-title: Vertrauensvorschuß II
+title: Vertrauensvorschuss II
 aliases:
   - /2008/05/30/vertrauensvorschu-ii.html
 ---
-Im Anschluß an 
-[Vertrauensvorschuß]({{< relref "2007-03-11-vertrauensvorschu.md" >}}):
+Im Anschluss an 
+[Vertrauensvorschuss]({{< relref "2007-03-11-vertrauensvorschu.md" >}}):
 
 - [Volkswagen](http://de.wikipedia.org/wiki/VW-Korruptionsaffäre)
 - [Siemens](http://de.wikipedia.org/wiki/Arbeitsgemeinschaft_Unabhängiger_Betriebsangehöriger)
