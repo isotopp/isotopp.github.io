@@ -15,7 +15,7 @@ Viele Firmen verwenden Open Source.
 Dagegen ist auch wenig zu sagen - viele Open-Source-Software ist gut, und in den meisten Fällen ist sie leichter zu durchschauen, flexibler anzupassen und sehr viel einfacher zu debuggen als Closed Source Software. 
 Aber Open Source braucht andere Prozesse als Closed Source, wenn es um Anpassung, Änderung und Deployment geht.
 
-Die Tatsache, daß Open Source änderbar ist, verführt viele Firmen dazu, die Software wirklich zu ändern.
+Die Tatsache, dass Open Source änderbar ist, verführt viele Firmen dazu, die Software wirklich zu ändern.
 Aber Ändern ist nur ein Teil der Arbeit, und meistens der billigste.
 
 Was nämlich passiert, ist meistens das folgende: 
@@ -48,21 +48,21 @@ Wenn sie das nicht tun, müssen wir uns anderweitig umsehen.
 
 Oder:
 Wir lesen und schreiben Open Source.
-Wenn wir Open Source schreiben, dann tun wir das in dem Bewusstsein, daß wir von vorneherein geschäftsspezifische Logik und allgemeingültigen Code getrennt halten müssen.
+Wenn wir Open Source schreiben, dann tun wir das in dem Bewusstsein, dass wir von vorneherein geschäftsspezifische Logik und allgemeingültigen Code getrennt halten müssen.
 
-Allen allgemeingültigen Code entwickeln wir auf Kosten des Hauses so weit, daß er vom Projekt als unsere Contribution in die offizielle Codebasis zurück akzeptiert wird.
+Allen allgemeingültigen Code entwickeln wir auf Kosten des Hauses so weit, dass er vom Projekt als unsere Contribution in die offizielle Codebasis zurück akzeptiert wird.
 Dadurch sind wir die Verantwortung für diesen Code los und können Weiterentwicklungen an diesem Code aus der offiziellen Codebasis ohne Änderung im Hause nutzen.
 
-Alle geschäftsspezifische Logik entwickeln wir im Hause so weit, daß wir allgemeingültige Plugin-Schnittstellen oder andere Isolationsmechanismen in die Software einbauen oder einbauen lassen.
-Wir realisieren dann unsere geschäftsspezifische Logik grundsätzlich so, daß wir die offizielle Codebasis nicht patchen, sondern lediglich Plugins für sie schreiben.
+Alle geschäftsspezifische Logik entwickeln wir im Hause so weit, dass wir allgemeingültige Plugin-Schnittstellen oder andere Isolationsmechanismen in die Software einbauen oder einbauen lassen.
+Wir realisieren dann unsere geschäftsspezifische Logik grundsätzlich so, dass wir die offizielle Codebasis nicht patchen, sondern lediglich Plugins für sie schreiben.
 
 So halten wir die Trennlinie zwischen offiziellem und firmeneigenem Code sauber aufrecht, und verbauen uns nicht die Möglichkeit, offiziellen Code jederzeit in die Produktion im Hause integrieren zu können.
-Andererseits stellen wir so sicher, daß geschäftsspezifische Logik nicht aus Versehen veröffentlicht wird.
+Andererseits stellen wir so sicher, dass geschäftsspezifische Logik nicht aus Versehen veröffentlicht wird.
 
 Dies zu lernen und zu verstehen ist für manche Firmen ein harter und teurer Prozess.
 Es ist billiger und bequemer, Code im Hause für andere Leute zu schreiben und zu verschenken, als solches wertvolles Intellectual Property im Hause zu halten? 
 Das klingt beim ersten Hören paradox.
-Erst die Langzeit-Betrachtung der Prozesse und Kosten im Hause macht klar, daß eine Firma Änderungen an Open-Source-Projekten im Hause sehr dringend aus dem Haus bekommen muss, wenn sich Open Source für die Firma rechnen soll.
+Erst die Langzeit-Betrachtung der Prozesse und Kosten im Hause macht klar, dass eine Firma Änderungen an Open-Source-Projekten im Hause sehr dringend aus dem Haus bekommen muss, wenn sich Open Source für die Firma rechnen soll.
 
 Seltsamerweise ist das beinahe das, aber eben nicht ganz, was Microsoft als "das Open Source Problem" hinstellt und mit dem Firmen das Microsoft Shared Source-Konzept schmackhaft gemacht werden soll: 
 Forks sind böse, und bei Shared Source gibt es eine offizielle Quelle, die von einem großen, finanziell nicht gefährdeten Konzern verwaltet, weiterentwickelt und qualitätskontrolliert wird.
