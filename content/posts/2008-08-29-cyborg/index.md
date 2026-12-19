@@ -26,7 +26,7 @@ DSL-Leitung kaputt gegangen und unser Haushalts-Server aus dem Netz gekippt.
 In Folge waren wir beide Haushaltsinsassen bis zum Eintreffen eines
 Ersatzgerätes auf UMTS reduziert und ich habe bemerkt, wie sehr sich mein
 Leben inzwischen um die ständige Verfügbarkeit von Bandbreite und CPU
-gruppiert. Nicht nur, daß das Arbeiten von zu Hause einigermaßen anstrengend
+gruppiert. Nicht nur, dass das Arbeiten von zu Hause einigermaßen anstrengend
 ist, Mail nicht richtig geht und ich aus den diversen IM-Netzen kippe.
 
 Auch mein Freizeitverhalten ist betroffen: Ich meine, ich kann nicht mal
@@ -45,7 +45,7 @@ Verkennung der Tatsachen. Ich _bin_ ein Cyborg. Ohne das Netz bin ich ein
 beschränkteres, kleineres und weniger mächtiges Wesen, alleine und einsam
 gefangen in den toten, offlinen Wänden meines Heims. Vielleicht ist an
 einigen Aspekten von diesem Cyborg-Vortrag doch mehr dran, als der Schwall
-nebulösen Gelabers dort vermuten läßt. Ich muß mir den Stream noch mal
+nebulösen Gelabers dort vermuten lässt. Ich muss mir den Stream noch mal
 runter laden und in Ruhe ansehen.
 
 Gleich mal den Torrent anwerfen. Das Netz geht ja wieder.
