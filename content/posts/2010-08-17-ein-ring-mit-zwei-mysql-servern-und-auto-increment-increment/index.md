@@ -31,7 +31,7 @@ Lalufu fragte in den Kommentaren von
 Statt einer Antwort hier die Methode zum selber rausfinden.
 
 Wir installieren zwei MySQL-Instanzen zum Testen (Mac OS X mit Macports).
-Das ist recht einfach, denn dazu muß man nur zwei Datenverzeichnisse mit
+Das ist recht einfach, denn dazu muss man nur zwei Datenverzeichnisse mit
 mysql_install_db initialisieren und passende minimale Konfigurationen
 erzeugen.
 
@@ -92,7 +92,7 @@ mysqld    1112 kris   10u  IPv4 0x0ba7eec8      0t0  TCP \*:3308 (LISTEN)
 
 Nachdem wir die zwei Server laufen haben und beide leer sind, können wir
 eine Datenbank aufsetzen und die Replikation konfigurieren. Wir nutzen hier
-den Spezialfall, daß beide Server dieselben Daten haben, weil sie leer sind,
+den Spezialfall, dass beide Server dieselben Daten haben, weil sie leer sind,
 können uns also eine Menge Arbeit sparen.
 
 Ich habe die Angewohnheit, bei multiplen Instanzen auf einer Hardware
@@ -169,9 +169,9 @@ root@localhost [(none)]> quit
 Bye
 ```
 
-Mit diesen Daten können wir nun zwei einrichten. Auch dort muß ein Account
+Mit diesen Daten können wir nun zwei einrichten. Auch dort muss ein Account
 mit `replication slave` eingerichtet werden. Wir lassen außerdem einmal ein
-`CHANGE MASTER` Statement los, und starten den Slave auf zwei, sodaß er von
+`CHANGE MASTER` Statement los, und starten den Slave auf zwei, sodass er von
 eins repliziert. Am Ende notieren wir uns das Binlog von zwei, um auch auf
 eins ein `CHANGE MASTER` machen zu können.
 
@@ -205,7 +205,7 @@ root@localhost [(none)]> quit
 Bye
 ```
 
-Jetzt muß nur noch auf dem Server eins das `CHANGE MASTER` mit diesen Daten
+Jetzt muss nur noch auf dem Server eins das `CHANGE MASTER` mit diesen Daten
 laufen.
 
 ```console
