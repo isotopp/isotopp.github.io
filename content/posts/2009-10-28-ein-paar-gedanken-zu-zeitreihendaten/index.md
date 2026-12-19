@@ -18,13 +18,13 @@ und unterhalte mich mit ein paar Nagios bzw. Icinga Entwicklern. Dabei hörte
 ich einen Haufen Flüche über NDO - Nagios Data Out. Ich schaue mir gerade
 die Dokumentation zum
 [NDO Schema](http://nagios.git.sourceforge.net/git/gitweb.cgi?p=nagios/ndoutils;a=blob;f=docs/NDOUtils%20Documentation.pdf;h=90c19c160e486d18b57b8fa3b085ff51731c5bbb;hb=HEAD)
-an und stelle fest, daß die Ideen hier auf eine Weise viele Fehler teilen,
+an und stelle fest, dass die Ideen hier auf eine Weise viele Fehler teilen,
 die auch dem MySQL Enterprise Manager Schema zugrunde liegen (Noch, das
 MEM-Team bastelt das grad um).
 
 ## Ein naives Zeitreihenmodell
 
-Beiden ist gemein, daß man Zeitreihendaten von mehreren Meßwerten sammeln
+Beiden ist gemein, dass man Zeitreihendaten von mehreren Messwerten sammeln
 möchte. Der naive Ansatz ist die Definition einer Tabelle mit einem
 Timestamp und dem Key als Primärschlüssel, etwa
 
@@ -71,11 +71,11 @@ ER-Diagramm mit Key-Compression durch eine Lookup-Tabelle.
 
 ## Data Lifecycle Management - DROP statt DELETE
 
-In so einer Meßwertetabelle wird man ja laufend Meßwerte einfügen - und zwar
-von vielen Meßstellen gleichzeitig. Zugleich sollen auch Meßwerte
+In so einer Messwertetabelle wird man ja laufend Messwerte einfügen - und zwar
+von vielen Messstellen gleichzeitig. Zugleich sollen auch Messwerte
 ausgewertet werden. Damit sich die konkurrenten Schreibzugriffe nicht ins
 Gehege kommen und damit parallel dazu auch ungestört gelesen werden kann,
-muß diese Tabelle unbedingt eine InnoDB Tabelle sein - mit MyISAM zieht man
+muss diese Tabelle unbedingt eine InnoDB Tabelle sein - mit MyISAM zieht man
 sich sonst binnen kürzester Zeit die Table Locks zu.
 
 InnoDB speichert die Daten in einem B+-Baum ab: Ein balancierter Baum, bei
@@ -86,7 +86,7 @@ alte Daten stehen weiter links.
 
 ![](loeschen_einfuegen.png)
 
-Daten werden links gelöscht und rechts im Baum eingefügt. Dadurch muß der
+Daten werden links gelöscht und rechts im Baum eingefügt. Dadurch muss der
 B-Baum ständig neu balanciert werden, damit er nicht zu einer linearen Liste
 degeneriert. Das ist eine sehr langsame Operation.
 
@@ -99,7 +99,7 @@ oberen Teil des Baumes bis hin zur Wurzel, und wühlt damit also eine große
 Menge von Daten auf - noch dazu mit Random-I/O, also mit vielen Seeks.
 
 Wenn man wie ich eine MySQL Enterprise Manager Instalallation hat, die pro
-Tag 7 GB neue Daten bekommt, dann muß man auch 7 GB Daten am Tag löschen,
+Tag 7 GB neue Daten bekommt, dann muss man auch 7 GB Daten am Tag löschen,
 damit die Platten nicht überlaufen.
 
 Die generische Lösung ist hier, entweder MySQL 5.1 Partitionen zu verwenden,
@@ -118,11 +118,11 @@ CREATE TABLE messwerte_template (
 CREATE TABLE messwerte_20091028 LIKE messwerte_template; -- usw.
 ```
 
-Das hat den Vorteil, daß man alte Werte nun nicht mit einem "DELETE FROM
-messwerte WHERE ts < '20090928 00:00:00'" loswerden muß, sondern elegant
-"DROP TABLE messwerte_20090928" sagen darf. Dafür muß man - so man nicht
+Das hat den Vorteil, dass man alte Werte nun nicht mit einem "DELETE FROM
+messwerte WHERE ts < '20090928 00:00:00'" loswerden muss, sondern elegant
+"DROP TABLE messwerte_20090928" sagen darf. Dafür muss man - so man nicht
 Partitionen verwendet - bei den Queries ein wenig mehr arbeiten, weil man
-sich die Gesamtergebnisse aus den Tages-Tabellen zusammenstückeln muß, und
+sich die Gesamtergebnisse aus den Tages-Tabellen zusammenstückeln muss, und
 dabei tunlichst nicht UNION verwenden darf, damit es schnell ist (UNION ALL
 wäre okay, wäre es nicht 
 [in MySQL kaputt](http://bugs.mysql.com/bug.php?id=50674)).
@@ -133,7 +133,7 @@ Schema mit Key-Kompression und Tagestabellen. Löschung von Daten kann pro
 Tag durch ein DROP TABLE erfolgen.
 
 UNION ist deswegen nicht so toll, weil dies nach Definition Duplikate
-eliminieren muß, und dazu fügt MySQL intern die einzelnen Teiltabellen zu
+eliminieren muss, und dazu fügt MySQL intern die einzelnen Teiltabellen zu
 einer temporären Tabelle zusammen, sortiert diese, killt die Doubletten und
 schmeißt die temporäre Tabelle weg, nachdem es uns das Resultat gesendet
 hat. Leider ist die nächste Anfrage danach gleich wieder mit UNION, und der
@@ -144,7 +144,7 @@ Verarbeitungsschritt nicht.
 
 ## Locality Of Reference
 
-Das nächste Problem ergibt sich nun aus der Tatsache, daß alle Meßwerte aus
+Das nächste Problem ergibt sich nun aus der Tatsache, dass alle Messwerte aus
 einer Messung in derselben Tabelle gespeichert werden. Eine Tabelle besteht
 in InnoDB ja aus Blöcken von 16KB, die jeweils am Stück geladen und
 gespeichert werden. In unserer Tabelle stehen nun Tripel (ts, key_id,
@@ -154,25 +154,25 @@ GLOBAL STATUS aufzeichnen. Eine Zeile (datetime, smallint, integer) ist
 8+2+4 = 14 Byte plus Overhead (6+8 = 14) breit, d.h. wir bekommen etwa zwei
 Messungen in einen 16KB Block hinein.
 
-Wenn wir nun aus diesen Meßwerten einen Graph zeichnen wollen, dann brauchen
-wir z.B. für einen InnoDB-Graph ca. 4 Meßwerte pro Messung. Wir laden also
+Wenn wir nun aus diesen Messwerten einen Graph zeichnen wollen, dann brauchen
+wir z.B. für einen InnoDB-Graph ca. 4 Messwerte pro Messung. Wir laden also
 16 KB, nutzen 8*4 = 32 Byte davon, schmeißen den Rest weg, laden die
-nächsten 16 KB und so weiter. Es wird klar, daß wir die Daten zwar in großen
+nächsten 16 KB und so weiter. Es wird klar, dass wir die Daten zwar in großen
 breiten Zeilen erfassen, diese aber in der Regel nicht so brauchen.
 
-Es ist also lohnend, sich Gedanken über die Bedeutung der Meßwerte zu machen
-und sie in etwa so zu gruppieren, daß wenigstens alle com-Counter in einer
-Tabelle, alle InnoDB-Meßwerte in einer anderen Tabelle stehen und so weiter.
+Es ist also lohnend, sich Gedanken über die Bedeutung der Messwerte zu machen
+und sie in etwa so zu gruppieren, dass wenigstens alle com-Counter in einer
+Tabelle, alle InnoDB-Messwerte in einer anderen Tabelle stehen und so weiter.
 Dadurch würde beim Zeichnen des InnoDB-Graphen nicht auf eine Tabelle mit
 8KB langen Rows zugegriffen werden, sondern vielleicht auf eine Tabelle mit
 200 Byte langen Rows, und wir würden immerhin 32 Byte von 200 Byte nutzen,
-oder pro Block nicht zwei, sondern ca. 80 Meßwerte auf einen Schlag laden.
+oder pro Block nicht zwei, sondern ca. 80 Messwerte auf einen Schlag laden.
 Für einen 640 Pixel breiten Graphen würden wir also nicht mehr 320 16KB
 Blöcke laden müssen, sondern nur noch 8.
 
-Wenn man begriffen hat, daß Locality of Reference und komplettes Data
+Wenn man begriffen hat, dass Locality of Reference und komplettes Data
 Lifecycle Management wesentlich sind, wenn man von Zeitreihen sinnvolle
 Performance will, und sein Datenmodell danach baut, dann kann man langsam
 einmal anfangen, sich über weitergehende Dinge Gedanken zu machen (etwa:
-Aggregation - wie viele Meßwerte brauche ich denn, um Pixel sinnvoll zu
+Aggregation - wie viele Messwerte brauche ich denn, um Pixel sinnvoll zu
 schwärzen). Aber das ist eine Diskussion für ein anderes Mal.
