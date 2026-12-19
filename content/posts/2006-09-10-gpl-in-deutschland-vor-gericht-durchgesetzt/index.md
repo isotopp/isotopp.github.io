@@ -32,7 +32,7 @@ für die GPL, aber seine Analyse beruht auf einigen Verständnisfehlern.
 In [Von der GPL]({{< relref "2005-02-07-von-der-gpl.md" >}}) habe ich die
 GPL V2 einmal en detail erläutert und in der an den Artikel anschließenden
 Diskussion einige Dinge klargestellt. Der Kommentar ist wichtig, denn er
-paßt direkt auf den falschen Gedankengang von Jörg. Hier ist er noch einmal
+passt direkt auf den falschen Gedankengang von Jörg. Hier ist er noch einmal
 in voller Länge:
 
 > Die GPL ist eine Lizenz. Sie gibt einem Rechte, sie nimmt einem keine Rechte.
@@ -42,19 +42,19 @@ in voller Länge:
 > und müßten sich an jeden einzelnen Autoren der Komponenten ihres embedded
 > Linux Systems einzeln wenden, um sich eine Nutzungslizenz zu holen.
 
-Das ist ein Szenario, daß sich die Hersteller dieser Systeme keinesfalls
+Das ist ein Szenario, dass sich die Hersteller dieser Systeme keinesfalls
 wünschen können, denn während die GPL einem **automatisch** Rechte gibt,
 sobald man die Bedingungen erfüllt, ist dies bei manuellen
 Einzelverhandlungen nicht so: Ein Autor kann individuelle Rechte "einfach
 so" verweigern, wenn ihm danach ist. Es ist also eine Gute Sache Für Alle
-(tm), daß Harald Welte gewonnen hat und die GPL eine in Deutschland
+(tm), dass Harald Welte gewonnen hat und die GPL eine in Deutschland
 funktionsfähige und durchsetzbare Lizenz ist.
 
 Die GPL ist eine Lizenz des 
 [kooperativen Lagers]({{< relref "2005-01-05-ein-paar-ideologische-steine-ins-rollen-bringen.md" >}}). 
-Wie jede andere Lizenz muß man sie erwerben, man bekommt sie nicht einfach
+Wie jede andere Lizenz muss man sie erwerben, man bekommt sie nicht einfach
 so. Lizenzen kompetetiver Spieler bekommt man entweder gar nicht (weil die
-Lizenz nicht verkäuflich ist), oder man muß sie für Geld kaufen. Lizenzen
+Lizenz nicht verkäuflich ist), oder man muss sie für Geld kaufen. Lizenzen
 nach der GPL bekommt man, indem man die Spielregeln des kooperativen Lagers
 anerkennt und sie befolgt. Indem man sie nicht verfolgt, verliert man in dem
 Moment, in dem man dies tut, die durch die Lizenz zugesicherten
@@ -70,11 +70,11 @@ genutzt. Wie wäre die Reaktion wohl ausgefallen?
 [Jörg schreibt](http://www.c0t0d0s0.org/index.php?url=archives/1989-GPL-vor-Gericht-durchgesetzt.html),
 die GPL sei viral. Das klingt so, als könne man sich an ihr anstecken. Das
 ist Unsinn. Entweder entscheidet man sich in einem Projekt, Code zu
-verwenden der unter der GPL steht oder man läßt es sein. Aller Code, der
-unter der GPL steht, ist klar als solcher erkennbar: Er muß mit einer Kopie
+verwenden der unter der GPL steht oder man lässt es sein. Aller Code, der
+unter der GPL steht, ist klar als solcher erkennbar: Er muss mit einer Kopie
 der GPL zusammen verbreitet werden, und diese Datei heißt LICENSE.
 
-Entweder nimmt man fremden Code in seinem Projekt auf - dann muß man eine
+Entweder nimmt man fremden Code in seinem Projekt auf - dann muss man eine
 Lizenz erwerben, die einem diese Nutzung fremden Codes in seinem Projekt
 erlaubt. Oder man tut es nicht. Oder man integriert fremden Code "aus
 Versehen" in seinem Projekt. Dann sollte man die Softwareentwicklung
@@ -110,7 +110,7 @@ Lager löst sie sich dann auch sofort Rückstandsfrei auf.
 Die GPL vermeidet durch das Erzwingen des 
 [Quid Pro Quo](http://de.wikipedia.org/wiki/Quid_pro_quo) den
 Konstruktionsfehler, den Lizenzen wie etwa die BSD Lizenz haben. Dort kommt
-es immer wieder vor, daß Firmen Quelltext nehmen, geringfügig verbessern und
+es immer wieder vor, dass Firmen Quelltext nehmen, geringfügig verbessern und
 zur Grundlage ihres Geschäftsbetriebes machen, ohne ihre eigene Leistung der
 Gemeinschaft  wieder zur Verfügung zu stellen, auf deren Vorleistungen sie
 ihren Betrieb gründen. Die GPL ist im Gegensatz zu solchen Lizenzen
