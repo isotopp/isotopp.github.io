@@ -70,9 +70,9 @@ Ein sehr empfehlenswertes Buch über Datenbanken und Optimierung ist das [Buch v
 
 ## Allgemeines
 
-MySQL besteht aus einem Serverprozeß, der eine Reihe von Threads startet und der von Clientprogrammen kontaktiert wird, die Kommandos an den Server senden und Resultate von dort erhalten.
+MySQL besteht aus einem Serverprozess, der eine Reihe von Threads startet und der von Clientprogrammen kontaktiert wird, die Kommandos an den Server senden und Resultate von dort erhalten.
 
-Das Startprogramm ist `safe_mysqld`, das wiederum den eigentlichen Server `mysqld` startet. Der Server erzeugt per Default drei Threads, die in Linux als separate Einträge in der Prozeßtabelle sichtbar werden. Jeder Connect an den Server erzeugt einen weiteren Thread, der in Linux ebenfalls als Eintrag in der Prozeßtabelle sichtbar wird.
+Das Startprogramm ist `safe_mysqld`, das wiederum den eigentlichen Server `mysqld` startet. Der Server erzeugt per Default drei Threads, die in Linux als separate Einträge in der Prozesstabelle sichtbar werden. Jeder Connect an den Server erzeugt einen weiteren Thread, der in Linux ebenfalls als Eintrag in der Prozesstabelle sichtbar wird.
 
 Alle Programme verstehen die Kommandozeilenoptionen `–h` (`--host`, default: `Localhost`) zur Angabe des Serverrechners, `-P` (`--port`, default: `3306`) zur Angabe des TCP/IP-Ports, `-u` (`--user`, default: Der Unix-Loginname) zur Angabe eines Benutzernamens und `–p` (`--password`) zur Angabe eines Passwortes.
 
@@ -82,7 +82,7 @@ Alle Programme aus dem MySQL-Paket lesen Konfigurationsparameter aus der systemw
 
 # Start und Stop, mysqladmin
 
-MySQL wird mit einem Programm `mysqladmin` geliefert, das den Serverprozeß steuern kann. Es versteht die üblichen MySQL-Optionen. Mit dem Kommando `mysqladmin shutdown` kann der Server kontrolliert heruntergefahren werden.
+MySQL wird mit einem Programm `mysqladmin` geliefert, das den Serverprozess steuern kann. Es versteht die üblichen MySQL-Optionen. Mit dem Kommando `mysqladmin shutdown` kann der Server kontrolliert heruntergefahren werden.
 
 Der Status des Servers kann mit den Kommandos `mysqladmin status` oder `mysqladmin processlist` überprüft werden. Einzelne Queries, die Amok laufen, können ohne einen vollständigen Stop des Servers mit `mysqladmin kill` angehalten werden. Die notwendigen PIDs können der Ausgabe von `processlist` entnommen werden.
 
@@ -143,11 +143,11 @@ Mit dem Kommando „flush logs“ werden die Logbücher geschlossen und neu geö
 Datensicherung
 Siehe auch http://www.mysql.com/doc/D/i/Disaster_Prevention.html.
 mysqldump
-Je nach Wunsch kann die Sicherung von MySQL als SQL-Quelltext (mysqldump) oder in Binärformat (mysqlhotcopy) erfolgen. In jedem Fall wird eine Kopie der Daten in der Datenbank erzeugt. Während der Erzeugung der Kopie sind die betreffenden Tabellen gelockt und die Puffer geflushed, sodaß sichergestellt wird, daß die Kopie konsistent ist.
+Je nach Wunsch kann die Sicherung von MySQL als SQL-Quelltext (mysqldump) oder in Binärformat (mysqlhotcopy) erfolgen. In jedem Fall wird eine Kopie der Daten in der Datenbank erzeugt. Während der Erzeugung der Kopie sind die betreffenden Tabellen gelockt und die Puffer geflushed, sodass sichergestellt wird, dass die Kopie konsistent ist.
 $ mysqldump –opt –c database | gzip –9 > database.sql.gz
 Dies erzeugt ein Backup der Datenbank database mit allen Tabellendefinitionen und allen Daten. Das Backup ist eine SQL-Kommandodatei, die mit dem Kommandozeilenclient wieder eingelesen werden kann.
 $ gzip –dc database.sql.gz | mysql database
-Da die ASCII-Form von SQL hoch redundant ist, ist eine Kompression des Backups mit gzip dringend angeraten. Die ASCII-Form hat jedoch den Vorteil, daß sie mit einem Editor bearbeitet werden kann, sodaß auch ein partieller Restore möglich ist.
+Da die ASCII-Form von SQL hoch redundant ist, ist eine Kompression des Backups mit gzip dringend angeraten. Die ASCII-Form hat jedoch den Vorteil, dass sie mit einem Editor bearbeitet werden kann, sodass auch ein partieller Restore möglich ist.
 Oft möchte man außerdem mit
 $ mysqldump –opt –no-data database > database.schema
 das Datenbankschema ohne Daten getrennt sichern.
@@ -155,46 +155,46 @@ mysqlhotcopy
 Die Sicherung mit „mysqlhotcopy“ setzt perl und korrekt installierte Perlmodule voraus. Die Syntax ist denkbar einfach:
 $ mysqlhotcopy database /var/tmp/database
 erzeugt eine Sicherung der Datenbankfiles mit konsistentem Zustand in /var/tmp/database. Diese Kopie der Datenbank kann dann auf Band oder CD-ROM gesichert werden. Anders als die Sicherung mit „mysqldump“ handelt es sich hier um eine Binärkopie der Datenbank, die weitaus weniger Platz verbraucht, schneller zu restaurieren ist, aber nicht editiert werden kann.
-Verlorenes Root-Paßwort recovern
+Verlorenes Root-Passwort recovern
 Siehe auch http://www.mysql.com/doc/R/e/Resetting_permissions.html
-MySQL speichert seine internen Daten in der logischen Datenbank mysql. Hat man diese Datenbank zerstört oder bei Spielereien mit Zugriffsrechten die Paßworte des Datenbankadministrators überschrieben, kann man nicht mehr auf den Datenbankserver zugreifen.
-Der Server läßt sich wie folgt recovern:
+MySQL speichert seine internen Daten in der logischen Datenbank mysql. Hat man diese Datenbank zerstört oder bei Spielereien mit Zugriffsrechten die Passworte des Datenbankadministrators überschrieben, kann man nicht mehr auf den Datenbankserver zugreifen.
+Der Server lässt sich wie folgt recovern:
 Die Datenbank mysql existiert noch
 1. Herunterfahren des Servers mit „/etc/init.d/mysql stop“.
 2. Einsetzen der Option „skip-grant-tables“ in der /etc/my.cnf.
 3. Hochfahren des Servers mit „/etc/init.d/mysql stop“
-4. Die Option „skip-grant-tables“ bewirkt nun, daß beim Connect gar keine Paßworte mehr abgefragt werden. Mit den Kommandos
+4. Die Option „skip-grant-tables“ bewirkt nun, dass beim Connect gar keine Passworte mehr abgefragt werden. Mit den Kommandos
 a. use mysql;
 b. update user set password=password(„...“) where user=”root”
-kann ein neues Paßwort für den User root gesetzt werden. Statt derr „..“ ist dabei das Kennwort einzusetzen.
+kann ein neues Passwort für den User root gesetzt werden. Statt derr „..“ ist dabei das Kennwort einzusetzen.
 5. Der Server kann nun heruntergefahren werden (siehe Schritt 1) und die Option „skip-grant-tables“ wieder aus der /etc/my.cnf entfernt werden. Danach kann der Server wieder normal gestartet werden.
 Die Datenbank mysql existiert nicht mehr oder ist beschädigt
-Wenn die Datenbank mysql so schwer beschädigt wurde, daß sie nicht mehr brauchbar ist, muß sie neu angelegt werden. Dabei gehen sämtliche Benutzerlogins und ihre Zugriffsrechte und Kennworte verloren und müssen neu angelegt werden. Die Daten in den anderen Datenbanken bleiben erhalten.
+Wenn die Datenbank mysql so schwer beschädigt wurde, dass sie nicht mehr brauchbar ist, muss sie neu angelegt werden. Dabei gehen sämtliche Benutzerlogins und ihre Zugriffsrechte und Kennworte verloren und müssen neu angelegt werden. Die Daten in den anderen Datenbanken bleiben erhalten.
 1. Herunterfahren des Servers mit „/etc/init.d/mysql stop“
 2. Aufruf von mysql_install_db
-3. Neues Setzen des root-Paßwortes wie in der Ausgabe von mysql_install_db beschrieben.
+3. Neues Setzen des root-Passwortes wie in der Ausgabe von mysql_install_db beschrieben.
 4. Sicherheitshalber Stoppen und Starten des Servers, Testen des Zugangs.
 Datenbankadministration
 Anlegen von Usern
 Siehe auch http://www.mysql.com/doc/U/s/User_Account_Management.html
 Benutzer werden in MySQL mit dem Kommando „grant“ angelegt und mit dem Kommando „revoke“ gelöscht. Diese Kommandos können auch verwendet werden, um Benutzern mehr Rechte zu geben oder ihnen Rechte zu entziehen.
 In älteren Versionen von MySQL wurde derselbe Effekt durch direktes Bearbeiten von Tabellen in der Datenbank mysql erzielt. Dies ist nicht mehr empfohlen und sollte vermieden werden.
-Es ist wichtig zu wissen, daß Usernamen in MySQL nichts mit Usernamen in Unix zu tun haben. Es ist möglich, in MySQL User einzurichten, die es in Unix nicht gibt und umgekehrt. Auch konzeptuell besteht ein Unterschied: Usernamen in MySQL haben immer die Form „username@host“, wobei jedoch für den Hostpart Jokerzeichen zugelassen sind und der Username-Part leer sein darf.
-Ebenso sind MySQL-Zugangspaßworte von Unix-Zugangspaßworten verschieden. Sie werden auch anders verschlüsselt, wenn man in der Tabelle mysql.user direkt nachsieht (Funktion password() für MySQL-Paßworte, Funktion encrypt() für Unix-Paßworte).
+Es ist wichtig zu wissen, dass Usernamen in MySQL nichts mit Usernamen in Unix zu tun haben. Es ist möglich, in MySQL User einzurichten, die es in Unix nicht gibt und umgekehrt. Auch konzeptuell besteht ein Unterschied: Usernamen in MySQL haben immer die Form „username@host“, wobei jedoch für den Hostpart Jokerzeichen zugelassen sind und der Username-Part leer sein darf.
+Ebenso sind MySQL-Zugangspassworte von Unix-Zugangspassworten verschieden. Sie werden auch anders verschlüsselt, wenn man in der Tabelle mysql.user direkt nachsieht (Funktion password() für MySQL-Passworte, Funktion encrypt() für Unix-Passworte).
 Werden User mit den Kommandos „grant“ und „revoke“ bearbeitet, liest der Server die geänderten Zugriffsrechte sofort neu ein. Spielt man manuell an den Tabellen herum, hat dies keine Auswirkungen, bis das Kommando „flush privileges“ ausgeführt wird (Oder „mysqladmin reload“ von der Kommandozeile gestartet wird).
 Einige Beispiele:
 • grant all on sync.* for beispieluser identified by ‘password’
-Dies legt einen Benutzer „beispieluser“ an, der sich mit dem Paßwort ‚password’ anmelden kann. Der User hat alle Zugriffsrechte für die Datenbank sync mit allen darin befindlichen Tabellen, kann diese Rechte jedoch nicht weitergeben.
+Dies legt einen Benutzer „beispieluser“ an, der sich mit dem Passwort ‚password’ anmelden kann. Der User hat alle Zugriffsrechte für die Datenbank sync mit allen darin befindlichen Tabellen, kann diese Rechte jedoch nicht weitergeben.
 • grant all on sync.* for logical_dba identified by ‚geheim’ with grant option
-Dies legt einen Benutzer “logical_dba” an, der sich mit dem Paßwort “geheim” anmelden kann. Der Benutzer hat nicht nur alle Zugriffsrechte für die Datenbank sync mit allen darin befindlichen Tabellen, er kann diese Rechte auch an existierende User weitergeben. Der User ist also der Datenbankadministrator für eine logische Datenbank.
+Dies legt einen Benutzer “logical_dba” an, der sich mit dem Passwort “geheim” anmelden kann. Der Benutzer hat nicht nur alle Zugriffsrechte für die Datenbank sync mit allen darin befindlichen Tabellen, er kann diese Rechte auch an existierende User weitergeben. Der User ist also der Datenbankadministrator für eine logische Datenbank.
 • grant all on *.* for admin identified by ‘master’ with grant option
-Dies legt einen Datenbankadministrator admin an, der sich mit dem Paßwort “master” anmelden kann. Er hat alle Rechte auf allen Tabellen.
+Dies legt einen Datenbankadministrator admin an, der sich mit dem Passwort “master” anmelden kann. Er hat alle Rechte auf allen Tabellen.
 • grant select on sync.log for „logview@localhost“
-Dies legt einen user logview an, der sich nur von localhost anmelden kann, dies dafür aber ohne Paßwort tun kann. Der User kann nur auf die Tabelle sync.log zugreifen.
+Dies legt einen user logview an, der sich nur von localhost anmelden kann, dies dafür aber ohne Passwort tun kann. Der User kann nur auf die Tabelle sync.log zugreifen.
 Das Löschen von Usern geht analog mit „revoke“.
 User werden in der Tabelle mysql.user gehalten. Dort vergebene Rechte gelten global (für alle Datenbanken). Den Usern werden in der Tabelle mysql.db Datenbanken und Datenbankrechte zugewiesen. Diese Rechte gelten nur für eine Datenbank. Normale User haben in mysql.user nur „n“-Flags stehen und bekommen ihre Rechte dann immer über die mysql.db-Tabelle. Admins haben Rechte an allen Datenbanken und haben daher an den passenden Stellen in mysql.user „y“-Flags stehen.
 Anlegen, Löschen und Anzeigen von Datenbanken
-Eine logische Datenbank kann mit dem Kommando „create database ...“ angelegt werden. Dies bewirkt im wesentlichen, daß das Verzeichnis in „datadir“ angelegt wird. (http://www.mysql.com/doc/C/R/CREATE_DATABASE.html)
+Eine logische Datenbank kann mit dem Kommando „create database ...“ angelegt werden. Dies bewirkt im wesentlichen, dass das Verzeichnis in „datadir“ angelegt wird. (http://www.mysql.com/doc/C/R/CREATE_DATABASE.html)
 Die Datenbank kann mit dem Kommando „drop database“ gelöscht werden. Das löscht nicht nur die Datenbank, sondern auch alle Tabellendaten und Tabellendefinitionen. Eine Rückfrage gibt es nicht, ein Undo gibt es nicht. (http://www.mysql.com/doc/D/R/DROP_DATABASE.html)
 Eine Liste aller existierenden logischen Datenbanken bekommt man mit „show databases“. (http://www.mysql.com/doc/S/H/SHOW_DATABASE_INFO.html)
 Alle folgenden SQL-Kommando wirken immer auf die aktuelle Datenbank. Diese wird im Kommandozeilenclient mit „use ...“ festgelegt. „use ...“ wirkt also wie ein chdir/cd-Kommando. (http://www.mysql.com/doc/U/S/USE.html)
@@ -205,7 +205,7 @@ Die Tabelle kann mit dem Kommando „drop table ...“ wieder gelöscht werden (
 Der Aufbau der Tabelle kann mit dem Kommando „show columns from ...“  oder kürzer „describe“ oder „desc“ angezeigt werden (http://www.mysql.com/doc/D/E/DESCRIBE.html). Informativer ist jedoch „show create table ...“. Dieses Kommando gibt das vollständige SQL-Kommando zum Anlegen der Tabelle aus.
 phpmyadmin
 Ein bequemes Tool zum Anlegen, Löschen und Bearbeiten von MySQL über das Web ist phpmyadmin (http://phpmyadmin.sourceforge.net/).
-phpmyadmin ist ein sehr mächtiges Tool. Es muß auf jeden Fall in einem Ordner installiert werden, der durch eine .htaccess-Datei geschützt ist. Es ist ein beliebter Sport, mit Google oder einer anderen Suchmaschine nach offenen phpmyadmin-Installationen zu suchen.
+phpmyadmin ist ein sehr mächtiges Tool. Es muss auf jeden Fall in einem Ordner installiert werden, der durch eine .htaccess-Datei geschützt ist. Es ist ein beliebter Sport, mit Google oder einer anderen Suchmaschine nach offenen phpmyadmin-Installationen zu suchen.
 Relationales Modell
 Das relationale Datenbankmodell betrachtet Tabellen als Mengen (ohne Reihenfolge) von Zeilen. Eine Zeile wird als Tupel von Werten betrachtet, wobei das leicht vereinfacht dargestellt ist (Tupel haben Reihenfolge, aber Zeilen in Datenbanktabellen haben ebenfalls keine Reihenfolge, auf die man sich verlassen sollte).
 Das relationale Datenbankmodell definiert dann eine Reihe von Operationen, die man auf diesen Tabellen-Mengen durchführen kann und die jeweils neue Mengen liefern. Ziel ist es nun, eine Anfrage zu finden, die genau die gewünschte Ergebnismenge findet. Dies kann durch die Verknüpfung verschiedener Operationen erreicht werden, da die Operatioen jeweils wieder zu den Operatoren kompatible Ergebnismengen liefern (-> Algebra).
@@ -226,7 +226,7 @@ In der Regel möchte man nur eine Teilmenge des Kreuzproduktes haben, in dem man
 select * from t1, t2 where t1.pk = t2.fk_t1
 Merke : Join == Verknüpfung zweier Tabellen
 Rename
-Will man rekursive Strukturen (Bäume, Listen) erzeugen, muß man eine Tabelle gelegentlich mit sich selbst Joinen. Damit das gelingt, muß man die Elterntabelle von der Kindtabelle unterscheiden können. Dies macht eine Umbenennung notwendig.
+Will man rekursive Strukturen (Bäume, Listen) erzeugen, muss man eine Tabelle gelegentlich mit sich selbst Joinen. Damit das gelingt, muss man die Elterntabelle von der Kindtabelle unterscheiden können. Dies macht eine Umbenennung notwendig.
 In SQL kann man Spalten und Tabellen umbenennen, indem man den neuen Namen mit AS in der Projektion oder Selektion nennt.
 select l.s1+l.s2 as spaltensumme from lange_tabelle as l
 Renames sind auch nützlich, um Rechenergebnisse (synthetische Spalten) sinnvoll zu benennen (hier: spaltensumme).
@@ -283,10 +283,10 @@ One-to-One Relation
 Eine One-to-One Relation tritt in Datenbanken eigentlich nur in zwei Situationen auf:
 • Die rechte Seite der Relation ist optional (One-to-Zero Relation) und nur relativ selten mit Werten gefüllt.
 ◦ Ein Sonderfall dieser Situation liegt vor, wenn man eine Reihe von Spezialisierungen eines Objektes modellieren möchte.
-• Es muß eine Key Translation durchgeführt werden.
+• Es muss eine Key Translation durchgeführt werden.
 Ein Beispiel für den ersten Fall wäre eine Liste von Personenbeschreibungen. Für einige Personen existieren erweiterte Informationen, zum Beispiel Fotos und Homepage-URLs.
 Der genannte Sonderfall existiert in unserer Kundendatenbank, wo es zum Beispiel technische Objekte gibt. Diese Tabelle hätte eine ID und ein Typfeld sowie alle Informationen, die allen technischen Objekten gemein sind. Je nach Typfeld findet man dann die speziellen Informationen des technisches Objektes in einer anderen Tabelle, zum Beispiel beim Typ „TO_Web“ in der Tabelle TO_Web.
-Eine Key Translation ergibt sich dann, wenn man zwei unterschiedliche Systeme mit überschneidendem Datenbestand zusammenführen muß, zum Beispiel Kunden mit XAL-Kundennummern in der Warenwirtschaft mit Kunden mit KundenDB-Kundennummern in der technischen Verwaltung. Hier ist dann manchmal eine Forderung, daß es sich tatsächlich um eine One-to-One Relation handelt, also der rechte Teil der Relation niemals optional ist – normalerweise könnte man diese Tabellen sonst in einer einzelnen Tabelle zusammenführen, aber hier ist dies aus technischen Gründen nicht machbar.
+Eine Key Translation ergibt sich dann, wenn man zwei unterschiedliche Systeme mit überschneidendem Datenbestand zusammenführen muss, zum Beispiel Kunden mit XAL-Kundennummern in der Warenwirtschaft mit Kunden mit KundenDB-Kundennummern in der technischen Verwaltung. Hier ist dann manchmal eine Forderung, dass es sich tatsächlich um eine One-to-One Relation handelt, also der rechte Teil der Relation niemals optional ist – normalerweise könnte man diese Tabellen sonst in einer einzelnen Tabelle zusammenführen, aber hier ist dies aus technischen Gründen nicht machbar.
 Many-to-Many Relation
 Eine Many-to-Many Relation (n:m Relation) liegt dann vor, wenn zwei Objektmengen frei miteinander verknüpft werden sollen, etwa Firmen und Personen oder Seminare und Teilnehmer einander zugeordnet werden sollen.
 In Tabellen ist eine Many-to-Many Relation nicht direkt darstellbar. Man braucht eine Hilfstabelle, die diese Zuordnung übernimmt. Diese Hilfstabelle hat manchmal keine eigenen Attribute und keinen PK, wenn sie eine reine Hilfstabelle ist.
@@ -330,7 +330,7 @@ TeilnID
 
 
 Im Beispiel hat die Hilfstabelle zur Verknüpfung von Seminaren mit Teilnehmern keine anderen Attribute als Fremdschlüssel von Seminar und Teilnehmer. Sie bekommt per Konvention dann auch keinen eigenen Namen, sondern den systematischen Namen sem_teiln_rel.
-Hätte die Tabelle weitere Attribute, dann muß man sich überlegen, welche Funktion die Tabelle im System wahrnimmt. Sie bekommt dann einen eigenen Namen und einen eigenen Primärschlüssel. Im Beispiel würde die Tabelle Buchungen von Seminaren speichern und eine Buchung könnte Attribute wie „Anreise am Vortag“ oder „Abreise am Folgetag“ haben. Wir würdne die Tabelle entsprechend Buchungen nennen und ihr eine Spalte BuchID geben.
+Hätte die Tabelle weitere Attribute, dann muss man sich überlegen, welche Funktion die Tabelle im System wahrnimmt. Sie bekommt dann einen eigenen Namen und einen eigenen Primärschlüssel. Im Beispiel würde die Tabelle Buchungen von Seminaren speichern und eine Buchung könnte Attribute wie „Anreise am Vortag“ oder „Abreise am Folgetag“ haben. Wir würdne die Tabelle entsprechend Buchungen nennen und ihr eine Spalte BuchID geben.
 Arten von Joins
 Tabellen werden mit Hilfe der Join-Operation miteinander verknüpft. Je nachdem, welcher Art die Beziehung zwischen zwei Tabellen ist, können die Join-Operationen unterschiedlich sein.
 Equijoin
@@ -338,17 +338,17 @@ Der Equijoin, straight join oder symmetric join ist die einfachste Verknüpfung 
 select o.datum, i.bezeichnung from order as o, item as i where o.oid = i.oid
 Dieser Join verknüpft die Order- und Item-Tabellen aus dem 1:n-Beispiel miteinander. Ausgegeben werden alle Orders mit den dazu gehörenden Items, sofern eine Order überhaupt Items hat.
 Left Join
-Der Left Join, Outer Join verknüpft ebenfalls zwei Tabellen miteinander, ist jedoch asymmetrisch (Ein Right Join ist identisch mit einem Left Join, bei dem beide Tabellen miteinander vertauscht werden und soll hier nicht weiter betrachtet werden). Das bedeutet, daß in jedem Fall alle Werte der linken Tabelle aufgeführt werden, an Stelle der rechten Tabelle jedoch an einigen Stellen Nullwerte auftauchen können, wenn dort keine Werte vorhanden sind.
+Der Left Join, Outer Join verknüpft ebenfalls zwei Tabellen miteinander, ist jedoch asymmetrisch (Ein Right Join ist identisch mit einem Left Join, bei dem beide Tabellen miteinander vertauscht werden und soll hier nicht weiter betrachtet werden). Das bedeutet, dass in jedem Fall alle Werte der linken Tabelle aufgeführt werden, an Stelle der rechten Tabelle jedoch an einigen Stellen Nullwerte auftauchen können, wenn dort keine Werte vorhanden sind.
 select o.datum, i.bezeichnung from order as o left join item as i on o.oid = i.oid
 Die linke Tabelle wird als aufspannender Tabelle, die rechte Tabelle als aufgespannte Tabelle bezeichnet.
 Self Join
-Um selbstreferentielle Strukturen erzeugen zu können braucht man einen Self-Join. Das ist ein Equijoin oder Left Join einer Tabelle mit sich selbst. Da hierbei der Name einer Tabelle zweimal auftaucht, muß mindestens ein Vorkommen der Tabelle mit dem as-Operator umbenannt werden, damit man beide Vorkommen unterscheiden kann.
+Um selbstreferentielle Strukturen erzeugen zu können braucht man einen Self-Join. Das ist ein Equijoin oder Left Join einer Tabelle mit sich selbst. Da hierbei der Name einer Tabelle zweimal auftaucht, muss mindestens ein Vorkommen der Tabelle mit dem as-Operator umbenannt werden, damit man beide Vorkommen unterscheiden kann.
 Selbstreferentielle Strukturen sind Bäume oder Listen. Sie treten immer dann auf, wenn ein List-of-Parts-Problem vorliegt, manchmal auch, wenn man einen Subselect vermeiden möchte.
 select v.name, m.name from mitarbeiter as v, mitarbeiter as m where m.manager = v.mid
 Self-Joins beliebiger Tiefe (echte Bäume) werden schnell unübersichtlich. Eine alternative Methode zur Baumgenerierung ist in http://www.koehntopp.de/kris/artikel/sql-self-references/, http://www.koehntopp.de/tree.phps, http://www.develnet.org/tech/tutorials/3.1.html beschrieben.
 Multiple Joins
 In komplizierten Szenarien kann es vorkommen, mehr als zwei Tabellen gleichzeitig zusammenführen zu müssen.
-Ein Beispiel ist ein Seminarmanagementsystem, in dem Seminare, Seminartermine, Teilnehmer und Kostenstellenverantwortliche miteinander in einer Bestelltabelle verknüpft werden müssen: Um eine Bestellung ausgeben zu können, muß über die Termin-ID einer Bestellung die Seminar-ID  eines Termins gesucht werden.
+Ein Beispiel ist ein Seminarmanagementsystem, in dem Seminare, Seminartermine, Teilnehmer und Kostenstellenverantwortliche miteinander in einer Bestelltabelle verknüpft werden müssen: Um eine Bestellung ausgeben zu können, muss über die Termin-ID einer Bestellung die Seminar-ID  eines Termins gesucht werden.
 select s.titel, t.beginn from seminar as s, termin as t, bestellung as b where s.sid = t.sid and t.tid = b.tid
 Die Joins werden hier einfach hintereinander geschrieben, und für je zwei miteinander zu verbindende Tabellen wird eine Bedingung in die WHERE-Clause mit eingeführt. Im Einsatz wird dann meist noch mindestens eine weitere Bedingung eingeführt, die nicht zu den Joins gehört, sondern eine Einschränkung auf dem zusammengeführten Bestand ist. Dies kann zum Beispiel eine Teilnehmer-ID oder eine Seminar-ID sein. In der WHERE-Clause befinden sich also Join-Bedingungen und Selektionsbedingungen.
 Multiple Left Joins
@@ -382,9 +382,9 @@ Wir haben im Haus einige Regeln für Tabellen, die das Tabellendesign ein wenig 
 • Tritt der Primärschlüssel einer Tabelle in einer anderen Tabelle als Fremdschlüssel auf, so heißt er dort genauso wie der Primärschlüssel. Der Fremdschlüssel in die Tabelle kunde in der Tabelle bestellung heißt also bestellung.kid.
 • Jede Tabelle hat eine Spalte mit dem Namen changed vom Typ timestamp. Dies ist die am weitesten rechts stehende Spalte dieser Tabelle.
 • Tabellen, die nur n:m-Beziehungen realisieren, ohne eigene Attribute zu haben, haben keinen Primärschlüssel und unter Umständen auch keine changed-Spalte. Sie haben einen systematischen Namen, der sich aus den Kurznamen der involvierten Tabellen und dem Kürzel „_rel“ zusammensetzt. Beispiel: Eine Bestelltabelle ohne eigene Attribute kann s_t_rel heißen.
-Sobald eine solche Tabelle weitere Spalten bekommt, die über Fremdschlüssel von anderen Tabellen hinausgehen, muß sie einen  eigenen PK und eine changed-Spalte bekommen sowie einen sprechenden Namen erhalten.
+Sobald eine solche Tabelle weitere Spalten bekommt, die über Fremdschlüssel von anderen Tabellen hinausgehen, muss sie einen  eigenen PK und eine changed-Spalte bekommen sowie einen sprechenden Namen erhalten.
 Indices
-Ein Index ist eine geordnete Teilkopie des Datenbestandes einer Tabelle. Dadurch, daß der Index geordnet ist, kann mit Hilfe von „Suchen durch Halbieren“ ein Eintrag im Index mit logarithmischem Aufwand gefunden werden. An diesem Eintrag klebt dann die Blocknummer des gesamten Datensatzes im Originalbestand (n=1000, k=10; n=1000000, k=20; n=1000000000, k=30 für b=2).
+Ein Index ist eine geordnete Teilkopie des Datenbestandes einer Tabelle. Dadurch, dass der Index geordnet ist, kann mit Hilfe von „Suchen durch Halbieren“ ein Eintrag im Index mit logarithmischem Aufwand gefunden werden. An diesem Eintrag klebt dann die Blocknummer des gesamten Datensatzes im Originalbestand (n=1000, k=10; n=1000000, k=20; n=1000000000, k=30 für b=2).
 Setzen und Auslesen von Indices
 Mit Hilfe von „show create table x“ kann die Definition einer Tabelle als SQL-Statement angezeigt werden. Dabei sind auch die genauen Index-Definitionen enthalten.
 Mit Hilfe von „alter table x add index (y)“ kann ein Index auf eine Spalte gelegt werden. Mit Hilfe von „alter table x add unique (y)“ kann ein unique Index auf eine Spalte gelegt werden.
