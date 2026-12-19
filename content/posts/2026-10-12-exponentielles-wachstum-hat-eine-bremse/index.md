@@ -72,7 +72,7 @@ Wir ergänzen eine Grenze K.
 Bei Tieren ist das die Anzahl, die der Lebensraum ernähren kann.
 Bei einem Unternehmen kann es die Größe des erreichbaren Marktes sein.
 
-Das einfachste Modell läßt die relative Wachstumsrate sinken, je näher der Bestand der Grenze kommt:
+Das einfachste Modell lässt die relative Wachstumsrate sinken, je näher der Bestand der Grenze kommt:
 
 $$
 \frac{dN}{dt}=rN\left(1-\frac{N}{K}\right).
@@ -98,7 +98,7 @@ Das ist die logistische Kurve, eine S-Kurve.
 Sie wächst zuerst immer schneller, dann immer langsamer und nähert sich der Grenze K an.
 
 Nicht jede S-Kurve ist logistisch.
-An der logistischen Kurve läßt sich das Prinzip einfach erklären: **Selbstverstärkung mit Sättigungsbremse.**
+An der logistischen Kurve lässt sich das Prinzip einfach erklären: **Selbstverstärkung mit Sättigungsbremse.**
 
 # Am Anfang sieht man die Bremse nicht
 
@@ -112,7 +112,7 @@ N\ll K
 $$
 
 Deswegen sieht der Anfang exponentiell aus.
-Die Grenze wirkt schon, aber ihr Einfluß ist noch klein.
+Die Grenze wirkt schon, aber ihr Einfluss ist noch klein.
 
 Bei einem Prozent der Kapazität bleiben 99 Prozent der ungebremsten Wachstumsrate übrig.
 Sie sinkt linear mit dem Anteil der genutzten Kapazität:
@@ -212,7 +212,7 @@ Sie begrenzt den Zeitraum, für den man die Wachstumsrate fortschreiben kann.
 
 Aber Menschen werden immun, Kontakte ändern sich, Menschen ziehen zu, Varianten verändern die Bedingungen.
 Entscheidend ist, wie viele Menschen das Virus unter diesen Bedingungen noch infizieren kann.
-Außerdem muß man sagen, ob man Neuinfektionen, aktuell Infizierte oder die Summe aller bisherigen Infektionen zeichnet.
+Außerdem muss man sagen, ob man Neuinfektionen, aktuell Infizierte oder die Summe aller bisherigen Infektionen zeichnet.
 Bei einer einzelnen Welle steigen und fallen die täglichen Neuinfektionen; eine S-Kurve zeigt diesen Verlauf nicht.
 
 Beim Startup können Umsatz, Kunden und Kapital einander verstärken.
@@ -246,10 +246,10 @@ Dann haben wir weiterhin Selbstverstärkung mit einer Sättigungsbremse, aber ni
 
 Aus dem Anfang der Kurve können wir die Grenze oft noch nicht bestimmen.
 Solange N klein gegenüber K ist, sehen sehr unterschiedliche Grenzen im frühen Verlauf fast gleich aus.
-Ein Modell, das die ersten Daten gut beschreibt, muß deshalb nicht den weiteren Verlauf gut vorhersagen.
+Ein Modell, das die ersten Daten gut beschreibt, muss deshalb nicht den weiteren Verlauf gut vorhersagen.
 
 Ob ein System seine Grenze erreicht, überschreitet oder zusammenbricht, ist eine andere Frage.
-Dafür muß das Modell weitere Vorgänge beschreiben.
+Dafür muss das Modell weitere Vorgänge beschreiben.
 Hier geht es darum, die Wachstumsgrenze von Anfang an zu berücksichtigen.
 
 **Bei selbstverstärkendem Wachstum in begrenzten Systemen gehört die S-Kurve an den Anfang.**
