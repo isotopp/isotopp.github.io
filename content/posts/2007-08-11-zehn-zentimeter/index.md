@@ -30,7 +30,7 @@ der mit 3 GHz gepowert ist hat wenig überraschend einen Radius von etwas
 unter 5 cm. Das ist der Bereich, in dem man bei diesem Takt binnen eines
 Taktzyklus Round-Trip-Time (5cm hin und zurück = 1/3ns = 3GHz Takt) einen
 konsistenten, synchronen Zustand herstellen kann. Will man größere Maschinen
-bauen, die weiterhin synchron und konsistent sind, muß man die
+bauen, die weiterhin synchron und konsistent sind, muss man die
 Lichtgeschwindigkeit erhöhen (die Zeit verlangsamen) oder den Takt
 herabsetzen. Also braucht man entweder ein schwarzes Loch in der CPU oder
 einen niedrigeren Systemtakt oder ein anderes Konzept.
