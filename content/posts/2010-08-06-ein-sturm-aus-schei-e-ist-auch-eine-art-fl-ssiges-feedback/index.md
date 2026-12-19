@@ -63,7 +63,7 @@ ja sogar Witzeleien um umgefallene Blumenkübel Artikel im Spiegel wert sind,
 sind diese Themen plötzlich für Jedermann relevant.
 
 LF ist nun angetreten, so etwas mit politischem Engagement zu machen:
-Mitarbeit am Meinungsbildungsprozeß und an politischer Willensbildung soll
+Mitarbeit am Meinungsbildungsprozess und an politischer Willensbildung soll
 durch LF vereinfacht werden, und Politik soll dichter in das Leben eines
 Jeden integriert werden können. Das hat Konsequenzen, und ein Teil der
 Piratenpartei weigert sich gerade, diese Konsequenzen mitzutragen und
@@ -81,16 +81,16 @@ politisches Engagement und weiter mauscheln wie bisher.
 Das geht so nicht.
 
 Wenn ich jemandem meine politische Macht delegiere, dann will ich wissen,
-wer das ist. Dann will ich vertrauen können. Vertrauen ist die Hoffnung, daß
+wer das ist. Dann will ich vertrauen können. Vertrauen ist die Hoffnung, dass
 das Verhalten einer Person in der Vergangenheit ein ungefähres Maß für das
-Verhalten dieser Person in der Zukunft ist. Es setzt voraus, daß die
-Vergangenheit offengelegt wird (Transparenz), daß die Aktionen und
+Verhalten dieser Person in der Zukunft ist. Es setzt voraus, dass die
+Vergangenheit offengelegt wird (Transparenz), dass die Aktionen und
 Abstimmungen dieser Person unter einer Identität erfolgt sind
-(Verkettbarkeit) und daß diese Übersicht vollständig ist. Weil das so ist,
+(Verkettbarkeit) und dass diese Übersicht vollständig ist. Weil das so ist,
 ist anonyme politische Betätigung ein Widerspruch in sich - das Politische
 ist das Gegenteil des Privaten.
 
-Das kann, nein, das muß man akzeptieren und daran wachsen.
+Das kann, nein, das muss man akzeptieren und daran wachsen.
 
 Oder man bekommt eine Partei von Mäusen. Und ein kastriertes Liquid
 Feedback, das nur ein mit GPG gepimptes
@@ -103,7 +103,7 @@ Feedback, das nur ein mit GPG gepimptes
 - [Heise Newsticker:](http://www.heise.de/newsticker/meldung/Piratenpartei-auf-der-Gratwanderung-zwischen-Transparenz-und-Datenschutz-1051745.html) 
   Piratenpartei auf der Gratwanderung zwischen Transparenz und Datenschutz
 - [Netzpolitik.org:](http://www.netzpolitik.org/2010/liquid-anonymitat/) 
-  Andreas Pohl mit einer Art Kompromißvorschlag (der aber am Kern der
+  Andreas Pohl mit einer Art Kompromissvorschlag (der aber am Kern der
   Argumentation der Gegner vorbei geht, AFAIK)
 
 ### Lesenswerte Analysen (statt Berichte):
