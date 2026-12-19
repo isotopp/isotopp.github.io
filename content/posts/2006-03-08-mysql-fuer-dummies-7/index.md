@@ -12,7 +12,7 @@ aliases:
 
 Mein Freund Heinz ist Vertriebler, und manchmal sagen Vertriebler überraschend schlaue Dinge.
 Heinz zum Beispiel sagt sehr gerne "Niemand will Backup. Alle wollen Restore!" 
-Er meint damit, daß ein Backup nicht nur ein lästiges Costcenter in der IT ist, sondern daß es außerdem keinen Mehrwert "an sich" darstellt.
+Er meint damit, dass ein Backup nicht nur ein lästiges Costcenter in der IT ist, sondern dass es außerdem keinen Mehrwert "an sich" darstellt.
 Der Mehrwert liegt nicht in der Datensicherung, sondern in der Wiederherstellung der Daten.
 
 Es ist sehr wichtig, dies im Kopf zu behalten, wenn man sein Backup plant: 
@@ -26,7 +26,7 @@ Zwei Überlegungen gehen jeder Backup -- Entschuldigung! -- Recoveryplanung vora
 Der erste Gedanke ist:
 Was brauche ich wirklich um für den Kunden "operational" auszusehen?
 Wir bezeichnen diese Daten und die Systeme, die sie halten, als "P-Daten" und "P-Systeme" ("P" steht für "Production").
-Diese Daten müssen organisatorisch und technisch eine Einheit sein in der Form, daß sie möglichst schnell wieder verfügbar sind.
+Diese Daten müssen organisatorisch und technisch eine Einheit sein in der Form, dass sie möglichst schnell wieder verfügbar sind.
 Es handelt sich dabei meistens um OLTP-Daten (Online Transaction Processing) aktueller Natur.
 
 In einem Webshop sind diese Daten zum Beispiel der Katalog und Bestand, die notwendig sind, damit der Kunde auswählen kann, und die noch nicht bearbeiteten Orders und unbezahlte Rechnungen, die für den Versand und das Inkasso notwendig sind.
@@ -103,13 +103,13 @@ done
 # Das Binlog
 
 In Datadir befinden sich normalerweise die Unterverzeichnisse, die die logischen Datenbanken enthalten, die eigentlichen Daten, die von den einzelnen Storage-Engines in Dateien abgelegt werden, die Engine-spezifisch sind und die verschiedenen Logfiles. 
-Für eine Datensicherung ist es vor allen Dingen wichtig, daß das Binlog angeschaltet ist. 
+Für eine Datensicherung ist es vor allen Dingen wichtig, dass das Binlog angeschaltet ist. 
 Das ist am einfachsten zu erreichen, indem man in seiner `my.cnf`-Datei einen Eintrag für das Binlog macht.
 Trägt man nur einen Schalter `log-bin` ein, wird das Binlog mit `<hostname>-bin.xxxxxx` erzeugt, wobei `xxxxxx` eine laufende Nummer ist.
 Es ist besser, dem Binlog gleich einen festen Namen zu geben, der sich nicht ändert, wenn sich der Hostname der Maschine ändert.
 
-Außerdem kann man die Option `sync_binlog=1` setzen, die bewirkt, daß das Binlog nach jedem Kommando bzw. jeder Transaktion auch auf Disk geschrieben wird.
-Das erzeugt ein wenig mehr Disk-Aktivität beim Schreiben des Binlog, stellt aber sicher, daß keine Kommandos am Ende des Binlogs fehlen, wenn man einen Crash erlebt.
+Außerdem kann man die Option `sync_binlog=1` setzen, die bewirkt, dass das Binlog nach jedem Kommando bzw. jeder Transaktion auch auf Disk geschrieben wird.
+Das erzeugt ein wenig mehr Disk-Aktivität beim Schreiben des Binlog, stellt aber sicher, dass keine Kommandos am Ende des Binlogs fehlen, wenn man einen Crash erlebt.
 
 
 ```console
@@ -183,7 +183,7 @@ Das erste Kommando wird also nur dann gelesen, wenn der Dump von einem MySQL 4.0
 
 Eine Operation wird immer von einem Kommentar eingeleitet, der die Binlog-Position ("at 98") des Eintrags nennt, und besteht aus einer Reihe von vorbereitenden Kommandos und dann dem eigentlichen Kommando. 
 Die vorbereitenden Kommandos sind immer `use <datenbankname>`, wenn notwendig und eine Reihe von `SET`-Statements, darunter auch `SET TIMESTAMP`, der die Ausführungszeit des Kommandos als Unix-Timestamp enthält.
-`SET TIMESTAMP` bewirkt, daß Funktionen wie `NOW()` bei der Ausführung aus dem Binlog nicht mehr die aktuelle Zeit zurückliefern, sondern die mit `SET TIMESTAMP` gesetzte Zeit.
+`SET TIMESTAMP` bewirkt, dass Funktionen wie `NOW()` bei der Ausführung aus dem Binlog nicht mehr die aktuelle Zeit zurückliefern, sondern die mit `SET TIMESTAMP` gesetzte Zeit.
 Dabei besteht zurzeit ein wesentliches Problem mit MySQL 5.0 und der Funktion SYSDATE() - man sollte sich in MySQL 5.0 besser auf NOW() verlassen.
 
 ```console
@@ -229,7 +229,7 @@ Falls nur `/export/data` verloren ist, rekonstruiert man `/export/data` vom Mont
 Da das Binlog kontinuierlich aufgezeichnet wird, kann man so bis zum Zeitpunkt des Crashes voran rollen.
 
 Natürlich muss man das Binlog genau ab dem Zeitpunkt abspielen, an dem das Vollbackup endet.
-Daher ist es wichtig, daß das Vollbackup als Snapshot erzeugt wird, also genau einen Point in der Zeit des Datenbankservers darstellt.
+Daher ist es wichtig, dass das Vollbackup als Snapshot erzeugt wird, also genau einen Point in der Zeit des Datenbankservers darstellt.
 Man muss außerdem wissen, welchen Namen dieser Punkt als Binlog-Position ausgedrückt hat.
 Es gibt verschiedene Möglichkeiten, dies zu erreichen, die weiter unten im Einzelnen diskutiert werden.
 
@@ -268,9 +268,9 @@ Das ist die schnellste und bequemste Methode der Recovery.
 # Physikalisches Vollbackup erstellen
 
 Ein binäres Vollbackup ist einfach ein Abzug von Datadir, in unserem Beispiel also `/export/data/rootforum`.
-Dabei muss lediglich sichergestellt sein, daß die Datenbank ihre Finger aus dem Datadir fernhält während das Backup läuft.
+Dabei muss lediglich sichergestellt sein, dass die Datenbank ihre Finger aus dem Datadir fernhält während das Backup läuft.
 Am einfachsten kann man das erreichen, indem man die Datenbank vor dem Backup runterfährt und nach dem Backup wieder startet.
-Nur so kann man sicher erreichen, daß auch alle Daten auf der Platte und konsistent sind, während das Backup gemacht wird.
+Nur so kann man sicher erreichen, dass auch alle Daten auf der Platte und konsistent sind, während das Backup gemacht wird.
 
 Wird lediglich MyISAM verwendet und kommt InnoDB nicht zum Einsatz, kann man statt des Runterfahrens auch `FLUSH TABLES WITH READ LOCK` machen - die Verbindung mit diesem Kommando muss aber während des ganzen Backup stehen bleiben, denn das "UNLOCK TABLES" wird automatisch durchgeführt, wenn die Verbindung des `FLUSH TABLES WITH READ LOCK`-Prozesses beendet wird.
 "FLUSH TABLES" wirkt aber nicht auf InnoDB, sodass man bei Verwendung von InnoDB sowieso die Datenbank runterfahren muss.
@@ -324,7 +324,7 @@ Die Datenbank kann dann neu gestartet werden und ist weiter operabel.
 Das eigentliche Backup wird dann erzeugt, indem der Snapshot gemountet wird, und das eigentliche Backupscript dobackup aufgerufen wird, um das Backup auf Band zu schreiben.
 Danach wird der Snapshot abgemeldet und zerstört. 
 
-Sobald dies alles durch ist, ist sichergestellt, daß wir ein neues Vollbackup haben und alle Binlogs, die älter sind als das Backup können mit einem `PURGE MASTER LOGS`-Kommando weggeworfen werden.
+Sobald dies alles durch ist, ist sichergestellt, dass wir ein neues Vollbackup haben und alle Binlogs, die älter sind als das Backup können mit einem `PURGE MASTER LOGS`-Kommando weggeworfen werden.
 
 # Logisches Vollbackup erstellen
 
@@ -403,7 +403,7 @@ Der Master wird von dieser Aktion niemals in seiner Arbeit unterbrochen oder sei
 Recovery besteht darin, den Slave runterzufahren und das Datadir des Slave auf den Master zu schieben.
 Dort muss man dann noch die `master.info`-Datei des Slave löschen und man hat einen neuen Master.
 
-Die Pflege des Masters besteht darin, per Cron alle Binlogs zu löschen, die so alt sind, daß der Slave sie garantiert nicht mehr braucht.
+Die Pflege des Masters besteht darin, per Cron alle Binlogs zu löschen, die so alt sind, dass der Slave sie garantiert nicht mehr braucht.
 Man kann im Cron also ein `PURGE MASTER LOGS BEFORE NOW() - INTERVAL 7 DAY` oder so per Script einmal pro Tag abfahren.
 
 Backup mit Replikation ist also bequemer, unterbrechungsfrei und die Recovery ist schneller.
