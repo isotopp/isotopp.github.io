@@ -68,18 +68,18 @@ Und zwar `update t set d = 'one' where id  = 1;`
 Was steht auf `master1` und was steht auf `master2`?
 
 Isotopp> 
-Der Punkt ist, daß es keine global für die Domain des ganzen Ringes gültige Serialisierung von Ereignissen gibt.
+Der Punkt ist, dass es keine global für die Domain des ganzen Ringes gültige Serialisierung von Ereignissen gibt.
 Es gibt also keine globale Festlegung der Reihenfolge von Ereignissen.
 Sondern jeder lokale Knoten hat seine eigene Reihenfolge von Ereignissen.
-Im Klartext heißt das, daß auf `master1` die Reihenfolge der Events `een`, `one` sein kann,
+Im Klartext heißt das, dass auf `master1` die Reihenfolge der Events `een`, `one` sein kann,
 auf Master 2 aber `one`, `een` oder umgekehrt.
 
 Lalufu>
-Genaugenommen ist das Problem, daß Leute sowas gerne hätten, aber MySQL das nicht liefern kann.
+Genaugenommen ist das Problem, dass Leute sowas gerne hätten, aber MySQL das nicht liefern kann.
 
 Isotopp>
 Lalufu: Nein, die Situation ist weitaus komplizierter.
-Laß mich zu Ende erklären.
+Lass mich zu Ende erklären.
 
 Wonka>
 [http://www.howtoforge.com/mysql_master_master_replication](http://www.howtoforge.com/mysql_master_master_replication):
@@ -105,7 +105,7 @@ Isotopp>
 Die Domain ist nun aber nicht mehr eine Kiste, dafür hat Dein SQL Server ja Locks, sondern der Ring.
 Und MySQL Replikation hat spezifisch kein Locking Protokoll.
 Es gibt solche Protokolle, 2PC, 3PC, Paxos, Raft und noch ein paar mehr.
-2PC ist das schnellste, in dem Sinne, daß es minimale Umlaufanzahlen/Lockzeiten hat.
+2PC ist das schnellste, in dem Sinne, dass es minimale Umlaufanzahlen/Lockzeiten hat.
 Paxos und Raft sind im Sinne der Ausfallsicherheit/Recoverability das Sicherste.
 
 Ohne ein solches Locking Protokoll kannst Du nirgendwo konkurrente Writes sicher durchführen, weil Du eben keine für die Domain gültige Serialisierung von Ereignissen erzwingen kannst.
@@ -149,7 +149,7 @@ Das kombiniert die Nachteile von 2PC (warten) mit den Nachteilen von Replikation
 
 In MySQL Replikation ist der Slave ja abhängig von der MySQL `binlog position`.
 Die verwaltet jeder Knoten aber selber.
-Und das heißt, man kann den Slave 3, der an Master 1 hängt, nicht einfach an Slave 2 hängen, von dem wir wissen, daß er Dank SSR auf demselben Stand wie Master 1 ist.
+Und das heißt, man kann den Slave 3, der an Master 1 hängt, nicht einfach an Slave 2 hängen, von dem wir wissen, dass er Dank SSR auf demselben Stand wie Master 1 ist.
 Das ist so, weil der Stand von Master 1 in binlog position (mname, mpos) ausgedrückt wird, derselbe Stand auf slave 2 aber (s2name, s2pos) ausgedrückt wird.
 
 Und es gibt keinen Übersetzungsmechanismus.
@@ -174,7 +174,7 @@ Aktueller Cluster ist inzwischen VIEL BESSER darin als der Cluster, den ich geka
 
 Du suchst einfache Lösungen für distributed databases.
 So etwas existiert nicht.
-So etwas KANN nicht existieren ohne daß du an c drehst.
+So etwas KANN nicht existieren ohne dass du an c drehst.
 
 Du willst also mit Q (aus Star Trek: The Next Generation) reden, oder Dir eine von Grace Hoppers Mikrosekunden um den Hals hängen.
 
