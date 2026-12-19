@@ -33,7 +33,7 @@ Cyberspace ist ebenfalls ein ganzes Universum, aber eines, das nach
 ganz anderen Regeln funktioniert. Im Gegensatz zum Weltraum, wo wir
 das Fremde und Nicht-Menschliche zu finden erwarten, können wir im
 Netz nur Artefakte menschlichen Denkens und Schaffens finden. Das
-heißt nicht, daß uns diese Artefakte nicht genauso fremdartig
+heißt nicht, dass uns diese Artefakte nicht genauso fremdartig
 erscheinen können, wie die einer Alien-Kultur...
 
 Wir können im Netz nur das finden, was andere vor uns hineingestellt
@@ -112,7 +112,7 @@ Internet-Anschlüsse. Stattdessen verwendet Internet immer vorhandene
 Netzwerktechniken, um vorhandene Rechnernetze untereinander zu
 vernetzen.
 
-Es setzt voraus, daß schon irgendeine Form von nutzbarem Anschluß
+Es setzt voraus, dass schon irgendeine Form von nutzbarem Anschluss
 vorhanden ist und benutzt diesen dann, um ein lokales Netz in das
 weltumspannende Geflecht des Internet einzugliedern. Und da alle
 Hardware schon vorhanden ist, wird lediglich Software gebraucht, um
@@ -123,7 +123,7 @@ Da das Internet die unterschiedlichsten Netzwerke als Träger benutzen
 kann, wird im Internetwork Protocol ein großer Aufwand getrieben, die
 Unterschiede zwischen diesen Netzen für die Software und den
 Anwender, der sie letztendlich verwenden soll, zu verwischen. Als
-Internet-Anwender merkt man nichts davon, daß eine Netzwerkverbindung
+Internet-Anwender merkt man nichts davon, dass eine Netzwerkverbindung
 über ein halbes Dutzend unterschiedliche Netzwerke mit
 unterschiedlichen Eigenschaften geleitet wird. Jedes dieser Netzwerke
 hat seine ganz besonderen Eigenheiten wie besondere Formen der
@@ -135,8 +135,8 @@ konkreten Kabel, hin zu einer Netzwerkwolke, in der jeder mit jedem
 direkt Verbindung aufnehmen kann, wenn er möchte.
 
 Eine andere Idee ist beim Internet ebenfalls neu: Bisher waren
-Rechnernetze immer so aufgebaut, daß man ein durchgehendes Kabel von
-einem Startrechner zum Zielrechner haben mußte. Internet führt in der
+Rechnernetze immer so aufgebaut, dass man ein durchgehendes Kabel von
+einem Startrechner zum Zielrechner haben musste. Internet führt in der
 Rechnerwelt das Prinzip des Individualverkehrs ein: Zwar existieren
 zwischen vielen Orten Netzwerkverbindungen wie Straßen in der
 wirklichen Welt, aber genau wie in der wirklichen Welt ist nicht
@@ -177,16 +177,16 @@ Vor diesem Hintergrund sind auch die Gebräuche und Kulturen im
 Internet entstanden. Ein wichtiger Gedanke ist zum Beispiel der
 Gedanke der Gegenseitigkeit: Für viele Benutzer sind die Dienste des
 Netzes und die Menschen, die ihnen dort draußen geholfen haben, ohne
-daß sie sich jemals begegnet sind, ein wichtiger Bestandteil ihrer
+dass sie sich jemals begegnet sind, ein wichtiger Bestandteil ihrer
 Arbeit oder sogar ihrer Freizeit gewesen. Es ist üblich, sich bei
 "dem Netz" für die erhaltene Hilfe zu bedanken. Dieses Dankeschön
-besteht normalerweise darin, daß man irgendetwas für das Netz tut,
+besteht normalerweise darin, dass man irgendetwas für das Netz tut,
 zum Beispiel ein eigenes Programm zum Kopieren freigibt, einen
 Hilfetext schreibt oder ein anderes Angebot macht, das das Netz zu
 einem besseren und interessanteren Platz macht. Es kommt nicht darauf
-an, daß erhaltene Hilfe und Dankeschön in irgendeinem Verhältnis
+an, dass erhaltene Hilfe und Dankeschön in irgendeinem Verhältnis
 stehen oder etwas miteinander zu tun haben, sondern es kommt nur
-darauf an, irgendetwas zu tun. Dadurch, daß dies jeder tut, der
+darauf an, irgendetwas zu tun. Dadurch, dass dies jeder tut, der
 Nutzen von der Gemeinschaft des Netzes hat, wird das Netz einfach
 wertvoller für alle.
 
@@ -232,7 +232,7 @@ in der man vielen tausend Teilnehmern auf die Nerven fallen kann,
 kann schon die Verarbeitung der entsprechend vielen Ermahnung, die
 man bekommt, ein technisches Problem darstellen. Wer aufgrund seines
 unerwünschten Verhaltens auffällt, bekommt bald so viele hunderte
-oder tausende Nachrichten, daß er kaum noch Netzkapazität übrig hat,
+oder tausende Nachrichten, dass er kaum noch Netzkapazität übrig hat,
 um zu stören.
 
 Natürlich ist es nicht praktikabel, die akzeptablen Normen des
@@ -243,8 +243,8 @@ geeinigt und diesen in einem Text niedergelegt. Dieser Text, die
 besonderes aus: Jeder mit einem Funken gesundem Menschenverstand und
 ein wenig Wissen um die technischen Möglichkeiten und Zusammenhänge
 kann diese Regeln als vernünftig einsehen. Oder doch wenigstens
-einsehen, daß man für gewisse Dinge einfach irgendeine einheitliche
-Regel haben muß und daß man sich nun eben auf genau diese geeinigt
+einsehen, dass man für gewisse Dinge einfach irgendeine einheitliche
+Regel haben muss und dass man sich nun eben auf genau diese geeinigt
 hat. Insofern ist das USENET ein wunderbares Beispiel für die
 hypothetische Urgesellschaft, die die Philosophen immer so gerne
 bemühen, wenn sie den "Gesellschaftsvertrag" erklären wollen: Im Netz
@@ -267,7 +267,7 @@ offiziell in der Wirklichen Welt in Betrieb.
 ## Was kann das Internet?
 
 Als das Internet vornehmlich als Medium für akademische Kommunikation
-genutzt wurde, kam es nicht sehr darauf an, daß die Dienste mit einer
+genutzt wurde, kam es nicht sehr darauf an, dass die Dienste mit einer
 hübschen oder leicht erlernbaren Oberfläche zur Verfügung gestellt
 wurden. Aus dieser Zeit stammen die meistens per Kommandozeile
 bedienbaren Programme, die die Basisdienste des Internet liefern.
@@ -281,13 +281,13 @@ angeschlossen ist. Die Zustellung der Mail erfolgt dabei, soweit
 technisch möglich, sofort. Ursprünglich war es dabei nur möglich,
 reine ASCII-Texte ohne besondere Formatierungen, Zeichensätze oder
 Bilder zu versenden - sogar das Verschicken von Nachrichten mit
-Umlauten funktionierte in der Regel nicht. Deswegen mußte man
+Umlauten funktionierte in der Regel nicht. Deswegen musste man
 Programmdateien oder Dokumente aus Textverarbeitungen oder anderen
 Programmen vor dem Versand erst in eine spezielle Textform
 umcodieren. In dieser Form nimmt eine solche Datei zwar mehr Platz
 ein als vorher, enthält aber lediglich Zeichen, die auch in normalen
 Texte vorkommen. Auf diese Weise konnte die Datei auch per Mail
-verschickt werden. Der Empfänger mußte die empfangene Nachricht dann
+verschickt werden. Der Empfänger musste die empfangene Nachricht dann
 abspeichern und mit einem passenden Decodierprogramm wieder in eine
 Datei verwandeln.
 
@@ -298,10 +298,10 @@ Enhancements, also für multimediale Nachrichten. Wenn sowohl der
 Absender der Nachricht als auch der Empfänger Programme verwenden,
 die den MIME-Standard beherrschen, lassen sich aus unterschiedlichen
 Zeichensätzen, Bildern und Dateien zusammengesetzte Nachrichten
-verschicken, ohne daß man den umständlichen Weg der Codierung gehen
-muß. Zwar werden die Nachrichten noch immer für die Übermittlung in
+verschicken, ohne dass man den umständlichen Weg der Codierung gehen
+muss. Zwar werden die Nachrichten noch immer für die Übermittlung in
 ein spezielles Format umgewandelt, aber dies geschicht automatisch
-und ohne daß Sender oder Empfänger etwas davon merken. Die folgende 
+und ohne dass Sender oder Empfänger etwas davon merken. Die folgende 
 Abbildung zeigt eine solche Nachricht.
 
 ![1996/01/mailwindow.gif](mailwindow.gif)
@@ -312,7 +312,7 @@ Abbildung zeigt eine solche Nachricht.
 
 Mails müssen nicht an einen einzelnen Empfänger zugestellt werden. Es
 ist möglich, Verteiler einzurichten und so eine Mail an einen
-ganzen Empfängerkreis zuzustellen. Oft kommt es vor, daß jemand auf
+ganzen Empfängerkreis zuzustellen. Oft kommt es vor, dass jemand auf
 seinem Rechner einen Verteiler von Personen mit gemeinsamen
 Interessen einrichtet und diesen dann für die allgemeine Benutzung
 freigibt. Eine Nachricht an einen solchen Verteiler geht dann an alle
@@ -339,21 +339,21 @@ sondern einmal pro Tag eine Zusammenfassung ("Digest" genannt) zu
 bekommen. Für jemanden, der die Diskussionen dort eher lesend
 verfolgen möchte, ist dies die bequemere Möglichkeit.
 
-Um an einer Mailing-List teilzunehmen, muß man selbst aktiv werden,
+Um an einer Mailing-List teilzunehmen, muss man selbst aktiv werden,
 d.h. eine Bestellung an den richtigen Wartungsroboter senden. Die
 Themen einer Liste sind meistens sehr genau definiert und relativ
 speziell. Außerdem fungiert derjenige Mensch, der die Liste ins Leben
 gerufen hat, meistens auch als Moderator der Diskussion. Das führt
-dazu, daß das Niveau der Diskussion auf einer solchen Liste in der
+dazu, dass das Niveau der Diskussion auf einer solchen Liste in der
 Regel sehr hoch ist, während der Verkehr auf der Liste sich
 einigermaßen im Rahmen hält. Die Größe des Leserkreises einer
 Mailing-List kann sehr unterschiedlich sein: Manche Listen haben nur
 ein knappes halbes Dutzend Leser, andere haben weit über tausend
 eingeschriebene Empfänger. Ebenso variabel ist die Anzahl der
 Nachrichten, die man auf der Liste erwarten kann: Manche Listen sind
-über Monate hinweg tot und man hat schon vergessen, daß man sich dort
+über Monate hinweg tot und man hat schon vergessen, dass man sich dort
 auf den Verteiler hat setzen lassen. Andere Listen dagegen
-produzieren so viele Nachrichten, daß man sich ein spezielles
+produzieren so viele Nachrichten, dass man sich ein spezielles
 Filterwerkzeug für den Posteingang wünscht, um diese Nachrichten
 automatisch in ein gesondertes Eingangsfach umsortieren zu lassen
 (Selbstverständlich gibt es solche Werkzeuge in Massen).
@@ -376,8 +376,8 @@ Auswahl trifft - alles wird veröffentlicht.
 
 ## Die Informationsflut: Kampf gegen das "Rauschen" des Netzes
 
-Alles wird veröffentlicht - das bedeutet auch, daß man in den News in
-jeder Diskussionsgruppe mit einem gewissen "Rauschen" leben muß kann.
+Alles wird veröffentlicht - das bedeutet auch, dass man in den News in
+jeder Diskussionsgruppe mit einem gewissen "Rauschen" leben muss kann.
 Zwar sind die Gruppen thematisch untergliedert und der Name der
 Gruppe gibt auch Hinweise, worum es in dieser Diskussionsgruppe geht,
 aber trotzdem wird man in jeder Gruppe Texte finden, die dort nicht
@@ -385,7 +385,7 @@ hingehören oder die einfach nicht interessant sind. Die Programme,
 die zum Lesen der News verwendet werden, müssen darauf Rücksicht
 nehmen: Sie müssen dem Leser Möglichkeiten geben, schnell und
 zielsicher diejenigen Artikel aus der Masse des Angebotes zu fischen,
-die ihn interessieren, ohne daß er mit für ihn nicht weiter
+die ihn interessieren, ohne dass er mit für ihn nicht weiter
 interessanten Nachrichten Zeit verschwendet.
 
 News sind wesentlich öffentlicher als Mailing-Lists: Die Leserschaft
@@ -417,7 +417,7 @@ halten.
 Aber "spam" ist nur eines der Probleme von News und noch dazu eines,
 das technisch halbwegs in den Griff zu bekommen ist. Eine andere Art
 von typischen Artikeln erschwert das Lesen der News zusätzlich: Das
-Netz wächst zur Zeit so stark, daß täglich viele tausende Benutzer
+Netz wächst zur Zeit so stark, dass täglich viele tausende Benutzer
 neu in das Netz kommen. Sie kennen die technischen Möglichkeiten des
 Netzes nicht und sie kennen die Regeln des Zusammenlebens im Netz
 nicht, die einen bestimmten Einsatz dieser Technik vorschreiben.
@@ -434,7 +434,7 @@ drei Dutzend Artikeln hinterher. Alle tragen die Absenderadresse von
 America Online und bestehen aus einer kompletten Wiederholung des
 Originaltextes, unter den fein saeuberlich die Worte "ME TOO" gesetzt
 worden sind. Eine derartige Reaktion ist inzwischen so typisch fuer
-AOL-Benutzer, daß ganze Witzsammlungen darüber existieren.
+AOL-Benutzer, dass ganze Witzsammlungen darüber existieren.
 
 Das alles sind typische Probleme für ein Medium, dessen
 Teilnehmerzahl sich regulär in den letzten sechs Jahren alle neun
@@ -450,10 +450,10 @@ produktiven Betrieb zu stören?
 
 Ein Mittel zur Ausbildung sind die Listen mit häufig gestellten
 Fragen. Die Teilnehmer an einer Newsgroup - egal welcher - beobachten
-im Laufe der Zeit unweigerlich, daß gewisse Fragen zu einem Thema
+im Laufe der Zeit unweigerlich, dass gewisse Fragen zu einem Thema
 immer wieder erneut auftauchen. Meisten sind dies auch noch Fragen,
 bei denen bei vielen Diskussionsteilnehmern ein gesundes Halbwissen
-besteht, sodaß dieselbe Diskussion alle halbe Jahr erneut losbricht.
+besteht, sodass dieselbe Diskussion alle halbe Jahr erneut losbricht.
 Um diese Wiederholungen zu vermeiden und wenigstens für einen etwas
 geregelten Diskussionsablauf in einer Newsgroup zu sorgen, erarbeiten
 sich die Teilnehmer der Newsgroup aus Notwehr meistens einen Katalog
@@ -487,7 +487,7 @@ zusammen mit den Programmen zum Internet-Zugriff verbreitet.
 
 Leider hilft das Bereitstellen von Lesestoff im Zeitalter des
 Fernsehens und der graphischen Benutzeroberflächen nur noch begrenzt.
-Und so kommt es, daß man im USENET immer häufiger Dialoge der Form
+Und so kommt es, dass man im USENET immer häufiger Dialoge der Form
 "Wie kann ich ...?" "RTFM! RTFFAQ!" beobachten kann. 
 
 Zwar sind News und Mail die optisch weniger ansprechenden Dienste des
@@ -508,9 +508,9 @@ darstellen kann und keine Hochglanzprospektabbildungen von
 Firmenprodukten zum Kunden schaffen kann, ist für eine Firma nicht
 brauchbar. Dazu kommt noch ein anderer Nachteil von News und Mail,
 der Firmen abschreckt: Firmen haben ein Interesse daran, mit ihren
-Kunden zu reden. Gute Firmen haben auch ein Interesse daran, daß
+Kunden zu reden. Gute Firmen haben auch ein Interesse daran, dass
 Kunden mit ihnen reden können. Aber kaum eine Firma hat Interesse
-daran, daß Kunden ein Medium haben, untereinander über die Firma zu
+daran, dass Kunden ein Medium haben, untereinander über die Firma zu
 reden. Aber genau das ist in den Newsgroups oder Mailinglisten der
 Fall. Hier bildet sich eine Öffentlichkeit über eine Firma und deren
 Produkte, die sehr zahlreich und überregional ausgedehnt sein kann,
@@ -541,11 +541,11 @@ gezwungen, eine solche kostenlose Umtauschaktion einzuleiten. Die
 Pentium-Affäre hat aber noch andere, weiter reichende Auswirkungen
 auf die Firmenpolitik gehabt: Intel verfolgt inzwischen eine viel
 offenere Politik im Umgang mit Fehlern in ihren Prozessoren, in der
-Hoffnung, daß ein Kunde, der schon vorher weiß, welche Fehler das
+Hoffnung, dass ein Kunde, der schon vorher weiß, welche Fehler das
 Produkt hat, sich nicht mehr beschweren kann. Im Nachhinein
 betrachtet fahren Firma und Kunden mit der neuen Politik viel besser
 als mit der alten, aber diese Lektion zu lernen war für die Firma
-Intel ein sehr schmerzhafter und nicht ganz billiger Prozeß.
+Intel ein sehr schmerzhafter und nicht ganz billiger Prozess.
 
 ## WWW: WeltWeite Werbung?
 
@@ -556,11 +556,11 @@ haben: Der Kunde soll jederzeit Produktinformationen über die Firma
 bekommen können und der Kunde soll sich Rat und Hilfe suchend an den
 Support der Firma wenden, anstatt sich in irgendwelchen
 Interessengruppen herumzutreiben. News und Mail leisten dies nicht.
-Etwas Neues mußte her und dieses Neue wurde mehr aus Zufall
+Etwas Neues musste her und dieses Neue wurde mehr aus Zufall
 geschaffen. Physiker wollten eine Methode haben, ihre
 Forschungsinformationen im Netz der Netzgemeinde zu präsentieren. Da
-Zahlenreihen von Meßdaten aber von den meisten Leuten als ästhetisch
-unbefriedigend angesehen werden, muße eine Methode gefunden werden,
+Zahlenreihen von Messdaten aber von den meisten Leuten als ästhetisch
+unbefriedigend angesehen werden, musste eine Methode gefunden werden,
 Text und Graphik zu integrieren und mit einer ansprechenden
 Benutzungsoberfläche zu versehen. Es entstand das World Wide Web.
 
@@ -569,7 +569,7 @@ Zutaten: Da ist zum einen eine einfache Seitenbeschreibungssprache,
 die es mit einem Mal erlaubt, nicht nur einfachen ASCII-Text zu
 übertragen, sondern auch die optisch ansprechende Gestaltung von
 Texten und sogar die Einbindung von Bildern, Tönen und Animationen
-zuläßt. Statt durch trockene und gleichförmige Zeichenströme
+zulässt. Statt durch trockene und gleichförmige Zeichenströme
 eingeengt zu sein, hat der Autor eines Dokumentes nun auf einmal die
 Möglichkeit, seine Aussage mit allen Mitteln modernen Designs
 aufzubereiten. Dazu hat man einen Mechanismus geschaffen, der es
@@ -626,19 +626,19 @@ verdoppeln.
 Warum ist das World Wide Web für Anwender und Anbieter ein
 interessanterer Dienst?
 
-Ein sehr wichtiger Unterschied zwischen BTX und dem Internet ist, daß
+Ein sehr wichtiger Unterschied zwischen BTX und dem Internet ist, dass
 das Internet ein weltweites Netz ist, während BTX ein rein deutsches
 Netz darstellt, das nur wenige Übergänge zu anderen, ebenfalls
 nationalen Netzen hat. Ein Problem aller Computernetze ist besonders
-in der Anfangsphase, daß man bereits Nutzer haben muß, um neue
-Anbieter werben zu können und daß man bereits interessante Anbieter
-haben muß, um neue Nutzer für den Dienst interessieren zu können. Im
+in der Anfangsphase, dass man bereits Nutzer haben muss, um neue
+Anbieter werben zu können und dass man bereits interessante Anbieter
+haben muss, um neue Nutzer für den Dienst interessieren zu können. Im
 Gegensatz zu BTX hat das Internet dieses Problem von vornherein
 nicht gehabt, weil die akademische Nutzerschicht einen Basispool von
 Nutzern als auch eine reiche von experimentellen, interessanten
 Anwendungen zur Verfügung gestellt hat.
 
-Hinzukommt, daß es für jemanden, der Information bereitstellen
+Hinzukommt, dass es für jemanden, der Information bereitstellen
 möchte, in BTX ein sehr großer Schritt vom Anwender zum Anbieter ist.
 Seitenerstellung benötigt spezielle Werkzeuge, die gesondert gekauft
 werden müssen, wenn man seine Seiten nicht bei einer Agentur
@@ -648,7 +648,7 @@ ansprechende Seiten für das WWW erstellen zu können. Solches Arbeiten
 ist vielleicht unkomfortabel, aber immerhin kann man so ohne den
 geringsten Investitionsaufwand ausprobieren, ob und wie man Daten
 anbieten kann. Die Leichtigkeit des Einstiegs setzt sich später fort:
-Wenn man in BTX Seiten erstellt hat, muß man in BTX Anbieter werden.
+Wenn man in BTX Seiten erstellt hat, muss man in BTX Anbieter werden.
 Wegen der starken Reglementierung von BTX ist dies administrativ und
 finanziell ein ziemlich aufwendiger Schritt. Im Internet dagegen
 bekommt man bei fast allen Internet-Anbietern mit seinem Zugang zum
@@ -677,7 +677,7 @@ Trennung zwischen Anwender/Konsument und Anbieter/Produzent und dem
 amerikanischen Internet mit dem fließenden Übergang zwischen beiden
 Formen der Netzteilnahme ist das Ergebnis stark unterschiedlicher
 Vorstellungen davon, wie die Netze von Morgen aussehen sollen: Das
-amerikanische Modell geht davon aus, daß eine günstige Infrastruktur
+amerikanische Modell geht davon aus, dass eine günstige Infrastruktur
 von Datentransportwegen schon vorhanden ist oder wenigstens für wenig
 Geld schnell verfügbar gemacht werden kann. Das Schwergewicht der
 amerikanischen Netzdesigner liegt auf den Anwendungen, die geschaffen
