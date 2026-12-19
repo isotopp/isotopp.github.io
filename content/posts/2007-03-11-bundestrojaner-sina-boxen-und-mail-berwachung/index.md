@@ -77,10 +77,10 @@ andererseits die Art der Übermittlung der Überwachungsergebnisse an die
 berechtigte Stelle.
 
 So war komplett undefiniert, welche Events etwa bei der Überwachung einer
-IMAP-Mailbox geloggt werden müssen und es war durchaus denkbar, daß ein
+IMAP-Mailbox geloggt werden müssen und es war durchaus denkbar, dass ein
 überwachungsverpflichteter Mailanbeiter etwa den Eingang von Nachrichten
 durch manuelles Einkopieren mittels der APPEND-Methode komplett übersah,
-weil er nur den normalen Zustellprozeß geloggt hat. 
+weil er nur den normalen Zustellprozess geloggt hat. 
 
 Andererseits erfolgte die Übermittlung von Überwachungsergebnissen an
 berechtigte Stellen zum Teil ungesichert (durch Zustellung über das offene
@@ -89,7 +89,7 @@ bei Webmailhostern) oder auf sehr langsamen Wegen (Postzustellung von
 gebrannten optischen Medien an die berechtigte Stelle).
 
 Die überarbeitete TKÜV definiert nun nicht nur recht genau, welche Events
-geloggt werden müssen und in welchem Format die Übermittlung erfolgen muß,
+geloggt werden müssen und in welchem Format die Übermittlung erfolgen muss,
 sondern sie definiert auch, wie diese Events an die berechtigten Stellen
 übermittelt werden sollen.
 
@@ -104,8 +104,8 @@ gegenüber dem Zustand vor der neuen TKÜV in der Tat eine deutliche
 Verbesserung!
 
 Die konkrete Implementierung der Überwachung ist immer noch Aufgabe der
-verpflichteten Firma: Sie muß entweder ihr existierendes Mailsystem selbst
-so modifizieren, sodaß sie Überwachungsoutput erzeugt und sich dieses
+verpflichteten Firma: Sie muss entweder ihr existierendes Mailsystem selbst
+so modifizieren, sodass sie Überwachungsoutput erzeugt und sich dieses
 Gesamtsystem dann entsprechend zertifizieren lassen. Oder sie kann eine
 fertige, zertifizierte Überwachungslösung, etwa die Lösung von
 [NetUSE](http://netuse.de), kaufen und in ihr Netz integrieren.
@@ -128,10 +128,10 @@ TKÜV-Interface eingehackt werden.
 Die Anzahl der Anordnungen hielt sich dabei zumindest bis vor zwei Jahren
 noch einigermaßen im Rahmen: In den mir bekannten Fällen lagen pro Million
 Kunden ca. 2 Überwachungsanordnungen vor. Das erscheint mir plausibel: Ich
-kann durchaus glauben, daß sich in einer Menge von je 500.000 Menschen (so
+kann durchaus glauben, dass sich in einer Menge von je 500.000 Menschen (so
 viele Personen wie in Kiel und Karlsruhe zusammen leben) jeweils mindestens
 eine Person befindet, gegen die die Polizei ausreichend Verdachtsmomente
-wegen so schwerer Straftaten in der Hand hat, daß sie Genehmigung einer
+wegen so schwerer Straftaten in der Hand hat, dass sie Genehmigung einer
 solche Maßnahme durch einen Untersuchungsrichter rechtfertigen. In der Tat
 finde ich diese Zahl sogar klein. Und die Art der Übermittlung der
 Ergebnisse einer solchen Überwachung durch das SINA-VPN erscheint mir
@@ -147,8 +147,8 @@ gegenüber der Situation vorher für einen deutlichen Fortschritt!
 Nur, wie gesagt, mit dem Bundestrojaner hat _das_ alles nichts zu tun.
 
 Im Gegenteil: Was ich dann bei
-[andreas.org](http://www.andreas.org/blog/?p=307) lese, läßt mich vermuten,
-daß es sich bei der ganzen Bundestrojaner-Idee um etwas technisch höchst
+[andreas.org](http://www.andreas.org/blog/?p=307) lese, lässt mich vermuten,
+dass es sich bei der ganzen Bundestrojaner-Idee um etwas technisch höchst
 riskantes und unausgegorenes handelt, das technisch nicht nur fragwürdig und
 schwer zu kontrollieren ist, sondern das qualitativ auch in die falsche
 Richtung geht.
