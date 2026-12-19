@@ -18,7 +18,7 @@ Es gibt einen wunderbaren Artikel von Stephen Wolfram,
 
 Dies ist ein etwa ein Jahr alter und langer Text, und man muss dran bleiben, wenn man ihn verstehen möchte.
 Er erklärt wie ChatGPT intern funktioniert, warum das so viel Ressourcen kostet,
-und er erklärt auch, daß wir keine Ahnung haben, wieso das "funktioniert".
+und er erklärt auch, dass wir keine Ahnung haben, wieso das "funktioniert".
 Er zeigt aber auch, was ChatGPT alles prinzipbedingt niemals erreichen kann, und auch nicht lernen wird.
 
 [![2024/02/chatgpt-01.jpg](chatgpt-01.jpg)](https://writings.stephenwolfram.com/2023/02/what-is-chatgpt-doing-and-why-does-it-work/)
@@ -36,8 +36,8 @@ sondern sie beschreiben das gewünschte Ergebnis.
 Ein Programmgenerator, der Planer, versucht dann einen Ausführungspfad zu finden,
 der das beschriebene Ergebnis auf eine effiziente Weise findet.
 
-Die Idee hinter diesem Ansatz in der KI-Forschung war, daß man die Welt regelbasiert beschreiben könnte,
-ein Welt-Wissensmodell bauen und daß so "Intelligenz" entsteht.
+Die Idee hinter diesem Ansatz in der KI-Forschung war, dass man die Welt regelbasiert beschreiben könnte,
+ein Welt-Wissensmodell bauen und dass so "Intelligenz" entsteht.
 Das war ein Fehlschlag, aber Mathematica ist eines der beeindruckendsten Arbeitssysteme für Mathematik,
 Physik-Visualisierung und Modellierung und alle verwandten Arbeiten.
 Eine private Lizenz ist teuer, aber ich gönne mir die, 
@@ -58,10 +58,10 @@ Wolfram geht in seinem Text auf einen der simpelsten Textgeneratoren ein (und ze
 ein Zeichenfrequenz-Zähler, der Wikipedia-Seiten konsumiert und zeigt, 
 wie oft (normiert, also in %) jeder Buchstabe in der Seite auftaucht.
 
-Er vergleicht die Seiten von "Cat" und "Dog" und zeigt, daß in der "Dog"-Seite natürlich die o-Wahrscheinlichkeit höher ist,
-aber daß beide für Englisch charakteristische Buchstabenhäufigkeiten haben.
+Er vergleicht die Seiten von "Cat" und "Dog" und zeigt, dass in der "Dog"-Seite natürlich die o-Wahrscheinlichkeit höher ist,
+aber dass beide für Englisch charakteristische Buchstabenhäufigkeiten haben.
 Er greift sich dann die Häufigkeiten von Buchstabenpaaren (Bi-Grammen) und zeigt an der Spalte für den Buchstaben "q",
-daß "q" quasi immer von "u" gefolgt wird, und man kann das sehen.
+dass "q" quasi immer von "u" gefolgt wird, und man kann das sehen.
 
 ![2024/02/chatgpt-04.jpg](chatgpt-04.jpg)
 
@@ -178,8 +178,8 @@ Es sieht aus wie Seifenblasen, die aneinander kleben und gerade Schnittflächen 
 
 Er nimmt dann die vorherigen Gedanken zur Interpolation wieder auf.
 Dazu erfindet er ohne weitere Erläuterung eine Aneinanderreihung von "Neuronen", schreibt Koeffizienten dran,
-und diskutiert verschiedene mögliche Abstandsberechnungsfunktionen (Fehler-Meßfunktionen).
-Wenn man die Mathematik und den Prozess der Suche nach den passenden Koeffizienten mal wegläßt,
+und diskutiert verschiedene mögliche Abstandsberechnungsfunktionen (Fehler-Messfunktionen).
+Wenn man die Mathematik und den Prozess der Suche nach den passenden Koeffizienten mal weglässt,
 kommt man am Ende bei einer Näherung des Wunsch-Graphen an, die so aussieht.
 
 ![2024/02/chatgpt-14.jpg](chatgpt-14.jpg)
@@ -190,9 +190,9 @@ kommt man am Ende bei einer Näherung des Wunsch-Graphen an, die so aussieht.
 
 *Das Resultat weicht vom Wunschergebnis ab, ist aber eine gute Näherung.*
 
-Er diskutiert und demonstriert dann durch Simulation, daß man bestimmte Dinge nicht darstellen kann, 
+Er diskutiert und demonstriert dann durch Simulation, dass man bestimmte Dinge nicht darstellen kann, 
 wenn man nicht genügend Neuronen hat.
-Das zu modellierende Subjekt ist zu kompliziert, sodaß der mögliche Parameterraum nicht groß genug ist:
+Das zu modellierende Subjekt ist zu kompliziert, sodass der mögliche Parameterraum nicht groß genug ist:
 Eine Gerade kann keine Parabel annähern.
 
 ![](chatgpt-16.jpg)
@@ -200,11 +200,11 @@ Eine Gerade kann keine Parabel annähern.
 *Verschiedene NN und die resultierenden Näherungen.*
 
 Es geht dann in einen längeren Exkurs, in dem er die Anatomie der Netze zu erklären, die da verwendet werden.
-Man erkennt, daß die Modelle Schichten haben und daß sie keine Rückflüsse haben:
+Man erkennt, dass die Modelle Schichten haben und dass sie keine Rückflüsse haben:
 Daten fließen immer von der oberen Schicht in die unmittelbar darunter liegende – es gibt keine Rückflüsse und auch kein Überspringen.
 
-Man erkennt auch, daß generell größere Modelle bessere Ergebnisse liefern.
-Wolfram gibt zu, daß wir nicht wissen, wie groß ein NN für ein bestimmtes Problem sein muss.
+Man erkennt auch, dass generell größere Modelle bessere Ergebnisse liefern.
+Wolfram gibt zu, dass wir nicht wissen, wie groß ein NN für ein bestimmtes Problem sein muss.
 Wir wissen auch nicht, wie die konkrete Verschaltung der Schichten aussehen sollte,
 oder muss, um gute Ergebnisse zu liefern.
 
@@ -293,7 +293,7 @@ und dann zufällig ein anderes wahrscheinliches Token wählt, bekommt man immer 
 
 Das Seed ist dabei der Startwert des Pseudo-Zufallszahlen-Generators, 
 die Temperatur die "Sprungweite" vom wahrscheinlichsten Wert weg.
-Auch hierzu gibt es keine Theorie, wir wissen nur, daß "0.8 ein guter Wert ist".
+Auch hierzu gibt es keine Theorie, wir wissen nur, dass "0.8 ein guter Wert ist".
 
 Wolfram schließt:
 
@@ -325,7 +325,7 @@ n ist dabei gerne groß zweistellig.
 Ein Konzept von Korrektheit gibt es nicht.
 Wir wissen auch nicht, wie es das geben kann, denn es gibt keine Theorie.
 
-Die Idee, daß ein LLM in "full autopilot" Mode irgendwas Funktionales in irgendeiner Gesellschaft leisten kann – Arbeiten kann – ist lächerlich.
+Die Idee, dass ein LLM in "full autopilot" Mode irgendwas Funktionales in irgendeiner Gesellschaft leisten kann – Arbeiten kann – ist lächerlich.
 
 - Es reproduziert und würfelt.
 - Es hat kein Weltmodell.
@@ -339,10 +339,10 @@ und sicher ein wunderbarer Imitator, denn das ist, als was es konstruiert ist.
 Aber Imitation schafft nicht.
 
 Die Redewendung des "Blurry JPEG of the Internet" ist wieder exakt zutreffend, 
-denn das ist, was der Konstruktionsprozeß eines LLM produziert – eine verlustbehaftete Kompression von Wort-Folge-Wahrscheinlichkeiten.
+denn das ist, was der Konstruktionsprozess eines LLM produziert – eine verlustbehaftete Kompression von Wort-Folge-Wahrscheinlichkeiten.
 
 In meiner beruflichen Karriere habe ich um mich herum eine Reihe von KI-Projekten in kommerzieller Anwendung gelingen und scheitern sehen.
-Das Muster, daß sich dabei ergeben hat, bestätigt sich auch bei LLMs:
+Das Muster, dass sich dabei ergeben hat, bestätigt sich auch bei LLMs:
 
 Wann immer meine Arbeitgeber KI eingesetzt haben, um Menschen full-auto zu ersetzen ist das Projekt ein unmitigiertes Desaster gewesen,
 das der Firma geschadet und den Kunden Leid zugefügt hat.
@@ -351,8 +351,8 @@ Wann immer meine Arbeitgeber KI eingesetzt haben um Menschen zu augmentieren war
 um eine halbe Größenordnung (den Faktor 3-5), die durch Feedback menschlicher Entscheidungen in den Trainingskorpus noch verbessert werden konnte.
 Dabei war oft entscheidend, Confidence-Werte (aus der Modell-Fehler-Metrik abgeleitete Werte) herauszuführen und für Menschen sichtbar zu machen.
 
-Die Grundidee dahinter ist, daß wir eine Maschine bauen, die wir zwingen eine Entscheidung zu treffen, egal wie groß die Fehlermetrik ist.
-Wenn die Maschine sich sicher ist, daß ein Standardfall in einer oder ander Weise vorliegt, ist das wahrscheinlich gut.
+Die Grundidee dahinter ist, dass wir eine Maschine bauen, die wir zwingen eine Entscheidung zu treffen, egal wie groß die Fehlermetrik ist.
+Wenn die Maschine sich sicher ist, dass ein Standardfall in einer oder ander Weise vorliegt, ist das wahrscheinlich gut.
 Wenn die Maschine aber eine hohe Fehlermetrik anzeigt, dann erzwingen wir eine Entscheidung, die wahrscheinlich zufällig ist.
 
 Hier ist es gut, den Fall herauszunehmen und Menschen vorzulegen.
