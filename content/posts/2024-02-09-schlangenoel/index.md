@@ -135,7 +135,7 @@ Beispiele aus diesem Blog:
 - [Websense DLP gives instant root]({{< relref "2018-06-18-websense-dlp-gives-instant-root.md" >}}):
   WebSense DLP veraltete Softwareversionen und exploitbares Kernelmodul, vermutlich fehlende QA und defekter Shipping Prozess.
 
-Das ist bei Endpoint Security so verbreitet, daß zum Beispiel 
+Das ist bei Endpoint Security so verbreitet, dass zum Beispiel 
 [@joxean](https://mastodon.social/@joxean) ein ganzes Buch darüber geschrieben hat:
 [The Antivirus Hacker's Handbook](https://www.amazon.de/Antivirus-Hackers-Handbook-English-ebook/dp/B014MJ6AKS).
 beschreibt, wie man Sicherheitslücken dieser Art in jeder, wirklich jeder AV Software findet.
@@ -152,7 +152,7 @@ und ich habe in keinem Fall mehr als einen langsamen Freitagnachmittag dafür in
 Dabei bin ich noch nicht einmal "Security-Researcher", 
 sondern nur ein Amateur mit Reverse-Engineering Erfahrung aus dem C64-Zeitalter.
 
-Es ist diese Software, die angeblich schützen soll, die am Ende dazu führt, daß der Rechner angreifbar wird.
+Es ist diese Software, die angeblich schützen soll, die am Ende dazu führt, dass der Rechner angreifbar wird.
 Wenn jemand wie Fefe von [Schlangenöl](https://blog.fefe.de/?q=Schlangen) redet, dann ist das wortwörtlich zu verstehen.
 
 ![2024/02/schlangenoel-05.jpg](schlangenoel-05.jpg)
@@ -174,9 +174,9 @@ sondern eine ganze Firma kritisch exponiert.
 Solche Software sollte eigentlich mit Werkzeugen und Methoden, die Stand der Technik sind, entwickelt werden
 und besonderer Beobachtung hinsichtlich Korrektheit, Fehlerfreiheit und Aktualität von Dependencies unterliegen.
 
-Wir sehen jedoch Fehler, die auf Defizite im Entwicklungsprozeß an allen Stellen schließen lassen.
+Wir sehen jedoch Fehler, die auf Defizite im Entwicklungsprozess an allen Stellen schließen lassen.
 
-- Wir sehen kritische Fehler, die keine groß problematischen Auswirkungen haben müßten, 
+- Wir sehen kritische Fehler, die keine groß problematischen Auswirkungen haben müssten, 
   wenn die Software von vorher herein rechteminimal geschrieben worden wäre.
   Aber Parser für komplexe, unbekannte Datenformate, die potenziell bösartige Payloads enthalten,
   mit Privilegien laufen zu lassen? 
@@ -222,7 +222,7 @@ und durch Testen sicher ausschließen kann,
 und es ist die Aufgabe des Managements, solche Prozesse einzurichten und zu steuern.
 
 Alles in allem kann man nur zu dem Ergebnis kommen, 
-daß hier verantwortungslose Hackerbuden ohne elementare Software-Entwicklungsprozesse als "Security"-Firmen auftreten
+dass hier verantwortungslose Hackerbuden ohne elementare Software-Entwicklungsprozesse als "Security"-Firmen auftreten
 und radioaktiven Giftmüll in Hochglanzpackungen abfüllen, 
 um so eine Autobahn für Nation State Actors ins Herz von kritischen Infrastrukturen zu bauen.
 
