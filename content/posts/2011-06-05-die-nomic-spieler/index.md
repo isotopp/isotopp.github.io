@@ -16,14 +16,14 @@ das Spiel [Nomic](http://en.wikipedia.org/wiki/Nomic) von Peter Suber
 ([The paradox of self-amendment](http://www.earlham.edu/~peters/writing/psa/)).
 
 Bei Nomic geht es darum, die Regeln eines Spiels regelkonform so zu ändern,
-daß man gewinnt. Das Spiel ist also total selbstbezüglich und es gibt nichts
+dass man gewinnt. Das Spiel ist also total selbstbezüglich und es gibt nichts
 im Spiel außer den Regeln des Spiels selber, das wichtig ist - auch wenn der
 gerade aktive Regelsatz zu einem Zeitpunkt das möglicherweise verschleiert.
 
 "Nomic" ist auch ein failure mode von Diskurs- und Diskussionsystemen. 
 
 Dabei geht es den NOMIC-Spielern um zwei Dinge: Zum einen darum, die Regeln der
-Gemeinschaft so zu verändern, daß ihr Standpunkt oder ihre Gruppe
+Gemeinschaft so zu verändern, dass ihr Standpunkt oder ihre Gruppe
 favorisiert wird, und zum anderen durch laufende Metadiskussion konkrete
 themenbezogene Arbeit lahmzulegen und den Gegner zu zermürben, weil es
 dieser Gruppe opportun erscheint, den Status Quo beizubehalten und
@@ -41,11 +41,11 @@ Piratenpartei und - durchaus absichtlich so konstruiert - die
 In meinem Folienset zum Thema
 [Flames]({{< relref "2007-02-11-flames-kommunikationszusammenbrueche-im-netz.md" >}}) versuche ich zu
 erklären, was genau der failure mode "Flame" in einem Onlineforum ist und
-wie er entsteht. Ich behaupte, daß man 
+wie er entsteht. Ich behaupte, dass man 
 [eine Onlinekultur]({{< relref "2007-02-11-flames-kommunikationszusammenbrueche-im-netz.md#foren-als-soziales-system" >}}) erschaffen
 kann, die Flames verhindert und in konstruktives Verhalten umwandeln kann.
 In einem offenen System wie dem USENET 
-[fehlen repressive Instrumente]({{< relref "2007-02-11-flames-kommunikationszusammenbrueche-im-netz.md#foren-als-soziales-system-iii" >}}) und man muß
+[fehlen repressive Instrumente]({{< relref "2007-02-11-flames-kommunikationszusammenbrueche-im-netz.md#foren-als-soziales-system-iii" >}}) und man muss
 ausschließlich positiv und appellativ arbeiten. Das erscheint anfangs
 mühsam, ist aber eine Form von respektbasierter Kommunikation (im Gegensatz
 zu angstbasierter Kommunikation), und daher weitaus nachhaltiger.
@@ -69,11 +69,11 @@ zu disruptiver Kommunikation ("Online Performance Art") einerseits die
 Themen eines Diskussionsforums dominieren kann, andererseits lange Zeit mit
 einer rein oralen Tradition Leute integrieren kann ("Wahrheitsfindung ohne
 Wahrheitsnennung") und wie eine solche Gruppe NOMIC-Spieler in anderen
-Gruppen durch offensive Mißachtung oder Parodie von etablierten Marken und
+Gruppen durch offensive Missachtung oder Parodie von etablierten Marken und
 Prozessen ineffektiv machen kann ("Out-of-area Einsätze", Scheitern des
 rmgroup de.talk.bizarre mit der Begründung "Das wollen die doch genau
 erreichen"). Ähnliche Methoden werden in Teilen des aktuellen politischen
-Diskurses eingesetzt, wenn ein Mißbrauch von Institutionen festgestellt wird
+Diskurses eingesetzt, wenn ein Missbrauch von Institutionen festgestellt wird
 ([Apfelfront](http://de.wikipedia.org/wiki/Front_Deutscher_%C3%84pfel),
 [Storch Heinar](http://de.wikipedia.org/wiki/Storch_Heinar), aber auch 
 [Die PARTEI](http://de.wikipedia.org/wiki/Partei_f%C3%BCr_Arbeit,_Rechtsstaat,_Tierschutz,_Elitenf%C3%B6rderung_und_basisdemokratische_Initiative)).
@@ -87,13 +87,13 @@ In sehr großen Communities wie etwa
 [Stack Overflow](http://stackoverflow.com/) sind rein appellative Systeme oft nicht
 mehr ausreichend. Einmal binden sie unökonomisch viel Aufwand auf der Seite
 des Community-Managements, zum anderen ist je mehr Personen die Community
-umfaßt die Wahrscheinlichkeit um so größer, daß sich dort auch pathologische
+umfasst die Wahrscheinlichkeit um so größer, dass sich dort auch pathologische
 Persönlichkeiten einfinden, bei denen jeder rein appellative Ansatz
 aussichtslos ist. Jeff Atwood diskutiert in 
 [Suspension, Ban or Hellban?](http://www.codinghorror.com/blog/2011/06/suspension-ban-or-hellban.html)
 (auch die Kommentare lesen und den Links folgen!) Methoden, die bei
 zentralistisch gesteuerten Foren eingesetzt werden können, um den Fokus zu
-erhalten und zu verhindern, daß unerwünschte Meme in der Gemeinschaft Fuß
+erhalten und zu verhindern, dass unerwünschte Meme in der Gemeinschaft Fuß
 fassen können.
 
 Zusätzlich zu diesen repressiven Mechanismen setzen solche Systeme auch
@@ -109,10 +109,10 @@ eigentliche Ziel war, Inhalte und konstruktive Interaktion zwischen Personen
 zu fördern.
 
 Auch wenn Gamer nicht aktiv destruktiv sein müssen, so gibt es doch
-Erkenntnisse, die zeigen, daß sie
-[Bias](http://www.technologyreview.com/web/23477/?a=f) generieren, und daß
+Erkenntnisse, die zeigen, dass sie
+[Bias](http://www.technologyreview.com/web/23477/?a=f) generieren, und dass
 Feedback aus solchen Bewertungssystemen generell die 
-[Qualität der Diskussion negativ beeinflußt](http://arstechnica.com/science/news/2011/05/following-the-crowd-undermines-its-wisdom.ars)
+[Qualität der Diskussion negativ beeinflusst](http://arstechnica.com/science/news/2011/05/following-the-crowd-undermines-its-wisdom.ars)
 ([Original Paper](http://www.pnas.org/content/108/22/9020)), weil so ein
 Feedback Gamer erzeugt.
 
@@ -129,18 +129,18 @@ mit
 und daraus entspann sich der folgende Dialog:
 
 - [@isotopp](https://twitter.com/isotopp/status/77311584967475200): Ich bin
-  mir ziemlich sicher, daß diese Methoden in politischen Diskussionen keinen
+  mir ziemlich sicher, dass diese Methoden in politischen Diskussionen keinen
   legitimen Platz haben.
 - [@tarzun](https://twitter.com/tarzun/status/77312183461085184): Och, für
   ML und Foren fänd ich das schon sinnvoll. "Echte" Politik findet da eh
   nicht statt, dazu gibt es ja LiquidFeedback *hust*
 - [@tarzun](https://twitter.com/tarzun/status/77313413642072064): Piraten
   sind aktuell eh mehr Community denn Partei. Aber das wird Twitter zu lang.
-  Ich muß mal wieder bloggen.
+  Ich muss mal wieder bloggen.
 - [@isotopp](https://twitter.com/isotopp/status/77313644395900929): Die
   Frage ist, wie man Moderation bewirken kann, die Trolle von politischen
   Gegnern trennt und das transparent genug hinbekommt.
-- [@isotopp](https://twitter.com/isotopp/status/77313764088758272): Ziel muß
+- [@isotopp](https://twitter.com/isotopp/status/77313764088758272): Ziel muss
   sein, Zeitsenken zu eliminieren, aber kein Tool zu bauen, das politische
   Gegner mundtot machen kann.
 - [@isotopp](https://twitter.com/isotopp/status/77313802374365184): Ich sehe
@@ -155,9 +155,9 @@ und daraus entspann sich der folgende Dialog:
   Systemkenntnis -> also Trolle.
 - [@tarzun](https://twitter.com/tarzun/status/77321438075424768): Hmm. In
   einer liquiden Orga könnte man die "Moderationsmacht" per "Delegation"
-  vergeben und bei Mißbrauch entziehen.
+  vergeben und bei Missbrauch entziehen.
 
 Die Frage ist also, wie kann man die Diskussions- und Arbeitskultur der
-Piratenpartei sanieren und entgiften, so daß man den Piratenerosionszähler
+Piratenpartei sanieren und entgiften, so dass man den Piratenerosionszähler
 (Begriff von [@tarzun](https://twitter.com/tarzun/status/77096494607503362))
 zum Stoppen bekommen kann.
