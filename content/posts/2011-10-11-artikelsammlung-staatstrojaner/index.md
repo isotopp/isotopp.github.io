@@ -32,7 +32,7 @@ Jahre länger dauern sollen, aber das war nicht der Verschulden des CCC.
 ein Grundlagenartikel, der die notwendigen Anforderungen bei der
 Beweissicherung (gemäß den Richtlinien zur erfolgreichen Sicherung von
 EDV-Beweismitteln) der Funktionsweise des Bundestrojaners entgegenstellt und
-zeigt, daß das Konzept eines 'Trojaners' zur Sammlung gerichtsverwertbarer
+zeigt, dass das Konzept eines 'Trojaners' zur Sammlung gerichtsverwertbarer
 Beweise prinzipbedingt nicht umsetzbar ist.
 
 Der Artikel hat ein ziemliches Echo erzeugt, und eine Reihe von
@@ -40,10 +40,10 @@ Folgeartikeln hier im Blog generiert.
 
 ### Anfang 2007:
 
-[Das generelle Mißverständnis beim Bundestrojaner]({{< relref "2007-03-12-das-generelle-mi-verst-ndnis-beim-bundestrojaner.md" >}}) -
+[Das generelle Missverständnis beim Bundestrojaner]({{< relref "2007-03-12-das-generelle-mi-verst-ndnis-beim-bundestrojaner.md" >}}) -
 insbesondere gab es damals auch eine große Menge Medienanfragen, die mehr
 Material und Soundbites haben wollten. Nachdem sich die Politik
-beratungsresistent zeigte, schloß ich den Wortwechsel mit einem Kontakt mit
+beratungsresistent zeigte, schloss ich den Wortwechsel mit einem Kontakt mit
 den Worten: "Das ist ein Terror-Thema. Das bedeutet, man muss diese Leute
 erst mal machen und sie auf das Maul fallen lassen. Weil aus deren Sicht ist
 das alles engineered, beherrschbar und ein Fortschritt. So wie bei den
@@ -53,7 +53,7 @@ explodieren." Oh, ja.
 [Bundestrojaner, Sina-Boxen und Mailüberwachung]({{< relref "2007-03-11-bundestrojaner-sina-boxen-und-mail-berwachung.md" >}}) - 
 damals gab es in der Diskussion eine Verwirrung um den Aufgabenbereich und
 die Funktionsweise der SINA-Boxen, die bei vielen Providern installiert
-werden mußten. Der Artikel stellt das klar, und macht transparent, wie das
+werden mussten. Der Artikel stellt das klar, und macht transparent, wie das
 Abhören von Mailboxen technisch vereinheitlicht und gesichert worden ist.
 Das SINA-Zeugs ist von der Spezifikation und der Umsetzung projekttechnisch
 in etwa das Gegenteil von der aktuellen Umsetzung des Bundestrojaners.
@@ -99,7 +99,7 @@ Grenzen genau definiert sind" hat man dann doch noch leicht unterschreiten
 können.
 
 [Unfälle mit dem Bundestrojaner]({{< relref "2007-05-02-unf-lle-mit-dem-bundestrojaner.md" >}}) - 
-Verweis auf einen Bericht des Deutschlandfunk, der dokumentiert, daß
+Verweis auf einen Bericht des Deutschlandfunk, der dokumentiert, dass
 behördlichem Blödsinn beim Umgang mit Überwachungssoftware keine Grenzen
 gesetzt sind. "In einem Fall ist der Schädling nach etwa zwei Wochen bemerkt
 worden, weil er im Ernst versucht hat, 120GB hochzuschießen, im zweiten Fall
@@ -120,7 +120,7 @@ vorbestrafte Amateure in der Privatwirtschaft zeugst schreiben lassen, den
 man dann von inkompetenten Nichtprogrammierern nicht hat reviewen lassen.
 
 [Bundestrojaner in den Tagesthemen]({{< relref "2007-10-11-bundestrojaner-in-den-tagesthemen.md" >}}) - 
-Tagesthemen-Bericht über den Prozeß zum Thema Bundestrojaner vor dem
+Tagesthemen-Bericht über den Prozess zum Thema Bundestrojaner vor dem
 Bundesverfassungsgericht, Auftritt des CCC.
 
 ### Anfang 2008:
