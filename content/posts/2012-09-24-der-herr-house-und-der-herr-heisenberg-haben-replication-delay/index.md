@@ -61,7 +61,7 @@ und damit fällt die InnoDB Log IO-Wartezeit komplett weg (Data IO natürlich ni
 Wie dem auch sei, _so_ sieht der Graph einer überlasteten Hierarchie nicht aus.
 Wir haben möglicherweise ein Problem auf einigen Servern der Hierarchie, 
 aber definitiv nicht auf diesem.
-Damit ist aber auch klar, daß das Problem nicht vom Master her kommen kann.
+Damit ist aber auch klar, dass das Problem nicht vom Master her kommen kann.
 Gute Nachrichten!
 
 Weiteres Nachbohren ergibt eine Liste von betroffenen Servern.
@@ -79,7 +79,7 @@ Also zoome ich mich durch alle Graphen dieser Kiste für den 20-Sep und schaue e
 
 *Krankheitsbild: Akute und lebensbedrohliche DML-Schwäche seit Mitte des 20-Sep.*
 
-Es ist offensichtlich, daß der Eimer ein Problem hat:
+Es ist offensichtlich, dass der Eimer ein Problem hat:
 Irgendwann am 20-Sep Nachmittags ist der von 150/250/50 I/U/D auf infinitesimal kleine Werte runter,
 und zwar nicht ruckartig wie bei einer Konfigurationsänderung, sondern in einer Entladungskurve, 
 als ob sich irgendetwas zu zieht. 
@@ -88,7 +88,7 @@ und wieder zieht sie sich dann bis zum Stillstand zu.
 
 Das ist doch schon mal ein guter Hinweis: 
 Erstens suchen wir fast sicher nicht nach einem direkten Config Change 
-und zweitens sehen wir an dem Spike dahinter, daß Recovery möglich ist.
+und zweitens sehen wir an dem Spike dahinter, dass Recovery möglich ist.
 
 Wir suchen nicht nach einem direkten Config Change, und das ist gut so, 
 denn es hat in letzter Zeit auch keine solchen gegeben:
@@ -126,7 +126,7 @@ Weiteres Wühlen im Graphite bringt Erleuchtung, denn wir finden das Inverse des
 
 ![Graph: InnoDB Undo-Log Length](replication-delay3.png)
 
-*Wir wissen aus früheren Incidents schon, daß ein großes Undo-Log MySQL langsam macht.*
+*Wir wissen aus früheren Incidents schon, dass ein großes Undo-Log MySQL langsam macht.*
 
 Die Causa:
 Der InnoDB Purge Thread hat seine Arbeit Mitte des 20-Sep eingestellt, 
@@ -135,7 +135,7 @@ Sollte
 [Captain Undo-Log]({{< relref "2011-04-28-mysql-undo-log.md" >}})
 wieder unterwegs sein und mit dem Baseballschläger ausgeloggt werden wollen?
 
-Eine kurze Inspektion der Prozeßliste zeigt nur zwei andere Kandidatenprozesse, 
+Eine kurze Inspektion der Prozessliste zeigt nur zwei andere Kandidatenprozesse, 
 einer ist ein root-User und einer ist ein cacti-Login.
 Mein Geld wette ich auf den root-user, 
 ein kurzes Rumfragen auf dem Jabber und danach ein KILL auf die Connection-ID von dem Gesellen wird mir zeigen,
