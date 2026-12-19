@@ -86,7 +86,7 @@ Die Schritte sind im Grunde bei jedem Stuhl dieselben, sofern die betreffenden E
    Das macht Platz im Stuhl und erzeugt eine neutrale Sitzposition. Hinsetzen.
 2. Sitzhöhe einstellen. Füße platt auf den Boden, dann müssen die Oberschenkel waagrecht im 90 Grad Winkel stehen.
    Manche Menschen wollen die Sitzhöhe noch ein wenig höher haben.
-3. Sitztiefe einstellen, also die Sitzfläche so weit ausfahren, daß sie bis auf 2-3 Finger an die Kniekehlen heranreicht und die Beine unterstützt.
+3. Sitztiefe einstellen, also die Sitzfläche so weit ausfahren, dass sie bis auf 2-3 Finger an die Kniekehlen heranreicht und die Beine unterstützt.
 4. Nun die Position der Rückenlehne einstellen: Neigung, und wenn höhenverstellbar auch Höhe, bis die Unterstützung im Kreuz angenehm ist.
    Eventuell vorhandene Lordosenstütze in die richtige Position (über dem Becken ins Kreuz) bringen.
 5. Jetzt Sitzflächenneigung einstellen, also die Synchro loslösen und schaukeln, dann in einer angenehmen Position fixieren,
