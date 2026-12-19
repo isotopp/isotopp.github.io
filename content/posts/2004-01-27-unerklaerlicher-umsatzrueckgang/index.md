@@ -44,7 +44,7 @@ Bauen wir die aktuelle Situation aus Kundensicht doch einmal schrittweise  ausei
 
 Die sogenannten legalen Anbieter setzen derzeit auf "legale Downloads" aus ihren proprietären Downloadplattformen. 
 Diese haben alle Formate mit Digital Restriction Management, sind also mit Open Source nicht kompatibel und somit  meist nur auf Windows abspielbar.
-Tatsächlich sind eine ganze Menge Shops gleich so gestaltet, daß sie nur mit Windows und dort nur mit der  Sicherheitslücke MSIE benutzbar sind.
+Tatsächlich sind eine ganze Menge Shops gleich so gestaltet, dass sie nur mit Windows und dort nur mit der  Sicherheitslücke MSIE benutzbar sind.
 
 Ich persönlich *kann* dort schon gar nicht Kunde werden.
 Ich habe seit Ende 1992 kein Windows mehr im Einsatz.
@@ -61,12 +61,12 @@ Das heißt, der ganze legendäre legale Contentreichtum steht derzeit im Grunde 
 Wo er Europäern zur Verfügung steht, wird er nicht aktiv beworben.
 Auch der vorgerippte Content, der als Entschädigung für die CDDA-Standardverletzung auf vielen CDs mitgeliefert wird, ist in der Regel mit einem Restriction Management System festgekettet.
 In Folge ist er nur mit dem auf der CD mitgelieferten Player abspielbar.
-Als Kunde muß ich mir also eine Sammlung von inkompatiblen Softwareplayern installieren (so ich ein Betriebssystem habe, auf dem diese laufen), um diesen Content nutzen zu können.
-Das ist nicht nur eine logistische Aufgabe, sie wird auch laufend schwieriger - oder meinst Du, daß alle diese Player auf Windows 2006 noch laufen werden? 
+Als Kunde muss ich mir also eine Sammlung von inkompatiblen Softwareplayern installieren (so ich ein Betriebssystem habe, auf dem diese laufen), um diesen Content nutzen zu können.
+Das ist nicht nur eine logistische Aufgabe, sie wird auch laufend schwieriger - oder meinst Du, dass alle diese Player auf Windows 2006 noch laufen werden? 
 Was ist dann mit dem Content?
 
 Das heißt, bei dem ganzen Restriction-Geraffel handle ich mir nicht *einen* Player ein, sondern eine Sammlung von Playern, die speziell auf MEINER Plattform alle nicht funktionieren.
-Tatsächlich ist das einzige Format, daß alle Player uneingeschränkt abspielen können, das MP3-Format ohne Digital Restriction Management.
+Tatsächlich ist das einzige Format, dass alle Player uneingeschränkt abspielen können, das MP3-Format ohne Digital Restriction Management.
 
 Das ist ein echtes Problem. Die Situation: 
 "Um diesen Titel abspielen zu können, muss ich jenen Player verwenden. 
@@ -74,7 +74,7 @@ Diesen anderen Titel kann ich jedoch nur in dem Player da abspielen."
 Jetzt mach mal eine Party: 
 "Mache bitte eine durchlaufende Playlist mit Überblendungen von allen diesen Titeln." 
 
-Noch besser: laß die Gäste auf der Party die Playlist selber manipulieren. 
+Noch besser: lass die Gäste auf der Party die Playlist selber manipulieren. 
 Was glaubst Du, was solche Playerwechsel mit Deiner Party machen?
 
 Das heißt, Digital Restriction Management in seiner aktuellen Ausprägung versaut mir jede Party.
@@ -84,7 +84,7 @@ Weiter:
 Die Downloadplattformen der Anbieter blockieren einander nicht nur mit inkompatiblen Softwareplayern auf dem PC.
 Sie schließen auch bestimmte Kundenkreise aus, wenn der Kunde zusätzlich noch darauf achten muss, dass er einen (portablen Hardware-) Player hat, der das Restricted Format der Downloadplattform x mit unterstützt. 
 
-Das heißt, wenn ich Content haben will, der Mobil sicher funktioniert, muß ich MP3 verwenden.
+Das heißt, wenn ich Content haben will, der Mobil sicher funktioniert, muss ich MP3 verwenden.
 
 An weitergehende kreative Anwendungen - Sampling, Mixes, Dubbing und so weiter - braucht man bei Restricted Content gar nicht zu denken.
 
@@ -97,8 +97,8 @@ Nur wer Content aus P2P-Netzen bezieht oder selber rippt, kommt an eine Sammlung
 
 Kauf-Musik mit Restriction Management hat keine Valueproposition für mich als Kunde.
 Insbesondere erwerbe ich keine Werte.
-Ich kann Geld, daß ich dort ausgebe, gleich als ca. Dreijahresmiete für das "gekaufte" Downloadstück abschreiben.
-Danach gehen die Player nicht mehr und Ersatz gibt es nicht, remote Restriction Management Sites sind nicht mehr erreichbar oder existent, die Platte meines Rechners hat sich zerlegt (und zwar gerade der Teil mit der Keysammlung, sodaß die eigentlichen Downloads sich in wertlosen Bitschrottverwandeln) oder das fragile Gerümpel fällt aus einem anderen Grund in sich zusammen.
+Ich kann Geld, dass ich dort ausgebe, gleich als ca. Dreijahresmiete für das "gekaufte" Downloadstück abschreiben.
+Danach gehen die Player nicht mehr und Ersatz gibt es nicht, remote Restriction Management Sites sind nicht mehr erreichbar oder existent, die Platte meines Rechners hat sich zerlegt (und zwar gerade der Teil mit der Keysammlung, sodass die eigentlichen Downloads sich in wertlosen Bitschrottverwandeln) oder das fragile Gerümpel fällt aus einem anderen Grund in sich zusammen.
 
 Zum Vergleich:
 Meine CD-Sammlung hier geht jetzt bald zweilagig einmal die Wand meines Zimmers lang, das sind etwa 6 Meter CDs dicht an dicht gestapelt.
@@ -121,7 +121,7 @@ Die einzige Quelle für funktionierende und portable Musik sind P2P Netze.
 Das ruft besser anonymisierende und besser verteilende Netze hervor.
 Dankenswerterweise erhöht sich der Druck auf P2P-Nutzer auch nur schrittweise, so dass die P2P-Nutzer und Entwickler in aller Ruhe eine Sequenz von P2P-Systemen mit jeweils einer Laufzeit von 1-2 Jahren austesten können, dann neue Angriffe auf diese Netze seitens der Verwertungsoligopole beobachten können, und schließlich in relativer Ruhe neue, verbesserte P2P-Plattformen deployen können.
 
-Das ist exakt derselbe Prozeß, den die IETF mit den RFCs getestet und als extrem brauchbaren Prozeß für die Entwicklung von funktionierenden und robusten Protokollen erkannt hat, nur daß das hier durch externen juristischen Druck motiviert und angetrieben wird.
+Das ist exakt derselbe Prozess, den die IETF mit den RFCs getestet und als extrem brauchbaren Prozess für die Entwicklung von funktionierenden und robusten Protokollen erkannt hat, nur dass das hier durch externen juristischen Druck motiviert und angetrieben wird.
 
 Die beobachtete Entwicklung ist zwingend.
 
@@ -139,5 +139,5 @@ Stattdessen hat eine ganze Industrie 5 Jahre lang gepennt.
 Game Over.
 
 Oder siehst Du irgendeinen Weg, der aus dieser Sackgasse herausführt?
-Der Kunden davon überzeugen könnte, daß Restricted Content eine Geldausgabe wert ist? 
+Der Kunden davon überzeugen könnte, dass Restricted Content eine Geldausgabe wert ist? 
 Und für den noch Zeit ist?
