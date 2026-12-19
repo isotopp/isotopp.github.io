@@ -42,12 +42,12 @@ nicht sehr an.
 Wie dem auch sei: Daemon ist schnell erzählt.  Der stinkreiche
 Spieledesigner Matthew Sobol stirbt, und sein Erbe aktiviert eine
 Maschinerie, die er geschaffen hat und die eine zunächst sinnlos
-erscheinende Kette von Ereignissen in Gang setzt.  Sobol hinterläßt den
+erscheinende Kette von Ereignissen in Gang setzt.  Sobol hinterlässt den
 Daemon, ein verteiltes System von Software-Agenten, die auf vordefinierte
 Ereignisse in den Medien reagieren und Folgeaktionen auslösen.  Wie sich
 herausstellt, ist die Aufgabe des Daemons zunächst, sich Geld, Technologie
 und Menschen anzueignen und sich so natürliche Intelligenz und realweltliche
-Machtmittel zu verschaffen.  Gegen Ende des Buches stellt sich heraus, daß
+Machtmittel zu verschaffen.  Gegen Ende des Buches stellt sich heraus, dass
 der Daemon eine Gegengesellschaft zur existierenden Gesellschaft erschafft,
 die auf Vernetzung und angewandter Spieltheorie und Spieldesign basiert.
 
@@ -71,21 +71,21 @@ Der
 von John Brunner ist ein Buch von 1975 und einer der visonärsten Science
 Fiction-Romane aller Zeiten.  Er nimmt eine ganze Menge moderner Konzepte
 vorweg zu einer Zeit, in der die meisten Menschen noch nicht einmal einen
-Computer hatten oder gar von Computern wußten - ein weltumspannendes
+Computer hatten oder gar von Computern wussten - ein weltumspannendes
 Datennetz, der Computer-"Wurm", Crowdsourcing und Zukunftsvorhersage durch
-Crowdsourcing, Burnout ("Overload") und den Mißbrauch von Psychopharmaka,
+Crowdsourcing, Burnout ("Overload") und den Missbrauch von Psychopharmaka,
 Identitätsdiebstahl und die Unterwanderung wirtschaftlicher und staatlicher
 Organisationen durch das organisierte Verbrechen sowie das Konzept des
 Datenschutzes (genauer: Seine Pervertierung - denn im Schockwellenreiter
 haben nur Firmen und Angehörige der korrupten herrschenden Klasse Privacy
-und mißbrauchen diese um ihre Machenschaften zu verschleiern).  Und
+und missbrauchen diese um ihre Machenschaften zu verschleiern).  Und
 Wikileaks, auf eine seltsame Weise.
 
 ![Brunner: Shockwave Rider](Brunner_shockwave_rider.jpg)
 
 Aber wo der Schockwellenreiter - notgedrungen - visionär bleibt oder große
 Sprünge macht, um die lästigen Details auszusparen, da malt Freedom™ das
-Bild weitaus detaillierter aus.  Teilweise so detailliert, daß man glaubt,
+Bild weitaus detaillierter aus.  Teilweise so detailliert, dass man glaubt,
 unter dem Aufdruck "Roman" auf dem Cover ein hastig übermaltes "Manifest"
 erkennen zu können.
 
