@@ -26,7 +26,7 @@ und
 
 > The bureaucracy was telling him to shut up and move on (in accord with the five rules in “Moral Mazes”), but Snowden felt that doing so was morally wrong.
 
-Die Mechanismen und Ideologien in Moral Mazes sind frustrierend und desillusionierend. Sie werden klar beschrieben, an Beispielen aufgezeigt und Teile davon hat jeder in mehr oder weniger großem Ausmaß entweder in seinem eigenen Job erlebt, oder sich bewußt für ein Arbeitsumfeld entschieden, das anders miteinander umgeht und sauberer funktioniert.
+Die Mechanismen und Ideologien in Moral Mazes sind frustrierend und desillusionierend. Sie werden klar beschrieben, an Beispielen aufgezeigt und Teile davon hat jeder in mehr oder weniger großem Ausmaß entweder in seinem eigenen Job erlebt, oder sich bewusst für ein Arbeitsumfeld entschieden, das anders miteinander umgeht und sauberer funktioniert.
 
 Auf jeden Fall schärft die Lektüre den Blick für die Dysfunktionalitäten des Alltags und macht Mut zum Mut haben.
 
