@@ -22,7 +22,7 @@ Stellte sich heraus: Der Raum war in München.
 Ich fragte, ob ich dafür jetzt eine Dienstreise buchen solle.
 Die Antwort war ja.
 
-Eine weltweit verteilte Firma setzte voraus, daß ich in einem bestimmten Gebäude saß.
+Eine weltweit verteilte Firma setzte voraus, dass ich in einem bestimmten Gebäude saß.
 Das war schon damals Quatsch.
 Heute würde derselbe Laden womöglich einen Agenten mit diesem Ablauf beauftragen und sich wundern, warum er scheitert.
 
@@ -30,7 +30,7 @@ Heute würde derselbe Laden womöglich einen Agenten mit diesem Ablauf beauftrag
 
 Ein LLM hat aus großen Sammlungen von Texten und anderen Darstellungen der Welt gelernt.
 Es hat ein Bild der Welt, aber es lebt nicht im Alltag unserer Firma.
-Es hört keine Gespräche in der Kantine und bekommt nicht nebenbei mit, daß eine Regel seit drei Jahren nicht mehr gilt.
+Es hört keine Gespräche in der Kantine und bekommt nicht nebenbei mit, dass eine Regel seit drei Jahren nicht mehr gilt.
 
 Das Modell kennt viele Arten, ein allgemeines Problem zu lösen.
 In unserer Firma machen wir es aber auf diese eine Weise.
@@ -38,26 +38,26 @@ Vielleicht, weil das bestimmte Probleme vermeidet.
 Vielleicht, weil wir es schon immer so gemacht haben.
 
 Dieses lokale Wissen brauchen das Modell und der neue Mitarbeiter.
-Eine Ausbildung erklärt nicht, warum hier jede Rechnung über 500 Euro erst zu Frau Müller muß,
+Eine Ausbildung erklärt nicht, warum hier jede Rechnung über 500 Euro erst zu Frau Müller muss,
 obwohl im Handbuch Herr Meier steht.
 
 Über die [Einarbeitung von Modellen]({{< relref "2026-09-13-die-menschmaschine-muss-eingearbeitet-werden" >}})
 habe ich bereits geschrieben.
 Interessant ist aber auch die andere Richtung: Was erfährt die Firma dabei über sich selbst?
 
-# Ein Prozeß ist eine Verabredung
+# Ein Prozess ist eine Verabredung
 
 Prozesse sind verbindliche Verabredungen zwischen Menschen, Agenten und anderen Programmen:
-Wer muß wann warum mit wem worüber reden, um welches Problem zu lösen oder zu vermeiden?
+Wer muss wann warum mit wem worüber reden, um welches Problem zu lösen oder zu vermeiden?
 Sie regeln, welche Informationen die Beteiligten austauschen.
 
 Eine Freigabe braucht einen Entscheider und ein Prüfkriterium.
-Bei einer Übergabe muß der Empfänger erfahren, was er tun soll, welchen Stand er bekommt und wie er das Ergebnis prüft.
+Bei einer Übergabe muss der Empfänger erfahren, was er tun soll, welchen Stand er bekommt und wie er das Ergebnis prüft.
 Können wir den Zweck eines Schrittes nicht mehr erklären, müssen wir ihn prüfen.
 
 Zuerst müssen wir beschreiben, was tatsächlich passiert.
 Dann fragen wir, warum und ob wir es noch brauchen.
-Das Organigramm und das Prozeßhandbuch beantworten die erste Frage oft nur teilweise.
+Das Organigramm und das Prozesshandbuch beantworten die erste Frage oft nur teilweise.
 Den Rest wissen einzelne Leute.
 
 Manche Verabredungen sind mündlich.
@@ -79,12 +79,12 @@ Viele Menschen vermeiden das.
 
 Die Antworten können gewachsene Hierarchien gefährden.
 Wer allein eine Ausnahme kennt, macht andere von sich abhängig.
-Wer ohne benennbare Kriterien über eine Freigabe entscheidet, müßte sich künftig an eine Regel halten.
-Wer bisher Verantwortung weitergereicht hat, müßte sie vielleicht übernehmen.
+Wer ohne benennbare Kriterien über eine Freigabe entscheidet, müsste sich künftig an eine Regel halten.
+Wer bisher Verantwortung weitergereicht hat, müsste sie vielleicht übernehmen.
 
-Das muß niemand absichtlich so gebaut haben.
+Das muss niemand absichtlich so gebaut haben.
 Gewohnheit, Angst vor Veränderung und Bequemlichkeit reichen.
-Ein früher sinnvoller Ablauf kann heute vor allem dafür sorgen, daß niemand etwas ändern muß.
+Ein früher sinnvoller Ablauf kann heute vor allem dafür sorgen, dass niemand etwas ändern muss.
 
 Bei der AI-Einführung müssen wir einem Agenten den Ablauf erklären.
 Die Firma kann ihm trotzdem nur das offizielle Handbuch geben und bei schlechten Ergebnissen über Halluzinationen klagen.
@@ -93,11 +93,11 @@ Die Informationen fehlen dann trotzdem.
 # Die Zwiebel
 
 Martin Seeger zeigt das mit einer Zwiebel, weil Zwiebeln ja Leute auch zum Weinen bringen:
-Im Kern liegt der alte Papierprozeß.
+Im Kern liegt der alte Papierprozess.
 Darum kommt eine digitale Schicht, darum noch eine AI-Schicht.
 Der Ablauf bleibt derselbe.
 
-![Ein unveränderter Papierprozeß, umgeben von einer Digitalisierungsschicht und einer zusätzlichen AI-Schicht.](zwiebel.png)
+![Ein unveränderter Papierprozess, umgeben von einer Digitalisierungsschicht und einer zusätzlichen AI-Schicht.](zwiebel.png)
 
 *Verwendung mit Erlaubnis von Martin Seeger (NetUSE AG).*
 
@@ -106,9 +106,9 @@ Die Übergaben, Wartezeiten und Freigaben bleiben.
 Vielleicht geht ein einzelner Schritt schneller.
 Aber wir haben nicht geprüft, welche Schritte noch nötig sind und welche nur die Grenzen der alten Technik ausgleichen.
 
-In vielen Firmen muß man den Ablauf neu entwerfen, mindestens jeden betroffenen Schritt prüfen.
+In vielen Firmen muss man den Ablauf neu entwerfen, mindestens jeden betroffenen Schritt prüfen.
 Eine sinnvolle Kontrolle darf bleiben.
-Eine Dienstreise zum Abholen eines Ausweises muß man nicht durch einen Agenten optimieren.
+Eine Dienstreise zum Abholen eines Ausweises muss man nicht durch einen Agenten optimieren.
 
 # Zugang kostet auch Zeit
 
@@ -149,8 +149,8 @@ Beide brauchen:
 - Übergaben, die auch ohne gleichzeitige Anwesenheit funktionieren;
 - Kriterien und Rückmeldungen, um ihre Ergebnisse zu prüfen.
 
-Wir müssen Wissen aufschreiben und Arbeit übergeben können, ohne daß alle gleichzeitig da sind.
-Wer eine Information braucht, muß sie auch außerhalb des Büros finden können.
+Wir müssen Wissen aufschreiben und Arbeit übergeben können, ohne dass alle gleichzeitig da sind.
+Wer eine Information braucht, muss sie auch außerhalb des Büros finden können.
 
 Menschen können sich fehlende Informationen anders beschaffen als Modelle.
 Sie bekommen etwas zufällig mit, fragen Kollegen oder erkennen eine unausgesprochene Erwartung.
@@ -162,21 +162,21 @@ Was Kollegen nur im Flur oder am Nachbartisch klären, fehlt dem Agenten genauso
 
 # Delegierte Arbeit ist nicht neu
 
-Manche Entwickler kritisieren, daß ein Modell aus denselben Anforderungen zweimal unterschiedlichen Code erzeugt.
+Manche Entwickler kritisieren, dass ein Modell aus denselben Anforderungen zweimal unterschiedlichen Code erzeugt.
 Das ist eine Entwicklerperspektive.
 Ein Engineering Manager, Product Owner oder Technical Program Manager kennt das Problem längst:
 Gibt er dieselben Anforderungen an zwei externe Teams, bekommt er ebenfalls zwei Implementierungen.
-Er muß beurteilen, ob sie die Anforderung erfüllen.
+Er muss beurteilen, ob sie die Anforderung erfüllen.
 Identischer Code ist dafür kein brauchbares Kriterium.
 
 Wer selbst programmiert, lernt dabei, wie ein System funktioniert.
-Das heißt aber nicht, daß nur derjenige es versteht, der jede Zeile selbst geschrieben hat.
+Das heißt aber nicht, dass nur derjenige es versteht, der jede Zeile selbst geschrieben hat.
 Sonst könnte ein Manager nur Arbeit beurteilen, die er selbst ausgeführt hat.
 
 Organisationen nutzen dafür längst Entwürfe, Dokumentation, Reviews, Tests und das Verhalten des fertigen Systems.
 Das müssen sie auch bei Agenten können.
 Der [Harness schließt die Werkzeugschleife]({{< relref "2026-10-14-ein-harness-schliesst-die-schleife" >}}).
-Die Firma muß die Arbeit beauftragen und abnehmen können.
+Die Firma muss die Arbeit beauftragen und abnehmen können.
 
 Wenn der Agent Teile des Prozesses nicht kennt, macht er Fehler.
 Fehlversuche, zusätzliche Aufrufe und menschliche Nacharbeit machen das Ergebnis teuer.
@@ -185,4 +185,4 @@ Ein Wettbewerber hat die nötigen Informationen vielleicht bereitgestellt und ar
 
 AI-Einführung zeigt deshalb mehr als die Fähigkeiten eines Modells.
 Sie zeigt, ob eine Organisation ihre eigene Arbeit erklären, übergeben und prüfen kann.
-Wer dafür erst alle Beteiligten ins Büro holen muß, hat ein Organisationsproblem.
+Wer dafür erst alle Beteiligten ins Büro holen muss, hat ein Organisationsproblem.
