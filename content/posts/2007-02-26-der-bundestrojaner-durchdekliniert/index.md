@@ -21,15 +21,15 @@ Endartikel zum Bundestrojaner.
 ### Der Sachverhalt
 
 [Meine Regierung](http://www.heise.de/newsticker/meldung/85895) erklärt mir
-und jedem anderen Bürger also das Mißtrauen. Der Rattenschwanz von Artikeln
+und jedem anderen Bürger also das Misstrauen. Der Rattenschwanz von Artikeln
 am Ende der Meldung zeigt das sehr deutlich.
 
-Wenn ich über das Thema nachdenke, wird auch sehr deutlich, daß ich meiner
-Regierung das Mißtrauen aussprechen muß.
+Wenn ich über das Thema nachdenke, wird auch sehr deutlich, dass ich meiner
+Regierung das Misstrauen aussprechen muss.
 
 Aber gehen wir das Thema doch mal systematisch an: Der Bundestrojaner ist
 ein hypothetisches Stück Software, das ohne mein Wissen durch den Staat auf
-meinem Rechner installiert werden soll, wenn der Staat der Meinung ist, daß
+meinem Rechner installiert werden soll, wenn der Staat der Meinung ist, dass
 das aus welchem Grund auch immer gerechtfertigt ist. Der Staat will so
 Beweise sammeln, mit denen er dann später nicht nur eine gerichtsfeste
 Rechtfertigung seines Eindringens in meine persönliche Sphäre basteln will,
@@ -65,9 +65,9 @@ Nicht nur das, sondern weiter:
 > aufzubewahren. Ein unabhängiger Dritter muss in der Lage sein, diese
 > Vorgänge zu wiederholen und zu denselben Aussagen zu kommen.
 
-Und jetzt kommt der Bundestrojaner. Man kann schon im Ansatz erkennen, daß
+Und jetzt kommt der Bundestrojaner. Man kann schon im Ansatz erkennen, dass
 das so nicht funktionieren kann: Die Installation des Bundestrojaners
-komprimittiert den zu untersuchenden Rechner in einer Weise, daß dieser
+komprimittiert den zu untersuchenden Rechner in einer Weise, dass dieser
 zwangsläufig als Beweismaterial unbrauchbar wird.
 
 Nicht nur das: Es ist für niemanden erkennbar (oder sicherstellbar), ob die
@@ -78,7 +78,7 @@ Regierung ist vertrauenswürdig und würde nicht lügen und intrigieren
 
 ### Konsequenz aus dieser Bedarfsanalyse
 
-Dann muß sie natürlich, um Zugriff auf meinen Rechner zu haben, den
+Dann muss sie natürlich, um Zugriff auf meinen Rechner zu haben, den
 Bundestrojaner bei mir installieren. Das kann sie entweder unter Zeitdruck
 bei den Leuten tun, auf deren Rechner sie Zugriff haben möchte oder vorab
 kontrolliert bei allen Leuten und dann den Trojaner nur aktivieren bei
@@ -89,18 +89,18 @@ Ausnahmefällen](http://www.heise.de/tp/r4/artikel/24/24664/1.html) tun. Die
 kontrollierte Installation würde als Hintertür in irgendeinem [wichtigen
 Programm](http://de.wikipedia.org/wiki/ELSTER) erfolgen, das sowieso jeder
 verwendet und das regelmäßig legitim Kontakt zu irgendwelchen staatlichen
-Servern aufnehmen muß. Auf diese Weise ist schon alles vorbereitet, wenn
+Servern aufnehmen muss. Auf diese Weise ist schon alles vorbereitet, wenn
 Bedarf besteht und die Umstände der Installation sind nicht nur
 unverdächtig, sondern auch besser beherrschbar. Und die Nutzlast, die da
 installiert werden kann, darf größer sein, weil das in dem größeren Klumpen
 legitimer Software sowieso nicht auffällt.
 
-### Wie der Bundestrojaner vorgehen muß
+### Wie der Bundestrojaner vorgehen muss
 
 Würde sich der Bundestrojaner auch nur entfernt an die oben genannten
 "Richtlinien zur erfolgreichen Sicherung von EDV-Beweismitteln" halten, dann
 hat er ein Problem. Nämlich das Problem, zwischen 80 und 800 Gigabyte Daten
-von der Zielfestplatte zu den Bedarfsträgern zu schaffen ohne daß dies
+von der Zielfestplatte zu den Bedarfsträgern zu schaffen ohne dass dies
 auffällt, denn "Eine Teilkopie oder die Kopie ausgewählter Daten ist hierzu
 keine gültige Alternative." heißt es in den o.a. Grundsätzen. Mit dem
 Upstream einer DSL-Leitung ist das in sinnvoller Zeit schlicht nicht
@@ -108,8 +108,8 @@ möglich.
 
 Es ist also doppelt nicht möglich, die "Richtlinien zur erfolgreichen
 Sicherung von EDV-Beweismitteln" einzuhalten. Nicht nur das: Da der
-Bundestrojaner sich auf eine selektive Sicherung beschränken muß, muß er
-Dateien durchsuchen, analysieren, und dann muß mehr oder weniger interaktiv
+Bundestrojaner sich auf eine selektive Sicherung beschränken muss, muss er
+Dateien durchsuchen, analysieren, und dann muss mehr oder weniger interaktiv
 eine Auswahl getroffen werden.
 
 ### Konsequenz aus der Interaktivität
@@ -129,15 +129,15 @@ finden wie es auch in der
 US Behörde NIST. 
 
 Unbekannte und defekte Daten zu analysieren ist eine schwierige Aufgabe -
-Ethereal-Wireshark muß im Grunde genommen Bitmüll interpretieren ohne zu
+Ethereal-Wireshark muss im Grunde genommen Bitmüll interpretieren ohne zu
 wissen, was es ist, und dann in sinnvolle Informationsblöcke zerlegen. Es
-muß dies insbesondere auch mit falsch beschriftetem oder verstrahlten
+muss dies insbesondere auch mit falsch beschriftetem oder verstrahlten
 Bitmüll tun. 
 
 In Konsequenz ist Wireshark-Ethereal der einsame Anführer der National
 Vulnerability Statistic in den letzten 3 Jahren: Es ist das Programm mit den
 meisten remote ausnutzbaren Fehlern überhaupt: fast 50 in 2005 (2006 ist es
-dann umbenannt worden, sodaß noch 12 weitere Vulnerabilities dazu kommen,
+dann umbenannt worden, sodass noch 12 weitere Vulnerabilities dazu kommen,
 2007 werden es etwa 30 sicherheitskritische Fehler sein, die in Wireshark
 gefunden werden).
 
@@ -158,15 +158,15 @@ die für einen ursprünglich ganz anderen Zweck entwickelt worden sind.
 Bleibt der Bundestrojaner unentdeckt? Nein! Davon müssen wir zwangsläufig
 ausgehen. Entweder wird er unter halsbrecherischen Umständen nach Bedarf
 installiert und so dem ersten Systemadministrator auffallen, der ein wenig
-mehr als die übliche Paranoia auf seinen Systemen walten läßt, oder er wird
-auf so vielen Systemen "auf Vorrat" installiert sein, daß jeder ihn irgendwo
+mehr als die übliche Paranoia auf seinen Systemen walten lässt, oder er wird
+auf so vielen Systemen "auf Vorrat" installiert sein, dass jeder ihn irgendwo
 auf seiner Kiste hat. Der Bundestrojaner wird, wenn er erst einmal entdeckt
-worden ist, das bestuntersuchte Programm sein, daß deutsche Hacker jemals in
+worden ist, das bestuntersuchte Programm sein, dass deutsche Hacker jemals in
 die Finger bekommen haben.
 
 Wenn er dann wirklich auf Vorrat installiert worden ist und entfernt
 ausnutzbare Schwächen hat (die er wegen seiner Natur zwangsläufig haben
-muß), dann hat unser Staat auf Computern von Millionen seiner Bürger eine
+muss), dann hat unser Staat auf Computern von Millionen seiner Bürger eine
 Backdoor installiert, die nun von jedem Spammer und Botnet-Betreiber
 weltweit sofort und ohne große Probleme ausnutzbar ist. Ich rechne fest mit
 einer Schadensersatzklage, die unsere Republik bis in die Grundfesten
@@ -177,7 +177,7 @@ verhindern. Nein, ich sehe das nicht als "ob", sondern nur als "wann"-Frage.
 ### Wäre der Bundestrojaner wirksam?
 
 Mal angenommen, unsere Regierung wäre nicht nur vertrauenswürdig, sondern
-die Entwickler des Bundestrojaners wären auch unerwartet fähig, sodaß es
+die Entwickler des Bundestrojaners wären auch unerwartet fähig, sodass es
 nicht zu dieser Situation kommt. Der Bundestrojaner befindet sich also auf
 einem durchschnittlichen Straftätersystem, etwa 5 Jahre von hier ab in der
 Zukunft und will Dinge scannen und dann zum Staatsanwalt uppen. Dank
@@ -186,12 +186,12 @@ Zukunft und will Dinge scannen und dann zum Staatsanwalt uppen. Dank
 Was sind aktuelle Themen in der Computertechnik, die dem Bundestrojaner in
 die Quere kommen können?
 
-Der Bundestrojaner muß das System, auf dem er läuft verändern und, damit er
+Der Bundestrojaner muss das System, auf dem er läuft verändern und, damit er
 effektiv ist, auf alle Dateien im System zugreifen können. Auch auf
 geschützte Dateien. Damit kollidiert er zwangsläufig mit
 [DRM](http://de.wikipedia.org/wiki/Digitale_Rechteverwaltung#Zugangssteuerung)-Mechanismen,
-die das genau verhindern wollen und sollen. Es kann sogar sein, daß der
-Bundestrojaner sich so verrät, oder daß dem Eigentümer des Systems durch den
+die das genau verhindern wollen und sollen. Es kann sogar sein, dass der
+Bundestrojaner sich so verrät, oder dass dem Eigentümer des Systems durch den
 Zugriff des Bundestrojaners Kosten entstehen. Der Sinn von
 [Trusted Computing](http://de.wikipedia.org/wiki/Trusted_Computing)
 Umgebungen ist es genau, eine verifizierte Systeminstallation zu haben, in
@@ -217,8 +217,8 @@ sondern durch die Virtualisierungsschicht gefiltert.
 
 Der Deal ist also wie folgt: Weil einige Staatsorgane den heimlichen Zugriff
 auf meine Hardware fordern, will der Staat das möglicherweise noch
-vorhandene Restvertrauen zwischen ihm und mir komplett ruinieren. Ich muß in
-Zukunft also davon ausgehen, daß jede staatlich bereitgestellte Software
+vorhandene Restvertrauen zwischen ihm und mir komplett ruinieren. Ich muss in
+Zukunft also davon ausgehen, dass jede staatlich bereitgestellte Software
 nicht nur die angepriesenen Funktionen hat, sondern auch noch die staatliche
 Hintertür auf Vorrat mitbringt.
 
