@@ -34,8 +34,8 @@ Linux oder das Dateisystem? ;-)
 **Isotopp:**
 Seufz. "1.1% nicht zusammenhängend" Natürlich können Dateien in
 nicht fortlaufenden Blocknummern gespeichert sein. Warum meinst
-du, daß das ein Problem sei? Oder anders herum, warum glaubst
-Du, daß es gut ist, wenn eine Datei in fortlaufenden
+du, dass das ein Problem sei? Oder anders herum, warum glaubst
+Du, dass es gut ist, wenn eine Datei in fortlaufenden
 Blocknummern gespeichert ist?
 
 **Jannik:**
@@ -47,7 +47,7 @@ bekommen hast?
 
 **Jannik:**
 Isotopp: Öhm. Ei, jetzt kommt hier ne Lehrstunde :D
-Ja, vielleicht daß die Daten nicht zusammenhängen (in Blöcken
+Ja, vielleicht dass die Daten nicht zusammenhängen (in Blöcken
 "nebeneinander" liegen) Also eine Datei zum Beispiel.
 
 **Isotopp:** 
@@ -121,14 +121,14 @@ werden die Datenblöcke der Datei abgelegt?
 
 **Isotopp:**
 Ja, weit weg von der Inode. Das ist aber doof, denn um die Datei zu lesen,
-muß man die Inode lesen und dann die Daten finden und lesen.
+muss man die Inode lesen und dann die Daten finden und lesen.
 Das dauert.
 
 Die 200 MB Datei ist doch aber sowieso fragmentiert. wenn wir sie
 schneller (früher) fragmentiert hätten, dann wäre noch Platz
 frei in der 1. bg frei und die 2. Datei könnte ihre Daten näher
-an der Inode speichern. Aber wieso glauben wir, daß
-Fragmentierung was schlechtes ist? Wieso denken wir, daß
+an der Inode speichern. Aber wieso glauben wir, dass
+Fragmentierung was schlechtes ist? Wieso denken wir, dass
 zusammenhängende Blocknummern an einer Datei gut sind?
 
 **Jannik:**
@@ -155,12 +155,12 @@ Damit haben wir einen Grund, warum ein Interesse besteht, Daten
 auf einer Platte möglichst dicht beeinander zu speichern (Seeks
 sind teuer), aber wenn wir sie _zu_ dicht beieinander speichern, 
 dann kommen neue und alte Daten einander in die Quere.
-Daher wirst du auf jedem Dateisystem mit grossen Dateien immer
+Daher wirst du auf jedem Dateisystem mit großen Dateien immer
 fragmentierte Dateien finden.
 
 **Jannik:**
 Isotopp: Gut. aber Dateien werden trotzdem wie bei Windows
-fragmentiert? Sodaß man Defragmentieren muss? Wie ist das, wenn
+fragmentiert? Sodass man Defragmentieren muss? Wie ist das, wenn
 der Datenträger voll ist? Dann ist das System vermutlich
 gezwungen zu fragmentieren?
 
@@ -183,7 +183,7 @@ dann bauen wir uns die bg fuer alle nachfolgenden Dateien zu, und bekommen die S
 
 ufs vermeidetet das etwa, indem es "long Seeks" erzwingt. Es fragmentiert Dateien _absichtlich_ etwa alle 1mb oder so, indem es in eine andere bg wechselt.
 
-Wenn du also eine Datei in ufs speicherst, wird das erste MB Daten in dieselbe bg geschrieben, in der die Inode der Datei steht, und dann wird ein long Seek erzwungen und in einer anderen bg weiter geschrieben. Dadurch bleiben Datenblöcke in der bg frei, sodaß die nächste Datei, die angelegt wird
+Wenn du also eine Datei in ufs speicherst, wird das erste MB Daten in dieselbe bg geschrieben, in der die Inode der Datei steht, und dann wird ein long Seek erzwungen und in einer anderen bg weiter geschrieben. Dadurch bleiben Datenblöcke in der bg frei, sodass die nächste Datei, die angelegt wird
 Datenblöcke frei vorfindet in derselben bg wie ihre Inode.
 
 In diesem fall ist es messbar vorteilhaft, die Datei zu fragmentieren als die unfragmentiert zu lassen. Cool was?
@@ -194,13 +194,13 @@ Noch am lesen. Weiß nicht ob ich das genau verstanden habe. Nochmal lesen ;)
 **Isotopp:**
 Vielleicht so: eine bg ist ein kleines Dateisystemchen mit Inodes und Datenblöcken. Wir wollen gerne, dass die Datenblöcke einer Datei dicht an der Inode stehen, sonst Seek und Seek ist langsam bei Platten.
 
-Wenn wir eine grosse Datei abspeichern, belegen wir eine Inode in einer bg und dann alle Datenblöcke in dieser bg, weil es ja eine grosse Datei ist.
+Wenn wir eine große Datei abspeichern, belegen wir eine Inode in einer bg und dann alle Datenblöcke in dieser bg, weil es ja eine große Datei ist.
 
 Wenn wir eine zweite Datei in derselben bg speichern wollen, finden 
 wir noch eine freie Inode (war ja erst eine belegt) und dann aber 
 keine Datenblöcke mehr,  denn die lange erste Datei hat die ja alle belegt.
 
-ßWir müssen also die Datenblöcke von Datei 2 weit entfernt von der Inode von Datei 2 abspeichern, 
+Wir müssen also die Datenblöcke von Datei 2 weit entfernt von der Inode von Datei 2 abspeichern, 
 da die Datenblöcke in der Datei wo die Inode steht belegt sind.
 Das ist doof.
 
@@ -220,7 +220,7 @@ Der Punkt ist, dass wir Inode 2 beschreiben wollen in derselben bg wie Inode 1, 
 Also können wir nur die Inode nehmen, müssen die Datenblöcke fuer Inode 2 aber weit weg in einer anderen bg abspeichern.
 
 ufs versucht das zu vermeiden, 
-genauer versucht ufs zu vermeiden, dass eine einzige grosse Datei alle Datenblöcke in einer bg belegt.
+genauer versucht ufs zu vermeiden, dass eine einzige große Datei alle Datenblöcke in einer bg belegt.
 
 ufs geht also so vor:
 - Wenn Datei 1 geschrieben wird,
@@ -228,7 +228,7 @@ wird eine Inode in der bg belegt und die daten zu dieser Inode 1 erst mal in die
 - nach einem MB oder so (konfigurierbar) macht ufs dann aber einen long Seek, erzwingt einen Wechsel der bg.
 
 Das erste MB der langen Datei steht also in der ersten bg, der Rest dann in einer anderen, nach einem weiteren MB dann in einer noch anderen und so weiter.
-ufs verteilt die grosse Datei also über die Datenblöcke in allen Blockgroups, in 1 MB grossen fragmenten.
+ufs verteilt die große Datei also über die Datenblöcke in allen Blockgroups, in 1 MB großen fragmenten.
 
 **Jannik:**
 Dadurch wird sie fragmentiert, aber ist das nicht schlecht für sie? Wird das nicht langsamer?
@@ -261,7 +261,7 @@ Wenn man mehrere Festplatten hätte, dann wäre es doch ziemlich cool die Dateie
 **Isotopp:**
 Und suche da nach `struct ext2_Inode`.
 Das ist eine Inode auf der Platte und was da drin steht.
-Der `struct ext2_Inode` ist 128 Byte gross, wenn man nachzählt.
+Der `struct ext2_Inode` ist 128 Byte groß, wenn man nachzählt.
 In einen 1024 Byte Block passen also 8 davon.
 
 **Jannik:**
@@ -290,7 +290,7 @@ Hast du ein `/boot`?
 `/boot` ist ext2.
 
 **Isotopp:**
-Wie heisst die Partition bei Dir? Bei mir ist `/boot` auf `/dev/sda5`.
+Wie heißt die Partition bei Dir? Bei mir ist `/boot` auf `/dev/sda5`.
 
 **Jannik:**
 ```console
@@ -506,7 +506,7 @@ Durch die Verzeichnisstruktur?
 **Isotopp:**
 Nun eines ist auf `/dev/hdb4`, das andere auf `/dev/hdbsonstwas`.
 Und wenn du `ls -l /dev/hdb*` machst
-siehst du, daß jedes Device da intern andere Gerätenummern hat.
+siehst du, dass jedes Device da intern andere Gerätenummern hat.
 Die Inodenummer in Unix ist also nicht eindeutig, aber auf jedem System ist die Kombination `(major number, minor number, Inode number)`
 zu jedem Zeitpunkt eindeutig.
 (maj, min) bezeichnen die Partition, und in einer Partition ist (ino) eindeutig
@@ -548,7 +548,7 @@ Die erste Datei, die auf einem ext2 angelegt wird, noch beim Erstellen, ist `los
 Die hat dann immer Inode 11, denn `EXT2_GOOD_OLD_FIRST_INO` ist 11.
 Wenn du also mal ein `ls -li / /boot` machst, wirst du sehen, dass
 - lost+found 11 ist
-- alle Inodenummern ausser `.` und `..` größer als 11 sind.
+- alle Inodenummern außer `.` und `..` größer als 11 sind.
 (vorausgesetzt, alle betrachteten Dateisysteme sind ext2/ext3, denn bei reiser ist alles anders.
 
 **Jannik:**
@@ -583,7 +583,7 @@ Wie kann ich "(maj, min) des Devices auf dem sie liegt" herrausfinden?
 jannik: mit `mount`
 oder genauer, mit `cat /proc/mounts`, denn da holt `mount` das her, und diese Liste ordnet Devices und Namens-Stummel einander zu.
 Linux weiß dann: wegen `/dev/sda5 /boot ext2 rw 0 0`
-muß ich ab `/boot` neu zu zählen anfangen, und zwar
+muss ich ab `/boot` neu zu zählen anfangen, und zwar
 
 ```console
 linux:/proc # ls -l /dev/sda5
@@ -722,7 +722,7 @@ endet unweigerlich _immer_ auf der Platte.
 In Linux ist die Situation weitaus komplizierter:
 wir haben mehrere User, jeder hat mehrere Programme, die lesen können 
 und wir haben einen haufen RAM, den wir als Cache verwenden,
-sodaß viele Reads gar nicht mehr auf die Platte gehen.
+sodass viele Reads gar nicht mehr auf die Platte gehen.
 
 Für Seeks (die sind ja das, was langsam ist) ist aber die _dynamische_ 
 Folge von Seeks, die die Platte wirklich sieht, relevant.
@@ -775,7 +775,7 @@ ext2 und ext3 fragmentieren _absichtlich_ und auf eine kontrollierte Weise, dami
 große, schlau angeordnete Fragmente entstehen, 
 und auch ohne Fragmente können Seeks auf der Platte durch konkurrente Zugriffe entstehen.
 
-Wichtiger als zu Defragmentieren ist es, einen grossen Filesystem Cache zu haben.
+Wichtiger als zu Defragmentieren ist es, einen großen Filesystem Cache zu haben.
 Soweit klar?
 
 
@@ -786,7 +786,7 @@ ja
 1.1% fragmentation bei einem fsck sind also eine gute Sache.
 
 0.0% wären doof.
-Das heisst ja, dass wir einen nicht aufgelockerten Klumpatsch von 
+Das heißt ja, dass wir einen nicht aufgelockerten Klumpatsch von 
 Dateien haben (oder nur sehr viele, sehr kleine Dateien).
 
 20% fragmentierung sind auch doof.
@@ -794,9 +794,9 @@ Das kann zum beispiel passieren, wenn wir sehr viele, sehr kleine
 Dateien haben und dauernd Dateien löschen und anlegen.
 Etwa in einem Squid Cache oder in einem USENET News mit tradspool.
 
-Entscheidend ist aber - und die information gibt uns fsck leider nicht - daß 
-die stücke alle so mittelgross sind,
-etwa 1/100 bis 1/10 einer Blockgroup gross.
+Entscheidend ist aber - und die information gibt uns fsck leider nicht - dass 
+die stücke alle so mittelgroß sind,
+etwa 1/100 bis 1/10 einer Blockgroup groß.
 
 
 Kleiner ist von Übel, weil kleine Stücke viele Seeks bedeuten,
