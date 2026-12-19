@@ -23,7 +23,7 @@ des Tages für [Metagame](http://www.amazon.de/MetaGame-ebook/dp/B003LSTK7C)
 von Sam Landstrom.
 
 Eine SciFi-Geschichte in einem nachhaltigen Universum voller Bioengineering. 
-Die Menschheit auf die harte Weise gelernt, daß sie nicht weiter wachsen und
+Die Menschheit auf die harte Weise gelernt, dass sie nicht weiter wachsen und
 nach belieben Energie verbrauchen kann: Nach einigen biologischen
 Katastrophen hat die Restbevölkerung eine Gesellschaft erschaffen, die nach
 den Regeln "Des Spiels" lebt.  Jede Tätigkeit im Leben ist Teil Des Spiels,
@@ -45,10 +45,10 @@ Gesetzesdurchsetzung" auf beiden Seiten des Gesetzes durch, und nicht alle
 überleben.  Die Spielsicht auf hoheitliche Funktionen eines Gemeinwesens
 birgt dabei eine ganze Menge für den Leser überraschende Einsichten.
 
-Was für ein Metaspiel das ist, und wieso es stattfinden muß wird im Laufe
+Was für ein Metaspiel das ist, und wieso es stattfinden muss wird im Laufe
 der Geschichte klar - Metagames sind Spiele, in denen die KI prüft, ob die
 Regeln Des Spiels noch angemessen und der sich verändernden Gesellschaft
-entsprechend sind und diese gegebenenfalls anpaßt.  Faßt man MetaGame als
+entsprechend sind und diese gegebenenfalls anpasst.  Fasst man MetaGame als
 Fortsetzung von Daemon/Freedom auf, bietet Sam Landstrom eine Perspektive,
 wie die von Daniel Suarez geschaffene menschliche Gesellschaft trotz ihres
 nichtmenschlichen Arbiters menschlich und flexibel und damit auch stabil
