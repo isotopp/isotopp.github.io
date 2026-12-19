@@ -18,7 +18,7 @@ Kommerzielle große Solaranlagen werden heute oft mit angeschlossenem Batteriesp
 Das liegt daran, dass der Energiebedarf abends, nach Sonnenuntergang, oft am größten ist.
 
 Die Speicherdauer, "hours of storage" oder "E/P Ratio" (Energy-to-Power Ratio)
-bezeichnet dabei das Verhältnis von Energiespeicher-Kapazität zu Nennanschlußleistung, also MWh/MW.
+bezeichnet dabei das Verhältnis von Energiespeicher-Kapazität zu Nennanschlussleistung, also MWh/MW.
 Das ist die Anzahl der Stunden, die die Batterie Energie liefert, wenn man mit maximaler Last ausspeichert.
 Wenn das nicht der Fall ist, hält der Speicher entsprechend länger durch.
 
@@ -65,7 +65,7 @@ Insbesondere bei stationären Speichern hat eine Natrium-Batterie enorme Vorteil
 
 # Auch Gas ist unrentabel
 
-Strukturell bedeutet das, daß fossile Kraftwerke (Nuklear sowieso) vollständig unrentabel werden.
+Strukturell bedeutet das, dass fossile Kraftwerke (Nuklear sowieso) vollständig unrentabel werden.
 
 Neu gebaute Gaskraftwerke können als Peaker und zugeschaltete Kraftwerke in bestimmten Perioden des Jahres Sinn haben,
 sind aber durch Betrieb alleine nicht rentabel zu betreiben –
@@ -106,7 +106,7 @@ viele bestehende Projekte sind noch 2h-Speicher, aber man beginnt jetzt mit dem 
 
 BESS kann auch Schwächen des Leitungsnetzes abfangen:
 Ein 1GW Solarpark kann durch als BESS am Solarpark die Spitzenleistung glätten und gleichmäßig ausspeichern.
-Dabei ist dann keine 1 GW Anschlußleitung notwendig.
+Dabei ist dann keine 1 GW Anschlussleitung notwendig.
 
 Batteriespeicher am Zielort von großen Verbrauchern haben einen ähnlichen Effekt.
 
