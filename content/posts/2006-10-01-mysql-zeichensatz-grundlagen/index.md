@@ -97,7 +97,7 @@ Zeichen in diesem Zeichensatz maximal verbrauchen kann.
 Die Liste der vom Server unterstützten Collations kann man mit SHOW
 COLLATION anzeigen. Sie ist auch als INFORMATION_SCHEMA.COLLATIONS abrufbar.
 Eine Collation ist nur im Zusammenhang mit einem Encoding sinnvoll, daher
-muß diese Tabelle mit der INFORMATION_SCHEMA.CHARACTER_SETS über die n:m
+muss diese Tabelle mit der INFORMATION_SCHEMA.CHARACTER_SETS über die n:m
 Beziehung INFORMATION_SCHEMA. COLLATION_CHARACTER_SET_APPLICABILITY
 verknüpft werden (oder man verwendet SHOW COLLATION LIKE '...%').
 
@@ -163,10 +163,10 @@ COLLATE=latin1_general_ci
 ```
 
 
-Die Verbindung, die der Client zur Datenbank aufbaut, muß ebenfalls mit
+Die Verbindung, die der Client zur Datenbank aufbaut, muss ebenfalls mit
 einem Encoding und einer Collation getagged sein, denn wenn man
 beispielsweise ein LOWER CASE o-UMLAUT von einem utf8-Terminal in kirs.t.t
-einfügen will, dann muß dieses Symbol ja von utf8 (C3B6) nach latin1 (F6)
+einfügen will, dann muss dieses Symbol ja von utf8 (C3B6) nach latin1 (F6)
 gewandelt werden.
 
 Man kann default-character-set und default-encoding in der [mysql]-Sektion
@@ -250,21 +250,21 @@ gewandelt!
 ### Einen Dump laden
 
 Wenn man einen alten MySQL 4.0 mysqldump hat, dann sind in diesem Datenbank-
-und Tabellendefinitionen ohne Zeichensatzangaben enthalten. Man muß in
+und Tabellendefinitionen ohne Zeichensatzangaben enthalten. Man muss in
 diesem Fall vor dem Import in einen neueren Server die Defaults korrekt
-setzen. Korrekt bedeutet hier: So, daß die Datenbanken und Tabellen mit den
+setzen. Korrekt bedeutet hier: So, dass die Datenbanken und Tabellen mit den
 Character Sets und Collations anlegegt werden, die man haben will. Am
 einfachsten erreicht man das, indem man das CREATE DATABASE-Statement im
 Dump sucht und passend editiert. Diese Defaults werden dann ja auf alle
 anderen Objekte herunter vererbt.
 
-Die Connection, mit der der Dump eingelesen wird, muß außerdem mit der
+Die Connection, mit der der Dump eingelesen wird, muss außerdem mit der
 passenden Character Set-Information versehen werden. Dazu bestimmt man den
 Character Set im Dumpfile, indem man dieses durch "od -t x1a" filtert und
 mal nach einigen Umlauten sucht. Welcher Zeichensatz wird im Dumpfile
 verwendet?
 
-Dieser Zeichensatz muß dann für das Einlesen des Dumps verwendet werden. Am
+Dieser Zeichensatz muss dann für das Einlesen des Dumps verwendet werden. Am
 einfachsten fügt man ein passendes SET NAMES-Statement in das Dumpfile ein.
 
 ```sql
@@ -326,7 +326,7 @@ root@localhost [kris]> select _utf8'Köhntopp';
 1 row in set (0.00 sec)
 ```
 
-Dies ist dasselbe wie "SELECT 'Köhntopp'", nur daß der Zeichensatz
+Dies ist dasselbe wie "SELECT 'Köhntopp'", nur dass der Zeichensatz
 ausdrücklich an den Ausdruck geklebt wird und nun vom SET NAMES verschieden
 sein kann.
 
