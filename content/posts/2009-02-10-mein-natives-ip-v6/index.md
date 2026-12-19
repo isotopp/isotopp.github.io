@@ -32,7 +32,7 @@ h743107:/etc/sysconfig/network # cat ifroute-lo
 2A01:238:40AB:CD00::/56
 ```
 
-Die erdet mein /56, sodaß der Provider-Router und mein Dedi nicht mit den
+Die erdet mein /56, sodass der Provider-Router und mein Dedi nicht mit den
 Paketen pingpong spielen. Für einzelne genutzte Adressen lege ich dann
 Hostrouten, um das zu aktivieren.
 
@@ -48,14 +48,14 @@ LABEL_1='1'
 IPADDR_2='2A01:238:4000:0:0123:4567:89AB:CDEF'
 IPADDR_3='2A01:238:40AB:CD00::1'
 ```
- Dies setzt die primäre V6-Adresse und die eine weitere V6-Adresse, die ich bisher nutze als aktiv. Der Rest des /56 ist weiter geerdet, nur diese eine Adresse ...::1 ist aktiv. Nun muß noch die Routingtabelle entsprechend gesetzt werden: 
+ Dies setzt die primäre V6-Adresse und die eine weitere V6-Adresse, die ich bisher nutze als aktiv. Der Rest des /56 ist weiter geerdet, nur diese eine Adresse ...::1 ist aktiv. Nun muss noch die Routingtabelle entsprechend gesetzt werden: 
 ```console
 h743107:/etc/sysconfig/network # cat ifroute-eth0
 2A01:238:40AB:CD00::1 fe80::1
 default fe80::1
 ```
 
-Auch durch /etc/sysconfig/SuSEfirewall2 muß man einmal durchtoben und die
+Auch durch /etc/sysconfig/SuSEfirewall2 muss man einmal durchtoben und die
 entsprechenden V6-Optionen dort setzen, damit die Pakete nicht weggeworfen
 werden.
 
@@ -73,7 +73,7 @@ PING 2001:4c40:1::6667(2001:4c40:1::6667) 56 data bytes
 rtt min/avg/max/mdev = 31.518/31.568/31.654/0.061 ms
 ```
 
-Auch ein traceroute6 dort hin kann sehr aufschlußreich sein.
+Auch ein traceroute6 dort hin kann sehr aufschlussreich sein.
 
 ### ssh
 
@@ -98,7 +98,7 @@ Additionally, any Port options must precede this option for nonport qualified ad
 ```
 
 Da insbesondere der Default 'any' ist, sollte keine Konfiguration notwendig
-sein. Wer ein Setup mit ListenAddress fährt, muß kurz die Config anpassen,
+sein. Wer ein Setup mit ListenAddress fährt, muss kurz die Config anpassen,
 ebenso jemand der PermitOpen verwendet um Security-Regeln zu implementieren.
 
 ### exim
@@ -133,17 +133,17 @@ NameVirtualHost *
 ```
 
 Die Kombination von Listen-Anweisungen und `NameVirtualHost *` sorgt dafür,
-daß alle name based virtual Hosts auf allen diesen Interfaces zu bekommen
+dass alle name based virtual Hosts auf allen diesen Interfaces zu bekommen
 sind. Für den 443-Port ist das natürlich sinnlos. Ich werde stattdessen also
 für V6 ein anderes System brauchen, das named-Setup und Apache-Setup
 miteinander verheiratet und in V6 grundsätzlich IP-basierende Virtual Hosts
 verwendet, diese dann aber grundsätzlich auf Port 443 verfügbar macht. Ob
 ich überhaupt noch unverschlüsseltes http auf V6 anbieten werde weiß ich
-nicht - die politische Situation legt nahe, daß dies Unsinn ist.
+nicht - die politische Situation legt nahe, dass dies Unsinn ist.
 
 ### dovecot
 
-Dovecot kann derzeit nur auf einem oder allen Interface lauschen. Ich muß
+Dovecot kann derzeit nur auf einem oder allen Interface lauschen. Ich muss
 also meine alte IP-basierte `listen`-Anweisung löschen und ein
 globales Listen einsetzen:
 
@@ -156,7 +156,7 @@ Ein * hätte alle V4-Interfaces aktiviert, ein [::] aktiviert V4 und V6.
 
 ### irssi
 
-Um mit V6 im Ircnet ircen zu können, muß man sich mit einem Webbrowser gegen
+Um mit V6 im Ircnet ircen zu können, muss man sich mit einem Webbrowser gegen
 [einen V6-only Webserver](http://irc.irc6.net) connecten und dort
 freischalten lassen. Dann kann man definieren:
 
@@ -192,7 +192,7 @@ Undernet kann noch kein V6.
 
 ### named
 
-Bind 9 kann V6. Das reverse Lookup für die primäre IP liefert der Provider. Für das /56 habe ich eine Delegation und einen Secondary, muß die Zone also selber fahren.
+Bind 9 kann V6. Das reverse Lookup für die primäre IP liefert der Provider. Für das /56 habe ich eine Delegation und einen Secondary, muss die Zone also selber fahren.
 
 Vorwärts-Einträge: 
 
@@ -230,7 +230,7 @@ zone "d.c.b.a.0.4.8.3.2.0.1.0.a.2.ip6.arpa" in {
 };
 ```
 
-Dann muß noch die Zone erzeugt werden. Dies geschieht wie üblich und ist nur ein Haufen Tipperei.
+Dann muss noch die Zone erzeugt werden. Dies geschieht wie üblich und ist nur ein Haufen Tipperei.
 
 ```console
 h743107:/var/lib/named/master # ls -l *ip6*
