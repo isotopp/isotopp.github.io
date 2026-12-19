@@ -37,7 +37,7 @@ Dagegen konnte USENET im Prinzip Nachrichten ohne Größenhindernisse auf Mehrbe
 Die Tiernetze hatten oft auch eine interne Struktur, die es notwendig machte, die dezentralen Systeme zentral in der Vernetzung zu steuern.
 Das war nötig, um doppelt zugestellte Nachrichten und Kreisroutings zu vermeiden.
 Maus und Fido waren auf eine starke Netzwerkkoordination angewiesen, USENET nicht.
-Und bei Zerberus habe ich damals so lange auf //padeluun und seine Entwickler eingeschlagen, bis sie das Licht gesehen haben und elementare Fehler anderer Tiernetze vermieden haben, sodaß die Software wesentlich robuster war.
+Und bei Zerberus habe ich damals so lange auf //padeluun und seine Entwickler eingeschlagen, bis sie das Licht gesehen haben und elementare Fehler anderer Tiernetze vermieden haben, sodass die Software wesentlich robuster war.
 
 # Föderationsdramen vor 30 Jahren
 
@@ -77,7 +77,7 @@ Den ich bereitwillig weiter gegeben habe.
 Die /CL-Netzkoordination hatte mir damals gedroht, mich zu deföderieren, 
 aber sie kannte ja meine Quelle nicht.
 Und die war hochredundant.
-Außerdem hatte ich die entsprechenden Herkunftsdaten aus den Artikeln gelöscht, sodaß sie nicht an meinen Upstream herankamen.
+Außerdem hatte ich die entsprechenden Herkunftsdaten aus den Artikeln gelöscht, sodass sie nicht an meinen Upstream herankamen.
 Ich hatte die betreffenden Personen aufgefordert, mich zu verklagen. 
 Das ist aber nie passiert.
 
@@ -121,34 +121,34 @@ Also hat, wer immer die Frage gesehen hat, behauptet der kiel.* Koordinator zu s
 Das hat über 15 Jahre oder mehr gut funktioniert.
 Also für kiel.*.
 Aber auch für die Tiernetz-Admins, die auf diese Weise die vertrauten Strukturen vorgefunden haben,
-und mit ihnen arbeiten konnten, ohne daß ihr Weltbild infrage gestellt wurde.
+und mit ihnen arbeiten konnten, ohne dass ihr Weltbild infrage gestellt wurde.
 
 # USENET ist Vergangenheit
 
 Ein Problem bei der Föderation von USENET trat dann später in den deutschsprachigen Gruppen de.* zutage,
 und am Ende ist USENET dann daran zugrunde gegangen:
 
-Das Einrichten neuer Gruppen war aus nicht nachvollziehbaren Gründen im USENET ein Riesen-Aufriß mit Diskussion,
+Das Einrichten neuer Gruppen war aus nicht nachvollziehbaren Gründen im USENET ein Riesen-Aufriss mit Diskussion,
 formalen RfV (Request for Vote), in dem um einen Proposal gerungen wurde und dann einem Voting-Prozess mit Quorum und Mehrheiten.
 Also, das Einrichten einer Gruppe hat nichts gekostet: 
 Ein Verzeichnis anlegen und gut ist.
 
-Aber eine Gruppe von Admins vom Kaliber "deutscher Wikipedia-Pedant" davon zu überzeugen, daß die Gruppe notwendig ist, das war teuer.
+Aber eine Gruppe von Admins vom Kaliber "deutscher Wikipedia-Pedant" davon zu überzeugen, dass die Gruppe notwendig ist, das war teuer.
 Die meisten Leute haben dann lieber einen Server von Hetzner geholt und ein Web-Board installiert und am Ende waren die Wikipedia-Typen alleine in ihrem Netz.
 Heute gibt es USENET nicht mehr. Es ist tot, abgeritten zu den Ahnen.
 
-Das andere Problem, das sich bei USENET gezeigt hat, ist die Tatsache, daß es als föderiertes Netz keine Client-Software gab,
+Das andere Problem, das sich bei USENET gezeigt hat, ist die Tatsache, dass es als föderiertes Netz keine Client-Software gab,
 die neue, inkompatible Features entwickeln konnte.
 
 Schon die Benutzung von Umlaufen in Headerzeilen und im Text war Drama.
-Mein Nick, isotopp, kommt aus dieser Zeit, denn der Umlaut mußte als
+Mein Nick, isotopp, kommt aus dieser Zeit, denn der Umlaut musste als
 
 ```console
 =?iso-8859-1?q?K=F6hntopp?=
 ```
 
 codiert werden und wessen Client das nicht decodierte, der hat halt `Iso-unleserlich-topp` gesehen.
-Ich hatte damals sogar noch ein Türschild, das mir jemand (Lutz Donnerhacke?) anläßlich eines Besuches geschenkt hatte.
+Ich hatte damals sogar noch ein Türschild, das mir jemand (Lutz Donnerhacke?) anlässlich eines Besuches geschenkt hatte.
 
 Darauf stand
 
@@ -157,7 +157,7 @@ Kristian K=F6hntopp
 ```
 
 Noch schlimmer waren multimediale Inhalte in Nachrichten.
-Dafür mußte der Newsreader-Client halt Mime verstehen und decodieren können und das konnten viele nicht.
+Dafür musste der Newsreader-Client halt Mime verstehen und decodieren können und das konnten viele nicht.
 Also gab es wieder Fedidrama, um die Benutzung von solchen Dingen.
 Oder halt Webboards.
 Das ist im Prinzip genau wie mit den XMPP-Clients.
@@ -167,7 +167,7 @@ die dieselben XEP implementieren (XEP sind XMPP Protokollerweiterungen).
 Also machen wir jetzt alle Discord und auf der Arbeit Discord für Arme, also Slack.
 Plus das Spamproblem: Google Jabber ("Google Talk") hatte anfangs mit anderen XMPP-Servern föderiert.
 
-Aber dann stellte sich schnell heraus, daß viele dieser XMPP-Server weder echte XMPP-Server waren,
+Aber dann stellte sich schnell heraus, dass viele dieser XMPP-Server weder echte XMPP-Server waren,
 noch echte User hatten, sondern nur als Spam-Injektor-Instanzen in Google Talk dienten, um Google User zu phishen.
 
 Also hat Google erst Gruppenchats deföderiert um seine User zu schützen und am Ende auch 1:1 Chats abgeschaltet.
@@ -175,7 +175,7 @@ Und XMPP macht halt keiner mehr. Tot.
 
 Auslöser dieses Historien-Threads war übrigens das Drama von dem Reply-Guy
 [hier](https://social.tchncs.de/@escamoteur/109324468871252592)
-und die Totaleskalation danach, die dazu geführt hat, daß octodon.social social.tchncs.de deförderiert hat.
+und die Totaleskalation danach, die dazu geführt hat, dass octodon.social social.tchncs.de deförderiert hat.
 
 Ich habe Freunde auf beiden Servern, die jetzt nicht mehr miteinander reden können und die allesamt nach anderen Instanzen suchen.
 
