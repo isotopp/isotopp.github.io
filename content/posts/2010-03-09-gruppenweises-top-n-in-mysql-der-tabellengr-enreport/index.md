@@ -12,7 +12,7 @@ aliases:
   - /2010/03/09/gruppenweises-top-n-in-mysql-der-tabellengr-enreport.html
 ---
 
-Jeder Datenbankserver bei uns hat ein Script laufen, daß den Inhalt von
+Jeder Datenbankserver bei uns hat ein Script laufen, dass den Inhalt von
 information_schema.tables jede Nacht einmal in eine Systemdatenbank in das
 DBA Schema kopiert. Dort haben wir dba.table_sizes:
 
@@ -37,7 +37,7 @@ Create Table: CREATE TABLE `table_sizes` (
 Gesucht war nun eine Query, die für jeden Sonntag eine Liste der 10 größten
 Tabellen eines bestimmten Servers 'master' für 2010 produziert.
 
-Die Lösung ist fragil insofern, als daß sie eine undokumentierte Eigenschaft
+Die Lösung ist fragil insofern, als dass sie eine undokumentierte Eigenschaft
 des Servers ausnutzt. Aber sie ist auch schnell.
 
 ```sql
