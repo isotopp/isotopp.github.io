@@ -12,7 +12,7 @@ title: 'Fertig gelesen: "Fortuna: Geschichten aus der Aetherwelt"'
 aliases:
   - /2014/08/11/fertig-gelesen-fortuna-geschichten-aus-der-aetherwelt.html
 ---
-Das Amt für Aetherangelegenheiten muß eine Serie von Mordfällen an Bord des fliegenden Spielcasinos Fortuna aufklären. Die Aufgabe fällt dem aethersensitiven, blinden Adligen Claudius zu, doch statt sich an die Fakten zu halten verstrickt er sich mehr und mehr in die ganze Geschichte.
+Das Amt für Aetherangelegenheiten muss eine Serie von Mordfällen an Bord des fliegenden Spielcasinos Fortuna aufklären. Die Aufgabe fällt dem aethersensitiven, blinden Adligen Claudius zu, doch statt sich an die Fakten zu halten verstrickt er sich mehr und mehr in die ganze Geschichte.
 
 [![2014/08/fortuna.jpg](fortuna.jpg)](https://www.amazon.de/Fortuna-Geschichten-Aetherwelt-Anja-Bagus-ebook/dp/B00KWE1YTK)
 
