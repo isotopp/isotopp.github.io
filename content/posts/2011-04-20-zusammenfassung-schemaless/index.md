@@ -61,7 +61,7 @@ ergänzt.
 
 Die ursprüngliche Tabellendefinition ist Version 1. Das ALTER TABLE, das die
 Spalte <tt>english</tt> zufügt ist Version 2. Das ALTER TABLE selbst macht
-gar nichts, aber man kann erkennen, daß die Zeile mit der ID 2 schon
+gar nichts, aber man kann erkennen, dass die Zeile mit der ID 2 schon
 aktualisiert worden ist.
 
 In einer realen Implementierung ist diese Zeile eher repräsentativ für eine
@@ -84,7 +84,7 @@ dann im Hintergrund an, und zwar dann, wenn die Seite sowieso geändert wird
 
 Meine Anfrage in 
 [dem ersten Artikel]({{< relref "2011-04-19-schemaless.md" >}})
-zum Thema brachte das Ergebnis, daß bei schemalosen Datenbanken die Optionen
+zum Thema brachte das Ergebnis, dass bei schemalosen Datenbanken die Optionen
 ähnlich sind: 
 
 1. Man ignoriert das Problem.
@@ -162,8 +162,8 @@ abrechnen. Oder sie arbeiten mit einem JOIN zwischen Produkt und einer
 spezifischen Unterklasse 
 (`Produkt p JOIN dsl d ON p.product_id = d.product_id AND p.type = 'dsl'`), 
 etwa weil sie Konfiguration generieren. Die einzige Komponente, die mit
-allen Unterklassen als Unterklassen arbeiten muß, ist der Editor. Der
-wiederum ist jedoch so allgemein gehalten, daß er im Grunde mit jeder Art
+allen Unterklassen als Unterklassen arbeiten muss, ist der Editor. Der
+wiederum ist jedoch so allgemein gehalten, dass er im Grunde mit jeder Art
 von Tabelle arbeiten kann - er verwendet weitere Tabellen mit Meta-Hints zum
 Layout der Edit-Seiten.
 
@@ -199,7 +199,7 @@ invarianter und stabiler Name.
 
 SQL arbeitet praktisch immer mit Verweisen und nennt diese Fremdschlüssel,
 ist aber in der Lage, diese Verweise optional innerhalb einer Query
-aufzulösen (das ist genau das, was ein JOIN tut), sodaß man durch die
+aufzulösen (das ist genau das, was ein JOIN tut), sodass man durch die
 Formulierung der Query in der Abfrage die Wahl zwischen Einbettung und
 Verweis hat - nicht jedoch bei der Speicherung, die in der Regel mit
 Verweisen erfolgt.
@@ -208,7 +208,7 @@ Viele NoSQL-Datenbanken erlauben einem immerhin die Wahl zwischen Einbettung
 und Verweisen, etwa indem sie einen Datentyp OID bereitstellen. Vielfach
 fehlt aber die Option des 'deep read', also des Auflösens von OID in
 Unterobjekte mit einer einzigen Query ('fetchObject: OID deepReadLevel: 3'),
-sodaß man sich beim Auflösen der Referenzen zusätzliche Netzwerklatenzen
+sodass man sich beim Auflösen der Referenzen zusätzliche Netzwerklatenzen
 einhandelt.
 
 Ein Diskussionsbeitrag stellt genau dies dar, zieht dies aber argumentativ
@@ -279,7 +279,7 @@ geschuldet.
 
 Andererseits fehlt in diesen NoSQL-Produkten in der Regel die Option,
 Verweise aufzulösen ohne weitere Netzwerklatenzen zu generieren (Fehlen von
-JOIN oder 'deep reads'), sodaß man oft mit eingebetteten Dokumenten und
+JOIN oder 'deep reads'), sodass man oft mit eingebetteten Dokumenten und
 nicht-skalaren Daten arbeitet.
 
 Ich war verwirrt, weil einerseits NoSQL irgendwie der aktuelle Hype ist, ich
