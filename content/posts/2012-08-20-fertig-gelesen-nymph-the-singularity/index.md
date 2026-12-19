@@ -30,12 +30,12 @@ simulieren, und so lehnt Alex sie ab, und Suzanne beginnt, die Grenzen ihrer
 initialen Programmierung zu transzendieren - und ihre abgeschlossene kleine
 Welt zu verlassen.
 
-Das schöne an dem US Kindle Markt ist, daß man dort Bücher zu geringen
+Das schöne an dem US Kindle Markt ist, dass man dort Bücher zu geringen
 Preisen findet und es so nicht weh tut, wenn man einmal daneben haut.  Also
 kann man auch einmal riskieren, ein Buch auszuprobieren, das gut bewertet
 wird, auch wenn einen Thema und Kontext eher abstoßen - es steht ja nicht
 viel auf dem Spiel.  Und dann findet man manchmal Geschichten, die
-unerwarteterweise funktionieren, obwohl man weiß, daß das Thema für den
+unerwarteterweise funktionieren, obwohl man weiß, dass das Thema für den
 Autor riskant ist und schnell schlechte Geschichten erzeugt.  "Nymph" ist so
 eine Geschichte, die es schafft, eine interessante und nicht-ekelige Story
 zu erzählen, obwohl es eine Sexbot-Story ist.  Und so was ist genau der
