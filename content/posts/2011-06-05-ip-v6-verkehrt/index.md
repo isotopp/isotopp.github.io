@@ -24,12 +24,12 @@ aliases:
 
 Schon seit [vielen Jahren]({{< relref "2005-05-23-identifizierung-durch-ip.md" >}})
 versteifen sich Sicherheitsbehörden, Abmahnszene und viele andere Leute
-auf die Idee, daß eine IP-Nummer (zu einem gegebenen Zeitpunkt) eine
+auf die Idee, dass eine IP-Nummer (zu einem gegebenen Zeitpunkt) eine
 Person identifiziert. Das führt fast schon traditionell zu abschreckenden
 [Hausdurchsuchungen bei Betreibern von tor-Servern](http://www.netzpolitik.org/2011/wieder-hausdurchsuchung-wegen-tor-exit-server/)
 und anderen seltsamen Randerscheinungen.
 
-Nicht ganz so lange, aber schon fast so lange gibt es die Erkenntnis, daß
+Nicht ganz so lange, aber schon fast so lange gibt es die Erkenntnis, dass
 [so eine IP-Nummer irgendwie gar nix beweist]({{< relref "2008-11-08-ip-nummern-und-elektronische-personalausweise.md" >}})
 auch wenn das 
 [den entsprechenden Bedarfsträgern weitgehend egal ist]({{< relref "2005-06-27-vorratsdatenspeicherung.md" >}}).
@@ -39,11 +39,11 @@ IP-Nummern und sogar Netze für daheim zu bekommen und so allen möglichen
 Arten von Diensten aufzubauen, die vorher nur unter Schmerzen und
 Performanceproblemen zu realisieren waren. Nun kehrt sich die Sachlage um,
 und 
-[Datenschützer sind der Meinung, daß eine IP-Nummer irgendetwas beweist](http://www.heise.de/netze/meldung/Datenschuetzer-sorgt-sich-wegen-IPv6-1235312.html)
+[Datenschützer sind der Meinung, dass eine IP-Nummer irgendetwas beweist](http://www.heise.de/netze/meldung/Datenschuetzer-sorgt-sich-wegen-IPv6-1235312.html)
 und wollen daher statische IP-Nummern weg haben.
 
 Die Logik erschließt sich mir nicht. Wenn ich Anonymität haben will, dann
-[muß ich sie selber erzeugen]({{< relref "2005-06-05-selber-zwiebeln-anonymit-t-selbst-gemacht.md" >}}).
+[muss ich sie selber erzeugen]({{< relref "2005-06-05-selber-zwiebeln-anonymit-t-selbst-gemacht.md" >}}).
 Das wissen eben genau diese Datenschützer auch, haben sie doch selber
 [AN.ON]({{< relref "2006-11-24-an-on.md" >}}) selbst betrieben
 und tor propagiert, und an Papieren über
@@ -60,7 +60,7 @@ Signalen, etwa Browserstrings,
 [Cookies]({{< relref "2011-02-05-c-is-for-cookie.md" >}}) und
 Flash-Cookies. IP-Nummern zu wechseln hat keine Schutzwirkung.
 
-Der Verzicht auf statische IP-Nummern hat außerdem den Nebeneffekt, daß
+Der Verzicht auf statische IP-Nummern hat außerdem den Nebeneffekt, dass
 damit das Anbieten von dezentralen, selbst betriebenen Diensten erschwert
 wird, und das Internet als Konsumenten-Anbeiter-System statt Peer-2-Peer
 System zementiert wird. Caspar, der Datenschützer, spielt so großen,
