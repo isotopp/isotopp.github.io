@@ -71,7 +71,7 @@ Jack McDevitt, USD 7.99 (Audiobook von Audible verfügbar)
 Vicki Greene, eine Autorin von Horrorgeschichten und in Alex Benedicts Welt
 eine Berühmtheit, versucht Kontakt zu ihm aufzunehmen und überweist ihm eine
 beträchtliche Menge Geld.  Als Alex versucht mit Greene Kontakt aufzunehmen,
-stellt sich heraus, daß sie sich freiwillig ihre Persönlichkeit und
+stellt sich heraus, dass sie sich freiwillig ihre Persönlichkeit und
 Erinnerung hat löschen lassen, angeblich um mit einem schweren Trauma fertig
 zu werden.
 
