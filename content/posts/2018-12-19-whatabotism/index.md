@@ -54,16 +54,16 @@ Und dann steuere auf dieser simulierten realweltlichen Person das Spielverhalten
 
 Und wenn reale Spieler irgendwo aktiv sind, dann verlagere die Aktivitäten woanders hin.
 
-Das alles erzeugt ein Verhalten, das so normal ist, daß echte Personen öfter gebannt werden als diese Bots.
+Das alles erzeugt ein Verhalten, das so normal ist, dass echte Personen öfter gebannt werden als diese Bots.
 
 Niantic war für eine gewisse Zeit lang stark interessiert, Bots zu erschweren oder unmöglich zu machen.
 Ein verhaltensbasierter Ansatz hat aber nirgendwohin geführt:
-Die Variation in menschlichem Verhalten ist so groß, daß man mit einer recht simplen Simulation wie oben beschrieben ein Botverhalten hin bekommt, das nicht signifikant aus der Masse der menschlichen Benutzer heraus sticht.
+Die Variation in menschlichem Verhalten ist so groß, dass man mit einer recht simplen Simulation wie oben beschrieben ein Botverhalten hin bekommt, das nicht signifikant aus der Masse der menschlichen Benutzer heraus sticht.
 
 Am Ende war es langweilig:
 Das Ziel für mich war Node.js und Javascript zu lernen.
 Dieses Missionsziel wurde erreicht.
-Zugleich hat sich die API des Spiels und das Spiel selbst so oft geändert, daß ich es hätte professionalisieren müssen, um mitzuhalten.
+Zugleich hat sich die API des Spiels und das Spiel selbst so oft geändert, dass ich es hätte professionalisieren müssen, um mitzuhalten.
 Daran bestand aber nie Interesse, also habe ich es aufgegeben -- zweimal durchgespielt (einmal in echt und einmal automatisiert) war genug.
 
 Also habe ich die [Erkenntnisse in einem Google Dokument](https://docs.google.com/document/d/1A252cvmjl86n9uZ0tyi2X4ZabxLE4ribJIEBbC8FifQ/edit) aufgeschrieben und publiziert und danach andere Dinge getan.
@@ -107,7 +107,7 @@ Die politische Diskussion beschäftigt sich mit den äußeren Merkmalen ("Syntax
 organisierte und verdeckte Beeinflussung eines öffentlichen Diskurses - "Semantik".
 Die Mittel sind im Grunde Wurst.
 
-Nun muß die organisierte Beeinflussung eines öffentlichen Diskurses nicht falsch sein.
+Nun muss die organisierte Beeinflussung eines öffentlichen Diskurses nicht falsch sein.
 Ich habe das in der Vergangenheit oft getan.
 Um 2000 habe ich de.comp.lang.php manipuliert, 2003 habe ich Heise Foren manipuliert, wann immer web.de erwäht wurde,
 und zusammen mit Freunden haben wir die USENET-Gruppen de.talk.bizarre und de.soc.rollenspiele.misc mit unterschiedlichen Absichten offen oder verdeckt geführt.
@@ -115,11 +115,11 @@ und zusammen mit Freunden haben wir die USENET-Gruppen de.talk.bizarre und de.so
 Der Talk [Flames im Internet (CCCS 2007, Froscon 2014)](https://www.slideshare.net/isotopp/flames-kommunikationszusammenbrche-im-netz)
 ([Video](https://www.youtube.com/watch?v=FXD3vk9M7SQ)) dokumentiert das.
 
-Der Punkt ist mehr, daß verdeckte Beeinflussung des politischen Diskurses ein Problem ist. 
+Der Punkt ist mehr, dass verdeckte Beeinflussung des politischen Diskurses ein Problem ist. 
 Aber das kann man in Deutschland im politischen Diskurs so nicht sagen.
 Denn dann hat Deutschland mehr als ein Problem.
 Also nicht nur Russen-Nichtbots und die Reconquita Germanica, sondern auch falsche oder fehlende Gesetze zur Regulierung der Bestechlichkeit von Abgeordneten oder Lobbyismuskontrolle.
 
 Und das kann ja nun wirklich keiner wollen.
-Es kommt also in Wahrheit darauf an, daß die richtigen Interessengruppen den politischen Diskurs verdeckt beeinflussen können.
+Es kommt also in Wahrheit darauf an, dass die richtigen Interessengruppen den politischen Diskurs verdeckt beeinflussen können.
 Nur so kommen wir weiter!
