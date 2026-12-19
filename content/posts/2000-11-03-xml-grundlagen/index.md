@@ -80,7 +80,7 @@ Zum Ausschneiden und Adressieren von Dingen in XML-Dokumenten XQuery, XPath und 
 Anwendungen von XML finden wir in
 - PICS: Jugendschutz Labels
 - RDF: Allgemeine Objektbeziehungen
-- P3P: Automatischer Vertragsschluß, hier: Privacy Statements
+- P3P: Automatischer Vertragsschluss, hier: Privacy Statements
 - XML RPC< SOAP: RPC über HTTP
 
 # XML Syntax I: Tags
@@ -253,11 +253,11 @@ Genau so definiert die DTD auch Attribute.
 
 ![2000/11/xml-grundlagen.014.jpg](xml-grundlagen.014.jpg)
 
-Will man XML verwenden, um ein Datentauschformat zwischen Geschäften zu definieren, muß man meist Daten modellieren.
+Will man XML verwenden, um ein Datentauschformat zwischen Geschäften zu definieren, muss man meist Daten modellieren.
 Diese Modelle liegen oft als ER-Modell vor.
 Die Constraints in DTDs sind aber zu schwach, um das zu leisten, was an Constraints in ER-Modellen verwendet wird.
 
-Dazu kommt, daß XML mehrere verschiedene Wege bietet, um Dinge zu modellieren:
+Dazu kommt, dass XML mehrere verschiedene Wege bietet, um Dinge zu modellieren:
 - Als Elementhierarchie
 - Mit Attributen
 
