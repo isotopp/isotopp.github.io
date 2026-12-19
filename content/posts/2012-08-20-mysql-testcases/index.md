@@ -12,11 +12,11 @@ aliases:
 ---
 In 
 [Entwickler kritisieren Oracles Umgang mit MySQL](http://www.heise.de/ix/meldung/Entwickler-kritisieren-Oracles-Umgang-mit-MySQL-1670240.html)
-berichtet Heise über die Entdeckung von Sergei, daß Oracle zu einigen Bugs
+berichtet Heise über die Entdeckung von Sergei, dass Oracle zu einigen Bugs
 [keine Tests mehr](http://blog.mariadb.org/disappearing-test-cases/)
 ins Open Source Repository von MySQL stellt.
 
-Damit man die Vorgänge ein bischen besser versteht, muß man den Hintergrund
+Damit man die Vorgänge ein bischen besser versteht, muss man den Hintergrund
 ein wenig erläutern: Die meiste Open Source Software, die Datenbanken
 benutzt, verwendet MySQL als primäre Datenbanken.  Der Support für Varianten
 von MySQL, PostgreSQL oder gar kommerzielle Datenbanken ist in der Regel
@@ -91,7 +91,7 @@ gemeinsame Behebung von Defiziten bringen - das Produkt und das Projekt sind
 inzwischen zu groß geworden um in mehreren weittstreitenden Projekten und
 unter dem Druck von Oracle mitzuhalten.
 
-Die Tatsache, daß weite Teile der MySQL-Anwendergemeinschaft noch immer
+Die Tatsache, dass weite Teile der MySQL-Anwendergemeinschaft noch immer
 einer MyISAM-Denkweise und dem Ausbildungsstand von 2005 verhaftet sind,
 hilft dabei kein Stück.  Anleitungen und Tutorials zu MySQL erklären
 Transaktionen, korrekten Umgang mit Grenzfällen, InnoDB Performancetuning,
@@ -102,7 +102,7 @@ allen Geschmacksrichtungen) und dem Ausbildungsstand der Community gemessen
 an den Tutorials und typisch publiziertem Code ist größer den je.  Es wird
 Zeit, den nächsten Schritt zu tun!  Dazu fehlt es jedoch an Material.
 
-**TL;DR:** Die MySQL-Community ist selbst schuld und muß sich besser
+**TL;DR:** Die MySQL-Community ist selbst schuld und muss sich besser
 organisieren, Aufwände zusammenfassen und Defizite wie das fehlende freie
 Manual beheben.  Der generelle Ausbildungsstand unter MySQL-Anwendern ist im
 Mittel und im Median katastrophal.
@@ -128,7 +128,7 @@ Nach dem
 ist Postgres also Software-Konservativ, MySQL Software-Liberal.
 
 Die MySQL-Gemeinschaft entwickelt Eigenschaften der Datenbank in der Regel
-iterativ: "Wir wissen, daß das kaputt ist, releasen das Feature aber schon
+iterativ: "Wir wissen, dass das kaputt ist, releasen das Feature aber schon
 mal, damit ihr damit Erfahrungen sammeln könnt und uns dann Hinweise darauf
 geben könnt, was wirklich wichtig ist".  Das ist der Bazaar-Ansatz für
 Architektur und funktioniert nach Maßgabe von MySQLern sehr gut. 
@@ -141,7 +141,7 @@ Replication, GTID), aber in der Zwischenzeit haben alle schon einmal prüfen
 können, was die Vorteile und Nachteile der existierenden Implementation sind
 und was wirklich Reibungspunkte sind, die einer Verbesserung bedürfen.
 
-Der Kathedralenansatz von Postgres hat dazu geführt, daß Postgres sehr lange
+Der Kathedralenansatz von Postgres hat dazu geführt, dass Postgres sehr lange
 keine sinnvolle Replikation zur Verfügung hatte und bestimmte Ideen in
 Postgres vollkommen überkomplex reguliert sind.  Mein Arbeitgeber zum
 Beispiel hat sein System ursprünglich auf Postgres aufgebaut und dies dann
@@ -149,7 +149,7 @@ im laufenden Betrieb auf eine MySQL-Architektur migrieren müssen, damit das
 System über einen monolithischen Server hinaus skalierbar wurde.  Das war
 vor mehr als 10 Jahren, und Postgres hat dann effektiv letztes Jahr erstmals
 einen Ansatz gehabt, mit dem man das System mit Postgres auf sinnvoll hätte
-skalieren können.  Aus dieser Sicht kann man also getrost sagen, daß "MySQL
+skalieren können.  Aus dieser Sicht kann man also getrost sagen, dass "MySQL
 an Stellen Fehler hat, an denen Postgres nicht mal Code hatte".
 
 Siehe auch
