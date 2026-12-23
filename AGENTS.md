@@ -72,3 +72,4 @@ For each outdated dependency, inside `themes/hugo-bootstrap-bare/assets`:
 
 ## Writing Style
 - Drafting, editing or reviewing post copy in `content/posts`: read `WRITING-STYLE.md` first (front matter, source layout, German and English voice).
+- Turning a Mastodon thread into a post: follow `MASTODON-THREADS.md` (collecting with `scripts/mastodon-thread.py`, source file, drafting, landing).
