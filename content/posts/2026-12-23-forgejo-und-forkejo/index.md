@@ -15,6 +15,9 @@ aliases:
   - /2026/12/23/forgejo-und-forkejo.html
 ---
 
+**Nachtrag:**
+**Der Bug ist gefixt, in [Forgejo 17.0.5](https://codeberg.org/forgejo/forgejo/src/branch/forgejo/release-notes-published/17.0.5.md).**
+
 Aus meinem Mastodon-Thread:
 
 [Codeberg meldet](https://social.anoxinon.de/@Codeberg/117831508891479730),
