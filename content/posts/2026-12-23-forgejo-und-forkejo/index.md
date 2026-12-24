@@ -16,7 +16,7 @@ aliases:
 ---
 
 **Nachtrag:**
-**Der Bug ist gefixt, in [Forgejo 17.0.5](https://codeberg.org/forgejo/forgejo/src/branch/forgejo/release-notes-published/17.0.5.md).**
+**Mehrere Bugs sind gefixt, in [Forgejo 17.0.5](https://codeberg.org/forgejo/forgejo/src/branch/forgejo/release-notes-published/17.0.5.md).**
 
 Aus meinem Mastodon-Thread:
 
@@ -182,7 +182,7 @@ Viele dieser Bugs finden Leute mit Werkzeugen, die es vor zwei Jahren so nicht g
 INN wurde vor einigen Wochen eingestellt.
 Die beiden verbliebenen Maintainer konnten nicht mehr mithalten.
 Bei einem USENET-Server ist das zu verschmerzen.
-Bei einer Forge, auf der andere Leute ihren Code und ihre CI betreiben, nicht.
+Bei einer Instanz von Forgejo oder ähnlich, auf der andere Leute ihren Code und ihre CI betreiben, nicht.
 
 Die Folge ist:
 Wenn Finden billig wird, wird Fixen der Engpass.
@@ -216,7 +216,7 @@ OSS ist davon ganz oder teilweise ausgenommen.
 Wer aber populäre OSS schreibt, die in kritischer Infrastruktur läuft,
 hat Security- und Haftungsrisiken an der Backe, ob er will oder nicht.
 
-Eine Forge ist kritische Infrastruktur.
+Forgejo und Freunde sind kritische Infrastruktur.
 Auf ihr liegen Quellen, Releases, Secrets und CI-Pipelines anderer Projekte.
 Eine Lücke dort ist eine Lücke in der Supply Chain von allem, was dort gebaut wird.
 
